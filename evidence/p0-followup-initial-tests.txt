@@ -1,0 +1,90 @@
+Python 3.12.14
+test_audit_counts_zero_but_replay_excludes_it (test_ingestion_and_sessions.IngestionTests.test_audit_counts_zero_but_replay_excludes_it) ... ok
+test_unverified_or_unusable_data_blocks_before_replay (test_ingestion_and_sessions.IngestionTests.test_unverified_or_unusable_data_blocks_before_replay) ... ok
+test_eu_and_us_dst_offsets_and_ambiguous_hours (test_ingestion_and_sessions.SessionTests.test_eu_and_us_dst_offsets_and_ambiguous_hours) ... ok
+test_market_closure_and_reopening_gap (test_ingestion_and_sessions.SessionTests.test_market_closure_and_reopening_gap) ... ok
+test_stale_or_future_quote_cannot_fill (test_ingestion_and_sessions.SessionTests.test_stale_or_future_quote_cannot_fill) ... ok
+test_committed_reservation_survives_abrupt_worker_exit (test_reconciliation.ReconciliationTests.test_committed_reservation_survives_abrupt_worker_exit) ... ok
+test_concurrent_workers_cannot_spend_the_same_budget (test_reconciliation.ReconciliationTests.test_concurrent_workers_cannot_spend_the_same_budget) ... ok
+test_midnight_rollover_keeps_existing_position_reserved (test_reconciliation.ReconciliationTests.test_midnight_rollover_keeps_existing_position_reserved) ... ok
+test_missing_database_is_not_recreated (test_reconciliation.ReconciliationTests.test_missing_database_is_not_recreated) ... ok
+test_restart_keeps_unresolved_pending_and_rejection_is_durable (test_reconciliation.ReconciliationTests.test_restart_keeps_unresolved_pending_and_rejection_is_durable) ... ok
+test_size_mismatch_and_reused_observation_block (test_reconciliation.ReconciliationTests.test_size_mismatch_and_reused_observation_block) ... ok
+test_unknown_positions_orders_and_bad_snapshots_block (test_reconciliation.ReconciliationTests.test_unknown_positions_orders_and_bad_snapshots_block) ...
+  test_unknown_positions_orders_and_bad_snapshots_block (test_reconciliation.ReconciliationTests.test_unknown_positions_orders_and_bad_snapshots_block) (changed=Reconciliation(account_id='paper', revision=0, snapshot=None, exposures=(), positions_complete=True, orders_complete=True, outcomes_complete=True)) ... ERROR
+test_RT1_nan_account_size_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT1_nan_account_size_returns_block) ... ok
+test_RT2_nan_quote_age_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT2_nan_quote_age_returns_block) ... ok
+test_RT3_float_instead_of_decimal_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT3_float_instead_of_decimal_returns_block) ... ok
+test_RT4_equity_floor_scales_with_account_size (test_redteam_risk_offline.RedTeamRiskOffline.test_RT4_equity_floor_scales_with_account_size) ... ok
+test_RT5_only_listed_stellar_lite_sizes (test_redteam_risk_offline.RedTeamRiskOffline.test_RT5_only_listed_stellar_lite_sizes) ... ok
+test_RT6_strategy_id_cosmetic_variant_is_same_strategy (test_redteam_risk_offline.RedTeamRiskOffline.test_RT6_strategy_id_cosmetic_variant_is_same_strategy) ... ok
+test_baseline_still_passes (test_redteam_risk_offline.RedTeamRiskOffline.test_baseline_still_passes) ... ok
+test_invalid_quotes_fail_closed (test_research.ExecutionTests.test_invalid_quotes_fail_closed) ... ok
+test_latency_and_timeout (test_research.ExecutionTests.test_latency_and_timeout) ... ok
+test_long_gap_and_short_ask_trigger (test_research.ExecutionTests.test_long_gap_and_short_ask_trigger) ... ok
+test_pnl_conversion_and_fees (test_research.ExecutionTests.test_pnl_conversion_and_fees) ... ok
+test_size_uses_grid_margin_and_stressed_stop (test_research.ExecutionTests.test_size_uses_grid_margin_and_stressed_stop) ... ok
+test_zero_spread_never_executes (test_research.ExecutionTests.test_zero_spread_never_executes) ... ok
+test_floating_drawdown_provider_remaining_and_reservations (test_research.RiskTests.test_floating_drawdown_provider_remaining_and_reservations) ... ok
+test_permissions_staleness_and_rollover (test_research.RiskTests.test_permissions_staleness_and_rollover) ... ok
+test_realized_and_open_losses_consume_daily_budget_together (test_research.RiskTests.test_realized_and_open_losses_consume_daily_budget_together) ... ok
+test_reservation_and_duplicate (test_research.RiskTests.test_reservation_and_duplicate) ... ok
+test_scaled_floor_with_projected_stop_risk (test_research.RiskTests.test_scaled_floor_with_projected_stop_risk) ... ok
+test_unverified_size_or_floating_losses_block (test_research.RiskTests.test_unverified_size_or_floating_losses_block) ... ok
+test_clean_data_and_wrong_schema (test_research.TickAuditTests.test_clean_data_and_wrong_schema) ... ok
+test_dst_fold_and_audit_counters (test_research.TickAuditTests.test_dst_fold_and_audit_counters) ... ok
+test_empty_and_unterminated_csv (test_research.TickAuditTests.test_empty_and_unterminated_csv) ... ok
+test_expected_max_normal (test_research_tools.ArithmeticTests.test_expected_max_normal) ... ok
+test_r21_cost_derivation (test_research_tools.ArithmeticTests.test_r21_cost_derivation) ... ok
+test_wilson_known_value (test_research_tools.ArithmeticTests.test_wilson_known_value) ... ok
+test_detects_ok_missing_mismatch_and_extra (test_research_tools.InventoryTests.test_detects_ok_missing_mismatch_and_extra) ... /workspace/trillzz-supermachine/tests/test_research_tools.py:10: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpu7q_czmo/a.txt'>
+  open(os.path.join(d, 'a.txt'), 'wb').write(b'hello')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/trillzz-supermachine/tests/test_research_tools.py:11: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpu7q_czmo/b.txt'>
+  open(os.path.join(d, 'b.txt'), 'wb').write(b'changed')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/workspace/trillzz-supermachine/tests/test_research_tools.py:12: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpu7q_czmo/extra.bin'>
+  open(os.path.join(d, 'extra.bin'), 'wb').write(b'x')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_docs_mentioning_r21_do_not_count_as_artifacts (test_research_tools.InventoryTests.test_docs_mentioning_r21_do_not_count_as_artifacts) ... /workspace/trillzz-supermachine/tests/test_research_tools.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnumh_7vx/docs/R21_notes.md' mode='w' encoding='UTF-8'>
+  open(os.path.join(d, 'docs', 'R21_notes.md'), 'w').write('x')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_g0_fails_without_owner_artifacts (test_research_tools.InventoryTests.test_g0_fails_without_owner_artifacts) ... ok
+test_broker_grid_unknown (test_risk_offline.OfflineGuardTests.test_broker_grid_unknown) ... ok
+test_contract_unknown (test_risk_offline.OfflineGuardTests.test_contract_unknown) ... ok
+test_cross_account_mirroring (test_risk_offline.OfflineGuardTests.test_cross_account_mirroring) ... ok
+test_equity_floor (test_risk_offline.OfflineGuardTests.test_equity_floor) ... ok
+test_existing_notional (test_risk_offline.OfflineGuardTests.test_existing_notional) ... ok
+test_fifty_thousand_forbidden (test_risk_offline.OfflineGuardTests.test_fifty_thousand_forbidden) ... ok
+test_funded_duplicate_strategy (test_risk_offline.OfflineGuardTests.test_funded_duplicate_strategy) ... ok
+test_internal_daily_guard (test_risk_offline.OfflineGuardTests.test_internal_daily_guard) ... ok
+test_nan_rejection (test_risk_offline.OfflineGuardTests.test_nan_rejection) ... ok
+test_negative_rejection (test_risk_offline.OfflineGuardTests.test_negative_rejection) ... ok
+test_news_unknown (test_risk_offline.OfflineGuardTests.test_news_unknown) ... ok
+test_no_addon (test_risk_offline.OfflineGuardTests.test_no_addon) ... ok
+test_no_stop (test_risk_offline.OfflineGuardTests.test_no_stop) ... ok
+test_non_meta_trader (test_risk_offline.OfflineGuardTests.test_non_meta_trader) ... ok
+test_notional_limit (test_risk_offline.OfflineGuardTests.test_notional_limit) ... ok
+test_server_daily_remaining (test_risk_offline.OfflineGuardTests.test_server_daily_remaining) ... ok
+test_stale_quotes (test_risk_offline.OfflineGuardTests.test_stale_quotes) ... ok
+test_synthetic_pass_is_only_offline_guard (test_risk_offline.OfflineGuardTests.test_synthetic_pass_is_only_offline_guard) ... ok
+test_trade_risk (test_risk_offline.OfflineGuardTests.test_trade_risk) ... ok
+test_unknown_daily (test_risk_offline.OfflineGuardTests.test_unknown_daily) ... ok
+
+======================================================================
+ERROR: test_unknown_positions_orders_and_bad_snapshots_block (test_reconciliation.ReconciliationTests.test_unknown_positions_orders_and_bad_snapshots_block) (changed=Reconciliation(account_id='paper', revision=0, snapshot=None, exposures=(), positions_complete=True, orders_complete=True, outcomes_complete=True))
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/trillzz-supermachine/tests/test_reconciliation.py", line 108, in test_unknown_positions_orders_and_bad_snapshots_block
+    self.apply(changed, self.proposal)
+  File "/workspace/trillzz-supermachine/tests/test_reconciliation.py", line 37, in apply
+    observation, now=now or observation.snapshot.timestamp, server_zone=zone,
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'timestamp'
+
+----------------------------------------------------------------------
+Ran 60 tests in 0.123s
+
+FAILED (errors=1)

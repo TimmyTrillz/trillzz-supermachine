@@ -8,8 +8,19 @@ symbol currency conversions and 3%-at-risk must be implemented separately.
 from dataclasses import dataclass
 from decimal import Decimal
 from typing import Optional, Tuple
+from unicodedata import normalize
 
 D = Decimal
+ELIGIBLE_SIZES_USD = (D('5000'), D('10000'), D('25000'))
+EQUITY_FLOOR_FRACTION = D('0.97')
+
+
+def canonical_id(value):
+    return normalize("NFKC", value).strip().casefold() if isinstance(value, str) else ""
+
+
+def finite_decimal(value):
+    return isinstance(value, D) and value.is_finite()
 
 @dataclass(frozen=True)
 class PaperAccount:
@@ -52,32 +63,37 @@ def evaluate_paper_proposal(account: PaperAccount, order: PaperOrder) -> PaperDe
         reasons.append('platform_not_eligible')
     if account.stage not in ('CHALLENGE', 'FUNDED'):
         reasons.append('stage_unknown')
-    if account.size_usd <= 0 or account.size_usd >= D('50000'):
+    if not finite_decimal(account.size_usd) or account.size_usd not in ELIGIBLE_SIZES_USD:
         reasons.append('account_size_ineligible')
-    if not account.approved_ea_addon:
+    if account.approved_ea_addon is not True:
         reasons.append('ea_addon_not_approved')
-    if not account.broker_contract_verified:
+    if account.broker_contract_verified is not True:
         reasons.append('broker_contract_unknown')
-    if not order.exact_broker_lot_grid_verified:
+    if order.exact_broker_lot_grid_verified is not True:
         reasons.append('broker_lot_grid_unknown')
-    if not order.news_permission_verified:
+    if order.news_permission_verified is not True:
         reasons.append('news_permission_unknown')
-    if not order.no_cross_account_mirroring_verified:
+    if order.no_cross_account_mirroring_verified is not True:
         reasons.append('multi_account_pattern_not_cleared')
-    if not order.stop_attached:
+    if order.stop_attached is not True:
         reasons.append('stop_loss_missing')
-    if account.stage == 'FUNDED' and order.strategy_id in account.active_funded_strategy_ids:
-        reasons.append('same_strategy_other_funded_account')
-    if not order.strategy_id.strip() or not order.symbol.strip():
+    strategy = canonical_id(order.strategy_id)
+    if not strategy or not isinstance(order.symbol, str) or not order.symbol.strip():
         reasons.append('empty_strategy_or_symbol')
-    if order.quote_age_seconds is None or order.quote_age_seconds < 0 or order.quote_age_seconds > D('2'):
+    if account.stage == 'FUNDED':
+        ids = account.active_funded_strategy_ids
+        if not isinstance(ids, tuple) or any(not isinstance(item, str) or not item.strip() for item in ids):
+            reasons.append('funded_strategy_inventory_unknown')
+        elif strategy in {canonical_id(item) for item in ids}:
+            reasons.append('same_strategy_other_funded_account')
+    if not finite_decimal(order.quote_age_seconds) or not 0 <= order.quote_age_seconds <= D('2'):
         reasons.append('quote_stale_or_unknown')
 
     money_fields = [account.equity_usd, account.firm_daily_remaining_usd,
         account.cumulative_internal_day_loss_usd, account.existing_reserved_stop_risk_usd,
         account.existing_gross_notional_usd, order.gross_notional_usd,
         order.stop_loss_usd, order.cost_buffer_usd]
-    if any(x is None or not x.is_finite() for x in money_fields):
+    if not all(finite_decimal(x) for x in money_fields):
         reasons.append('monetary_input_unverified')
         return PaperDecision(False, tuple(reasons))
     if any(x < 0 for x in money_fields[1:]) or account.equity_usd <= 0 or order.gross_notional_usd <= 0 or order.stop_loss_usd <= 0:
@@ -93,7 +109,9 @@ def evaluate_paper_proposal(account: PaperAccount, order: PaperOrder) -> PaperDe
         reasons.append('internal_daily_guard')
     if account.existing_reserved_stop_risk_usd + proposed_worst_case_usd > account.firm_daily_remaining_usd:
         reasons.append('firm_remaining_guard')
-    if account.equity_usd - account.existing_reserved_stop_risk_usd - proposed_worst_case_usd < D('4850'):
+    if ('account_size_ineligible' not in reasons
+            and account.equity_usd - account.existing_reserved_stop_risk_usd - proposed_worst_case_usd
+            < account.size_usd * EQUITY_FLOOR_FRACTION):
         reasons.append('internal_equity_floor')
     # IMPORTANT: no live order API exists. The user must also validate 3%-at-risk,
     # floating P&L, margin and rollover under their actual account's firm rules.
