@@ -18,11 +18,17 @@ class Quote:
     time: datetime
     bid: D
     ask: D
+    bid_time: datetime | None = None
+    ask_time: datetime | None = None
 
     def __post_init__(self):
         require_numbers(self.bid, self.ask, positive=True)
         if not isinstance(self.time, datetime) or self.time.utcoffset() is None or self.bid > self.ask:
             raise ValueError("explicit time offset and noncrossed quote required")
+        for stamp in (self.bid_time, self.ask_time):
+            if stamp is not None and (not isinstance(stamp, datetime)
+                    or stamp.utcoffset() is None or stamp.astimezone(UTC) > self.time.astimezone(UTC)):
+                raise ValueError("quote side timestamp is invalid or in the future")
 
 
 @dataclass(frozen=True)
@@ -82,8 +88,10 @@ def require_fill_context(quote, context):
         raise ValueError("market closed or session status unknown")
     if not isinstance(context.time, datetime) or context.time.utcoffset() is None:
         raise ValueError("explicit fill clock required")
-    age = context.time.astimezone(UTC) - quote.time.astimezone(UTC)
-    if not timedelta(0) <= age <= timedelta(seconds=2):
+    execution_time = context.time.astimezone(UTC)
+    quote_times = (quote.time, quote.bid_time or quote.time, quote.ask_time or quote.time)
+    if any(not timedelta(0) <= execution_time - stamp.astimezone(UTC) <= timedelta(seconds=2)
+           for stamp in quote_times):
         raise ValueError("fill quote stale or in the future")
 
 
