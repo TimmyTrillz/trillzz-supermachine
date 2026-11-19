@@ -1,0 +1,10 @@
+{
+  "classification": "development-only AUDUSD D1 calendar rebalancing proxy",
+  "source": "same SHA-256 pinned 2017–2020 EV Trading Labs archive",
+  "hypothesis": "Month-end inventory and hedge rebalancing partially reverses the outgoing month's FX trend. Use AUDUSD month-to-date direction as an imperfect proxy for crowded exposure, without claiming direct observation of hedge flows.",
+  "signal": "After the penultimate observed source session of a calendar month closes, compare its midpoint close with the prior month's final midpoint close. Fade the sign on the final source session open; flat for zero change. Schedule using a predetermined source-date calendar only. Close the same source session. Fixed 1x trailing 20-session ATR stop; no intraday reentry.",
+  "periods": "2017 warm-up; 2018–2019 primary development; 2020 later development. Leave reserved years unopened.",
+  "risk": "Approved $1000 cap; separately labelled $1500 and $2000 research counterfactuals. Choose the largest feasible 1000 AUD increment at entry; scale reserve and P/L by units. Keep original USD risk, daily protection and equity floor. Latch after any realized protection breach.",
+  "costs": "Use bid/ask and additive 2 or 5 pips round trip, compare stop threshold against opposite daily extreme; reserve 20 pips for gaps.",
+  "pass": "Require positive primary and later development expectancy under the ordinary adverse case, and positive total stressed adverse expectancy, with neither a protection halt nor breach. Both years of development must be completed. Regardless of performance, do not advance without sourced calendar, fees, independent evidence and an opportunity capacity screen."
+}
