@@ -1,0 +1,205 @@
+{
+  "scenarios": {
+    "breakout/2/adverse": {
+      "counts": {
+        "reserved_loss_exceeded": 8
+      },
+      "first_halt": "2018-03-21",
+      "focus": [],
+      "governed_end_equity": "4973.43",
+      "governed_halted": true,
+      "governed_rows": 22,
+      "later_historical_rows": 92
+    },
+    "breakout/2/threshold": {
+      "counts": {},
+      "first_halt": null,
+      "focus": [],
+      "governed_end_equity": "4909.76725",
+      "governed_halted": false,
+      "governed_rows": 213,
+      "later_historical_rows": 0
+    },
+    "breakout/5/adverse": {
+      "counts": {
+        "reserved_loss_exceeded": 4
+      },
+      "first_halt": "2018-03-21",
+      "focus": [],
+      "governed_end_equity": "4966.83",
+      "governed_halted": true,
+      "governed_rows": 22,
+      "later_historical_rows": 71
+    },
+    "breakout/5/threshold": {
+      "counts": {},
+      "first_halt": null,
+      "focus": [],
+      "governed_end_equity": "4854.72775",
+      "governed_halted": false,
+      "governed_rows": 118,
+      "later_historical_rows": 0
+    },
+    "shock_fade/2/adverse": {
+      "counts": {
+        "entry_trade_cap_exceeded": 3,
+        "reserved_loss_exceeded": 8
+      },
+      "first_halt": "2018-03-16",
+      "focus": [
+        {
+          "cap": "12.452025",
+          "day": "2020-03-13",
+          "flags": [
+            "reserved_loss_exceeded",
+            "entry_trade_cap_exceeded"
+          ],
+          "loss": "15.53",
+          "over_reserve": "7.0538125",
+          "reserve": "8.4761875"
+        },
+        {
+          "cap": "12.413200",
+          "day": "2020-03-19",
+          "flags": [
+            "reserved_loss_exceeded",
+            "entry_trade_cap_exceeded"
+          ],
+          "loss": "28.84",
+          "over_reserve": "17.6848125",
+          "reserve": "11.1551875"
+        },
+        {
+          "cap": "12.341100",
+          "day": "2020-06-02",
+          "flags": [
+            "reserved_loss_exceeded",
+            "entry_trade_cap_exceeded"
+          ],
+          "loss": "14.13",
+          "over_reserve": "6.771125",
+          "reserve": "7.358875"
+        }
+      ],
+      "governed_end_equity": "4990.30",
+      "governed_halted": true,
+      "governed_rows": 2,
+      "later_historical_rows": 37
+    },
+    "shock_fade/2/threshold": {
+      "counts": {},
+      "first_halt": null,
+      "focus": [
+        {
+          "cap": "12.50",
+          "day": "2020-03-13",
+          "flags": [],
+          "loss": "6.4761875",
+          "over_reserve": "0",
+          "reserve": "8.4761875"
+        },
+        {
+          "cap": "12.49810078125",
+          "day": "2020-03-19",
+          "flags": [],
+          "loss": "9.1551875",
+          "over_reserve": "0",
+          "reserve": "11.1551875"
+        },
+        {
+          "cap": "12.47521281250",
+          "day": "2020-06-02",
+          "flags": [],
+          "loss": "5.358875",
+          "over_reserve": "0",
+          "reserve": "7.358875"
+        }
+      ],
+      "governed_end_equity": "4969.4754375",
+      "governed_halted": false,
+      "governed_rows": 39,
+      "later_historical_rows": 0
+    },
+    "shock_fade/5/adverse": {
+      "counts": {
+        "entry_trade_cap_exceeded": 3,
+        "reserved_loss_exceeded": 8
+      },
+      "first_halt": "2018-03-16",
+      "focus": [
+        {
+          "cap": "12.430275",
+          "day": "2020-03-13",
+          "flags": [
+            "reserved_loss_exceeded",
+            "entry_trade_cap_exceeded"
+          ],
+          "loss": "15.83",
+          "over_reserve": "7.0538125",
+          "reserve": "8.7761875"
+        },
+        {
+          "cap": "12.390700",
+          "day": "2020-03-19",
+          "flags": [
+            "reserved_loss_exceeded",
+            "entry_trade_cap_exceeded"
+          ],
+          "loss": "29.14",
+          "over_reserve": "17.6848125",
+          "reserve": "11.4551875"
+        },
+        {
+          "cap": "12.317850",
+          "day": "2020-06-02",
+          "flags": [
+            "reserved_loss_exceeded",
+            "entry_trade_cap_exceeded"
+          ],
+          "loss": "14.43",
+          "over_reserve": "6.771125",
+          "reserve": "7.658875"
+        }
+      ],
+      "governed_end_equity": "4989.70",
+      "governed_halted": true,
+      "governed_rows": 2,
+      "later_historical_rows": 37
+    },
+    "shock_fade/5/threshold": {
+      "counts": {},
+      "first_halt": null,
+      "focus": [
+        {
+          "cap": "12.49254125000",
+          "day": "2020-03-13",
+          "flags": [],
+          "loss": "6.7761875",
+          "over_reserve": "0",
+          "reserve": "8.7761875"
+        },
+        {
+          "cap": "12.47560078125",
+          "day": "2020-03-19",
+          "flags": [],
+          "loss": "9.4551875",
+          "over_reserve": "0",
+          "reserve": "11.4551875"
+        },
+        {
+          "cap": "12.45196281250",
+          "day": "2020-06-02",
+          "flags": [],
+          "loss": "5.658875",
+          "over_reserve": "0",
+          "reserve": "7.658875"
+        }
+      ],
+      "governed_end_equity": "4957.7754375",
+      "governed_halted": false,
+      "governed_rows": 39,
+      "later_historical_rows": 0
+    }
+  },
+  "source_sha256": "b0efbd4f670597a006e4467ca112c7d07e9425f47308d28cbe7b56bf2223cca8"
+}
