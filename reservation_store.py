@@ -84,7 +84,8 @@ class ReservationStore:
                     or not re.fullmatch(r'[0-9a-f]{64}', observation.reset_evidence_sha256)):
                 raise ValueError("account observation is incomplete or superseded")
             validate = dict(now=now, server_zone=server_zone,
-                            permissions_confirmed=permissions_confirmed, reset_local_time=observation.reset_local_time)
+                            permissions_confirmed=permissions_confirmed, reset_local_time=observation.reset_local_time,
+                            reset_evidence_sha256=observation.reset_evidence_sha256)
             validate_snapshot(observation.snapshot, **validate)
             observed_at = observation.snapshot.timestamp.astimezone(UTC).isoformat(timespec='microseconds')
             if last_observed is not None and observed_at <= last_observed:

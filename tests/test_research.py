@@ -1,21 +1,30 @@
 """Synthetic unit fixtures only. No market records or observed fills."""
 from dataclasses import replace
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, time, timedelta
 from decimal import Decimal as D
 from functools import partial
 import hashlib
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from execution_offline import (Contract, Costs, FillContext, Quote, Size, entry_fill,
+from execution_offline import (CONTRACT_FIELDS, Contract, Costs, FillContext, Quote, Size, entry_fill,
                                market_price, size_for_stop, stop_price, trade_pnl)
 from research_risk import Reservation, Snapshot, reserve
 from tick_validation import audit_ticks
 
 NOW = datetime(2026, 11, 19, 12, tzinfo=UTC)
-CONTRACT = Contract(*map(D, ['100000', '.0001', '.01', '.01', '1',
-                            '1', '1', '1', '1000']), hashlib.sha256(b'synthetic contract test fixture').hexdigest())
+def build_contract(**changes):
+    values = dict(zip(CONTRACT_FIELDS, ['100000', '.0001', '.01', '.01', '1',
+                                       '1', '1', '1', '1000']))
+    values.update(changes)
+    evidence = json.dumps(values).encode()
+    return Contract.from_evidence(evidence, hashlib.sha256(evidence).hexdigest())
+
+
+CONTRACT = build_contract()
+RESET_EVIDENCE = hashlib.sha256(b'synthetic midnight reset fixture').hexdigest()
 COSTS = Costs(1, D('2'), D('1'))
 
 
@@ -99,7 +108,7 @@ class ExecutionTests(unittest.TestCase):
             self.entry([None], 'buy', NOW, timedelta(0), timedelta(seconds=1), CONTRACT, COSTS)
 
     def test_pnl_conversion_and_fees(self):
-        contract = replace(CONTRACT, quote_loss_to_account=D('2'))
+        contract = build_contract(quote_loss_to_account='2')
         self.assertEqual(trade_pnl('buy', D('1.1000'), D('1.0900'), D('.01'),
                                    contract, COSTS), D('-20.05'))
         self.assertEqual(trade_pnl('sell', D('1.1000'), D('1.0900'), D('.01'),
@@ -112,7 +121,7 @@ class ExecutionTests(unittest.TestCase):
                                  free_margin=margin)
         self.assertEqual(size(D('10')), Size(D('.01'), D('5.35'), D('1000'), D('10')))
         self.assertIsNone(size(D('9.99')))
-        self.assertIsNone(size(D('10'), replace(CONTRACT, base_to_account=D('1.1'))))
+        self.assertIsNone(size(D('10'), build_contract(base_to_account='1.1')))
         with self.assertRaises(ValueError):
             replace(CONTRACT, margin_per_lot_account=None)
 
@@ -125,7 +134,8 @@ class RiskTests(unittest.TestCase):
 
     def check(self, snapshot, ledger=(), permission=True):
         return reserve(snapshot, ledger, self.proposal, now=NOW,
-                       server_zone='UTC', permissions_confirmed=permission)
+                       server_zone='UTC', permissions_confirmed=permission,
+                       reset_local_time=time(0), reset_evidence_sha256=RESET_EVIDENCE)
 
     def test_reservation_and_duplicate(self):
         self.assertEqual(self.check(self.snapshot), (self.proposal,))

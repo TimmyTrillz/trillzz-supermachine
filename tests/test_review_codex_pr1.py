@@ -6,14 +6,14 @@ contains them. Tests marked expectedFailure describe a defect that was OBSERVED
 in Codex commit 109f82c; when Codex fixes it the test reports 'unexpected
 success' and the marker must be removed in the same PR. Synthetic fixtures only.
 """
-import hashlib
 import importlib.util
 import unittest
 from dataclasses import replace
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, time, timedelta
 from decimal import Decimal as D
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from test_research import CONTRACT, RESET_EVIDENCE
 
 HAVE_CODEX = all(importlib.util.find_spec(m) for m in
                  ('execution_offline', 'research_risk', 'tick_validation'))
@@ -34,7 +34,8 @@ class ReviewCodexRisk(unittest.TestCase):
 
     def run_reserve(self, snap=None, ledger=(), prop=None):
         return reserve(snap or self.snap, ledger, prop or self.prop, now=NOW,
-                       server_zone='UTC', permissions_confirmed=True)
+                       server_zone='UTC', permissions_confirmed=True,
+                       reset_local_time=time(0), reset_evidence_sha256=RESET_EVIDENCE)
 
     def test_baseline_reserves(self):
         self.assertEqual(self.run_reserve(), (self.prop,))
@@ -75,8 +76,7 @@ class ReviewCodexExecution(unittest.TestCase):
     CONTRACT = None
 
     def setUp(self):
-        self.contract = Contract(*map(D, ['100000', '.0001', '.01', '.01', '1', '1', '1', '1',
-                                          '1000']), hashlib.sha256(b'synthetic review fixture').hexdigest())
+        self.contract = CONTRACT
         self.costs = Costs(0, D('0'), D('0'))
 
     # ChatGPT PR#1 finding (1): zero-spread quote must not be executable.

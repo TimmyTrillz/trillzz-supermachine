@@ -1,7 +1,9 @@
 """Deterministic FX quote-side simulation. All prices and money use Decimal."""
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal
+from hashlib import sha256
+import json
 import re
 
 D = Decimal
@@ -44,6 +46,15 @@ class Contract:
     base_to_account: D
     margin_per_lot_account: D
     evidence_id: str
+    evidence: bytes = field(repr=False, default=b'')
+
+    @classmethod
+    def from_evidence(cls, evidence, expected_sha256):
+        """Use a normalized contract record archived and hashed by the caller."""
+        if not isinstance(evidence, bytes) or sha256(evidence).hexdigest() != expected_sha256:
+            raise ValueError("contract evidence checksum mismatch")
+        values = contract_values(evidence)
+        return cls(**values, evidence_id=expected_sha256, evidence=evidence)
 
     def __post_init__(self):
         require_numbers(self.units_per_lot, self.tick_size, self.min_lot,
@@ -54,6 +65,28 @@ class Contract:
                 self.quote_gain_to_account > self.quote_loss_to_account or
                 not isinstance(self.evidence_id, str) or not re.fullmatch(r'[0-9a-f]{64}', self.evidence_id)):
             raise ValueError("invalid broker specification")
+        if (not isinstance(self.evidence, bytes)
+                or sha256(self.evidence).hexdigest() != self.evidence_id
+                or any(getattr(self, name) != value for name, value in contract_values(self.evidence).items())):
+            raise ValueError("contract values do not match archived evidence")
+
+
+CONTRACT_FIELDS = (
+    'units_per_lot', 'tick_size', 'min_lot', 'lot_step', 'max_lot',
+    'quote_loss_to_account', 'quote_gain_to_account', 'base_to_account', 'margin_per_lot_account',
+)
+
+
+def contract_values(evidence):
+    try:
+        record = json.loads(evidence)
+        if not isinstance(record, dict) or set(record) != set(CONTRACT_FIELDS):
+            raise ValueError("unexpected contract evidence fields")
+        if any(not isinstance(value, str) for value in record.values()):
+            raise ValueError("contract values must be decimal strings")
+        return {name: D(record[name]) for name in CONTRACT_FIELDS}
+    except (ArithmeticError, UnicodeError) as exc:
+        raise ValueError("invalid contract evidence encoding") from exc
 
 
 @dataclass(frozen=True)

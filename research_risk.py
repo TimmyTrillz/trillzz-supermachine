@@ -1,6 +1,7 @@
 """Independent account-level, USD-only paper reservation checks."""
 from dataclasses import dataclass
 from datetime import UTC, datetime, time, timedelta
+import re
 from zoneinfo import ZoneInfo
 
 from execution_offline import D, Size, require_numbers
@@ -27,8 +28,10 @@ class Reservation:
     size: Size
 
 
-def validate_snapshot(snapshot, *, now, server_zone, permissions_confirmed, reset_local_time=time(0)):
-    if (not isinstance(reset_local_time, time) or reset_local_time.tzinfo is not None):
+def validate_snapshot(snapshot, *, now, server_zone, permissions_confirmed, reset_local_time, reset_evidence_sha256):
+    if (not isinstance(reset_local_time, time) or reset_local_time.tzinfo is not None
+            or not isinstance(reset_evidence_sha256, str)
+            or not re.fullmatch(r'[0-9a-f]{64}', reset_evidence_sha256)):
         raise ValueError("verified local reset time required")
     if not isinstance(snapshot, Snapshot):
         raise ValueError("account snapshot missing or invalid")
@@ -56,10 +59,11 @@ def validate_snapshot(snapshot, *, now, server_zone, permissions_confirmed, rese
         raise ValueError("unverified permission, snapshot or rollover")
 
 
-def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirmed, reset_local_time=time(0)):
+def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirmed, reset_local_time, reset_evidence_sha256):
     """Evaluate an offline budget. Use ReservationStore to persist atomically."""
     validate_snapshot(snapshot, now=now, server_zone=server_zone,
-                      permissions_confirmed=permissions_confirmed, reset_local_time=reset_local_time)
+                      permissions_confirmed=permissions_confirmed, reset_local_time=reset_local_time,
+                      reset_evidence_sha256=reset_evidence_sha256)
     reservations = (*ledger, proposal)
     for item in reservations:
         require_numbers(item.size.lots, item.size.stop_risk, item.size.notional,
