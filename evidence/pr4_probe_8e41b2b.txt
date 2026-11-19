@@ -1,0 +1,41 @@
+PASS     L0 baseline valid proposal passes                                       -> PASS-THROUGH
+PASS     L-RT1 NaN account size                                                  -> BLOCK
+PASS     L-RT2 NaN quote age                                                     -> BLOCK
+PASS     L-RT3 float stop                                                        -> BLOCK
+PASS     L-RT4 $10k account at $9,250                                            -> BLOCK
+PASS     L-RT5a size $1                                                          -> BLOCK
+PASS     L-RT5b size $50,000                                                     -> BLOCK
+PASS     L-RT6a trailing space ID                                                -> BLOCK
+PASS     L-RT6b upper-case ID                                                    -> BLOCK
+FAIL     L-RT6c full-width Unicode ID                                            -> PASS-THROUGH
+PASS     L-5k floor boundary equity 4861, worst 11 (=4850) allowed               -> PASS-THROUGH
+PASS     L-5k floor boundary equity 4860.99 blocked                              -> BLOCK
+PASS     L-cap $12.50 per trade unchanged (12.51 blocked)                        -> BLOCK
+PASS     L-cap $1,000 notional unchanged (1000.01 blocked)                       -> BLOCK
+PASS     L-cap $50 daily unchanged (39.01 + 11 blocked)                          -> BLOCK
+PASS     R0 baseline reservation accepted                                       -> ok
+PASS     R-RT1 NaN equity                                                       -> ValueError
+PASS     R-RT3 float equity                                                     -> ValueError
+FAIL     B3 string timestamp raises ValueError (not AttributeError)             -> AttributeError
+PASS     R-RT4 $10k account at $9,250                                           -> ValueError
+PASS     R-RT5a account size $1                                                 -> ValueError
+PASS     R-RT5b account size missing                                            -> ValueError
+PASS     R-floating losses missing blocks                                       -> ValueError
+PASS     R-RT6a dup ID trailing space                                           -> ValueError
+FAIL     R-RT6b dup ID upper case                                               -> ok
+FAIL     R-RT6c dup ID full-width                                               -> ok
+FAIL     D3 reset time is a required sourced input (reserve API)                hard-wired to server midnight; no parameter
+FAIL     C4a contract evidence_id "synthetic" rejected                          -> ok
+PARTIAL  C4b SHA-256-format evidence_id accepted (format only, not provenance)  -> ok; any 64-hex string passes
+PASS     C1a zero-spread quote not priced                                       -> ValueError executable quote requires a positive spread
+PASS     C1b entry_fill never fills a zero-spread quote                         -> ok None
+PASS     C2 crossed quote rejected                                              -> ValueError
+FAIL     C5 off-grid quote raises                                               -> ok 1.1001
+FAIL     C7 market closed -> no price                                           no session/fill-time context in API
+FAIL     C8 stale quote at fill -> no price                                     no session/fill-time context in API
+PASS     C9 short gap-through fills at gapped ask                               -> ok 1.1020
+FAIL     C3a all-zero-spread file not fill-eligible                             no fill_eligible field
+PARTIAL  C3b mostly-zero-spread file: per-row mask exposed by validator         no field
+PASS     MT5 sparse TSV export fails closed (not silently parsed)               -> ok structurally_valid=False
+FAIL     D1 atomic concurrent reservation                                       no persistence layer; caller-owned tuple
+SUMMARY {'PASS': 27, 'PARTIAL': 2, 'FAIL': 11}
