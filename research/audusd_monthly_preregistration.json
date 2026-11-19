@@ -1,0 +1,16 @@
+{
+  "status": "frozen before candidate performance measurement; data gate closed",
+  "candidate": "AUDUSD 12-month time-series momentum, monthly decisions",
+  "motivation": "Medium-horizon continuation associated with gradual transmission of macro and portfolio flows, studied across assets and currencies by Moskowitz, Ooi and Pedersen (2012). The single-pair adaptation and its position constraints are unverified.",
+  "signal": "At the close of the last verified trading session of each month, compare the midpoint to the final session midpoint 12 months earlier. Positive return means long AUDUSD, negative means short, zero means flat. The decision can affect only the next session with executable quotes.",
+  "risk": "At most one position. Use the verified broker minimum volume and independently calculated USD notional. Decline risk when the protective distance of three times the average true range of the last 20 closed trading sessions plus cost and gap allowance breaches any existing limit. Keep the stop fixed; re-evaluate at next month-end. Use correct-side ticks through protective stops; do not re-enter intra-month.",
+  "splits": {
+    "development": ["2017-01-01", "2020-12-31"],
+    "walk_forward": ["2021-01-01", "2022-12-31"],
+    "conditional_blind": ["2023-01-01", "2023-12-31"]
+  },
+  "gate": "Require independent contamination review before using any split as blind; no access to 2014-2016 or 2024 onward. Require approved nonsealed warm-up history or abstain until 12 prior month-end observations exist inside the allowed window.",
+  "costs": "Price entries and exits at observed Bid/Ask, plus archived commission and direction-/day-specific financing and adverse slippage. Test 1.5x and 2x spread and commission, and +1 pip of adverse stop slippage. No overnight financing assumption may be silently set to zero.",
+  "controls": "Cash and same-clock sign reversal. Development and walk-forward must both have positive net expectancy and profit factor above one at ordinary costs and nonnegative expectancy under stress. Report monthly block-bootstrap lower 90% expectancy bound, an observed maximum drawdown within the internal limits, and 9-/15-month sensitivity without retuning the 12-month rule. If sample support is inadequate, record inconclusive and obtain independent data before advancement.",
+  "rule_exposure": "Report holding time, weekend/rollover and high-impact-news overlap, Quick Strike exposure including gap exits, risk rejections, floating drawdown and provider reset accounting. A demo contract can only support provisional research."
+}
