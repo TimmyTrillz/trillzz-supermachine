@@ -68,6 +68,9 @@ class ReservationStore:
             raise ValueError("ledger account mismatch")
         return row[1], row[2]
 
+    def _before_apply(self, db):
+        """Hook run inside apply's write transaction; subclasses may block admission."""
+
     def revision(self):
         with self._transaction() as db:
             return self._revision(db)[0]
@@ -76,6 +79,7 @@ class ReservationStore:
         """Reconcile and optionally reserve in one transaction. Return new revision."""
         with self._transaction() as db:
             revision, last_observed = self._revision(db)
+            self._before_apply(db)
             if (observation.account_id != self.account_id or observation.revision != revision
                     or observation.positions_complete is not True
                     or observation.orders_complete is not True
