@@ -1,7 +1,8 @@
 """Synthetic observations only, including competing independent connections."""
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import replace
-from datetime import UTC, datetime, timedelta
+from datetime import UTC, datetime, time, timedelta
+import hashlib
 import multiprocessing
 import os
 from pathlib import Path
@@ -30,7 +31,8 @@ class ReconciliationTests(unittest.TestCase):
 
     def observe(self, revision=0, exposures=(), seconds=0):
         snapshot = replace(self.snapshot, timestamp=self.snapshot.timestamp + timedelta(seconds=seconds))
-        return Reconciliation('paper', revision, snapshot, exposures, True, True, True)
+        return Reconciliation('paper', revision, snapshot, exposures, True, True, True,
+                              hashlib.sha256(b'synthetic midnight reset fixture').hexdigest(), time(0))
 
     def apply(self, observation, proposal=None, store=None, now=None, zone='UTC'):
         return (store or self.store).apply(
@@ -100,6 +102,8 @@ class ReconciliationTests(unittest.TestCase):
             replace(observation, outcomes_complete=False),
             replace(observation, account_id='other'),
             replace(observation, snapshot=None),
+            replace(observation, reset_evidence_sha256=None),
+            replace(observation, reset_local_time=None),
             replace(observation, exposures=(Exposure('foreign', 'POSITION', self.proposal.size),)),
             replace(observation, exposures=(Exposure('foreign', 'OPEN_ORDER', self.proposal.size),)),
             replace(observation, snapshot=replace(self.snapshot, floating_losses=None)),
@@ -134,6 +138,14 @@ class ReconciliationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'budget'):
             self.apply(reconciled, replace(self.proposal, proposal_id='two'), zone=zone.key)
         self.assertEqual(self.apply(reconciled, zone=zone.key), 2)
+
+    def test_sourced_non_midnight_reset(self):
+        observation = replace(self.observe(), reset_local_time=time(17))
+        with self.assertRaisesRegex(ValueError, 'rollover'):
+            self.apply(observation)
+        prior_reset = (NOW - timedelta(days=1)).replace(hour=17)
+        snapshot = replace(observation.snapshot, day_open_timestamp=prior_reset)
+        self.assertEqual(self.apply(replace(observation, snapshot=snapshot)), 1)
 
     def test_missing_database_is_not_recreated(self):
         missing = self.path.with_name('missing.sqlite3')

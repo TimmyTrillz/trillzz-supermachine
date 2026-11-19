@@ -31,6 +31,12 @@ class SessionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'unknown'):
             market_price(reopened, 'buy', CONTRACT, COSTS, context=FillContext(sunday, None))
 
+    def test_off_grid_quote_cannot_fill(self):
+        now = datetime(2026, 11, 19, 12, tzinfo=UTC)
+        quote = Quote(now, D('1.09001'), D('1.0903'))
+        with self.assertRaisesRegex(ValueError, 'off the contract tick grid'):
+            market_price(quote, 'buy', CONTRACT, COSTS, context=FillContext(now, True))
+
     def test_stale_or_future_quote_cannot_fill(self):
         now = datetime(2026, 11, 19, 12, tzinfo=UTC)
         quote = Quote(now, D('1.0900'), D('1.0903'))

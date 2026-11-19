@@ -8,10 +8,15 @@ symbol currency conversions and 3%-at-risk must be implemented separately.
 from dataclasses import dataclass
 from decimal import Decimal
 from typing import Optional, Tuple
+from unicodedata import normalize
 
 D = Decimal
 ELIGIBLE_SIZES_USD = (D('5000'), D('10000'), D('25000'))
 EQUITY_FLOOR_FRACTION = D('0.97')
+
+
+def canonical_id(value):
+    return normalize("NFKC", value).strip().casefold() if isinstance(value, str) else ""
 
 
 def finite_decimal(value):
@@ -72,14 +77,14 @@ def evaluate_paper_proposal(account: PaperAccount, order: PaperOrder) -> PaperDe
         reasons.append('multi_account_pattern_not_cleared')
     if order.stop_attached is not True:
         reasons.append('stop_loss_missing')
-    strategy = order.strategy_id.strip().casefold() if isinstance(order.strategy_id, str) else ''
+    strategy = canonical_id(order.strategy_id)
     if not strategy or not isinstance(order.symbol, str) or not order.symbol.strip():
         reasons.append('empty_strategy_or_symbol')
     if account.stage == 'FUNDED':
         ids = account.active_funded_strategy_ids
         if not isinstance(ids, tuple) or any(not isinstance(item, str) or not item.strip() for item in ids):
             reasons.append('funded_strategy_inventory_unknown')
-        elif strategy in {item.strip().casefold() for item in ids}:
+        elif strategy in {canonical_id(item) for item in ids}:
             reasons.append('same_strategy_other_funded_account')
     if not finite_decimal(order.quote_age_seconds) or not 0 <= order.quote_age_seconds <= D('2'):
         reasons.append('quote_stale_or_unknown')

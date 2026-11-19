@@ -15,7 +15,7 @@ from tick_validation import audit_ticks
 
 NOW = datetime(2026, 11, 19, 12, tzinfo=UTC)
 CONTRACT = Contract(*map(D, ['100000', '.0001', '.01', '.01', '1',
-                            '1', '1', '1', '1000']), 'synthetic')
+                            '1', '1', '1', '1000']), hashlib.sha256(b'synthetic contract test fixture').hexdigest())
 COSTS = Costs(1, D('2'), D('1'))
 
 

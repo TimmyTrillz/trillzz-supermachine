@@ -80,6 +80,7 @@ def audit_ticks(path, *, source, zone_name, extreme_spread, gap_seconds):
     report['structurally_valid'] = bool(report['schema_ok'] and report['rows'] and
                                        not any(report[key] for key in
                                                ('missing', 'invalid', 'crossed', 'out_of_order')))
+    report["fill_eligible"] = report["structurally_valid"] and report["zero_spread"] < report["rows"]
     return report
 
 

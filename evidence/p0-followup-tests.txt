@@ -3,6 +3,7 @@ test_audit_counts_zero_but_replay_excludes_it (test_ingestion_and_sessions.Inges
 test_unverified_or_unusable_data_blocks_before_replay (test_ingestion_and_sessions.IngestionTests.test_unverified_or_unusable_data_blocks_before_replay) ... ok
 test_eu_and_us_dst_offsets_and_ambiguous_hours (test_ingestion_and_sessions.SessionTests.test_eu_and_us_dst_offsets_and_ambiguous_hours) ... ok
 test_market_closure_and_reopening_gap (test_ingestion_and_sessions.SessionTests.test_market_closure_and_reopening_gap) ... ok
+test_off_grid_quote_cannot_fill (test_ingestion_and_sessions.SessionTests.test_off_grid_quote_cannot_fill) ... ok
 test_stale_or_future_quote_cannot_fill (test_ingestion_and_sessions.SessionTests.test_stale_or_future_quote_cannot_fill) ... ok
 test_committed_reservation_survives_abrupt_worker_exit (test_reconciliation.ReconciliationTests.test_committed_reservation_survives_abrupt_worker_exit) ... ok
 test_concurrent_workers_cannot_spend_the_same_budget (test_reconciliation.ReconciliationTests.test_concurrent_workers_cannot_spend_the_same_budget) ... ok
@@ -10,6 +11,7 @@ test_midnight_rollover_keeps_existing_position_reserved (test_reconciliation.Rec
 test_missing_database_is_not_recreated (test_reconciliation.ReconciliationTests.test_missing_database_is_not_recreated) ... ok
 test_restart_keeps_unresolved_pending_and_rejection_is_durable (test_reconciliation.ReconciliationTests.test_restart_keeps_unresolved_pending_and_rejection_is_durable) ... ok
 test_size_mismatch_and_reused_observation_block (test_reconciliation.ReconciliationTests.test_size_mismatch_and_reused_observation_block) ... ok
+test_sourced_non_midnight_reset (test_reconciliation.ReconciliationTests.test_sourced_non_midnight_reset) ... ok
 test_unknown_positions_orders_and_bad_snapshots_block (test_reconciliation.ReconciliationTests.test_unknown_positions_orders_and_bad_snapshots_block) ... ok
 test_RT1_nan_account_size_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT1_nan_account_size_returns_block) ... ok
 test_RT2_nan_quote_age_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT2_nan_quote_age_returns_block) ... ok
@@ -36,21 +38,33 @@ test_empty_and_unterminated_csv (test_research.TickAuditTests.test_empty_and_unt
 test_expected_max_normal (test_research_tools.ArithmeticTests.test_expected_max_normal) ... ok
 test_r21_cost_derivation (test_research_tools.ArithmeticTests.test_r21_cost_derivation) ... ok
 test_wilson_known_value (test_research_tools.ArithmeticTests.test_wilson_known_value) ... ok
-test_detects_ok_missing_mismatch_and_extra (test_research_tools.InventoryTests.test_detects_ok_missing_mismatch_and_extra) ... /workspace/trillzz-supermachine/tests/test_research_tools.py:10: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp5nvj6qx_/a.txt'>
+test_detects_ok_missing_mismatch_and_extra (test_research_tools.InventoryTests.test_detects_ok_missing_mismatch_and_extra) ... /workspace/trillzz-supermachine/tests/test_research_tools.py:10: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpl96shpsv/a.txt'>
   open(os.path.join(d, 'a.txt'), 'wb').write(b'hello')
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/workspace/trillzz-supermachine/tests/test_research_tools.py:11: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp5nvj6qx_/b.txt'>
+/workspace/trillzz-supermachine/tests/test_research_tools.py:11: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpl96shpsv/b.txt'>
   open(os.path.join(d, 'b.txt'), 'wb').write(b'changed')
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
-/workspace/trillzz-supermachine/tests/test_research_tools.py:12: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp5nvj6qx_/extra.bin'>
+/workspace/trillzz-supermachine/tests/test_research_tools.py:12: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpl96shpsv/extra.bin'>
   open(os.path.join(d, 'extra.bin'), 'wb').write(b'x')
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ok
-test_docs_mentioning_r21_do_not_count_as_artifacts (test_research_tools.InventoryTests.test_docs_mentioning_r21_do_not_count_as_artifacts) ... /workspace/trillzz-supermachine/tests/test_research_tools.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpch9x_p3c/docs/R21_notes.md' mode='w' encoding='UTF-8'>
+test_docs_mentioning_r21_do_not_count_as_artifacts (test_research_tools.InventoryTests.test_docs_mentioning_r21_do_not_count_as_artifacts) ... /workspace/trillzz-supermachine/tests/test_research_tools.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpmmsomu6k/docs/R21_notes.md' mode='w' encoding='UTF-8'>
   open(os.path.join(d, 'docs', 'R21_notes.md'), 'w').write('x')
 ResourceWarning: Enable tracemalloc to get the object allocation traceback
 ok
 test_g0_fails_without_owner_artifacts (test_research_tools.InventoryTests.test_g0_fails_without_owner_artifacts) ... ok
+test_contract_evidence_id_must_be_sha256 (test_review_codex_pr1.ReviewCodexExecution.test_contract_evidence_id_must_be_sha256) ... ok
+test_crossed_quote_rejected (test_review_codex_pr1.ReviewCodexExecution.test_crossed_quote_rejected) ... ok
+test_zero_spread_quote_not_fillable (test_review_codex_pr1.ReviewCodexExecution.test_zero_spread_quote_not_fillable) ... ok
+test_RT1_nan_equity_blocks (test_review_codex_pr1.ReviewCodexRisk.test_RT1_nan_equity_blocks) ... ok
+test_RT2_nan_stop_risk_blocks (test_review_codex_pr1.ReviewCodexRisk.test_RT2_nan_stop_risk_blocks) ... ok
+test_RT3_float_blocks (test_review_codex_pr1.ReviewCodexRisk.test_RT3_float_blocks) ... ok
+test_RT4_floor_scales_with_account_size (test_review_codex_pr1.ReviewCodexRisk.test_RT4_floor_scales_with_account_size) ... ok
+test_RT6_cosmetic_duplicate_reservation_id_blocks (test_review_codex_pr1.ReviewCodexRisk.test_RT6_cosmetic_duplicate_reservation_id_blocks) ... ok
+test_baseline_reserves (test_review_codex_pr1.ReviewCodexRisk.test_baseline_reserves) ... ok
+test_wrong_timestamp_type_raises_valueerror (test_review_codex_pr1.ReviewCodexRisk.test_wrong_timestamp_type_raises_valueerror) ... ok
+test_all_zero_spread_file_not_fill_eligible (test_review_codex_pr1.ReviewCodexValidator.test_all_zero_spread_file_not_fill_eligible) ... ok
+test_crossed_file_structurally_invalid (test_review_codex_pr1.ReviewCodexValidator.test_crossed_file_structurally_invalid) ... ok
 test_broker_grid_unknown (test_risk_offline.OfflineGuardTests.test_broker_grid_unknown) ... ok
 test_contract_unknown (test_risk_offline.OfflineGuardTests.test_contract_unknown) ... ok
 test_cross_account_mirroring (test_risk_offline.OfflineGuardTests.test_cross_account_mirroring) ... ok
@@ -73,6 +87,6 @@ test_trade_risk (test_risk_offline.OfflineGuardTests.test_trade_risk) ... ok
 test_unknown_daily (test_risk_offline.OfflineGuardTests.test_unknown_daily) ... ok
 
 ----------------------------------------------------------------------
-Ran 60 tests in 0.127s
+Ran 74 tests in 0.113s
 
 OK

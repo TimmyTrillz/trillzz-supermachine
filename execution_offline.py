@@ -1,7 +1,8 @@
 """Deterministic FX quote-side simulation. All prices and money use Decimal."""
 from dataclasses import dataclass
 from datetime import UTC, datetime, timedelta
-from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
+from decimal import Decimal
+import re
 
 D = Decimal
 
@@ -45,7 +46,7 @@ class Contract:
                         self.margin_per_lot_account, positive=True)
         if (self.min_lot > self.max_lot or
                 self.quote_gain_to_account > self.quote_loss_to_account or
-                not self.evidence_id.strip()):
+                not isinstance(self.evidence_id, str) or not re.fullmatch(r'[0-9a-f]{64}', self.evidence_id)):
             raise ValueError("invalid broker specification")
 
 
@@ -94,11 +95,10 @@ def market_price(quote, action, contract, costs, *, context):
 def _market_price(quote, action, contract, costs):
     if action not in ('buy', 'sell'):
         raise ValueError("unknown order side")
-    if action == 'buy':
-        ticks = (quote.ask / contract.tick_size).to_integral_value(rounding=ROUND_CEILING)
-        return (ticks + costs.slip_ticks) * contract.tick_size
-    ticks = (quote.bid / contract.tick_size).to_integral_value(rounding=ROUND_FLOOR)
-    fill = (ticks - costs.slip_ticks) * contract.tick_size
+    if quote.bid % contract.tick_size or quote.ask % contract.tick_size:
+        raise ValueError("quote price is off the contract tick grid")
+    slip = costs.slip_ticks * contract.tick_size
+    fill = quote.ask + slip if action == 'buy' else quote.bid - slip
     require_numbers(fill, positive=True)
     return fill
 

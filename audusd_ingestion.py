@@ -36,7 +36,7 @@ def open_audusd(path, manifest):
                             extreme_spread=manifest.extreme_spread, gap_seconds=manifest.gap_seconds)
         if audit['sha256'] != manifest.source_sha256 or not audit['structurally_valid']:
             raise ValueError("AUDUSD source checksum or structural audit failed")
-        if audit['zero_spread'] == audit['rows']:
+        if not audit['fill_eligible']:
             raise ValueError("AUDUSD dataset has no positive-spread quotes")
         zone = ZoneInfo(manifest.vendor_zone)
         with copy.open(encoding='utf-8-sig', newline='') as stream:

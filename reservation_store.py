@@ -1,11 +1,13 @@
 """Single-host SQLite ledger for offline simulations of one account."""
 from contextlib import closing, contextmanager
 from dataclasses import dataclass
-from datetime import UTC
+from datetime import UTC, time
+import re
 from pathlib import Path
 import sqlite3
 
 from execution_offline import D, Size, require_numbers
+from risk_offline import canonical_id
 from research_risk import Reservation, Snapshot, reserve, validate_snapshot
 
 
@@ -25,6 +27,8 @@ class Reconciliation:
     positions_complete: bool
     orders_complete: bool
     outcomes_complete: bool
+    reset_evidence_sha256: str
+    reset_local_time: time
 
 
 class ReservationStore:
@@ -75,10 +79,12 @@ class ReservationStore:
             if (observation.account_id != self.account_id or observation.revision != revision
                     or observation.positions_complete is not True
                     or observation.orders_complete is not True
-                    or observation.outcomes_complete is not True):
+                    or observation.outcomes_complete is not True
+                    or not isinstance(observation.reset_evidence_sha256, str)
+                    or not re.fullmatch(r'[0-9a-f]{64}', observation.reset_evidence_sha256)):
                 raise ValueError("account observation is incomplete or superseded")
             validate = dict(now=now, server_zone=server_zone,
-                            permissions_confirmed=permissions_confirmed)
+                            permissions_confirmed=permissions_confirmed, reset_local_time=observation.reset_local_time)
             validate_snapshot(observation.snapshot, **validate)
             observed_at = observation.snapshot.timestamp.astimezone(UTC).isoformat(timespec='microseconds')
             if last_observed is not None and observed_at <= last_observed:
@@ -88,27 +94,28 @@ class ReservationStore:
             seen = set()
             ledger = []
             for item in observation.exposures:
-                row = outstanding.get(item.proposal_id)
-                if (item.proposal_id in seen or row is None
+                identifier = canonical_id(item.proposal_id)
+                row = outstanding.get(identifier)
+                if (identifier in seen or row is None
                         or item.state not in TRANSITIONS[row[1]]):
                     raise ValueError("unknown, duplicate or incompatible exposure")
-                seen.add(item.proposal_id)
+                seen.add(identifier)
                 saved = Size(*(D(value) for value in row[2:]))
                 require_numbers(saved.lots, saved.stop_risk, saved.notional, saved.margin,
                                 positive=True)
                 if item.state in TRANSITIONS:
                     if item.size != saved:
                         raise ValueError("exposure disagrees with reserved size or risk")
-                    ledger.append(Reservation(item.proposal_id, saved))
+                    ledger.append(Reservation(identifier, saved))
                 elif item.size is not None:
                     raise ValueError("terminal outcome still has exposure")
                 db.execute("UPDATE reservations SET state = ? WHERE id = ?",
-                           (item.state, item.proposal_id))
+                           (item.state, identifier))
             if seen != outstanding.keys():
                 raise ValueError("outstanding reservation has no reconciled outcome")
             if proposal is not None:
                 reserve(observation.snapshot, ledger, proposal, **validate)
-                identifier = proposal.proposal_id.strip()
+                identifier = canonical_id(proposal.proposal_id)
                 if any(row[0] == identifier for row in rows):
                     raise ValueError("reservation ID has already been used")
                 size = proposal.size
