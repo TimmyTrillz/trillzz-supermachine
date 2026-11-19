@@ -1,0 +1,16 @@
+{
+  "archive_sha256": "7c0629e0ffd16c4556ab04b4440d12719f7eef26534d3a93b7551dd1f207d371",
+  "classification": "development-only D1 scenarios",
+  "years": [2017, 2018, 2019, 2020],
+  "warmup": 2017,
+  "primary_development": [2018, 2019],
+  "development_stability_slice": 2020,
+  "rules": {
+    "breakout": "A close above or below the preceding 20 session midpoint closes signals continuation. Stop distance is 1x trailing 20-session ATR.",
+    "shock_fade": "Fade a last-session close-to-close displacement of at least 1.5x ATR, where ATR uses the 20 sessions completed before the shock. Stop distance is 0.75x that prior ATR."
+  },
+  "execution": "Entry on the next observed bar's ask for buys or bid for sells. Exit on the same bar's opposite-side close unless the opposite-side extreme reaches the protective stop. Compare threshold execution with an adverse bound at the opposite-side daily extreme. Reject entry if the opposite-side open already touches the stop. No take-profit, no overnight model, and no implied intraday quote sequence.",
+  "risk": "Conditional USD account, 1000 AUD minimum position at 0.10 USD/pip. Preserve 1000 USD notional, 12.50 USD or 0.25% of equity trade risk, 50 USD daily loss and 4850 USD floor. Reserve 20 pips for gaps plus modeled costs; stop all new entries after a floor or daily protection breach in the simulated path.",
+  "costs": "Observed bid/ask prices plus 2 pips round-trip or 5 pips stress. These are illustrative increments, not verified broker costs.",
+  "gate": "Reject a rule if expectancy is nonpositive in primary development or 2020 under ordinary costs, or nonpositive overall under stress. A pass requires positive early and late ordinary-cost expectancy under the adverse stop bound, and an independent quote clock, tick replay, broker costs and reserved-year review before advancement."
+}
