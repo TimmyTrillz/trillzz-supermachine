@@ -1,0 +1,26 @@
+{
+  "classification": "October development diagnostic only",
+  "archive_sha256": "eead34cab31d61e2583c1f00533b9366764f7725b1aa185d1ba99644472fa25e",
+  "dates": ["2026-10-01", "2026-10-30"],
+  "bar_events": 256,
+  "max_side_age_ms": 2000,
+  "reset_gap_seconds": 60,
+  "timeout_seconds": 300,
+  "hold_events": 512,
+  "stop_pips": 5,
+  "entry_latency_ms": 250,
+  "max_entry_wait_ms": 2000,
+  "segments": {"early": ["2026-10-01", "2026-10-15"], "late": ["2026-10-16", "2026-10-30"]},
+  "hypotheses": {
+    "trend": "Continuation of persistent directional price discovery. Buy after three rising bar closes with the net move at least 2 pips, sell on the symmetric rule.",
+    "reversion": "Liquidity shock reversal. Fade a 3-pip last-bar move if the preceding two bars together moved at most 1 pip in either direction.",
+    "pressure": "Uneven repricing pressure. Buy if upward Bid changes exceed downward Ask changes by at least 20 in the last bar, sell on the symmetric rule. Count changes in price, not repeat updates."
+  },
+  "cost_scenarios": {
+    "spread_only": {"spread_multiplier": "1", "slippage_pips_per_side": "0", "commission_equivalent_pips_per_side": "0"},
+    "friction": {"spread_multiplier": "1", "slippage_pips_per_side": "0.2", "commission_equivalent_pips_per_side": "0.35"},
+    "stress": {"spread_multiplier": "2", "slippage_pips_per_side": "0.5", "commission_equivalent_pips_per_side": "0.5"}
+  },
+  "evaluation": "Run each rule and its opposite-direction control once over the same eligible observations. Report each date segment without retuning. No candidate advances if net expectancy is nonpositive in either segment under friction or under overall stress, or if the opposite-direction control equals or exceeds the friction expectancy. Passing these screens would only justify unseen-data research.",
+  "assumptions": "Local wall-time intervals, no UTC or session inference, one hypothetical position per rule/scenario/control, quote-event liquidity assumed, no rollover model. All outcomes in pips per unit with no position size, margin or broker approval inferred. Friction and stress fees are fixed sensitivity assumptions, not sourced broker costs."
+}
