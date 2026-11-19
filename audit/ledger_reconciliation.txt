@@ -1,0 +1,36 @@
+1000/2/thresh  trades=34 net=-19.79750 dd=34.35750 end=4980.20250 metrics_agree=True problems=none
+               years={'2018': 12, '2019': 12, '2020': 10} weekdays={'Wed': 5, 'Fri': 11, 'Mon': 5, 'Thu': 5, 'Tue': 4, 'Sun': 4} blocked=1 reasons={'risk_budget': 1}
+               breaches=[] trades_after_first_breach=0 signals_total=35
+1000/2/adverse trades= 8 net=-10.21 dd=13.94 end=4989.79 metrics_agree=True problems=none
+               years={'2018': 8} weekdays={'Wed': 2, 'Fri': 3, 'Mon': 1, 'Thu': 1, 'Tue': 1} blocked=27 reasons={'halted': 27}
+               breaches=[('2018-08-31', ['reserved_loss_exceeded'])] trades_after_first_breach=0 signals_total=35
+1000/5/False   trades=34 net=-29.99750 dd=41.85750 end=4970.00250 metrics_agree=True problems=none
+               years={'2018': 12, '2019': 12, '2020': 10} weekdays={'Wed': 5, 'Fri': 11, 'Mon': 5, 'Thu': 5, 'Tue': 4, 'Sun': 4} blocked=1 reasons={'risk_budget': 1}
+               breaches=[] trades_after_first_breach=0 signals_total=35
+1000/5/True    trades= 8 net=-12.61 dd=16.04 end=4987.39 metrics_agree=True problems=none
+               years={'2018': 8} weekdays={'Wed': 2, 'Fri': 3, 'Mon': 1, 'Thu': 1, 'Tue': 1} blocked=27 reasons={'halted': 27}
+               breaches=[('2018-08-31', ['reserved_loss_exceeded'])] trades_after_first_breach=0 signals_total=35
+1500/2/False   trades=34 net=-27.15925 dd=41.71925 end=4972.84075 metrics_agree=True problems=none
+               years={'2018': 12, '2019': 12, '2020': 10} weekdays={'Wed': 5, 'Fri': 11, 'Mon': 5, 'Thu': 5, 'Tue': 4, 'Sun': 4} blocked=1 reasons={'risk_budget': 1}
+               breaches=[] trades_after_first_breach=0 signals_total=35
+1500/2/True    trades= 8 net=-10.21 dd=13.94 end=4989.79 metrics_agree=True problems=none
+               years={'2018': 8} weekdays={'Wed': 2, 'Fri': 3, 'Mon': 1, 'Thu': 1, 'Tue': 1} blocked=27 reasons={'halted': 27}
+               breaches=[('2018-08-31', ['reserved_loss_exceeded'])] trades_after_first_breach=0 signals_total=35
+2000/2/False   trades=34 net=-27.15925 dd=41.71925 end=4972.84075 metrics_agree=True problems=none
+               years={'2018': 12, '2019': 12, '2020': 10} weekdays={'Wed': 5, 'Fri': 11, 'Mon': 5, 'Thu': 5, 'Tue': 4, 'Sun': 4} blocked=1 reasons={'risk_budget': 1}
+               breaches=[] trades_after_first_breach=0 signals_total=35
+2000/2/True    trades= 8 net=-10.21 dd=13.94 end=4989.79 metrics_agree=True problems=none
+               years={'2018': 8} weekdays={'Wed': 2, 'Fri': 3, 'Mon': 1, 'Thu': 1, 'Tue': 1} blocked=27 reasons={'halted': 27}
+               breaches=[('2018-08-31', ['reserved_loss_exceeded'])] trades_after_first_breach=0 signals_total=35
+1500/5/False   trades=34 net=-38.80925 dd=50.66925 end=4961.19075 metrics_agree=True problems=none
+               years={'2018': 12, '2019': 12, '2020': 10} weekdays={'Wed': 5, 'Fri': 11, 'Mon': 5, 'Thu': 5, 'Tue': 4, 'Sun': 4} blocked=1 reasons={'risk_budget': 1}
+               breaches=[] trades_after_first_breach=0 signals_total=35
+2000/5/False   trades=34 net=-38.80925 dd=50.66925 end=4961.19075 metrics_agree=True problems=none
+               years={'2018': 12, '2019': 12, '2020': 10} weekdays={'Wed': 5, 'Fri': 11, 'Mon': 5, 'Thu': 5, 'Tue': 4, 'Sun': 4} blocked=1 reasons={'risk_budget': 1}
+               breaches=[] trades_after_first_breach=0 signals_total=35
+adverse vs threshold: same sessions 8 of 8 ; pnl differs on [('2018-04-30', '-4.70075', '-5.07'), ('2018-08-31', '-5.89175', '-8.94')]
+2018-19 thresh net -23.86050  2020 net 4.063 n2020 10
+shock_fade     trades= 2 net=-9.70 dd=9.70 end=4990.30 metrics_agree=True problems=none
+               years={'2018': 2} weekdays={'Sun': 1, 'Fri': 1} blocked=37 reasons={'halted': 37}
+               breaches=[('2018-03-16', ['reserved_loss_exceeded'])] trades_after_first_breach=0 signals_total=39
+1500 units 2000AUD count 9

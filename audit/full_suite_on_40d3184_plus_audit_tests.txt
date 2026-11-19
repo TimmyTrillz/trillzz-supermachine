@@ -1,0 +1,97 @@
+.F.......FFFFFEF......s..s...........s.................................../tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_research_tools.py:10: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpjgfod4ei/a.txt'>
+  open(os.path.join(d, 'a.txt'), 'wb').write(b'hello')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_research_tools.py:11: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpjgfod4ei/b.txt'>
+  open(os.path.join(d, 'b.txt'), 'wb').write(b'changed')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_research_tools.py:12: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpjgfod4ei/extra.bin'>
+  open(os.path.join(d, 'extra.bin'), 'wb').write(b'x')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+./tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_research_tools.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmph4bga_kt/docs/R21_notes.md' mode='w' encoding='utf-8'>
+  open(os.path.join(d, 'docs', 'R21_notes.md'), 'w').write('x')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+......................................
+======================================================================
+ERROR: test_defect_non_finite_equity_is_rejected_on_load (test_audit_durable_d1.StoreDefects.test_defect_non_finite_equity_is_rejected_on_load) (equity='NaN')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 151, in test_defect_non_finite_equity_is_rejected_on_load
+    with DurableLossStore(self.path, 'D1').mutation() as account:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/contextlib.py", line 141, in __enter__
+    return next(self.gen)
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/research/durable_loss.py", line 25, in mutation
+    account = decode(state)
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/research/durable_loss.py", line 44, in decode
+    account.halted = values['halted'] or account.equity <= D('4850')
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+decimal.InvalidOperation: [<class 'decimal.InvalidOperation'>]
+
+======================================================================
+FAIL: test_entry_decision_must_not_depend_on_later_bar_dates (test_audit_durable_d1.CalendarCausality.test_entry_decision_must_not_depend_on_later_bar_dates)
+Replay decides 'final session of month' from the NEXT bar's date label.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 219, in test_entry_decision_must_not_depend_on_later_bar_dates
+    self.assertEqual(date(2018, 2, 28) in full, date(2018, 2, 28) in truncated)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: True != False
+
+======================================================================
+FAIL: test_defect_duplicate_state_rows_cannot_erase_a_halt (test_audit_durable_d1.StoreDefects.test_defect_duplicate_state_rows_cannot_erase_a_halt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 169, in test_defect_duplicate_state_rows_cannot_erase_a_halt
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_defect_loss_settlement_supersedes_earlier_observations (test_audit_durable_d1.StoreDefects.test_defect_loss_settlement_supersedes_earlier_observations)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 187, in test_defect_loss_settlement_supersedes_earlier_observations
+    self.assertGreater(self.store.revision(), before)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 not greater than 0
+
+======================================================================
+FAIL: test_defect_negative_stored_daily_losses_must_not_widen_daily_cap (test_audit_durable_d1.StoreDefects.test_defect_negative_stored_daily_losses_must_not_widen_daily_cap)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 140, in test_defect_negative_stored_daily_losses_must_not_widen_daily_cap
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_defect_non_boolean_or_missing_fields_are_rejected (test_audit_durable_d1.StoreDefects.test_defect_non_boolean_or_missing_fields_are_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 156, in test_defect_non_boolean_or_missing_fields_are_rejected
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_defect_non_finite_equity_is_rejected_on_load (test_audit_durable_d1.StoreDefects.test_defect_non_finite_equity_is_rejected_on_load) (equity='Infinity')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 150, in test_defect_non_finite_equity_is_rejected_on_load
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_defect_reservation_api_must_not_admit_exposure_after_research_halt (test_audit_durable_d1.StoreDefects.test_defect_reservation_api_must_not_admit_exposure_after_research_halt)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-0/-home-user-trillzz-supermachine/e94cf3f5-0c07-507a-ba98-06e4dae54317/scratchpad/audit_wt/tests/test_audit_durable_d1.py", line 180, in test_defect_reservation_api_must_not_admit_exposure_after_research_halt
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 111 tests in 0.316s
+
+FAILED (failures=7, errors=1, skipped=3)
