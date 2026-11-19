@@ -7,6 +7,7 @@ symbol currency conversions and 3%-at-risk must be implemented separately.
 """
 from dataclasses import dataclass
 from decimal import Decimal
+import re
 from typing import Optional, Tuple
 from unicodedata import normalize
 
@@ -16,7 +17,12 @@ EQUITY_FLOOR_FRACTION = D('0.97')
 
 
 def canonical_id(value):
-    return normalize("NFKC", value).strip().casefold() if isinstance(value, str) else ""
+    if not isinstance(value, str):
+        return ""
+    canonical = normalize("NFKC", value).strip().casefold()
+    # The identifier namespace uses ASCII tokens. Invisible Unicode must not
+    # create another identity or silently pass through a persisted ledger.
+    return canonical if re.fullmatch(r'[a-z0-9][a-z0-9._-]*', canonical) else ""
 
 
 def finite_decimal(value):
@@ -82,7 +88,7 @@ def evaluate_paper_proposal(account: PaperAccount, order: PaperOrder) -> PaperDe
         reasons.append('empty_strategy_or_symbol')
     if account.stage == 'FUNDED':
         ids = account.active_funded_strategy_ids
-        if not isinstance(ids, tuple) or any(not isinstance(item, str) or not item.strip() for item in ids):
+        if not isinstance(ids, tuple) or any(not canonical_id(item) for item in ids):
             reasons.append('funded_strategy_inventory_unknown')
         elif strategy in {canonical_id(item) for item in ids}:
             reasons.append('same_strategy_other_funded_account')

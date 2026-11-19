@@ -1,0 +1,37 @@
+{
+  "assumptions": "USD account, 100,000 AUD/lot, .01 minimum; broker evidence pending",
+  "daily_cap_usd": "50",
+  "floor_cushion_in_opening_risk_units": "12",
+  "floor_usd": "4850.00",
+  "full_12_50_risk_losses_that_fit_daily_cap": 4,
+  "illustrative_gross_notional_at_0_70_usd": "700.0000",
+  "illustrative_trades_for_target_by_net_expectancy_pips": {
+    "1": 4000,
+    "10": 400,
+    "20": 200,
+    "5": 800
+  },
+  "max_daily_atr_pips_for_3atr_stop_with_2pip_cost": "41",
+  "max_daily_atr_pips_with_2pip_cost_and_20pip_gap": "34.33",
+  "max_usd_per_aud_for_min_lot": "1",
+  "max_usd_per_aud_for_two_min_lots": "0.5",
+  "minimum_aud_units": "1000.00",
+  "net_pips_per_trade_for_target_at_12_24_36_closes": {
+    "12": "333.33",
+    "24": "166.67",
+    "36": "111.11"
+  },
+  "opening_floor_cushion_usd": "150.00",
+  "opening_trade_cap_usd": "12.50",
+  "pip_value_usd": "0.100000",
+  "stop_budget_pips_at_min_lot_by_round_trip_cost_pips": {
+    "0": "125",
+    "2": "123",
+    "5": "120"
+  },
+  "target_fraction_of_notional_cap": "0.40",
+  "target_multiple_of_opening_trade_risk": "32",
+  "target_net_pips_at_min_lot": "4000",
+  "target_usd": "400.00",
+  "trade_cap_at_4900_usd": "12.2500"
+}
