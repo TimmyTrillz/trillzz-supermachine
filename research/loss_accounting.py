@@ -25,6 +25,9 @@ class LossAccount:
         self.halted = equity <= D('4850')
 
     def admit(self, day, reserve, notional):
+        return self._admit(day, reserve, notional, D(1000))
+
+    def _admit(self, day, reserve, notional, notional_cap):
         require_numbers(reserve, notional, positive=True)
         if self.halted or self.pending is not None:
             raise ValueError('account halted or a position remains unresolved')
@@ -32,7 +35,7 @@ class LossAccount:
             raise ValueError('provider day missing or out of order')
         losses = self.daily_losses if day == self.day else D(0)
         cap = min(D('12.50'), self.equity * D('.0025'))
-        if notional > 1000 or reserve > min(cap, 50 - losses, self.equity - 4850):
+        if notional > notional_cap or reserve > min(cap, 50 - losses, self.equity - 4850):
             raise ValueError('entry exceeds account risk budget')
         self.day, self.daily_losses = day, losses
         self.pending = Admission(day, reserve, cap)
