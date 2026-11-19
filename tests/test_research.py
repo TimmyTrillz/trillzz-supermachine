@@ -2,12 +2,13 @@
 from dataclasses import replace
 from datetime import UTC, datetime, timedelta
 from decimal import Decimal as D
+from functools import partial
 import hashlib
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from execution_offline import (Contract, Costs, Quote, Size, entry_fill,
+from execution_offline import (Contract, Costs, FillContext, Quote, Size, entry_fill,
                                market_price, size_for_stop, stop_price, trade_pnl)
 from research_risk import Reservation, Snapshot, reserve
 from tick_validation import audit_ticks
@@ -54,31 +55,36 @@ class TickAuditTests(unittest.TestCase):
 
 
 class ExecutionTests(unittest.TestCase):
+    def setUp(self):
+        self.entry = partial(entry_fill, context_for=lambda quote: FillContext(quote.time, True))
+        self.stop = partial(stop_price, context=FillContext(NOW, True))
+        self.market = partial(market_price, context=FillContext(NOW, True))
+
     def test_long_gap_and_short_ask_trigger(self):
         quote = Quote(NOW, D('1.0900'), D('1.0903'))
-        self.assertEqual(stop_price(quote, 'buy', D('1.0950'), CONTRACT, COSTS), D('1.0899'))
-        self.assertEqual(stop_price(quote, 'sell', D('1.0902'), CONTRACT, COSTS), D('1.0904'))
-        self.assertIsNone(stop_price(quote, 'sell', D('1.0905'), CONTRACT, COSTS))
+        self.assertEqual(self.stop(quote, 'buy', D('1.0950'), CONTRACT, COSTS), D('1.0899'))
+        self.assertEqual(self.stop(quote, 'sell', D('1.0902'), CONTRACT, COSTS), D('1.0904'))
+        self.assertIsNone(self.stop(quote, 'sell', D('1.0905'), CONTRACT, COSTS))
 
     def test_latency_and_timeout(self):
         at_signal = Quote(NOW, D('1.0900'), D('1.0902'))
         later = replace(at_signal, time=NOW + timedelta(milliseconds=300))
-        self.assertEqual(entry_fill([at_signal, later], 'buy', NOW, timedelta(milliseconds=200),
+        self.assertEqual(self.entry([at_signal, later], 'buy', NOW, timedelta(milliseconds=200),
                                     timedelta(seconds=1), CONTRACT, COSTS), (later, D('1.0903')))
-        self.assertIsNone(entry_fill([at_signal, later], 'buy', NOW, timedelta(0),
+        self.assertIsNone(self.entry([at_signal, later], 'buy', NOW, timedelta(0),
                                      timedelta(milliseconds=100), CONTRACT, COSTS))
 
     def test_zero_spread_never_executes(self):
         zero = Quote(NOW + timedelta(milliseconds=100), D('1.09'), D('1.09'))
         valid = Quote(NOW + timedelta(milliseconds=200), D('1.0899'), D('1.0901'))
         with self.assertRaisesRegex(ValueError, 'positive spread'):
-            market_price(zero, 'buy', CONTRACT, COSTS)
+            self.market(zero, 'buy', CONTRACT, COSTS)
         for side in ('buy', 'sell'):
             with self.assertRaisesRegex(ValueError, 'positive spread'):
-                stop_price(zero, side, D('1.09'), CONTRACT, COSTS)
-        self.assertIsNone(entry_fill([zero], 'buy', NOW, timedelta(0),
+                self.stop(zero, side, D('1.09'), CONTRACT, COSTS)
+        self.assertIsNone(self.entry([zero], 'buy', NOW, timedelta(0),
                                      timedelta(seconds=1), CONTRACT, COSTS))
-        self.assertEqual(entry_fill([zero, valid], 'buy', NOW, timedelta(0),
+        self.assertEqual(self.entry([zero, valid], 'buy', NOW, timedelta(0),
                                     timedelta(seconds=1), CONTRACT, COSTS),
                          (valid, D('1.0902')))
 
@@ -88,9 +94,9 @@ class ExecutionTests(unittest.TestCase):
             with self.subTest(bid=bid, ask=ask), self.assertRaises(ValueError):
                 Quote(NOW, bid, ask)
         with self.assertRaises(ValueError):
-            market_price(None, 'sell', CONTRACT, COSTS)
+            self.market(None, 'sell', CONTRACT, COSTS)
         with self.assertRaises(ValueError):
-            entry_fill([None], 'buy', NOW, timedelta(0), timedelta(seconds=1), CONTRACT, COSTS)
+            self.entry([None], 'buy', NOW, timedelta(0), timedelta(seconds=1), CONTRACT, COSTS)
 
     def test_pnl_conversion_and_fees(self):
         contract = replace(CONTRACT, quote_loss_to_account=D('2'))

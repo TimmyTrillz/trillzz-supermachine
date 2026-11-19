@@ -20,7 +20,7 @@ class Quote:
 
     def __post_init__(self):
         require_numbers(self.bid, self.ask, positive=True)
-        if self.time.utcoffset() is None or self.bid > self.ask:
+        if not isinstance(self.time, datetime) or self.time.utcoffset() is None or self.bid > self.ask:
             raise ValueError("explicit time offset and noncrossed quote required")
 
 
@@ -69,8 +69,29 @@ def require_executable_quote(quote):
         raise ValueError("executable quote requires a positive spread")
 
 
-def market_price(quote, action, contract, costs):
+@dataclass(frozen=True)
+class FillContext:
+    time: datetime
+    market_open: bool | None  # Confirmed session at quote and execution times.
+
+
+def require_fill_context(quote, context):
     require_executable_quote(quote)
+    if not isinstance(context, FillContext) or context.market_open is not True:
+        raise ValueError("market closed or session status unknown")
+    if not isinstance(context.time, datetime) or context.time.utcoffset() is None:
+        raise ValueError("explicit fill clock required")
+    age = context.time.astimezone(UTC) - quote.time.astimezone(UTC)
+    if not timedelta(0) <= age <= timedelta(seconds=2):
+        raise ValueError("fill quote stale or in the future")
+
+
+def market_price(quote, action, contract, costs, *, context):
+    require_fill_context(quote, context)
+    return _market_price(quote, action, contract, costs)
+
+
+def _market_price(quote, action, contract, costs):
     if action not in ('buy', 'sell'):
         raise ValueError("unknown order side")
     if action == 'buy':
@@ -82,23 +103,25 @@ def market_price(quote, action, contract, costs):
     return fill
 
 
-def stop_price(quote, entry_side, stop, contract, costs):
-    require_executable_quote(quote)
+def stop_price(quote, entry_side, stop, contract, costs, *, context):
+    require_fill_context(quote, context)
     require_numbers(stop, positive=True)
     if stop % contract.tick_size:
         raise ValueError("off-grid stop")
     if entry_side == 'buy':
-        return market_price(quote, 'sell', contract, costs) if quote.bid <= stop else None
+        return _market_price(quote, 'sell', contract, costs) if quote.bid <= stop else None
     if entry_side == 'sell':
-        return market_price(quote, 'buy', contract, costs) if quote.ask >= stop else None
+        return _market_price(quote, 'buy', contract, costs) if quote.ask >= stop else None
     raise ValueError("unknown order side")
 
 
-def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs):
+def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs, *, context_for):
     """First executable event strictly after signal, within the configured window."""
-    if (signal_time.utcoffset() is None or latency < timedelta(0)
+    if (side not in ('buy', 'sell') or not isinstance(signal_time, datetime)
+            or signal_time.utcoffset() is None or latency < timedelta(0)
             or max_wait < latency):
         raise ValueError("invalid execution window")
+    signal_utc = signal_time.astimezone(UTC)
     previous = None
     for quote in quotes:
         if not isinstance(quote, Quote):
@@ -107,11 +130,16 @@ def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs):
         if previous is not None and event_time < previous:
             raise ValueError("out-of-order quote")
         previous = event_time
-        delay = event_time - signal_time.astimezone(UTC)
+        delay = event_time - signal_utc
         if delay > max_wait:
             break
         if delay > timedelta(0) and delay >= latency and quote.bid != quote.ask:
-            return quote, market_price(quote, side, contract, costs)
+            context = context_for(quote)
+            if isinstance(context, FillContext) and context.market_open is False:
+                continue
+            price = market_price(quote, side, contract, costs, context=context)
+            if context.time.astimezone(UTC) - signal_utc <= max_wait:
+                return quote, price
     return None
 
 

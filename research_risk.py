@@ -27,15 +27,16 @@ class Reservation:
     size: Size
 
 
-def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirmed):
-    """Return a new ledger or raise. Caller owns atomic persistence and reconciliation."""
+def validate_snapshot(snapshot, *, now, server_zone, permissions_confirmed):
+    if not isinstance(snapshot, Snapshot):
+        raise ValueError("account snapshot missing or invalid")
     require_numbers(snapshot.day_open_equity, snapshot.equity, snapshot.account_size, positive=True)
     if snapshot.account_size not in ELIGIBLE_SIZES_USD:
         raise ValueError("ineligible account size")
     require_numbers(snapshot.floating_losses)
     require_numbers(snapshot.realized_losses, snapshot.provider_remaining, snapshot.free_margin)
     zone = ZoneInfo(server_zone)
-    if any(mark.utcoffset() is None for mark in
+    if any(not isinstance(mark, datetime) or mark.utcoffset() is None for mark in
            (now, snapshot.timestamp, snapshot.day_open_timestamp)):
         raise ValueError("timezone-aware snapshot required")
     observed = snapshot.timestamp.astimezone(UTC)
@@ -48,6 +49,12 @@ def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirm
             or snapshot.day_open_timestamp.astimezone(UTC) > observed
             or not timedelta(0) <= age <= timedelta(seconds=2)):
         raise ValueError("unverified permission, snapshot or rollover")
+
+
+def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirmed):
+    """Evaluate an offline budget. Use ReservationStore to persist atomically."""
+    validate_snapshot(snapshot, now=now, server_zone=server_zone,
+                      permissions_confirmed=permissions_confirmed)
     reservations = (*ledger, proposal)
     for item in reservations:
         require_numbers(item.size.lots, item.size.stop_risk, item.size.notional,
