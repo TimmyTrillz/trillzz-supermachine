@@ -1,0 +1,25 @@
+HYPOTHETICAL what-if table -- NOT a property of any project strategy.
+target=$400 (phase 1). loss_room: $150 = internal $4,850 floor; $400 = firm 8% floor.
+mu $/trade  sigma loss_room  P(target first)  E[trades]
+      0.00    5.0       150            0.273       2400
+      0.25    5.0       150            0.950       1491
+      0.50    5.0       150            0.998        797
+      1.00    5.0       150            1.000        400
+      1.72    5.0       150            1.000        233
+      0.00   10.0       150            0.273        600
+      0.25   10.0       150            0.564        640
+      0.50   10.0       150            0.780        558
+      1.00   10.0       150            0.950        373
+      1.72   10.0       150            0.994        231
+      0.00    5.0       400            0.500       6400
+      0.25    5.0       400            1.000       1599
+      0.50    5.0       400            1.000        800
+      1.00    5.0       400            1.000        400
+      1.72    5.0       400            1.000        233
+      0.00   10.0       400            0.500       1600
+      0.25   10.0       400            0.881       1219
+      0.50   10.0       400            0.982        771
+      1.00   10.0       400            1.000        400
+      1.72   10.0       400            1.000        233
+Read: with zero edge the pass probability is just loss_room/(target+loss_room);
+any conclusion about 'reasonable time' needs a measured edge, sigma and trade rate.

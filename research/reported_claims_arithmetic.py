@@ -38,12 +38,16 @@ def run():
     p(f"mean net per trade (base)      = ${base/n:.3f}")
     p(f"cost multiple that zeroes P&L  = {gross/cost:.2f}x base costs")
     sd_t2 = (base / n) * math.sqrt(n) / 2
-    p(f"per-trade SD needed for t>=2   = <= ${sd_t2:.2f}")
+    p("ILLUSTRATIVE ONLY: the per-trade P&L distribution is NOT available, so no t-statistic")
+    p("for R21 can be computed. The rows below are hypothetical what-ifs, not inference.")
+    p(f"  per-trade SD at which a naive iid t would equal 2 = ${sd_t2:.2f}")
     for sd in (5, 8, 10, 12.5, 15):
-        p(f"  if per-trade SD=${sd:>5}: naive t = {(base/n)*math.sqrt(n)/sd:.2f} (iid; clustering lowers it)")
-    p("== Multiple-testing context (inferred, not a measured result) ==")
+        p(f"  IF per-trade SD were ${sd:>5}: naive iid t would be {(base/n)*math.sqrt(n)/sd:.2f}")
+    p("== Multiple-testing illustration (NOT a finding) ==")
+    p("Assumes k INDEPENDENT, equally powered trials with zero edge. The project's real trial")
+    p("count, their correlation and protocol are UNKNOWN; R-numbering does not establish k.")
     for k in (10, 26):
-        p(f"E[max t-stat] among {k:>2} null strategies = {expected_max_std_normal(k):.2f}")
+        p(f"  E[max of {k:>2} independent N(0,1)] = {expected_max_std_normal(k):.2f}")
     p("== R23 (reported: +$33.90 base, +$8.50 doubled) ==")
     c23 = 33.90 - 8.50
     p(f"implied cost ${c23:.2f}; gross ${33.90+c23:.2f}; cost share {c23/(33.90+c23):.1%}; breakeven at {(33.90+c23)/c23:.2f}x costs")
@@ -56,6 +60,8 @@ def run():
     lo, hi = wilson(k, 35)
     p(f"wins = {k}/35; Wilson 95% CI on win rate = [{lo:.3f}, {hi:.3f}]")
     p(f"implied avg win / avg loss = {2.63*(1-k/35)/(k/35):.3f}")
+    p("NOTE: a win-rate interval says nothing about expectancy by itself (payoff ratio matters);")
+    p("  this neither confirms nor refutes positive expectancy. GOLD02 is rejected on G0/G5, not on this CI.")
     p("XAUUSD min-lot notional: 0.01 lot x 100 oz contract (ASSUMED, verify) = 1 oz -> notional = gold price;")
     p("  gold has traded above $1,000/oz continuously since ~2010 (general market history) -> 0 trades can pass a $1,000 cap. Consistent with reported 0/35.")
     p("== FX min-lot feasibility under internal $1,000 gross-notional cap ==")
@@ -68,7 +74,9 @@ def run():
     p(f"  $12.50 cap allows stop + cost buffer up to {12.50/0.10:.0f} pips -> stop cap rarely binding; notional cap is binding.")
     p("== Challenge arithmetic vs internal caps ($5k Stellar Lite) ==")
     p(f"phase-1 target $400 = {400/1000:.0%} of the maximum $1,000 gross notional; phase 2 $200 = {200/1000:.0%}")
-    p(f"at R21 reported mean ${base/n:.3f}/trade -> {400/(base/n):.0f} trades for phase 1, {200/(base/n):.0f} for phase 2 (expectation only, no variance)")
+    p(f"IF the true edge equalled R21's reported in-sample mean ${base/n:.3f}/trade (unverified, likely optimistic):")
+    p(f"  expected trades to target: phase 1 {400/(base/n):.0f}, phase 2 {200/(base/n):.0f} (expectation only, no variance).")
+    p("  Attainability is a function of (edge, per-trade SD, trades per day, horizon); see target_attainability.py.")
     p("== R26 tick-value discrepancy (theoretical $1.00 vs snapshot $0.743389) ==")
     r = 1 / 0.743389
     p(f"1/0.743389 = {r:.5f}. Candidate explanations (each falsifiable from the snapshot's symbol spec):")

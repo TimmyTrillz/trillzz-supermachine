@@ -2,6 +2,9 @@
 
 No programming needed. Nothing here costs money, places trades or connects to a broker.
 
+## Step 0 — The single most useful thing right now (from Issue #3)
+Provide **one** development-period bid/ask price export for one symbol (AUDUSD is ideal), **plus** that broker's symbol specification for the same symbol. The specification is the "Specification" window in MT4/MT5: right-click the symbol in Market Watch → Specification → screenshot it or copy every line. Make sure no login or password appears. Everything else in Step 1 can come later.
+
 ## Step 1 — Put your original files somewhere Claude can read them (most important)
 The repository has **no price data, no R21 files and no MT4/MT5 logs**, so no research can be rerun yet.
 
@@ -24,12 +27,9 @@ Before uploading, check: (a) the files contain **no passwords, account logins or
 
 **Large files (over 25 MB, for example the 3.3-million-row AUDUSD file):** do **not** force them into GitHub. Tell Claude in chat how big they are. Claude will suggest a safe route, for example compressing to ZIP first or storing only hashes plus a small sample.
 
-## Step 2 — Restore the missing `.gitignore`
-Your package list (`PACKAGE_SHA256.txt`) includes a file named `.gitignore`, but it never reached GitHub. Files starting with a dot are hidden by Windows and macOS, so the uploader skipped them.
-1. In the extracted ZIP folder on your computer, show hidden files:
-   - **Mac:** press `Cmd + Shift + .` (period) in Finder.
-   - **Windows:** in File Explorer, click **View** → **Show** → **Hidden items**.
-2. Upload that `.gitignore` with the same steps as Step 1. Upload the original only; do not create a new one.
+## Step 2 — Restore the missing `.gitignore` — DONE
+Done on 2026-11-19 (commit `0a5c212`), and the hash matches the original. Thank you.
+Note: `.gitignore` tells git to skip `*.log` files. If you upload MT4/MT5 log files through the GitHub website they will still upload. If git ever skips one, tell Claude and we'll record its hash instead.
 
 ## Step 3 — Make one decision (written, in chat)
 The internal safety caps ($1,000 max position, $12.50 risk per trade, $50 daily loss) are stricter than FundedNext's. Under them, the $400 phase-1 target equals 40% of the biggest position allowed, so even a genuine edge would take hundreds of trades. Claude will **not** change these caps. Tell Claude one of:

@@ -1,3 +1,12 @@
+> **SUPERSEDED IN PART — read `docs/CLAUDE_RESEARCH_AUDIT_V2.md` first.** Following Issue #3 and the PR #2 review, these v1 statements are **withdrawn or corrected** (details in v2 §2):
+> - C1: the max-of-N "luck" comparison. R-numbering does not establish the number of independent trials.
+> - C2: the R21 t-statistic inference. There is no per-trade distribution, so it cannot be computed.
+> - C3: the 2024-07 → 2026-06 sealed test. Those years may already have been examined; final confirmation is forward data only.
+> - C4: "targets not reachable in a reasonable time". This depends on horizon and measured edge; see `research/target_attainability.py`.
+> - C5: the GOLD02 win-rate interval. It does not bear on expectancy; GOLD02 stays rejected on G0/G5 grounds.
+>
+> The original text is kept unchanged below for the audit trail.
+
 # Claude independent research review — 2026-11-19
 
 **Author role:** independent research director / red-team critic (Claude Code, branch `claude/confident-goodall-lmch4u`).

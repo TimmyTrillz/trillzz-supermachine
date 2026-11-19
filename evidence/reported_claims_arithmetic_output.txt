@@ -3,15 +3,19 @@ implied total base cost        = $40.80  ($0.400/trade)
 implied gross pre-cost P&L     = $216.20; cost share of gross = 18.9%
 mean net per trade (base)      = $1.720
 cost multiple that zeroes P&L  = 5.30x base costs
-per-trade SD needed for t>=2   = <= $8.68
-  if per-trade SD=$    5: naive t = 3.47 (iid; clustering lowers it)
-  if per-trade SD=$    8: naive t = 2.17 (iid; clustering lowers it)
-  if per-trade SD=$   10: naive t = 1.74 (iid; clustering lowers it)
-  if per-trade SD=$ 12.5: naive t = 1.39 (iid; clustering lowers it)
-  if per-trade SD=$   15: naive t = 1.16 (iid; clustering lowers it)
-== Multiple-testing context (inferred, not a measured result) ==
-E[max t-stat] among 10 null strategies = 1.54
-E[max t-stat] among 26 null strategies = 1.98
+ILLUSTRATIVE ONLY: the per-trade P&L distribution is NOT available, so no t-statistic
+for R21 can be computed. The rows below are hypothetical what-ifs, not inference.
+  per-trade SD at which a naive iid t would equal 2 = $8.68
+  IF per-trade SD were $    5: naive iid t would be 3.47
+  IF per-trade SD were $    8: naive iid t would be 2.17
+  IF per-trade SD were $   10: naive iid t would be 1.74
+  IF per-trade SD were $ 12.5: naive iid t would be 1.39
+  IF per-trade SD were $   15: naive iid t would be 1.16
+== Multiple-testing illustration (NOT a finding) ==
+Assumes k INDEPENDENT, equally powered trials with zero edge. The project's real trial
+count, their correlation and protocol are UNKNOWN; R-numbering does not establish k.
+  E[max of 10 independent N(0,1)] = 1.54
+  E[max of 26 independent N(0,1)] = 1.98
 == R23 (reported: +$33.90 base, +$8.50 doubled) ==
 implied cost $25.40; gross $59.30; cost share 42.8%; breakeven at 2.33x costs
 == AUDUSD H1 D05 (reported: 630 trades, PF 0.83, -$150.07) ==
@@ -20,6 +24,8 @@ implied gross losses = $882.76, gross wins = $732.69
 == GOLD02 (reported: 35 trades, 60% wins, PF 2.63, provider economics) ==
 wins = 21/35; Wilson 95% CI on win rate = [0.436, 0.744]
 implied avg win / avg loss = 1.753
+NOTE: a win-rate interval says nothing about expectancy by itself (payoff ratio matters);
+  this neither confirms nor refutes positive expectancy. GOLD02 is rejected on G0/G5, not on this CI.
 XAUUSD min-lot notional: 0.01 lot x 100 oz contract (ASSUMED, verify) = 1 oz -> notional = gold price;
   gold has traded above $1,000/oz continuously since ~2010 (general market history) -> 0 trades can pass a $1,000 cap. Consistent with reported 0/35.
 == FX min-lot feasibility under internal $1,000 gross-notional cap ==
@@ -32,7 +38,9 @@ Stop-risk at min lot (xxxUSD, 0.00001 tick, ASSUMED $0.10 per pip per 0.01 lot):
   $12.50 cap allows stop + cost buffer up to 125 pips -> stop cap rarely binding; notional cap is binding.
 == Challenge arithmetic vs internal caps ($5k Stellar Lite) ==
 phase-1 target $400 = 40% of the maximum $1,000 gross notional; phase 2 $200 = 20%
-at R21 reported mean $1.720/trade -> 233 trades for phase 1, 116 for phase 2 (expectation only, no variance)
+IF the true edge equalled R21's reported in-sample mean $1.720/trade (unverified, likely optimistic):
+  expected trades to target: phase 1 233, phase 2 116 (expectation only, no variance).
+  Attainability is a function of (edge, per-trade SD, trades per day, horizon); see target_attainability.py.
 == R26 tick-value discrepancy (theoretical $1.00 vs snapshot $0.743389) ==
 1/0.743389 = 1.34519. Candidate explanations (each falsifiable from the snapshot's symbol spec):
   (a) quote currency CAD with USD deposit: implies USDCAD ~ 1.3452

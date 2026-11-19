@@ -47,3 +47,23 @@ class ArithmeticTests(unittest.TestCase):
 
 if __name__ == '__main__':
     unittest.main()
+
+
+import target_attainability as ta
+
+
+class AttainabilityTests(unittest.TestCase):
+    def test_zero_drift_is_ratio(self):
+        self.assertAlmostEqual(ta.p_target_first(0, 10, 400, 150), 150 / 550)
+
+    def test_small_drift_continuous_near_zero_drift(self):
+        self.assertAlmostEqual(ta.p_target_first(1e-9, 10, 400, 150), 150 / 550, places=4)
+
+    def test_matches_simulation(self):
+        # small barriers keep the walk fast; tolerance covers MC error + overshoot bias
+        p = ta.p_target_first(0.5, 5, 40, 20)
+        self.assertAlmostEqual(ta.simulate(0.5, 5, 40, 20, paths=3000), p, delta=0.05)
+
+    def test_invalid_inputs(self):
+        with self.assertRaises(ValueError):
+            ta.p_target_first(0.1, 0, 400, 150)
