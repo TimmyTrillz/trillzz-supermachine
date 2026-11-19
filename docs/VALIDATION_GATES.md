@@ -1,0 +1,15 @@
+# Promotion gates: no selective success
+
+Fail closed: any unresolved evidence item is a NO-GO. A favorable backtest is a *candidate*, never proof.
+
+G0. **Artifact chain:** archive bytes, SHA256, data license, complete coverage, vendor clock/DST verification, no forward-filled missing bars, authentic bid/ask and quote event ordering. Reconcilable files must be accessible to both agents.
+G1. **Frozen strategy specification:** entry, exit, stop, TP, risk, sessions, news, dependencies, fees and fill assumptions; preregister hypothesis before evaluating the holdout. No lookahead, price repaint, data snooping, lagged economic releases or vendor-postrevision lookback.
+G2. **Executable cost model:** bid/ask side fills, spread tails, commission, financing, timestamp order, latency, stop-through gaps, quote staleness, symbol point/tick conversions, lot step/minimum/margin. Quoted historical returns aren't a broker certificate.
+G3. **Credible edge:** examine calendar-year, month, regime, instrument, side, volatility regime, session, costs, and clustered bootstrap confidence; no mandatory 80% wins. Profit factor >1 and positive mean alone insufficient. Positive under conservative stressed costs with non-fragile parameter region required. Sample-size sufficiency judged against variance, not by an arbitrary lucky sample.
+G4. **Strict no-peeking holdout:** historical R21 failed development promotion -> *do not* unlock its previously reserved 2014–2016 test. For genuinely new hypotheses, create a new timestamped split before inspecting result; avoid recycling previously revealed data as pristine validation. Use forward unseen time for final proof.
+G5. **Funded-executability:** no size/stop approval if broker specs unknown; 0.01-lot grid and $1,000 notional internal cap can leave no feasible orders. Official limits and the stricter research guard must both pass, with floating equity cost buffers and rollover.
+G6. **Code equivalence:** deterministic offline regression, MT4/MT5 compiler output, native tester settings and journal, orders and signal parity (every bar and fill) against reference, restart/state idempotence, no cross-EA magic interference.
+G7. **Forward demo:** sufficient observations across meaningful sessions/regimes, actual broker quote/fill reconciliation, platform disconnects and daily loss controls. The number of calendar weeks alone cannot certify a strategy. Do not purchase accounts to collect this evidence.
+G8. **Account permission and explicit sign-off:** document EA add-on/VPS permissions, unique-strategy/multi-account confirmation and account-specific restrictions. Human signs one account at a time. No automated funded deployment by the coding agents.
+
+Required per-candidate output: `hypothesis.md`, `strategy_spec.json`, data SHA hashes, CLI commands, environment versions, independent test logs, full trade ledger with time and bid/ask entry/exit, financial and pips metrics, stress tables, equity series, daily max drawdown, broker-size feasibility, rejection rationale and `STATUS=NO-GO|RESEARCH-CANDIDATE|DEMO-APPROVED|HUMAN-APPROVED`.
