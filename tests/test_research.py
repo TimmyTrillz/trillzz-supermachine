@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from execution_offline import (Contract, Costs, Quote, Size, entry_fill,
-                               size_for_stop, stop_price, trade_pnl)
+                               market_price, size_for_stop, stop_price, trade_pnl)
 from research_risk import Reservation, Snapshot, reserve
 from tick_validation import audit_ticks
 
@@ -68,6 +68,30 @@ class ExecutionTests(unittest.TestCase):
         self.assertIsNone(entry_fill([at_signal, later], 'buy', NOW, timedelta(0),
                                      timedelta(milliseconds=100), CONTRACT, COSTS))
 
+    def test_zero_spread_never_executes(self):
+        zero = Quote(NOW + timedelta(milliseconds=100), D('1.09'), D('1.09'))
+        valid = Quote(NOW + timedelta(milliseconds=200), D('1.0899'), D('1.0901'))
+        with self.assertRaisesRegex(ValueError, 'positive spread'):
+            market_price(zero, 'buy', CONTRACT, COSTS)
+        for side in ('buy', 'sell'):
+            with self.assertRaisesRegex(ValueError, 'positive spread'):
+                stop_price(zero, side, D('1.09'), CONTRACT, COSTS)
+        self.assertIsNone(entry_fill([zero], 'buy', NOW, timedelta(0),
+                                     timedelta(seconds=1), CONTRACT, COSTS))
+        self.assertEqual(entry_fill([zero, valid], 'buy', NOW, timedelta(0),
+                                    timedelta(seconds=1), CONTRACT, COSTS),
+                         (valid, D('1.0902')))
+
+    def test_invalid_quotes_fail_closed(self):
+        for bid, ask in ((D('2'), D('1')), (D('NaN'), D('1')),
+                         (D('0'), D('1')), (1.0, D('2'))):
+            with self.subTest(bid=bid, ask=ask), self.assertRaises(ValueError):
+                Quote(NOW, bid, ask)
+        with self.assertRaises(ValueError):
+            market_price(None, 'sell', CONTRACT, COSTS)
+        with self.assertRaises(ValueError):
+            entry_fill([None], 'buy', NOW, timedelta(0), timedelta(seconds=1), CONTRACT, COSTS)
+
     def test_pnl_conversion_and_fees(self):
         contract = replace(CONTRACT, quote_loss_to_account=D('2'))
         self.assertEqual(trade_pnl('buy', D('1.1000'), D('1.0900'), D('.01'),
@@ -90,7 +114,7 @@ class ExecutionTests(unittest.TestCase):
 class RiskTests(unittest.TestCase):
     def setUp(self):
         self.snapshot = Snapshot(NOW, D('5000'), D('5000'), D('0'), D('200'),
-                                 D('100'), True, NOW.replace(hour=0))
+                                 D('100'), True, NOW.replace(hour=0), D('5000'), D('0'))
         self.proposal = Reservation('one', Size(D('.01'), D('10'), D('500'), D('10')))
 
     def check(self, snapshot, ledger=(), permission=True):
@@ -101,6 +125,28 @@ class RiskTests(unittest.TestCase):
         self.assertEqual(self.check(self.snapshot), (self.proposal,))
         with self.assertRaisesRegex(ValueError, 'duplicate'):
             self.check(self.snapshot, (self.proposal,))
+
+    def test_scaled_floor_with_projected_stop_risk(self):
+        account = replace(self.snapshot, account_size=D('10000'),
+                          day_open_equity=D('9710'), equity=D('9710'))
+        self.assertEqual(self.check(account), (self.proposal,))
+        with self.assertRaisesRegex(ValueError, 'budget'):
+            self.check(replace(account, equity=D('9709.99')))
+
+    def test_realized_and_open_losses_consume_daily_budget_together(self):
+        account = replace(self.snapshot, realized_losses=D('25'), floating_losses=D('16'),
+                          equity=D('4984'))
+        with self.assertRaisesRegex(ValueError, 'budget'):
+            self.check(account)
+        self.assertEqual(self.check(replace(account, floating_losses=D('15'))), (self.proposal,))
+
+    def test_unverified_size_or_floating_losses_block(self):
+        for account in (replace(self.snapshot, account_size=None),
+                        replace(self.snapshot, account_size=D('1')),
+                        replace(self.snapshot, floating_losses=None),
+                        replace(self.snapshot, floating_losses=D('NaN'))):
+            with self.subTest(account=account), self.assertRaises(ValueError):
+                self.check(account)
 
     def test_permissions_staleness_and_rollover(self):
         for snapshot, permission in (

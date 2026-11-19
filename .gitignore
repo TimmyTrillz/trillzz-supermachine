@@ -1,0 +1,15 @@
+# Never commit secrets, personal details, large raw quotes or paid broker dumps
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*credentials*
+accounts_private/
+rawdata/
+secrets/
+*.log
+__pycache__/
+.pytest_cache/
+*.pyc
+.vscode/

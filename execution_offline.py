@@ -61,7 +61,16 @@ class Costs:
             raise ValueError("slippage requires nonnegative whole ticks")
 
 
+def require_executable_quote(quote):
+    if not isinstance(quote, Quote):
+        raise ValueError("validated quote required")
+    require_numbers(quote.bid, quote.ask, positive=True)
+    if quote.bid >= quote.ask:
+        raise ValueError("executable quote requires a positive spread")
+
+
 def market_price(quote, action, contract, costs):
+    require_executable_quote(quote)
     if action not in ('buy', 'sell'):
         raise ValueError("unknown order side")
     if action == 'buy':
@@ -74,6 +83,7 @@ def market_price(quote, action, contract, costs):
 
 
 def stop_price(quote, entry_side, stop, contract, costs):
+    require_executable_quote(quote)
     require_numbers(stop, positive=True)
     if stop % contract.tick_size:
         raise ValueError("off-grid stop")
@@ -91,6 +101,8 @@ def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs):
         raise ValueError("invalid execution window")
     previous = None
     for quote in quotes:
+        if not isinstance(quote, Quote):
+            raise ValueError("validated quote required")
         event_time = quote.time.astimezone(UTC)
         if previous is not None and event_time < previous:
             raise ValueError("out-of-order quote")
@@ -98,7 +110,7 @@ def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs):
         delay = event_time - signal_time.astimezone(UTC)
         if delay > max_wait:
             break
-        if delay > timedelta(0) and delay >= latency:
+        if delay > timedelta(0) and delay >= latency and quote.bid != quote.ask:
             return quote, market_price(quote, side, contract, costs)
     return None
 
