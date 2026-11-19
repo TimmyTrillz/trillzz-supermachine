@@ -1,0 +1,51 @@
+test_RT1_nan_account_size_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT1_nan_account_size_returns_block) ... expected failure
+test_RT2_nan_quote_age_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT2_nan_quote_age_returns_block) ... expected failure
+test_RT3_float_instead_of_decimal_returns_block (test_redteam_risk_offline.RedTeamRiskOffline.test_RT3_float_instead_of_decimal_returns_block) ... expected failure
+test_RT4_equity_floor_scales_with_account_size (test_redteam_risk_offline.RedTeamRiskOffline.test_RT4_equity_floor_scales_with_account_size) ... expected failure
+test_RT5_only_listed_stellar_lite_sizes (test_redteam_risk_offline.RedTeamRiskOffline.test_RT5_only_listed_stellar_lite_sizes) ... expected failure
+test_RT6_strategy_id_cosmetic_variant_is_same_strategy (test_redteam_risk_offline.RedTeamRiskOffline.test_RT6_strategy_id_cosmetic_variant_is_same_strategy) ... expected failure
+test_baseline_still_passes (test_redteam_risk_offline.RedTeamRiskOffline.test_baseline_still_passes) ... ok
+test_expected_max_normal (test_research_tools.ArithmeticTests.test_expected_max_normal) ... ok
+test_r21_cost_derivation (test_research_tools.ArithmeticTests.test_r21_cost_derivation) ... ok
+test_wilson_known_value (test_research_tools.ArithmeticTests.test_wilson_known_value) ... ok
+test_detects_ok_missing_mismatch_and_extra (test_research_tools.InventoryTests.test_detects_ok_missing_mismatch_and_extra) ... /home/user/trillzz-supermachine/tests/test_research_tools.py:10: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp7markkx9/a.txt'>
+  open(os.path.join(d, 'a.txt'), 'wb').write(b'hello')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/user/trillzz-supermachine/tests/test_research_tools.py:11: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp7markkx9/b.txt'>
+  open(os.path.join(d, 'b.txt'), 'wb').write(b'changed')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/user/trillzz-supermachine/tests/test_research_tools.py:12: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp7markkx9/extra.bin'>
+  open(os.path.join(d, 'extra.bin'), 'wb').write(b'x')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_docs_mentioning_r21_do_not_count_as_artifacts (test_research_tools.InventoryTests.test_docs_mentioning_r21_do_not_count_as_artifacts) ... /home/user/trillzz-supermachine/tests/test_research_tools.py:27: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjwmgbep5/docs/R21_notes.md' mode='w' encoding='utf-8'>
+  open(os.path.join(d, 'docs', 'R21_notes.md'), 'w').write('x')
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_g0_fails_without_owner_artifacts (test_research_tools.InventoryTests.test_g0_fails_without_owner_artifacts) ... ok
+test_broker_grid_unknown (test_risk_offline.OfflineGuardTests.test_broker_grid_unknown) ... ok
+test_contract_unknown (test_risk_offline.OfflineGuardTests.test_contract_unknown) ... ok
+test_cross_account_mirroring (test_risk_offline.OfflineGuardTests.test_cross_account_mirroring) ... ok
+test_equity_floor (test_risk_offline.OfflineGuardTests.test_equity_floor) ... ok
+test_existing_notional (test_risk_offline.OfflineGuardTests.test_existing_notional) ... ok
+test_fifty_thousand_forbidden (test_risk_offline.OfflineGuardTests.test_fifty_thousand_forbidden) ... ok
+test_funded_duplicate_strategy (test_risk_offline.OfflineGuardTests.test_funded_duplicate_strategy) ... ok
+test_internal_daily_guard (test_risk_offline.OfflineGuardTests.test_internal_daily_guard) ... ok
+test_nan_rejection (test_risk_offline.OfflineGuardTests.test_nan_rejection) ... ok
+test_negative_rejection (test_risk_offline.OfflineGuardTests.test_negative_rejection) ... ok
+test_news_unknown (test_risk_offline.OfflineGuardTests.test_news_unknown) ... ok
+test_no_addon (test_risk_offline.OfflineGuardTests.test_no_addon) ... ok
+test_no_stop (test_risk_offline.OfflineGuardTests.test_no_stop) ... ok
+test_non_meta_trader (test_risk_offline.OfflineGuardTests.test_non_meta_trader) ... ok
+test_notional_limit (test_risk_offline.OfflineGuardTests.test_notional_limit) ... ok
+test_server_daily_remaining (test_risk_offline.OfflineGuardTests.test_server_daily_remaining) ... ok
+test_stale_quotes (test_risk_offline.OfflineGuardTests.test_stale_quotes) ... ok
+test_synthetic_pass_is_only_offline_guard (test_risk_offline.OfflineGuardTests.test_synthetic_pass_is_only_offline_guard) ... ok
+test_trade_risk (test_risk_offline.OfflineGuardTests.test_trade_risk) ... ok
+test_unknown_daily (test_risk_offline.OfflineGuardTests.test_unknown_daily) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 0.036s
+
+OK (expected failures=6)
+Python 3.13.18

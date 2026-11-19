@@ -1,0 +1,213 @@
+{
+  "generated_utc": "2026-11-19T15:57:41+00:00",
+  "root": "git archive of main@3b0855b (clean export)",
+  "file_count": 15,
+  "total_bytes": 38998,
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "bytes": 1678,
+      "sha256": "36832369ea64a6f4192edaa722ca47838015715e6f3f0d1c825b45c2290e737d"
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 946,
+      "sha256": "6abf43125158b5561433427fbdba477cd78682443531644c1fefebc13d0881a2"
+    },
+    {
+      "path": "PACKAGE_SHA256.txt",
+      "bytes": 1288,
+      "sha256": "4dbc605348413937fa1a66b84069308e95fb6ca05c2222137b2e6d5d0cc7bfab"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "bytes": 3791,
+      "sha256": "c121858b5f560afe5a5af5a50e1323b097edcf5950eaa84062746ffb9d22c156"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3290,
+      "sha256": "53b651db97598436806f38723db59c74a09f85c28562a9c578e26ba4becf401a"
+    },
+    {
+      "path": "TEST_RESULTS.txt",
+      "bytes": 1925,
+      "sha256": "d3aaf1772cb3f969df60a0cf50c1ffcc1234c0c9acd3b8ff1bc59c0187e2de17"
+    },
+    {
+      "path": "risk_offline.py",
+      "bytes": 4770,
+      "sha256": "e34b4d30e32966a7d2af2c4308e34c4d8d40c62d83ada8f8183ee148c0829210"
+    },
+    {
+      "path": "PROMPTS/CLAUDE_KICKOFF.txt",
+      "bytes": 2077,
+      "sha256": "a94e93b2d60b760f22eac047bbde175df1446ef727de92c1bab6e5f0d7165c8a"
+    },
+    {
+      "path": "PROMPTS/CODEX_KICKOFF.txt",
+      "bytes": 2853,
+      "sha256": "88d19a2c2c94f8ee5dd260e150cb35f1959e648990a6a5c66f1afb542dcf5d58"
+    },
+    {
+      "path": "docs/ACCOUNT_PORTFOLIO.md",
+      "bytes": 1914,
+      "sha256": "7597c31bcef1cf75bd3519c816d03917b7c2c7dca9cd4b95d3441af18fa03718"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "bytes": 3092,
+      "sha256": "36ec268eaba986137172f47c4a697dce8b4f15846392846a0c83700dcb0fd8d2"
+    },
+    {
+      "path": "docs/EVIDENCE_LOG.md",
+      "bytes": 408,
+      "sha256": "c1c2520e45b3f3f35141e7b3b1d4a7f412360bed28b61581b01e5345684b358a"
+    },
+    {
+      "path": "docs/FUNDEDNEXT_RULES_20261119.md",
+      "bytes": 3908,
+      "sha256": "8f366db8d256707fbb0c126c21427ec33ec9b4664cfd6373e5650dca30ffade8"
+    },
+    {
+      "path": "docs/VALIDATION_GATES.md",
+      "bytes": 3097,
+      "sha256": "83d9540201a35a87d1c4b0816479990b8d1ebcec3d7a11ced88d61e623590ba6"
+    },
+    {
+      "path": "tests/test_risk_offline.py",
+      "bytes": 3961,
+      "sha256": "71d4a493c012e257e7b2905bbc45151d69659a0a11a81f0cfd63c1e1be78b361"
+    }
+  ],
+  "manifest_check": [
+    {
+      "path": ".gitignore",
+      "expected": "80a6de12cea3a269fc5805a151e029217df8ebca68ef4f8dbd64deaa726a8b27",
+      "status": "MISSING"
+    },
+    {
+      "path": "AGENTS.md",
+      "expected": "36832369ea64a6f4192edaa722ca47838015715e6f3f0d1c825b45c2290e737d",
+      "status": "OK"
+    },
+    {
+      "path": "CLAUDE.md",
+      "expected": "6abf43125158b5561433427fbdba477cd78682443531644c1fefebc13d0881a2",
+      "status": "OK"
+    },
+    {
+      "path": "PROJECT_STATE.md",
+      "expected": "c121858b5f560afe5a5af5a50e1323b097edcf5950eaa84062746ffb9d22c156",
+      "status": "OK"
+    },
+    {
+      "path": "PROMPTS/CLAUDE_KICKOFF.txt",
+      "expected": "a94e93b2d60b760f22eac047bbde175df1446ef727de92c1bab6e5f0d7165c8a",
+      "status": "OK"
+    },
+    {
+      "path": "PROMPTS/CODEX_KICKOFF.txt",
+      "expected": "88d19a2c2c94f8ee5dd260e150cb35f1959e648990a6a5c66f1afb542dcf5d58",
+      "status": "OK"
+    },
+    {
+      "path": "README.md",
+      "expected": "53b651db97598436806f38723db59c74a09f85c28562a9c578e26ba4becf401a",
+      "status": "OK"
+    },
+    {
+      "path": "TEST_RESULTS.txt",
+      "expected": "d3aaf1772cb3f969df60a0cf50c1ffcc1234c0c9acd3b8ff1bc59c0187e2de17",
+      "status": "OK"
+    },
+    {
+      "path": "docs/ACCOUNT_PORTFOLIO.md",
+      "expected": "7597c31bcef1cf75bd3519c816d03917b7c2c7dca9cd4b95d3441af18fa03718",
+      "status": "OK"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "expected": "36ec268eaba986137172f47c4a697dce8b4f15846392846a0c83700dcb0fd8d2",
+      "status": "OK"
+    },
+    {
+      "path": "docs/EVIDENCE_LOG.md",
+      "expected": "c1c2520e45b3f3f35141e7b3b1d4a7f412360bed28b61581b01e5345684b358a",
+      "status": "OK"
+    },
+    {
+      "path": "docs/FUNDEDNEXT_RULES_20261119.md",
+      "expected": "8f366db8d256707fbb0c126c21427ec33ec9b4664cfd6373e5650dca30ffade8",
+      "status": "OK"
+    },
+    {
+      "path": "docs/VALIDATION_GATES.md",
+      "expected": "83d9540201a35a87d1c4b0816479990b8d1ebcec3d7a11ced88d61e623590ba6",
+      "status": "OK"
+    },
+    {
+      "path": "risk_offline.py",
+      "expected": "e34b4d30e32966a7d2af2c4308e34c4d8d40c62d83ada8f8183ee148c0829210",
+      "status": "OK"
+    },
+    {
+      "path": "tests/test_risk_offline.py",
+      "expected": "71d4a493c012e257e7b2905bbc45151d69659a0a11a81f0cfd63c1e1be78b361",
+      "status": "OK"
+    }
+  ],
+  "owner_artifacts": [
+    {
+      "artifact": "R21 complete original archive (ZIP)",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "R21 frozen strategy source",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "R21 complete trade ledger",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "TRILLZZ_R21_RECOVERY_GATE_20261118.json",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "AUDUSD October 2026 user-exported quotes (~3,373,787 rows)",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "TRZ_RESEARCH_R01 multi-FX research archives",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "MT5/MT4 tester logs / journals",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "Broker trade history / symbol specification snapshot",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "R26 tick-value snapshot (0.743389)",
+      "status": "ABSENT",
+      "matches": []
+    },
+    {
+      "artifact": "GOLD02 source trades (35)",
+      "status": "ABSENT",
+      "matches": []
+    }
+  ],
+  "g0_artifact_chain": "FAIL"
+}
