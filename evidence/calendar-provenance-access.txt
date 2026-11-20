@@ -1,0 +1,49 @@
+Get "https://api.github.com/repos/TimmyTrillz/trillzz-supermachine/issues/7/comments?per_page=100": Forbidden
+
+https://github.com/TimmyTrillz/trillzz-supermachine/issues/7
+end-server HTTP 404
+curl exit 0
+
+https://huggingface.co/api/datasets?search=forex%20factory
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+https://huggingface.co/datasets?search=forex
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+https://datasets-server.huggingface.co/healthcheck
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+https://www.forexfactory.com/calendar
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+https://www.investing.com/economic-calendar/
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+https://fred.stlouisfed.org/
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+https://alfred.stlouisfed.org/
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP 000
+curl exit 56
+
+GitHub discovery retry response retained from HTTPS request
+GitHub returned HTTP 429 with rate-limit text.
+
+Available private archive filenames
+AUDUSD_TICKS_OCT2026.zip
+TRILLZZ_H1_RESEARCH_HANDOFF_20261120.zip
+evtradelabs-data-2026-11-19.zip
+evtradelabs-data-2026-11-20.zip
