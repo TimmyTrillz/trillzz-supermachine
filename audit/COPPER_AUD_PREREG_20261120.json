@@ -1,0 +1,30 @@
+{
+  "title": "2017-2020 LME copper settlement -> following Asian-session AUDUSD test (first frozen attempt)",
+  "registration": "before calculating any FX return for this mechanism",
+  "mechanism": "Australia's commodity export income and global growth sensitivities link AUD to commodities. A fully prior LME copper settlement might contain information not yet fully incorporated into next 00-12UTC AUDUSD movements. The existence of a commodity-currency relation does not validate next-session predictability.",
+  "sources": [
+    "https://www.rba.gov.au/publications/bulletin/2021/mar/determinants-of-the-australian-dollar-over-recent-years.html",
+    "https://www.sciencedirect.com/science/article/pii/S014098832030058X"
+  ],
+  "copper_source": {
+    "repository": "c-harsha/lme",
+    "commit": "3c4bdb5ddd7d0fb53eea8ec4f4c3d631f0e64ea6",
+    "git_blob": "684bbf7898f2e0582792bab65a6ec7fcc1aaaa24",
+    "path": "data/copper.csv",
+    "column": "three_month",
+    "upstream": "Westmetall reports LME copper cash and three-month, repo updated daily around 20:00 UTC; 2017-20 historical point-in-time version NOT authenticated"
+  },
+  "fx_source": {
+    "zip_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e",
+    "symbol": "AUDUSD",
+    "timeframe": "H1 Bid and Ask"
+  },
+  "frozen_rule": "For a copper row dated d on Monday-Thursday only, compare its LME 3-month settlement to prior available LME date. Positive change: next calendar day (d+1) 00:00 UTC AUDUSD BUY; negative change: SELL; same: FLAT. Exclude dates where d+1 is Dec25, Dec26 or Jan1 by public holiday calendar without inspecting return. Enter only if 00:00 observed quote has positive Bid/Ask spread; do not prescreen future 12h availability. If any held H1 bar missing, stop and mark unresolved, no silent exclusion.",
+  "execution": "At next-date 00:00 H1 buy at ask plus 1 adverse pip ordinary or 2 stress, sell at bid minus slip; exit at 12:00 UTC opposite-side closing quote or 40pip opposite-side H1 extreme stop (conservative adverse price vs threshold/gap variants). No data from signal date after UTC 00 next day may influence signal.",
+  "risk": "One 1000 AUD simulated minimum lot, single simultaneous position, $1000 aggregate gross-notional, min($12.50,0.25% equity) entry risk, $50 daily loss, $4850 fixed equity floor, 20pip extra risk reserve, $5000 start, $5400 target, protective halt on reserve overrun, no changes to risk policy.",
+  "costs": "Observed quoted side spread, assumed $0.10 ordinary RT commission and 1 pip adverse each side; stress $0.20 RT and 2 pip each side; no rollover on 00-12UTC; not genuine funded costs or fills.",
+  "controls": "Exactly same-clock opposite direction; all signal gross midprice/no-halt after-cost diagnostics separated from protected account performance",
+  "development": "2017-2018 and 2019-2020 both previously inspected source years (not blind OOS). Rejected if ordinary or stressed adverse after-cost expectancy <=0 in either slice, fails same-clock reverse control, or protection halt occurs. No parameter changes after observing outcome.",
+  "external_gate": "If fewer than 100 distinct eligible opening quotes/year, report limited annual capacity. This is a development screen, not promoter approval. Point-in-time copper source availability unverified from retrospective repo; require verified vintage before OOS promotion.",
+  "permissions": "No live trading, no holdout, no merge, no money, no policy changes"
+}
