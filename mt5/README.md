@@ -20,3 +20,22 @@ python -B -m research.mt5_paper_ledger /private/v2-tester-ledger.csv --hold-hour
 ```
 
 The recorded Bid/Ask supports independent arithmetic checks for the reported events. Retain the tick export to verify event completeness, data ordering, timing, and quote freshness. No native compiler or test run has verified V2 yet.
+
+## V2 parity variant with tick capture
+
+The separate `TrillzzPaperReplayV2Parity.mq5` records all observed callbacks to `trillzz_full_ticks.csv`. It requires evidence of an update on each quote side within two seconds. Invalid or stale quotes during an open virtual position record a halt. Later valid quotes can still close the position. A prior ledger or tick tape prevents a restart from silently resetting the run.
+
+On a Windows MT5 test installation, copy the parity source to that terminal's `MQL5\Experts` directory. Compile it once in MetaEditor or run the following from PowerShell with paths for that installation.
+
+```powershell
+& "C:\PATH\TO\metaeditor64.exe" /compile:"C:\PATH\TO\MQL5\Experts\TrillzzPaperReplayV2Parity.mq5" /log:"C:\PATH\TO\compile.log"
+```
+
+Retain the native compiler log and require zero errors before testing. Use a single local Strategy Tester run with real ticks, an eligible AUDUSD contract, authorized dates, matching tester-clock signal epochs, and fresh output names. Record the symbol terms and clock conversion. Keep the terminal journal. To detect missing or reordered callbacks, independently export the matching input ticks with ordered millisecond timestamps and both update flags. Normalize that export to the semicolon-delimited columns in `fixtures/gap_ticks.csv`. The tester tape alone cannot prove that every expected input tick reached the EA.
+
+```bash
+python -B -m research.mt5_full_tick_oracle reference_ticks.csv trillzz_signals.csv \
+  --native-ticks trillzz_full_ticks.csv --native-ledger trillzz_virtual_ledger.csv --hold-hours 12
+```
+
+Use the same hold-hours value configured in the tester. The bundled synthetic fixture uses one hour and gives a reproducible oracle journal. It is a Python fixture. It has not been imported into or run in native MT5. Do not treat its synthetic prices as market history or use this EA on an account chart.

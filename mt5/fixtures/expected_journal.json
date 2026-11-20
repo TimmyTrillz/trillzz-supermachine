@@ -1,0 +1,35 @@
+[
+  {
+    "event": "open",
+    "tester_time": 1515369600,
+    "direction": 1,
+    "price": "0.7002",
+    "pnl_usd": "0",
+    "equity_usd": "5000",
+    "gross_daily_loss": "0",
+    "bid": "0.7000",
+    "ask": "0.7001"
+  },
+  {
+    "event": "float_halt",
+    "tester_time": 1515369660,
+    "direction": 1,
+    "price": "0.6399",
+    "pnl_usd": "-60.4000",
+    "equity_usd": "5000",
+    "gross_daily_loss": "0",
+    "bid": "0.6400",
+    "ask": "0.6401"
+  },
+  {
+    "event": "close_halt",
+    "tester_time": 1515369660,
+    "direction": 1,
+    "price": "0.6399",
+    "pnl_usd": "-60.4000",
+    "equity_usd": "4939.6000",
+    "gross_daily_loss": "60.4000",
+    "bid": "0.6400",
+    "ask": "0.6401"
+  }
+]

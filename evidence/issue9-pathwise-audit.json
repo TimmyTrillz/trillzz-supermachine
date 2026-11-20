@@ -1,0 +1,4064 @@
+{
+  "closes": 10073,
+  "exposure_matrix": {
+    "credit_funding/2017-2018/ordinary/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 119,
+        "expectancy_usd": "-0.5043355940118584610295014331",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-60.01593568741115686251067054",
+        "peak_closed_usd": "5001.613155052543424351674505",
+        "rejected_counts": {
+          "halted": 278
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "conditional_on": "settled selected trades, no independent validation or familywise correction",
+          "expectancy_usd_week_cluster_percentile_95": [
+            -1.094253135966942,
+            0.09470428044428715
+          ],
+          "status": "descriptive only",
+          "week_clusters": 32
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4919.722300616071873917024677"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 119,
+        "expectancy_usd": "-0.5043355940118584610295014331",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-60.01593568741115686251067054",
+        "peak_closed_usd": "5001.613155052543424351674505",
+        "rejected_counts": {
+          "halted": 278
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4919.722300616071873917024677"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 119,
+        "expectancy_usd": "-0.6434306147067093765682036545",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 32,
+        "net_usd": "-76.56824315009841581161623488",
+        "peak_closed_usd": "5003.226310105086848703349011",
+        "rejected_counts": {
+          "halted": 278
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4903.169993153384614967919117"
+      }
+    },
+    "credit_funding/2017-2018/ordinary/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 292,
+        "expectancy_usd": "-0.4929487617629389545617828195",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-143.9410384347781747320405833",
+        "peak_closed_usd": "5002.056064079029384135534900",
+        "rejected_counts": {
+          "risk_budget": 105
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "conditional_on": "settled selected trades, no independent validation or familywise correction",
+          "expectancy_usd_week_cluster_percentile_95": [
+            -0.8536541369469502,
+            -0.11351102716787052
+          ],
+          "status": "descriptive only",
+          "week_clusters": 77
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4855.502223069685074834858284"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 292,
+        "expectancy_usd": "-0.4929487617629389545617828195",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-143.9410384347781747320405833",
+        "peak_closed_usd": "5002.056064079029384135534900",
+        "rejected_counts": {
+          "risk_budget": 105
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4855.502223069685074834858284"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 254,
+        "expectancy_usd": "-0.5665199886212978330946241937",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 34,
+        "net_usd": "-143.8960771098096496060345452",
+        "peak_closed_usd": "5004.112128158058768271069801",
+        "rejected_counts": {
+          "risk_budget": 143
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4854.563684153186114737438687"
+      }
+    },
+    "credit_funding/2017-2018/stress/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 119,
+        "expectancy_usd": "-0.8266246554019219064393949754",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-98.36833399282870686628800207",
+        "peak_closed_usd": "5000.126829010157860657503417",
+        "rejected_counts": {
+          "halted": 278
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "conditional_on": "settled selected trades, no independent validation or familywise correction",
+          "expectancy_usd_week_cluster_percentile_95": [
+            -1.41491780433818,
+            -0.22175268306175794
+          ],
+          "status": "descriptive only",
+          "week_clusters": 32
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4888.758689825335485053415907"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 119,
+        "expectancy_usd": "-0.8266246554019219064393949754",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-98.36833399282870686628800207",
+        "peak_closed_usd": "5000.126829010157860657503417",
+        "rejected_counts": {
+          "halted": 278
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4888.758689825335485053415907"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 119,
+        "expectancy_usd": "-0.8266246554019219064393949754",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-98.36833399282870686628800207",
+        "peak_closed_usd": "5000.126829010157860657503417",
+        "rejected_counts": {
+          "halted": 278
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4888.758689825335485053415907"
+      }
+    },
+    "credit_funding/2017-2018/stress/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 190,
+        "expectancy_usd": "-0.7703269881079036422508386437",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-146.3621277405016920276593423",
+        "peak_closed_usd": "5000.668162264751811504443900",
+        "rejected_counts": {
+          "risk_budget": 207
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "conditional_on": "settled selected trades, no independent validation or familywise correction",
+          "expectancy_usd_week_cluster_percentile_95": [
+            -1.1442690580749202,
+            -0.3572025710093508
+          ],
+          "status": "descriptive only",
+          "week_clusters": 50
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4853.475915825778978471976259"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 190,
+        "expectancy_usd": "-0.7703269881079036422508386437",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-146.3621277405016920276593423",
+        "peak_closed_usd": "5000.668162264751811504443900",
+        "rejected_counts": {
+          "risk_budget": 207
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4853.475915825778978471976259"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 190,
+        "expectancy_usd": "-0.7703269881079036422508386437",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-146.3621277405016920276593423",
+        "peak_closed_usd": "5000.668162264751811504443900",
+        "rejected_counts": {
+          "risk_budget": 207
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4853.475915825778978471976259"
+      }
+    },
+    "credit_funding/2019-2020/ordinary/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 73,
+        "expectancy_usd": "-0.6350309812072764223978850036",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-46.35726162813117883504560526",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 20
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4950.650611714610676498990051",
+          "reason": "missing_bar",
+          "reserved_usd": "6.182421800995124091375923581",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+        },
+        "worst_sampled_equity_usd": "4950.650611714610676498990051"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 73,
+        "expectancy_usd": "-0.6350309812072764223978850036",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-46.35726162813117883504560526",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4950.650611714610676498990051",
+          "reason": "missing_bar",
+          "reserved_usd": "6.182421800995124091375923581",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+        },
+        "worst_sampled_equity_usd": "4950.650611714610676498990051"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 73,
+        "expectancy_usd": "-0.7699881769186185883418491804",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 35,
+        "net_usd": "-56.20913691505915694895499017",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4940.798736427682698385080668",
+          "reason": "missing_bar",
+          "reserved_usd": "6.182421800995124091375923581",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+        },
+        "worst_sampled_equity_usd": "4940.798736427682698385080668"
+      }
+    },
+    "credit_funding/2019-2020/ordinary/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 73,
+        "expectancy_usd": "-0.6085386407946989773257044238",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-44.42332077801302534477642294",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 20
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4952.584552564728829989259233",
+          "reason": "missing_bar",
+          "reserved_usd": "6.182421800995124091375923581",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+        },
+        "worst_sampled_equity_usd": "4952.584552564728829989259233"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 73,
+        "expectancy_usd": "-0.6085386407946989773257044238",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-44.42332077801302534477642294",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4952.584552564728829989259233",
+          "reason": "missing_bar",
+          "reserved_usd": "6.182421800995124091375923581",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+        },
+        "worst_sampled_equity_usd": "4952.584552564728829989259233"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 73,
+        "expectancy_usd": "-0.7434958365060411432696686010",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 35,
+        "net_usd": "-54.27519606494100345868580787",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4942.732677277800851875349850",
+          "reason": "missing_bar",
+          "reserved_usd": "6.182421800995124091375923581",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+        },
+        "worst_sampled_equity_usd": "4942.732677277800851875349850"
+      }
+    },
+    "credit_funding/2019-2020/stress/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 73,
+        "expectancy_usd": "-0.9294429870976249315844635270",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-67.84933805812662000566583747",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 20
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4928.859763693051101674351655",
+          "reason": "missing_bar",
+          "reserved_usd": "6.382133633798322846972250197",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+        },
+        "worst_sampled_equity_usd": "4928.859763693051101674351655"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 73,
+        "expectancy_usd": "-0.9294429870976249315844635270",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-67.84933805812662000566583747",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4928.859763693051101674351655",
+          "reason": "missing_bar",
+          "reserved_usd": "6.382133633798322846972250197",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+        },
+        "worst_sampled_equity_usd": "4928.859763693051101674351655"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 73,
+        "expectancy_usd": "-0.9294429870976249315844635270",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-67.84933805812662000566583747",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4928.859763693051101674351655",
+          "reason": "missing_bar",
+          "reserved_usd": "6.382133633798322846972250197",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+        },
+        "worst_sampled_equity_usd": "4928.859763693051101674351655"
+      }
+    },
+    "credit_funding/2019-2020/stress/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 73,
+        "expectancy_usd": "-0.9026838141692482341906179659",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-65.89591843435512109591511151",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 20
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4930.813183316822600584102381",
+          "reason": "missing_bar",
+          "reserved_usd": "6.382133633798322846972250197",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+        },
+        "worst_sampled_equity_usd": "4930.813183316822600584102381"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 73,
+        "expectancy_usd": "-0.9026838141692482341906179659",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-65.89591843435512109591511151",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4930.813183316822600584102381",
+          "reason": "missing_bar",
+          "reserved_usd": "6.382133633798322846972250197",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+        },
+        "worst_sampled_equity_usd": "4930.813183316822600584102381"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 73,
+        "expectancy_usd": "-0.9026838141692482341906179659",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-65.89591843435512109591511151",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 330
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+          "last_valid_hour": "2019-05-15 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4930.813183316822600584102381",
+          "reason": "missing_bar",
+          "reserved_usd": "6.382133633798322846972250197",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDCHF",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+        },
+        "worst_sampled_equity_usd": "4930.813183316822600584102381"
+      }
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 13,
+        "expectancy_usd": "-0.04180365072316866396307704854",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-0.543447459401192631520001631",
+        "peak_closed_usd": "5009.096575390193673054645524",
+        "rejected_counts": {
+          "halted": 384
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 4
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4997.510432206031703396845320"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 13,
+        "expectancy_usd": "-0.04180365072316866396307704854",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-0.543447459401192631520001631",
+        "peak_closed_usd": "5009.096575390193673054645524",
+        "rejected_counts": {
+          "halted": 384
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4997.510432206031703396845320"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 13,
+        "expectancy_usd": "-0.08360730144633732792615409692",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 13,
+        "net_usd": "-1.08689491880238526304000326",
+        "peak_closed_usd": "5018.193150780387346109291048",
+        "rejected_counts": {
+          "halted": 384
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4995.020864412063406793690639"
+      }
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 394,
+        "expectancy_usd": "-0.01733897386882894294401972663",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-6.831555704318603519943772294",
+        "peak_closed_usd": "5015.986499922541752424564894",
+        "rejected_counts": {
+          "unresolved": 2
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 103
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+          "last_valid_hour": "2018-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4989.832051237562686309963777",
+          "reason": "missing_bar",
+          "reserved_usd": "5.658846311568779332027156331",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.336393058118710170092455"
+        },
+        "worst_sampled_equity_usd": "4961.128044266145783089045792"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 394,
+        "expectancy_usd": "-0.01733897386882894294401972663",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-6.831555704318603519943772294",
+        "peak_closed_usd": "5015.986499922541752424564894",
+        "rejected_counts": {
+          "unresolved": 2
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+          "last_valid_hour": "2018-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4989.832051237562686309963777",
+          "reason": "missing_bar",
+          "reserved_usd": "5.658846311568779332027156331",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.336393058118710170092455"
+        },
+        "worst_sampled_equity_usd": "4961.128044266145783089045792"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 394,
+        "expectancy_usd": "-0.03467794773765788588803945340",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 394,
+        "net_usd": "-13.66311140863720703988754464",
+        "peak_closed_usd": "5031.972999845083504849129787",
+        "rejected_counts": {
+          "unresolved": 2
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+          "last_valid_hour": "2018-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4979.664102475125372619927539",
+          "reason": "missing_bar",
+          "reserved_usd": "11.31769262313755866405431266",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "6.672786116237420340184911"
+        },
+        "worst_sampled_equity_usd": "4922.256088532291566178091574"
+      }
+    },
+    "inflation_compensation/2017-2018/stress/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 4,
+        "expectancy_usd": "-0.5084103108577210818678581708",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-2.033641243430884327471432683",
+        "peak_closed_usd": "5008.552748360717375034995026",
+        "rejected_counts": {
+          "halted": 393
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 2
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4997.966358756569115672528568"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 4,
+        "expectancy_usd": "-0.5084103108577210818678581708",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-2.033641243430884327471432683",
+        "peak_closed_usd": "5008.552748360717375034995026",
+        "rejected_counts": {
+          "halted": 393
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4997.966358756569115672528568"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 4,
+        "expectancy_usd": "-1.016820621715442163735716340",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 4,
+        "net_usd": "-4.067282486861768654942865362",
+        "peak_closed_usd": "5017.105496721434750069990050",
+        "rejected_counts": {
+          "halted": 393
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4995.932717513138231345057134"
+      }
+    },
+    "inflation_compensation/2017-2018/stress/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 394,
+        "expectancy_usd": "-0.3099222784603238958218917292",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-122.1093777133676149538253413",
+        "peak_closed_usd": "5011.089548854035874031962159",
+        "rejected_counts": {
+          "unresolved": 2
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 103
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+          "last_valid_hour": "2018-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4874.272409393787904641807355",
+          "reason": "missing_bar",
+          "reserved_usd": "5.849974939627283911240716271",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.618212892844480404367312"
+        },
+        "worst_sampled_equity_usd": "4874.272409393787904641807355"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 394,
+        "expectancy_usd": "-0.3099222784603238958218917292",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-122.1093777133676149538253413",
+        "peak_closed_usd": "5011.089548854035874031962159",
+        "rejected_counts": {
+          "unresolved": 2
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+          "last_valid_hour": "2018-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4874.272409393787904641807355",
+          "reason": "missing_bar",
+          "reserved_usd": "5.849974939627283911240716271",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "3.618212892844480404367312"
+        },
+        "worst_sampled_equity_usd": "4874.272409393787904641807355"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 202,
+        "expectancy_usd": "-0.7238461292226167309212542297",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 198,
+        "net_usd": "-146.2169181029685796460933544",
+        "peak_closed_usd": "5022.179097708071748063924323",
+        "rejected_counts": {
+          "risk_budget": 195
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4853.270429095560637144169771"
+      }
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 197,
+        "expectancy_usd": "-0.34216868731648515761699087",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-67.40723140134757605054720139",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 52
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4931.248179358858513285336311",
+          "reason": "missing_bar",
+          "reserved_usd": "5.707184549908538547095754166",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+        },
+        "worst_sampled_equity_usd": "4931.104001196728980775427311"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 197,
+        "expectancy_usd": "-0.34216868731648515761699087",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-67.40723140134757605054720139",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4931.248179358858513285336311",
+          "reason": "missing_bar",
+          "reserved_usd": "5.707184549908538547095754166",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+        },
+        "worst_sampled_equity_usd": "4931.104001196728980775427311"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 197,
+        "expectancy_usd": "-0.6843373746329703152339817386",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 197,
+        "net_usd": "-134.8144628026951521010944025",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4862.496358717717026570672647",
+          "reason": "missing_bar",
+          "reserved_usd": "11.41436909981707709419150833",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.689178479587821328232958"
+        },
+        "worst_sampled_equity_usd": "4862.208002393457961550854647"
+      }
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 197,
+        "expectancy_usd": "-0.3027533865691736180813350156",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-59.64241715412720276202299808",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 52
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4939.012993606078886573860516",
+          "reason": "missing_bar",
+          "reserved_usd": "5.707184549908538547095754166",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+        },
+        "worst_sampled_equity_usd": "4938.868815443949354063951516"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 197,
+        "expectancy_usd": "-0.3027533865691736180813350156",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-59.64241715412720276202299808",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4939.012993606078886573860516",
+          "reason": "missing_bar",
+          "reserved_usd": "5.707184549908538547095754166",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+        },
+        "worst_sampled_equity_usd": "4938.868815443949354063951516"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 197,
+        "expectancy_usd": "-0.6055067731383472361626700310",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 197,
+        "net_usd": "-119.2848343082544055240459961",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4878.025987212157773147721055",
+          "reason": "missing_bar",
+          "reserved_usd": "11.41436909981707709419150833",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "2.689178479587821328232958"
+        },
+        "worst_sampled_equity_usd": "4877.737630887898708127903055"
+      }
+    },
+    "inflation_compensation/2019-2020/stress/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 197,
+        "expectancy_usd": "-0.6471916960086473809096186888",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-127.4967641137035340391948817",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 52
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4870.875618817121097846083279",
+          "reason": "missing_bar",
+          "reserved_usd": "5.899105608103760490490766530",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+        },
+        "worst_sampled_equity_usd": "4870.875618817121097846083279"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 197,
+        "expectancy_usd": "-0.6471916960086473809096186888",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-127.4967641137035340391948817",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4870.875618817121097846083279",
+          "reason": "missing_bar",
+          "reserved_usd": "5.899105608103760490490766530",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+        },
+        "worst_sampled_equity_usd": "4870.875618817121097846083279"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 96,
+        "expectancy_usd": "-1.521238301957791637099682603",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 90,
+        "net_usd": "-146.0388769879479971615695299",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 2,
+          "risk_budget": 307
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4853.961123012052002838430473"
+      }
+    },
+    "inflation_compensation/2019-2020/stress/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 197,
+        "expectancy_usd": "-0.6003442574783026293807476766",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-118.2678187232256179880072923",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 52
+        },
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4880.104564207599013897270870",
+          "reason": "missing_bar",
+          "reserved_usd": "5.899105608103760490490766530",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+        },
+        "worst_sampled_equity_usd": "4880.104564207599013897270870"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 197,
+        "expectancy_usd": "-0.6003442574783026293807476766",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-118.2678187232256179880072923",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 1,
+          "unresolved": 206
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": {
+          "direction": 1,
+          "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+          "last_valid_hour": "2019-12-25 07:00:00+00:00",
+          "minimum_sampled_equity_usd": "4880.104564207599013897270870",
+          "reason": "missing_bar",
+          "reserved_usd": "5.899105608103760490490766530",
+          "status": "RISK_UNKNOWN_UNRESOLVED",
+          "symbol": "USDJPY",
+          "terminal_liquidation": "unknown",
+          "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+        },
+        "worst_sampled_equity_usd": "4880.104564207599013897270870"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 96,
+        "expectancy_usd": "-1.510234852015618935211716265",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 93,
+        "net_usd": "-144.9825457934994177803247614",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "missing_or_invalid_open": 2,
+          "risk_budget": 307
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4854.746243672309350736808263"
+      }
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 24,
+        "expectancy_usd": "-0.32250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-7.74000",
+        "peak_closed_usd": "5002.45000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 24
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4991.03000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 24,
+        "expectancy_usd": "-0.2345833333333333333333333333",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 9,
+        "net_usd": "-5.63000",
+        "peak_closed_usd": "5006.29000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4991.91000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 24,
+        "expectancy_usd": "-0.64500",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 24,
+        "net_usd": "-15.48000",
+        "peak_closed_usd": "5004.90000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4982.06000"
+      }
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 24,
+        "expectancy_usd": "-0.32250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-7.74000",
+        "peak_closed_usd": "5002.45000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 24
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4991.03000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 24,
+        "expectancy_usd": "-0.2345833333333333333333333333",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 9,
+        "net_usd": "-5.63000",
+        "peak_closed_usd": "5006.29000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4991.91000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 24,
+        "expectancy_usd": "-0.64500",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 2000,
+        "multi_increment": 24,
+        "net_usd": "-15.48000",
+        "peak_closed_usd": "5004.90000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4982.06000"
+      }
+    },
+    "weekend_inventory/2017-2018/stress/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 24,
+        "expectancy_usd": "-0.62250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-14.94000",
+        "peak_closed_usd": "5001.50000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 24
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4983.89000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 24,
+        "expectancy_usd": "-0.62250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-14.94000",
+        "peak_closed_usd": "5001.50000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4983.89000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 24,
+        "expectancy_usd": "-0.62250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-14.94000",
+        "peak_closed_usd": "5001.50000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4983.89000"
+      }
+    },
+    "weekend_inventory/2017-2018/stress/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 24,
+        "expectancy_usd": "-0.62250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-14.94000",
+        "peak_closed_usd": "5001.50000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 24
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4983.89000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 24,
+        "expectancy_usd": "-0.62250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-14.94000",
+        "peak_closed_usd": "5001.50000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4983.89000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 24,
+        "expectancy_usd": "-0.62250",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-14.94000",
+        "peak_closed_usd": "5001.50000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4983.89000"
+      }
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 15,
+        "expectancy_usd": "-2.80800",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-42.12000",
+        "peak_closed_usd": "5000.03000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 15
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4957.88000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 15,
+        "expectancy_usd": "-5.61600",
+        "floating_breach": {
+          "flags": [
+            "floating_daily_cap"
+          ],
+          "hour": "2020-03-09 01:00:00+00:00"
+        },
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 15,
+        "net_usd": "-84.24000",
+        "peak_closed_usd": "5000.06000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4915.76000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 15,
+        "expectancy_usd": "-5.61600",
+        "floating_breach": {
+          "flags": [
+            "floating_daily_cap"
+          ],
+          "hour": "2020-03-09 01:00:00+00:00"
+        },
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 15,
+        "net_usd": "-84.24000",
+        "peak_closed_usd": "5000.06000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4915.76000"
+      }
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 36,
+        "expectancy_usd": "-0.2061111111111111111111111111",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-7.42000",
+        "peak_closed_usd": "5000.81000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 36
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4959.20000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 15,
+        "expectancy_usd": "-1.897333333333333333333333333",
+        "floating_breach": {
+          "flags": [
+            "floating_daily_cap"
+          ],
+          "hour": "2020-03-09 01:00:00+00:00"
+        },
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 15,
+        "net_usd": "-28.46000",
+        "peak_closed_usd": "5000.06000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4918.40000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 15,
+        "expectancy_usd": "-1.897333333333333333333333333",
+        "floating_breach": {
+          "flags": [
+            "floating_daily_cap"
+          ],
+          "hour": "2020-03-09 01:00:00+00:00"
+        },
+        "halt_latched": true,
+        "max_units": 2000,
+        "multi_increment": 15,
+        "net_usd": "-28.46000",
+        "peak_closed_usd": "5000.06000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4918.40000"
+      }
+    },
+    "weekend_inventory/2019-2020/stress/adverse/rule": {
+      "APPROVED_1000": {
+        "closes": 15,
+        "expectancy_usd": "-3.10800",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-46.62000",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 15
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4953.38000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 15,
+        "expectancy_usd": "-3.10800",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-46.62000",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4953.38000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 15,
+        "expectancy_usd": "-3.10800",
+        "floating_breach": null,
+        "halt_latched": true,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-46.62000",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {
+          "halted": 21
+        },
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4953.38000"
+      }
+    },
+    "weekend_inventory/2019-2020/stress/threshold/rule": {
+      "APPROVED_1000": {
+        "closes": 36,
+        "expectancy_usd": "-0.5005555555555555555555555556",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-18.02000",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "uncertainty": {
+          "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+          "status": "NOT ESTIMABLE",
+          "week_clusters": 36
+        },
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4954.80000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_1500": {
+        "closes": 36,
+        "expectancy_usd": "-0.5005555555555555555555555556",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-18.02000",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4954.80000"
+      },
+      "COUNTERFACTUAL_NOT_APPROVED_2000": {
+        "closes": 36,
+        "expectancy_usd": "-0.5005555555555555555555555556",
+        "floating_breach": null,
+        "halt_latched": false,
+        "max_units": 1000,
+        "multi_increment": 0,
+        "net_usd": "-18.02000",
+        "peak_closed_usd": "5000",
+        "rejected_counts": {},
+        "target_before_floor": "neither",
+        "unresolved_risk": null,
+        "worst_sampled_equity_usd": "4954.80000"
+      }
+    }
+  },
+  "frozen_ledger_sha256": "aef82a02e00f2527274a0a20d8c599893e85920bc2b0861b8d28b2c702cd79fe",
+  "paths": 96,
+  "results": {
+    "credit_funding/2017-2018/ordinary/adverse/long": {
+      "closes": 119,
+      "expectancy_usd": "-0.2586905149120308045232465191",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-30.78417127453166573826633577",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 278
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.799251414115177,
+          0.38072638067242104
+        ],
+        "status": "descriptive only",
+        "week_clusters": 32
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4949.978170604681534410956304"
+    },
+    "credit_funding/2017-2018/ordinary/adverse/reverse": {
+      "closes": 109,
+      "expectancy_usd": "-0.3364546850949040224159653213",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-36.67356067534453844334022002",
+      "peak_closed_usd": "5006.620532438726021398468762",
+      "rejected_counts": {
+        "halted": 288
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 29
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4963.326439324655461556659779"
+    },
+    "credit_funding/2017-2018/ordinary/adverse/rule": {
+      "closes": 119,
+      "expectancy_usd": "-0.5043355940118584610295014331",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-60.01593568741115686251067054",
+      "peak_closed_usd": "5001.613155052543424351674505",
+      "rejected_counts": {
+        "halted": 278
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.094253135966942,
+          0.09470428044428715
+        ],
+        "status": "descriptive only",
+        "week_clusters": 32
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4919.722300616071873917024677"
+    },
+    "credit_funding/2017-2018/ordinary/adverse/short": {
+      "closes": 109,
+      "expectancy_usd": "-0.4559261320684930285121187822",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-49.69594839546574010782094726",
+      "peak_closed_usd": "5005.989716090537425838337056",
+      "rejected_counts": {
+        "halted": 288
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 29
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4946.751507981875948966648528"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/long": {
+      "closes": 397,
+      "expectancy_usd": "-0.1739374844137940136114000874",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-69.05318131227622340372583468",
+      "peak_closed_usd": "5010.453413750872054161943100",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.4409583959224323,
+          0.09615565608466331
+        ],
+        "status": "descriptive only",
+        "week_clusters": 104
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4928.878218610278650544141361"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/reverse": {
+      "closes": 397,
+      "expectancy_usd": "-0.3043768503428481978016686267",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-120.8376095861107345272624448",
+      "peak_closed_usd": "5007.130088416202876230039940",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.5612608784556439,
+          -0.03548721372583482
+        ],
+        "status": "descriptive only",
+        "week_clusters": 104
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4877.093790336444139420604765"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/rule": {
+      "closes": 292,
+      "expectancy_usd": "-0.4929487617629389545617828195",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-143.9410384347781747320405833",
+      "peak_closed_usd": "5002.056064079029384135534900",
+      "rejected_counts": {
+        "risk_budget": 105
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.8536541369469502,
+          -0.11351102716787052
+        ],
+        "status": "descriptive only",
+        "week_clusters": 77
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4855.502223069685074834858284"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/short": {
+      "closes": 251,
+      "expectancy_usd": "-0.5770332490362433867081528482",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-144.8353455080970900637463649",
+      "peak_closed_usd": "5006.329138632030159827193850",
+      "rejected_counts": {
+        "risk_budget": 146
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.9502800743505098,
+          -0.21608485313772907
+        ],
+        "status": "descriptive only",
+        "week_clusters": 67
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4852.912075728522429306934717"
+    },
+    "credit_funding/2017-2018/stress/adverse/long": {
+      "closes": 119,
+      "expectancy_usd": "-0.5809194262669707056588418118",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-69.12941172576951397340217561",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 278
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.1361954136272334,
+          0.06422515245175596
+        ],
+        "status": "descriptive only",
+        "week_clusters": 32
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4916.308997001311210787577662"
+    },
+    "credit_funding/2017-2018/stress/adverse/reverse": {
+      "closes": 112,
+      "expectancy_usd": "-0.6950085528034860861474543257",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-77.84095791399044164851488448",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 285
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.2142581845540144,
+          -0.23149226120975716
+        ],
+        "status": "descriptive only",
+        "week_clusters": 30
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4922.159042086009558351485113"
+    },
+    "credit_funding/2017-2018/stress/adverse/rule": {
+      "closes": 119,
+      "expectancy_usd": "-0.8266246554019219064393949754",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-98.36833399282870686628800207",
+      "peak_closed_usd": "5000.126829010157860657503417",
+      "rejected_counts": {
+        "halted": 278
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.41491780433818,
+          -0.22175268306175794
+        ],
+        "status": "descriptive only",
+        "week_clusters": 32
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4888.758689825335485053415907"
+    },
+    "credit_funding/2017-2018/stress/adverse/short": {
+      "closes": 112,
+      "expectancy_usd": "-0.7724831547481255031460586356",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-86.51811333179005635235856719",
+      "peak_closed_usd": "5001.201529103245948512287682",
+      "rejected_counts": {
+        "halted": 285
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.2703542703513722,
+          -0.3265939687235288
+        ],
+        "status": "descriptive only",
+        "week_clusters": 30
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4913.480242746189167410098628"
+    },
+    "credit_funding/2017-2018/stress/threshold/long": {
+      "closes": 330,
+      "expectancy_usd": "-0.4427882976782936668265966073",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-146.1201382338369100527768804",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "risk_budget": 67
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.7315798183774272,
+          -0.11904363779084658
+        ],
+        "status": "descriptive only",
+        "week_clusters": 87
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4853.736358860229244786858632"
+    },
+    "credit_funding/2017-2018/stress/threshold/reverse": {
+      "closes": 264,
+      "expectancy_usd": "-0.5459868886569623683646046549",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-144.1405386054380652482556289",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "risk_budget": 133
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.887629479662722,
+          -0.17940765998928476
+        ],
+        "status": "descriptive only",
+        "week_clusters": 70
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4855.551875191494056164962510"
+    },
+    "credit_funding/2017-2018/stress/threshold/rule": {
+      "closes": 190,
+      "expectancy_usd": "-0.7703269881079036422508386437",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-146.3621277405016920276593423",
+      "peak_closed_usd": "5000.668162264751811504443900",
+      "rejected_counts": {
+        "risk_budget": 207
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.1442690580749202,
+          -0.3572025710093508
+        ],
+        "status": "descriptive only",
+        "week_clusters": 50
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4853.475915825778978471976259"
+    },
+    "credit_funding/2017-2018/stress/threshold/short": {
+      "closes": 162,
+      "expectancy_usd": "-0.8941438033447626100539596327",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-144.8512961418515428287414605",
+      "peak_closed_usd": "5001.739181540284227377288053",
+      "rejected_counts": {
+        "risk_budget": 235
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.3051363298878211,
+          -0.4886864928284506
+        ],
+        "status": "descriptive only",
+        "week_clusters": 43
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4852.830657847758888442775710"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/long": {
+      "closes": 73,
+      "expectancy_usd": "-0.02794475935309170083572044830",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-2.039967432775694161007592726",
+      "peak_closed_usd": "5010.961282919891235817358896",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4994.967905909966161173028065",
+        "reason": "missing_bar",
+        "reserved_usd": "6.182421800995124091375923581",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+      },
+      "worst_sampled_equity_usd": "4991.098750826675336949540088"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/reverse": {
+      "closes": 73,
+      "expectancy_usd": "-0.2499057150239609890003505167",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-18.24311719674915219702558772",
+      "peak_closed_usd": "5004.279127872836015748818269",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4981.012354845611208341998103",
+        "reason": "missing_bar",
+        "reserved_usd": "6.160184587261690692152557696",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "0.744527957639639460976311"
+      },
+      "worst_sampled_equity_usd": "4979.258122555543126174699192"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/rule": {
+      "closes": 73,
+      "expectancy_usd": "-0.6350309812072764223978850036",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-46.35726162813117883504560526",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4950.650611714610676498990051",
+        "reason": "missing_bar",
+        "reserved_usd": "6.182421800995124091375923581",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+      },
+      "worst_sampled_equity_usd": "4950.650611714610676498990051"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/short": {
+      "closes": 73,
+      "expectancy_usd": "-0.8569919368781457105625150718",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-62.56041139210463687106360024",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4936.695060650255723667960089",
+        "reason": "missing_bar",
+        "reserved_usd": "6.160184587261690692152557696",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "0.744527957639639460976311"
+      },
+      "worst_sampled_equity_usd": "4934.535123280833016346001217"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/long": {
+      "closes": 73,
+      "expectancy_usd": "-0.009157378170111104892015712699",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-0.668488606418110657117147027",
+      "peak_closed_usd": "5011.814421250177646542526477",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4996.339384736323744676918511",
+        "reason": "missing_bar",
+        "reserved_usd": "6.182421800995124091375923581",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+      },
+      "worst_sampled_equity_usd": "4991.951889156961747674707669"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/reverse": {
+      "closes": 73,
+      "expectancy_usd": "-0.2159074131662652033464737537",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-15.76124116113735984429258402",
+      "peak_closed_usd": "5005.132266203122426473985850",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4983.494230881223000694731107",
+        "reason": "missing_bar",
+        "reserved_usd": "6.160184587261690692152557696",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "0.744527957639639460976311"
+      },
+      "worst_sampled_equity_usd": "4981.739998591154918527432196"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/rule": {
+      "closes": 73,
+      "expectancy_usd": "-0.6085386407946989773257044238",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-44.42332077801302534477642294",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4952.584552564728829989259233",
+        "reason": "missing_bar",
+        "reserved_usd": "6.182421800995124091375923581",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "2.992126657258144665964340"
+      },
+      "worst_sampled_equity_usd": "4952.584552564728829989259233"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/short": {
+      "closes": 73,
+      "expectancy_usd": "-0.8152886757908530757801624649",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-59.51607333273227453195185994",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4939.739398709628086007071829",
+        "reason": "missing_bar",
+        "reserved_usd": "6.160184587261690692152557696",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "0.744527957639639460976311"
+      },
+      "worst_sampled_equity_usd": "4937.579461340205378685112957"
+    },
+    "credit_funding/2019-2020/stress/adverse/long": {
+      "closes": 73,
+      "expectancy_usd": "-0.3223559718714130818236890388",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-23.53198594661315497312929983",
+      "peak_closed_usd": "5004.327750108045016859608284",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4973.177115804564566706888192",
+        "reason": "missing_bar",
+        "reserved_usd": "6.382133633798322846972250197",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+      },
+      "worst_sampled_equity_usd": "4973.177115804564566706888192"
+    },
+    "credit_funding/2019-2020/stress/adverse/reverse": {
+      "closes": 73,
+      "expectancy_usd": "-0.5332538961413519520486487153",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-38.92753441831869249955135622",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4960.029621329383317436095005",
+        "reason": "missing_bar",
+        "reserved_usd": "6.360755984379502568637777358",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.042844252297990064353638"
+      },
+      "worst_sampled_equity_usd": "4959.056558696441055799546570"
+    },
+    "credit_funding/2019-2020/stress/adverse/rule": {
+      "closes": 73,
+      "expectancy_usd": "-0.9294429870976249315844635270",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-67.84933805812662000566583747",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4928.859763693051101674351655",
+        "reason": "missing_bar",
+        "reserved_usd": "6.382133633798322846972250197",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+      },
+      "worst_sampled_equity_usd": "4928.859763693051101674351655"
+    },
+    "credit_funding/2019-2020/stress/adverse/short": {
+      "closes": 73,
+      "expectancy_usd": "-1.140340911367563801809423204",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-83.24488652983215753208789389",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4915.712269217869852403558468",
+        "reason": "missing_bar",
+        "reserved_usd": "6.360755984379502568637777358",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.042844252297990064353638"
+      },
+      "worst_sampled_equity_usd": "4914.743167306740733482331672"
+    },
+    "credit_funding/2019-2020/stress/threshold/long": {
+      "closes": 73,
+      "expectancy_usd": "-0.3046773607133217606438108010",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-22.24144733207248852699818847",
+      "peak_closed_usd": "5005.282452525270286004438672",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4974.467654419105233153019303",
+        "reason": "missing_bar",
+        "reserved_usd": "6.382133633798322846972250197",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+      },
+      "worst_sampled_equity_usd": "4974.467654419105233153019303"
+    },
+    "credit_funding/2019-2020/stress/threshold/reverse": {
+      "closes": 73,
+      "expectancy_usd": "-0.5101090743551684768710983375",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-37.23796242792729881159017864",
+      "peak_closed_usd": "5000.896935274691427050498373",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4961.719193319774711124056182",
+        "reason": "missing_bar",
+        "reserved_usd": "6.360755984379502568637777358",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.042844252297990064353638"
+      },
+      "worst_sampled_equity_usd": "4960.746130686832449487507747"
+    },
+    "credit_funding/2019-2020/stress/threshold/rule": {
+      "closes": 73,
+      "expectancy_usd": "-0.9026838141692482341906179659",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-65.89591843435512109591511151",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4930.813183316822600584102381",
+        "reason": "missing_bar",
+        "reserved_usd": "6.382133633798322846972250197",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.290898248822278319982508"
+      },
+      "worst_sampled_equity_usd": "4930.813183316822600584102381"
+    },
+    "credit_funding/2019-2020/stress/threshold/short": {
+      "closes": 73,
+      "expectancy_usd": "-1.108115527811094950417905503",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-80.89243353020993138050710171",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 330
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 20
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-05-15 08:00:00+00:00",
+        "last_valid_hour": "2019-05-15 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4918.064722217492078555139260",
+        "reason": "missing_bar",
+        "reserved_usd": "6.360755984379502568637777358",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDCHF",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.042844252297990064353638"
+      },
+      "worst_sampled_equity_usd": "4917.095620306362959633912464"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/long": {
+      "closes": 1,
+      "expectancy_usd": "-7.486134016629549695182245763",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.486134016629549695182245763",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 396
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4992.513865983370450304817754"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/reverse": {
+      "closes": 1,
+      "expectancy_usd": "-7.486134016629549695182245763",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.486134016629549695182245763",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 396
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4992.513865983370450304817754"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/rule": {
+      "closes": 13,
+      "expectancy_usd": "-0.04180365072316866396307704854",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-0.543447459401192631520001631",
+      "peak_closed_usd": "5009.096575390193673054645524",
+      "rejected_counts": {
+        "halted": 384
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 4
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4997.510432206031703396845320"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/short": {
+      "closes": 13,
+      "expectancy_usd": "-1.650336537656921272408056978",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-21.45437498953997654130474072",
+      "peak_closed_usd": "5003.714242122947166318099222",
+      "rejected_counts": {
+        "halted": 384
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 4
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4978.545625010460023458695261"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/long": {
+      "closes": 394,
+      "expectancy_usd": "-0.2396795528734218233062850617",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-94.43374383212819838267631431",
+      "peak_closed_usd": "5015.415820236431296434618332",
+      "rejected_counts": {
+        "unresolved": 2
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 103
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+        "last_valid_hour": "2018-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4902.229863109753091447231235",
+        "reason": "missing_bar",
+        "reserved_usd": "5.658846311568779332027156331",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.336393058118710170092455"
+      },
+      "worst_sampled_equity_usd": "4902.229863109753091447231235"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/reverse": {
+      "closes": 248,
+      "expectancy_usd": "-0.5892297847791552088774013335",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-146.1289866252304918015955307",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "risk_budget": 149
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.9348273208173234,
+          -0.23689571903775122
+        ],
+        "status": "descriptive only",
+        "week_clusters": 66
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4853.776708449223246917177754"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/rule": {
+      "closes": 394,
+      "expectancy_usd": "-0.01733897386882894294401972663",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-6.831555704318603519943772294",
+      "peak_closed_usd": "5015.986499922541752424564894",
+      "rejected_counts": {
+        "unresolved": 2
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 103
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+        "last_valid_hour": "2018-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4989.832051237562686309963777",
+        "reason": "missing_bar",
+        "reserved_usd": "5.658846311568779332027156331",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.336393058118710170092455"
+      },
+      "worst_sampled_equity_usd": "4961.128044266145783089045792"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/short": {
+      "closes": 371,
+      "expectancy_usd": "-0.3924413710222138022267961100",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-145.5957486492413206261413568",
+      "peak_closed_usd": "5003.714242122947166318099222",
+      "rejected_counts": {
+        "risk_budget": 26
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.6705448554724279,
+          -0.09090078079023235
+        ],
+        "status": "descriptive only",
+        "week_clusters": 97
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4853.762016684507203468207030"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/long": {
+      "closes": 1,
+      "expectancy_usd": "-7.758104540881692877840738097",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.758104540881692877840738097",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 396
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4992.241895459118307122159262"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/reverse": {
+      "closes": 1,
+      "expectancy_usd": "-7.758104540881692877840738097",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.758104540881692877840738097",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 396
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4992.241895459118307122159262"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/rule": {
+      "closes": 4,
+      "expectancy_usd": "-0.5084103108577210818678581708",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-2.033641243430884327471432683",
+      "peak_closed_usd": "5008.552748360717375034995026",
+      "rejected_counts": {
+        "halted": 393
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 2
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4997.966358756569115672528568"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/short": {
+      "closes": 4,
+      "expectancy_usd": "-1.638833967580995134404524523",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-6.555335870323980537618098091",
+      "peak_closed_usd": "5003.442815510679877944252066",
+      "rejected_counts": {
+        "halted": 393
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 2
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4993.444664129676019462381902"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/long": {
+      "closes": 227,
+      "expectancy_usd": "-0.6369730361031330882991737278",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-144.5928791954112110439124362",
+      "peak_closed_usd": "5010.396178028266957189807743",
+      "rejected_counts": {
+        "risk_budget": 170
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.0585964429682475,
+          -0.18568520918069797
+        ],
+        "status": "descriptive only",
+        "week_clusters": 60
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4854.949839296493039807657725"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/reverse": {
+      "closes": 132,
+      "expectancy_usd": "-1.098913536114606614855519355",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-145.0565867671280731609285549",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "risk_budget": 265
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -1.6059134254837726,
+          -0.5765272880620861
+        ],
+        "status": "descriptive only",
+        "week_clusters": 35
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4854.752114588359465098800350"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/rule": {
+      "closes": 394,
+      "expectancy_usd": "-0.3099222784603238958218917292",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-122.1093777133676149538253413",
+      "peak_closed_usd": "5011.089548854035874031962159",
+      "rejected_counts": {
+        "unresolved": 2
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 103
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2018-12-25 08:00:00+00:00",
+        "last_valid_hour": "2018-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4874.272409393787904641807355",
+        "reason": "missing_bar",
+        "reserved_usd": "5.849974939627283911240716271",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "3.618212892844480404367312"
+      },
+      "worst_sampled_equity_usd": "4874.272409393787904641807355"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/short": {
+      "closes": 258,
+      "expectancy_usd": "-0.5604286733152127361872134550",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-144.5905977153248859363010714",
+      "peak_closed_usd": "5003.442815510679877944252066",
+      "rejected_counts": {
+        "risk_budget": 139
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "conditional_on": "settled selected trades, no independent validation or familywise correction",
+        "expectancy_usd_week_cluster_percentile_95": [
+          -0.9265861311654122,
+          -0.18370551508240276
+        ],
+        "status": "descriptive only",
+        "week_clusters": 68
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4853.938724280060671710981675"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/long": {
+      "closes": 197,
+      "expectancy_usd": "-0.4017792126226081179871814723",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-79.15050488665379924347475004",
+      "peak_closed_usd": "5005.135699120906260728275749",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4919.504905873552290092408765",
+        "reason": "missing_bar",
+        "reserved_usd": "5.707184549908538547095754166",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+      },
+      "worst_sampled_equity_usd": "4919.504905873552290092408765"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/reverse": {
+      "closes": 2,
+      "expectancy_usd": "-5.05258670327938012888324772",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-10.10517340655876025776649544",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 402,
+        "missing_or_invalid_open": 1
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4989.894826593441239742233504"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/rule": {
+      "closes": 197,
+      "expectancy_usd": "-0.34216868731648515761699087",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-67.40723140134757605054720139",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4931.248179358858513285336311",
+        "reason": "missing_bar",
+        "reserved_usd": "5.707184549908538547095754166",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+      },
+      "worst_sampled_equity_usd": "4931.104001196728980775427311"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/short": {
+      "closes": 2,
+      "expectancy_usd": "-5.05258670327938012888324772",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-10.10517340655876025776649544",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 402,
+        "missing_or_invalid_open": 1
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4989.894826593441239742233504"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/long": {
+      "closes": 197,
+      "expectancy_usd": "-0.3569052929662413288508092806",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-70.31034271434954178360942828",
+      "peak_closed_usd": "5005.610358412655611100971750",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4928.345068045856547552274087",
+        "reason": "missing_bar",
+        "reserved_usd": "5.707184549908538547095754166",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+      },
+      "worst_sampled_equity_usd": "4928.345068045856547552274087"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/reverse": {
+      "closes": 197,
+      "expectancy_usd": "-0.3930229474367712582269098563",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-77.42552064504393787070124169",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4921.797276386244669562058909",
+        "reason": "missing_bar",
+        "reserved_usd": "5.688076327626166854462674398",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "0.777202968711392567239849"
+      },
+      "worst_sampled_equity_usd": "4920.921435410197910832480360"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/rule": {
+      "closes": 197,
+      "expectancy_usd": "-0.3027533865691736180813350156",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-59.64241715412720276202299808",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4939.012993606078886573860516",
+        "reason": "missing_bar",
+        "reserved_usd": "5.707184549908538547095754166",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.344589239793910664116479"
+      },
+      "worst_sampled_equity_usd": "4938.868815443949354063951516"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/short": {
+      "closes": 197,
+      "expectancy_usd": "-0.3388710410397035474574355915",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-66.75759508482159884911481152",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4932.465201946467008583645338",
+        "reason": "missing_bar",
+        "reserved_usd": "5.688076327626166854462674398",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "0.777202968711392567239849"
+      },
+      "worst_sampled_equity_usd": "4931.863330737870117580501523"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/long": {
+      "closes": 197,
+      "expectancy_usd": "-0.7085142706020597484799098919",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-139.5773113086057704505422487",
+      "peak_closed_usd": "5001.161704016674913315760595",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4858.795071622218861434735909",
+        "reason": "missing_bar",
+        "reserved_usd": "5.899105608103760490490766530",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+      },
+      "worst_sampled_equity_usd": "4858.795071622218861434735909"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/reverse": {
+      "closes": 2,
+      "expectancy_usd": "-5.33817155257785166982929470",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-10.67634310515570333965858940",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 402,
+        "missing_or_invalid_open": 1
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4989.323656894844296660341410"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/rule": {
+      "closes": 197,
+      "expectancy_usd": "-0.6471916960086473809096186888",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-127.4967641137035340391948817",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4870.875618817121097846083279",
+        "reason": "missing_bar",
+        "reserved_usd": "5.899105608103760490490766530",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+      },
+      "worst_sampled_equity_usd": "4870.875618817121097846083279"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/short": {
+      "closes": 2,
+      "expectancy_usd": "-5.33817155257785166982929470",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-10.67634310515570333965858940",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 402,
+        "missing_or_invalid_open": 1
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 1
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4989.323656894844296660341410"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/long": {
+      "closes": 197,
+      "expectancy_usd": "-0.6544060793145849028043602025",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-128.9179976249732258524589599",
+      "peak_closed_usd": "5001.822593103012417898408504",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4869.454385305851406032819199",
+        "reason": "missing_bar",
+        "reserved_usd": "5.899105608103760490490766530",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+      },
+      "worst_sampled_equity_usd": "4869.454385305851406032819199"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/reverse": {
+      "closes": 197,
+      "expectancy_usd": "-0.6652426035742116978249441995",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-131.0527929041197044715140073",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4867.886976297787445510640780",
+        "reason": "missing_bar",
+        "reserved_usd": "5.880724933801229602074380847",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.060230798092850017845213"
+      },
+      "worst_sampled_equity_usd": "4867.886976297787445510640780"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/rule": {
+      "closes": 197,
+      "expectancy_usd": "-0.6003442574783026293807476766",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-118.2678187232256179880072923",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": 1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4880.104564207599013897270870",
+        "reason": "missing_bar",
+        "reserved_usd": "5.899105608103760490490766530",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.627617069175368114721843"
+      },
+      "worst_sampled_equity_usd": "4880.104564207599013897270870"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/short": {
+      "closes": 197,
+      "expectancy_usd": "-0.6111807817379294244013316761",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-120.4026140023720966070623402",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "missing_or_invalid_open": 1,
+        "unresolved": 206
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 52
+      },
+      "unresolved_risk": {
+        "direction": -1,
+        "first_unverified_hour": "2019-12-25 08:00:00+00:00",
+        "last_valid_hour": "2019-12-25 07:00:00+00:00",
+        "minimum_sampled_equity_usd": "4878.537155199535053375092451",
+        "reason": "missing_bar",
+        "reserved_usd": "5.880724933801229602074380847",
+        "status": "RISK_UNKNOWN_UNRESOLVED",
+        "symbol": "USDJPY",
+        "terminal_liquidation": "unknown",
+        "verified_lower_bound_on_loss_usd": "1.060230798092850017845213"
+      },
+      "worst_sampled_equity_usd": "4878.537155199535053375092451"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/long": {
+      "closes": 24,
+      "expectancy_usd": "-0.29250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.02000",
+      "peak_closed_usd": "5003.82000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4990.08000"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/reverse": {
+      "closes": 24,
+      "expectancy_usd": "-0.43125",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-10.35000",
+      "peak_closed_usd": "5000.59000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4987.27000"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/rule": {
+      "closes": 24,
+      "expectancy_usd": "-0.32250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.74000",
+      "peak_closed_usd": "5002.45000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4991.03000"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/short": {
+      "closes": 24,
+      "expectancy_usd": "-0.46125",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-11.07000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4985.55000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/long": {
+      "closes": 24,
+      "expectancy_usd": "-0.29250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.02000",
+      "peak_closed_usd": "5003.82000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4990.08000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/reverse": {
+      "closes": 24,
+      "expectancy_usd": "-0.4295833333333333333333333333",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-10.31000",
+      "peak_closed_usd": "5000.59000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4987.31000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/rule": {
+      "closes": 24,
+      "expectancy_usd": "-0.32250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.74000",
+      "peak_closed_usd": "5002.45000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4991.03000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/short": {
+      "closes": 24,
+      "expectancy_usd": "-0.4595833333333333333333333333",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-11.03000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4985.59000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/long": {
+      "closes": 24,
+      "expectancy_usd": "-0.59250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-14.22000",
+      "peak_closed_usd": "5002.87000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4983.46000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/reverse": {
+      "closes": 24,
+      "expectancy_usd": "-0.73125",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-17.55000",
+      "peak_closed_usd": "5000.29000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4980.99000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/rule": {
+      "closes": 24,
+      "expectancy_usd": "-0.62250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-14.94000",
+      "peak_closed_usd": "5001.50000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4983.89000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/short": {
+      "closes": 24,
+      "expectancy_usd": "-0.76125",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-18.27000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4980.27000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/long": {
+      "closes": 24,
+      "expectancy_usd": "-0.59250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-14.22000",
+      "peak_closed_usd": "5002.87000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4983.46000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/reverse": {
+      "closes": 24,
+      "expectancy_usd": "-0.7254166666666666666666666667",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-17.41000",
+      "peak_closed_usd": "5000.29000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4981.13000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/rule": {
+      "closes": 24,
+      "expectancy_usd": "-0.62250",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-14.94000",
+      "peak_closed_usd": "5001.50000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4983.89000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/short": {
+      "closes": 24,
+      "expectancy_usd": "-0.7554166666666666666666666667",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-18.13000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 24
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4980.41000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/long": {
+      "closes": 15,
+      "expectancy_usd": "-2.467333333333333333333333333",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-37.01000",
+      "peak_closed_usd": "5000.55000",
+      "rejected_counts": {
+        "halted": 21
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 15
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4962.99000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/reverse": {
+      "closes": 36,
+      "expectancy_usd": "-0.5583333333333333333333333333",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-20.10000",
+      "peak_closed_usd": "5003.28000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4974.27000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/rule": {
+      "closes": 15,
+      "expectancy_usd": "-2.80800",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-42.12000",
+      "peak_closed_usd": "5000.03000",
+      "rejected_counts": {
+        "halted": 21
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 15
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4957.88000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/short": {
+      "closes": 36,
+      "expectancy_usd": "-0.6638888888888888888888888889",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-23.90000",
+      "peak_closed_usd": "5000.03000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4972.08000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/long": {
+      "closes": 36,
+      "expectancy_usd": "-0.1005555555555555555555555556",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-3.62000",
+      "peak_closed_usd": "5002.88000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4964.31000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/reverse": {
+      "closes": 36,
+      "expectancy_usd": "-0.4772222222222222222222222222",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-17.18000",
+      "peak_closed_usd": "5003.39000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4977.19000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/rule": {
+      "closes": 36,
+      "expectancy_usd": "-0.2061111111111111111111111111",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-7.42000",
+      "peak_closed_usd": "5000.81000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4959.20000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/short": {
+      "closes": 36,
+      "expectancy_usd": "-0.5827777777777777777777777778",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-20.98000",
+      "peak_closed_usd": "5000.03000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4975.00000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/long": {
+      "closes": 15,
+      "expectancy_usd": "-2.767333333333333333333333333",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-41.51000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 21
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 15
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4958.49000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/reverse": {
+      "closes": 36,
+      "expectancy_usd": "-0.8583333333333333333333333333",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-30.90000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4963.83000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/rule": {
+      "closes": 15,
+      "expectancy_usd": "-3.10800",
+      "floating_breach": null,
+      "halt_latched": true,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-46.62000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {
+        "halted": 21
+      },
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 15
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4953.38000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/short": {
+      "closes": 36,
+      "expectancy_usd": "-0.9638888888888888888888888889",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-34.70000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4961.28000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/long": {
+      "closes": 36,
+      "expectancy_usd": "-0.39500",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-14.22000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4959.91000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/reverse": {
+      "closes": 36,
+      "expectancy_usd": "-0.7661111111111111111111111111",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-27.58000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4967.15000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/rule": {
+      "closes": 36,
+      "expectancy_usd": "-0.5005555555555555555555555556",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-18.02000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4954.80000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/short": {
+      "closes": 36,
+      "expectancy_usd": "-0.8716666666666666666666666667",
+      "floating_breach": null,
+      "halt_latched": false,
+      "max_units": 1000,
+      "multi_increment": 0,
+      "net_usd": "-31.38000",
+      "peak_closed_usd": "5000",
+      "rejected_counts": {},
+      "target_before_floor": "neither",
+      "uncertainty": {
+        "reason": "unresolved exposure or fewer than 30 weeks or 50 settled trades",
+        "status": "NOT ESTIMABLE",
+        "week_clusters": 36
+      },
+      "unresolved_risk": null,
+      "worst_sampled_equity_usd": "4964.60000"
+    }
+  },
+  "source_sha256": {
+    "calendar_sha256": "e787e7ab3b032ebb3b06a39f8b4b080c4d1088095e11fef2da529f2afe9de778",
+    "etf_sha256": "8c671f6422042beee1bb4f2dd1aa380cb7f96b7529b482275fc37e53d826f67d",
+    "ev_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e"
+  }
+}
