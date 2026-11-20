@@ -128,6 +128,15 @@ class IntakeTests(unittest.TestCase):
         data = read_spec(self.spec, 'AUDUSD')
         self.assertEqual(data['source_observed_terms_unverified']['swap_long'], '-5.12')
 
+    def test_collector_is_demo_only_and_has_no_order_api(self):
+        import re
+        source = (Path(__file__).resolve().parents[1] / 'mt5' / 'TrillzzProspectiveReadOnly.mq5').read_text()
+        for guard in ('EnableCapture = false', 'ConfirmDemoOnly = false',
+                      'ACCOUNT_TRADE_MODE_DEMO', 'MQLInfoInteger(MQL_TESTER)',
+                      'FileIsExist(TickOutput)', 'FileIsExist(SpecOutput)'):
+            self.assertIn(guard, source)
+        self.assertIsNone(re.search(r'\b(?:OrderSend(?:Async)?|CTrade|MqlTradeRequest|PositionOpen|trade_send_market_order|WebRequest)\b', source))
+
     def test_nonfinite_or_bad_numbers_rejected(self):
         for bad in ('NaN', 'Infinity', '-.1'):
             with self.subTest(bad=bad):
