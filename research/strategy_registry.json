@@ -296,6 +296,39 @@
       "data_exposure": "2017–2020 previously inspected EV H1 development; same retrospective ETF source archive",
       "decision": "permanently_rejected",
       "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "credit-funding-hyg-lqd",
+      "mechanism": "Relative credit repricing via HYG/LQD to USDCHF",
+      "overlap_group": "external_risk_shock",
+      "data_exposure": "Previously inspected EV 2017–2020 H1",
+      "assumptions": "Provisional USD and execution terms; separate development splits",
+      "result": "Ordinary adverse −$60.02/−$46.36; overrun then unresolved quote",
+      "decision": "permanently_rejected",
+      "evidence": "docs/ISSUE8_PROFITABILITY_LAB.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "inflation-compensation-tip-ief",
+      "mechanism": "Relative inflation compensation via TIP/IEF to USDJPY",
+      "overlap_group": "external_rate_repricing",
+      "data_exposure": "Previously inspected EV 2017–2020 H1",
+      "assumptions": "Provisional USD and execution terms; separate development splits",
+      "result": "Ordinary adverse −$0.54/−$67.41; overrun then unresolved quote",
+      "decision": "permanently_rejected",
+      "evidence": "docs/ISSUE8_PROFITABILITY_LAB.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "weekend-aud-inventory",
+      "mechanism": "AUDUSD weekend gap inventory reversal",
+      "overlap_group": "shock_reversal",
+      "data_exposure": "Previously inspected EV 2017–2020 H1",
+      "assumptions": "Provisional USD and execution terms; separate development splits",
+      "result": "Ordinary adverse −$7.74/−$42.12; later reserve halt",
+      "decision": "permanently_rejected",
+      "evidence": "docs/ISSUE8_PROFITABILITY_LAB.md",
+      "evidence_level": "reproduced_development"
     }
   ],
   "coverage_gap": "R04, R05, D08, Phase 49 and S011 are identifiable owner-reported paths, with no primary records. R01 refers to archived research material; R02–R20 except R04/R05 and R22 lack accessible trial identities. R26 is a reported sizing discrepancy. Unknown attempts cannot be counted as independent or inferred to be strategies.",

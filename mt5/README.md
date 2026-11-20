@@ -1,0 +1,12 @@
+# TRILLZZ MT5 paper replay foundation
+
+`TrillzzPaperReplay.mq5` has a virtual ledger and no broker-order interface. It refuses initialization outside the Strategy Tester and defaults to disabled. This source is intended for MetaTrader 5. It has not been compiled or executed in this environment.
+
+## Native tester verification
+
+1. On a machine with MT5 and MetaEditor, place the source in `MQL5/Experts` and compile with MetaEditor. Save the compiler transcript.
+2. Put a separately verified tester-clock signal file in `MQL5/Files/trillzz_signals.csv`. Use ASCII with one semicolon-separated row per signal and no header. The two fields are the integer timestamp on the tester clock and direction `1` or `-1`. Rows must be strictly increasing. No automatic UTC-to-server conversion is performed. The default filename is registered with the tester.
+3. Select one local Strategy Tester pass on an AUDUSD contract, with **Every tick based on real ticks**, over authorized development dates. For the first pass leave `EnablePaperReplay` false and confirm initialization fails. For the virtual replay only, enable the input and use a fresh ledger name. The symbol must expose the expected AUD base, USD profit currency, 100,000 contract units and 0.01 minimum volume. The tester outputs a semicolon-separated virtual ledger in its agent file sandbox.
+4. Reconcile each virtual fill and loss against an independent tick calculation. Validate close-side quotes, the one-pip slippage and $0.10 modeled round-trip cost, the stop and hold duration, gross exposure and realized loss guards. Verify that an existing ledger is refused and that a reserve overrun blocks subsequent opens. A virtual position still open at teardown is explicitly unresolved.
+
+The foundation uses a provisional 17:00 tester-clock risk-day boundary, a static one-lot-increment reserve, and a local single-pass virtual ledger. It neither knows the broker's authoritative reset nor restores open positions after a process failure. Tick sequencing, I/O behavior and parity with the Python hourly adverse-stop model need native verification. Existing ledgers are intentionally retained for review. Only a single tester instance per ledger is supported.
