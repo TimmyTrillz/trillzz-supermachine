@@ -1,0 +1,21 @@
+{
+  "title": "Delayed FX response to published US 10Y Treasury yield daily change; bounded falsification",
+  "registration_date": "2026-11-20",
+  "before_fx_returns": true,
+  "causal_rationale": "U.S. Treasury bond yield repricing may shift relative expected returns and USD demand; contemporaneous FX yield effects established in IMF paper 2017, delayed next-Asian-session drift unverified. Distinct from fix, VIX shocks, spot trend and yield carry coupon.",
+  "source": {
+    "repo": "zixuantan/Treasury-Rates-Backtester",
+    "commit": "4c62043106f188db67dd7cf399dd7e5b879851bf",
+    "blob_sha": "aab78f11caa2cc59ba962e3625bd286b508a6ee2",
+    "path": "Treasury Yield/DGS10.csv",
+    "source": "FRED DGS10 based on Federal Reserve H.15 UST 10Y yield; 2026 retrospective mirror no guaranteed point-in-time revisions",
+    "price_data_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e"
+  },
+  "signal": "If US 10Y yield DGS10(d) > prior available business-date DGS10 then next calendar date (d+1) 00:00 UTC SHORT AUDUSD; if lower, LONG AUDUSD; if equal, flat. Only original yield observation weekdays Monday-Thursday, no Friday rollover or weekend delay. Entry at next calendar day midnight 00 UTC AFTER assumed H15 late US day public release; any unknown release timing remains provisional and blocks promotion.",
+  "execution": "1000 AUD min modeled lot, AUDUSD H1 Bid/Ask at next date 00UTC. Buy at ask+1pip ordinary/2 stress, sell at bid-1pip. Hold 12 H1 hours, exit observed opposite quote 12UTC, or 40 pip stop; threshold/gapped open vs adverse sampled H1 extrema. Future missing hour is unresolved failure, not lookahead-skip.",
+  "risk": "Nominal USD5000, target5400, total notional <=USD1000, max risk min(12.50,0.25% equity), USD50 daily loss, USD4850 floor, 40stop+20gap reserve, no simultaneous trades, halt after reserve overrun. No rollovers across 00-12 UTC.",
+  "cost": "observed quote sides, 1 pip adverse entry and exit ordinary + $0.10/1000AUD RT; stressed 2pips and $0.20; all brokerage terms hypothetical.",
+  "controls": "same-clock opposite direction, flat; ungoverned descriptive no-stop midprice and actual-side cost diagnostics; all scenarios independent equity.",
+  "gate": "2017-18 and 2019-20 are previously inspected DEVELOPMENT slices, each must show positive ordinary and stress adverse expectancy, no halts or equity breach, beat reversed control. Reject permanently on failure, do not tune parameters.",
+  "caveat": "Not a verified executable funded signal: historic yield publication/revision timing and actual broker costs unverified. Preserve R21 2014-16 and 2021+ unopened."
+}
