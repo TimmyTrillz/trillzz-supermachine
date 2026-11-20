@@ -10,3 +10,13 @@
 4. Reconcile each virtual fill and loss against an independent tick calculation. Validate close-side quotes, the one-pip slippage and $0.10 modeled round-trip cost, the stop and hold duration, gross exposure and realized loss guards. Verify that an existing ledger is refused and that a reserve overrun blocks subsequent opens. A virtual position still open at teardown is explicitly unresolved.
 
 The foundation uses a provisional 17:00 tester-clock risk-day boundary, a static one-lot-increment reserve, and a local single-pass virtual ledger. It neither knows the broker's authoritative reset nor restores open positions after a process failure. Tick sequencing, I/O behavior and parity with the Python hourly adverse-stop model need native verification. Existing ledgers are intentionally retained for review. Only a single tester instance per ledger is supported.
+
+## V2 floating-risk diagnostics
+
+For the new test path compile `TrillzzPaperReplayV2.mq5` and use a fresh ledger name. Both `EnablePaperReplay` and `ConfirmProvisionalTesterClock` must be explicitly true in the Strategy Tester; leave both false elsewhere. The tester clock and signal clock must have the same convention. The provisional 17:00 reset is part of the model. Keep the run local and single-pass. Export the CSV and the terminal journal as evidence. Use the same hold-hours argument as the tester input.
+
+```bash
+python -B -m research.mt5_paper_ledger /private/v2-tester-ledger.csv --hold-hours 12
+```
+
+The recorded Bid/Ask supports independent arithmetic checks for the reported events. Retain the tick export to verify event completeness, data ordering, timing, and quote freshness. No native compiler or test run has verified V2 yet.

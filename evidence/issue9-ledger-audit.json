@@ -1,0 +1,775 @@
+{
+  "closes": 10073,
+  "frozen_ledger_sha256": "aef82a02e00f2527274a0a20d8c599893e85920bc2b0861b8d28b2c702cd79fe",
+  "paths": 96,
+  "results": {
+    "credit_funding/2017-2018/ordinary/adverse/long": {
+      "closed_net_usd": "-30.78417127453166573826633577",
+      "closed_peak_to_sampled_low_usd": "50.021829395318465589043696",
+      "closes_checked": 119,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4949.978170604681534410956304"
+    },
+    "credit_funding/2017-2018/ordinary/adverse/reverse": {
+      "closed_net_usd": "-36.67356067534453844334022002",
+      "closed_peak_to_sampled_low_usd": "43.294093114070559841808983",
+      "closes_checked": 109,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4963.326439324655461556659779"
+    },
+    "credit_funding/2017-2018/ordinary/adverse/rule": {
+      "closed_net_usd": "-60.01593568741115686251067054",
+      "closed_peak_to_sampled_low_usd": "81.890854436471550434649828",
+      "closes_checked": 119,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4919.722300616071873917024677"
+    },
+    "credit_funding/2017-2018/ordinary/adverse/short": {
+      "closed_net_usd": "-49.69594839546574010782094726",
+      "closed_peak_to_sampled_low_usd": "59.238208108661476871688528",
+      "closes_checked": 109,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4946.751507981875948966648528"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/long": {
+      "closed_net_usd": "-69.05318131227622340372583468",
+      "closed_peak_to_sampled_low_usd": "81.575195140593403617801739",
+      "closes_checked": 397,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4928.878218610278650544141361"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/reverse": {
+      "closed_net_usd": "-120.8376095861107345272624448",
+      "closed_peak_to_sampled_low_usd": "130.036298079758736809435175",
+      "closes_checked": 397,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4877.093790336444139420604765"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/rule": {
+      "closed_net_usd": "-143.9410384347781747320405833",
+      "closed_peak_to_sampled_low_usd": "146.553841009344309300676616",
+      "closes_checked": 292,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4855.502223069685074834858284"
+    },
+    "credit_funding/2017-2018/ordinary/threshold/short": {
+      "closed_net_usd": "-144.8353455080970900637463649",
+      "closed_peak_to_sampled_low_usd": "153.417062903507730520259133",
+      "closes_checked": 251,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4852.912075728522429306934717"
+    },
+    "credit_funding/2017-2018/stress/adverse/long": {
+      "closed_net_usd": "-69.12941172576951397340217561",
+      "closed_peak_to_sampled_low_usd": "83.691002998688789212422338",
+      "closes_checked": 119,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4916.308997001311210787577662"
+    },
+    "credit_funding/2017-2018/stress/adverse/reverse": {
+      "closed_net_usd": "-77.84095791399044164851488448",
+      "closed_peak_to_sampled_low_usd": "77.840957913990441648514887",
+      "closes_checked": 112,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4922.159042086009558351485113"
+    },
+    "credit_funding/2017-2018/stress/adverse/rule": {
+      "closed_net_usd": "-98.36833399282870686628800207",
+      "closed_peak_to_sampled_low_usd": "111.368139184822375604087510",
+      "closes_checked": 119,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4888.758689825335485053415907"
+    },
+    "credit_funding/2017-2018/stress/adverse/short": {
+      "closed_net_usd": "-86.51811333179005635235856719",
+      "closed_peak_to_sampled_low_usd": "87.721286357056781102189054",
+      "closes_checked": 112,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4913.480242746189167410098628"
+    },
+    "credit_funding/2017-2018/stress/threshold/long": {
+      "closed_net_usd": "-146.1201382338369100527768804",
+      "closed_peak_to_sampled_low_usd": "146.263641139770755213141368",
+      "closes_checked": 330,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4853.736358860229244786858632"
+    },
+    "credit_funding/2017-2018/stress/threshold/reverse": {
+      "closed_net_usd": "-144.1405386054380652482556289",
+      "closed_peak_to_sampled_low_usd": "144.448124808505943835037490",
+      "closes_checked": 264,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4855.551875191494056164962510"
+    },
+    "credit_funding/2017-2018/stress/threshold/rule": {
+      "closed_net_usd": "-146.3621277405016920276593423",
+      "closed_peak_to_sampled_low_usd": "147.192246438972833032467641",
+      "closes_checked": 190,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4853.475915825778978471976259"
+    },
+    "credit_funding/2017-2018/stress/threshold/short": {
+      "closed_net_usd": "-144.8512961418515428287414605",
+      "closed_peak_to_sampled_low_usd": "148.908523692525338934512343",
+      "closes_checked": 162,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4852.830657847758888442775710"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/long": {
+      "closed_net_usd": "-2.039967432775694161007592726",
+      "closed_peak_to_sampled_low_usd": "16.835449526930359044140071",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4991.098750826675336949540088"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/reverse": {
+      "closed_net_usd": "-18.24311719674915219702558772",
+      "closed_peak_to_sampled_low_usd": "25.021005317292889574119077",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4979.258122555543126174699192"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/rule": {
+      "closed_net_usd": "-46.35726162813117883504560526",
+      "closed_peak_to_sampled_low_usd": "47.378802069212312178501057",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4952.621197930787687821498943"
+    },
+    "credit_funding/2019-2020/ordinary/adverse/short": {
+      "closed_net_usd": "-62.56041139210463687106360024",
+      "closed_peak_to_sampled_low_usd": "65.464876719166983653998783",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4934.535123280833016346001217"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/long": {
+      "closed_net_usd": "-0.668488606418110657117147027",
+      "closed_peak_to_sampled_low_usd": "16.504277176810936287581855",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4991.951889156961747674707669"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/reverse": {
+      "closed_net_usd": "-15.76124116113735984429258402",
+      "closed_peak_to_sampled_low_usd": "23.392267611967507946553654",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4981.739998591154918527432196"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/rule": {
+      "closed_net_usd": "-44.42332077801302534477642294",
+      "closed_peak_to_sampled_low_usd": "45.444861219094158688231875",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4954.555138780905841311768125"
+    },
+    "credit_funding/2019-2020/ordinary/threshold/short": {
+      "closed_net_usd": "-59.51607333273227453195185994",
+      "closed_peak_to_sampled_low_usd": "62.420538659794621314887043",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4937.579461340205378685112957"
+    },
+    "credit_funding/2019-2020/stress/adverse/long": {
+      "closed_net_usd": "-23.53198594661315497312929983",
+      "closed_peak_to_sampled_low_usd": "29.875642939898423533639657",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4974.452107168146593325968627"
+    },
+    "credit_funding/2019-2020/stress/adverse/reverse": {
+      "closed_net_usd": "-38.92753441831869249955135622",
+      "closed_peak_to_sampled_low_usd": "40.943441303558944200453430",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4959.056558696441055799546570"
+    },
+    "credit_funding/2019-2020/stress/adverse/rule": {
+      "closed_net_usd": "-67.84933805812662000566583747",
+      "closed_peak_to_sampled_low_usd": "68.870827276619970260802646",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4931.129172723380029739197354"
+    },
+    "credit_funding/2019-2020/stress/adverse/short": {
+      "closed_net_usd": "-83.24488652983215753208789389",
+      "closed_peak_to_sampled_low_usd": "85.256832693259266517668328",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4914.743167306740733482331672"
+    },
+    "credit_funding/2019-2020/stress/threshold/long": {
+      "closed_net_usd": "-22.24144733207248852699818847",
+      "closed_peak_to_sampled_low_usd": "29.539806742583026232338934",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4975.742645782687259772099738"
+    },
+    "credit_funding/2019-2020/stress/threshold/reverse": {
+      "closed_net_usd": "-37.23796242792729881159017864",
+      "closed_peak_to_sampled_low_usd": "40.150804587858977562990626",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4960.746130686832449487507747"
+    },
+    "credit_funding/2019-2020/stress/threshold/rule": {
+      "closed_net_usd": "-65.89591843435512109591511151",
+      "closed_peak_to_sampled_low_usd": "66.917407652848471351051920",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4933.082592347151528648948080"
+    },
+    "credit_funding/2019-2020/stress/threshold/short": {
+      "closed_net_usd": "-80.89243353020993138050710171",
+      "closed_peak_to_sampled_low_usd": "82.904379693637040366087536",
+      "closes_checked": 73,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4917.095620306362959633912464"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/long": {
+      "closed_net_usd": "-7.486134016629549695182245763",
+      "closed_peak_to_sampled_low_usd": "7.486134016629549695182246",
+      "closes_checked": 1,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4992.513865983370450304817754"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/reverse": {
+      "closed_net_usd": "-7.486134016629549695182245763",
+      "closed_peak_to_sampled_low_usd": "7.486134016629549695182246",
+      "closes_checked": 1,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4992.513865983370450304817754"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/rule": {
+      "closed_net_usd": "-0.543447459401192631520001631",
+      "closed_peak_to_sampled_low_usd": "11.586143184161969657800204",
+      "closes_checked": 13,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4997.510432206031703396845320"
+    },
+    "inflation_compensation/2017-2018/ordinary/adverse/short": {
+      "closed_net_usd": "-21.45437498953997654130474072",
+      "closed_peak_to_sampled_low_usd": "25.168617112487142859403961",
+      "closes_checked": 13,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4978.545625010460023458695261"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/long": {
+      "closed_net_usd": "-94.43374383212819838267631431",
+      "closed_peak_to_sampled_low_usd": "111.074413922329453479735469",
+      "closes_checked": 394,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4904.341406314101842954882863"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/reverse": {
+      "closed_net_usd": "-146.1289866252304918015955307",
+      "closed_peak_to_sampled_low_usd": "146.223291550776753082822246",
+      "closes_checked": 248,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4853.776708449223246917177754"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/rule": {
+      "closed_net_usd": "-6.831555704318603519943772294",
+      "closed_peak_to_sampled_low_usd": "54.858455656395969335519102",
+      "closes_checked": 394,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4961.128044266145783089045792"
+    },
+    "inflation_compensation/2017-2018/ordinary/threshold/short": {
+      "closed_net_usd": "-145.5957486492413206261413568",
+      "closed_peak_to_sampled_low_usd": "149.952225438439962849892192",
+      "closes_checked": 371,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4853.762016684507203468207030"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/long": {
+      "closed_net_usd": "-7.758104540881692877840738097",
+      "closed_peak_to_sampled_low_usd": "7.758104540881692877840738",
+      "closes_checked": 1,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4992.241895459118307122159262"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/reverse": {
+      "closed_net_usd": "-7.758104540881692877840738097",
+      "closed_peak_to_sampled_low_usd": "7.758104540881692877840738",
+      "closes_checked": 1,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4992.241895459118307122159262"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/rule": {
+      "closed_net_usd": "-2.033641243430884327471432683",
+      "closed_peak_to_sampled_low_usd": "10.586389604148259362466458",
+      "closes_checked": 4,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4997.966358756569115672528568"
+    },
+    "inflation_compensation/2017-2018/stress/adverse/short": {
+      "closed_net_usd": "-6.555335870323980537618098091",
+      "closed_peak_to_sampled_low_usd": "9.998151381003858481870164",
+      "closes_checked": 4,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4993.444664129676019462381902"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/long": {
+      "closed_net_usd": "-144.5928791954112110439124362",
+      "closed_peak_to_sampled_low_usd": "155.446338731773917382150018",
+      "closes_checked": 227,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4854.949839296493039807657725"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/reverse": {
+      "closed_net_usd": "-145.0565867671280731609285549",
+      "closed_peak_to_sampled_low_usd": "145.247885411640534901199650",
+      "closes_checked": 132,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4854.752114588359465098800350"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/rule": {
+      "closed_net_usd": "-122.1093777133676149538253413",
+      "closed_peak_to_sampled_low_usd": "134.423996725834365299701832",
+      "closes_checked": 394,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4876.665552128201508732260327"
+    },
+    "inflation_compensation/2017-2018/stress/threshold/short": {
+      "closed_net_usd": "-144.5905977153248859363010714",
+      "closed_peak_to_sampled_low_usd": "149.504091230619206233270391",
+      "closes_checked": 258,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4853.938724280060671710981675"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/long": {
+      "closed_net_usd": "-79.15050488665379924347475004",
+      "closed_peak_to_sampled_low_usd": "85.615487251146775434905108",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4919.520211869759485293370641"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/reverse": {
+      "closed_net_usd": "-10.10517340655876025776649544",
+      "closed_peak_to_sampled_low_usd": "10.105173406558760257766496",
+      "closes_checked": 2,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4989.894826593441239742233504"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/rule": {
+      "closed_net_usd": "-67.40723140134757605054720139",
+      "closed_peak_to_sampled_low_usd": "68.895998803271019224572689",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4931.104001196728980775427311"
+    },
+    "inflation_compensation/2019-2020/ordinary/adverse/short": {
+      "closed_net_usd": "-10.10517340655876025776649544",
+      "closed_peak_to_sampled_low_usd": "10.105173406558760257766496",
+      "closes_checked": 2,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4989.894826593441239742233504"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/long": {
+      "closed_net_usd": "-70.31034271434954178360942828",
+      "closed_peak_to_sampled_low_usd": "77.249984370591868347735787",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4928.360374042063742753235963"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/reverse": {
+      "closed_net_usd": "-77.42552064504393787070124169",
+      "closed_peak_to_sampled_low_usd": "79.078564589802089167519640",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4920.921435410197910832480360"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/rule": {
+      "closed_net_usd": "-59.64241715412720276202299808",
+      "closed_peak_to_sampled_low_usd": "61.131184556050645936048484",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4938.868815443949354063951516"
+    },
+    "inflation_compensation/2019-2020/ordinary/threshold/short": {
+      "closed_net_usd": "-66.75759508482159884911481152",
+      "closed_peak_to_sampled_low_usd": "68.136669262129882419498477",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4931.863330737870117580501523"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/long": {
+      "closed_net_usd": "-139.5773113086057704505422487",
+      "closed_peak_to_sampled_low_usd": "141.244795028156429056667038",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4859.916908988518484259093557"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/reverse": {
+      "closed_net_usd": "-10.67634310515570333965858940",
+      "closed_peak_to_sampled_low_usd": "10.676343105155703339658590",
+      "closes_checked": 2,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4989.323656894844296660341410"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/rule": {
+      "closed_net_usd": "-127.4967641137035340391948817",
+      "closed_peak_to_sampled_low_usd": "128.419732241435828218089800",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4871.580267758564171781910200"
+    },
+    "inflation_compensation/2019-2020/stress/adverse/short": {
+      "closed_net_usd": "-10.67634310515570333965858940",
+      "closed_peak_to_sampled_low_usd": "10.676343105155703339658590",
+      "closes_checked": 2,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4989.323656894844296660341410"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/long": {
+      "closed_net_usd": "-128.9179976249732258524589599",
+      "closed_peak_to_sampled_low_usd": "131.246370430861389041231657",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4870.576222672151028857176847"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/reverse": {
+      "closed_net_usd": "-131.0527929041197044715140073",
+      "closed_peak_to_sampled_low_usd": "131.448879382380290158236387",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4868.551120617619709841763613"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/rule": {
+      "closed_net_usd": "-118.2678187232256179880072923",
+      "closed_peak_to_sampled_low_usd": "119.190786850957912166902209",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4880.809213149042087833097791"
+    },
+    "inflation_compensation/2019-2020/stress/threshold/short": {
+      "closed_net_usd": "-120.4026140023720966070623402",
+      "closed_peak_to_sampled_low_usd": "121.215888905489231182315443",
+      "closes_checked": 197,
+      "first_float_breach": null,
+      "unresolved_not_marked": true,
+      "worst_sampled_equity_usd": "4878.784111094510768817684557"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/long": {
+      "closed_net_usd": "-7.02000",
+      "closed_peak_to_sampled_low_usd": "13.74000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4990.08000"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/reverse": {
+      "closed_net_usd": "-10.35000",
+      "closed_peak_to_sampled_low_usd": "13.32000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4987.27000"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/rule": {
+      "closed_net_usd": "-7.74000",
+      "closed_peak_to_sampled_low_usd": "11.42000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4991.03000"
+    },
+    "weekend_inventory/2017-2018/ordinary/adverse/short": {
+      "closed_net_usd": "-11.07000",
+      "closed_peak_to_sampled_low_usd": "14.45000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4985.55000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/long": {
+      "closed_net_usd": "-7.02000",
+      "closed_peak_to_sampled_low_usd": "13.74000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4990.08000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/reverse": {
+      "closed_net_usd": "-10.31000",
+      "closed_peak_to_sampled_low_usd": "13.28000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4987.31000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/rule": {
+      "closed_net_usd": "-7.74000",
+      "closed_peak_to_sampled_low_usd": "11.42000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4991.03000"
+    },
+    "weekend_inventory/2017-2018/ordinary/threshold/short": {
+      "closed_net_usd": "-11.03000",
+      "closed_peak_to_sampled_low_usd": "14.41000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4985.59000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/long": {
+      "closed_net_usd": "-14.22000",
+      "closed_peak_to_sampled_low_usd": "19.41000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4983.46000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/reverse": {
+      "closed_net_usd": "-17.55000",
+      "closed_peak_to_sampled_low_usd": "19.30000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4980.99000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/rule": {
+      "closed_net_usd": "-14.94000",
+      "closed_peak_to_sampled_low_usd": "17.61000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4983.89000"
+    },
+    "weekend_inventory/2017-2018/stress/adverse/short": {
+      "closed_net_usd": "-18.27000",
+      "closed_peak_to_sampled_low_usd": "19.73000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4980.27000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/long": {
+      "closed_net_usd": "-14.22000",
+      "closed_peak_to_sampled_low_usd": "19.41000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4983.46000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/reverse": {
+      "closed_net_usd": "-17.41000",
+      "closed_peak_to_sampled_low_usd": "19.16000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4981.13000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/rule": {
+      "closed_net_usd": "-14.94000",
+      "closed_peak_to_sampled_low_usd": "17.61000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4983.89000"
+    },
+    "weekend_inventory/2017-2018/stress/threshold/short": {
+      "closed_net_usd": "-18.13000",
+      "closed_peak_to_sampled_low_usd": "19.59000",
+      "closes_checked": 24,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4980.41000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/long": {
+      "closed_net_usd": "-37.01000",
+      "closed_peak_to_sampled_low_usd": "37.56000",
+      "closes_checked": 15,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4962.99000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/reverse": {
+      "closed_net_usd": "-20.10000",
+      "closed_peak_to_sampled_low_usd": "29.01000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4974.27000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/rule": {
+      "closed_net_usd": "-42.12000",
+      "closed_peak_to_sampled_low_usd": "42.15000",
+      "closes_checked": 15,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4957.88000"
+    },
+    "weekend_inventory/2019-2020/ordinary/adverse/short": {
+      "closed_net_usd": "-23.90000",
+      "closed_peak_to_sampled_low_usd": "27.95000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4972.08000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/long": {
+      "closed_net_usd": "-3.62000",
+      "closed_peak_to_sampled_low_usd": "36.24000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4964.31000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/reverse": {
+      "closed_net_usd": "-17.18000",
+      "closed_peak_to_sampled_low_usd": "26.20000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4977.19000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/rule": {
+      "closed_net_usd": "-7.42000",
+      "closed_peak_to_sampled_low_usd": "40.83000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4959.20000"
+    },
+    "weekend_inventory/2019-2020/ordinary/threshold/short": {
+      "closed_net_usd": "-20.98000",
+      "closed_peak_to_sampled_low_usd": "25.03000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4975.00000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/long": {
+      "closed_net_usd": "-41.51000",
+      "closed_peak_to_sampled_low_usd": "41.51000",
+      "closes_checked": 15,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4958.49000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/reverse": {
+      "closed_net_usd": "-30.90000",
+      "closed_peak_to_sampled_low_usd": "36.17000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4963.83000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/rule": {
+      "closed_net_usd": "-46.62000",
+      "closed_peak_to_sampled_low_usd": "46.62000",
+      "closes_checked": 15,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4953.38000"
+    },
+    "weekend_inventory/2019-2020/stress/adverse/short": {
+      "closed_net_usd": "-34.70000",
+      "closed_peak_to_sampled_low_usd": "38.72000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4961.28000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/long": {
+      "closed_net_usd": "-14.22000",
+      "closed_peak_to_sampled_low_usd": "40.09000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4959.91000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/reverse": {
+      "closed_net_usd": "-27.58000",
+      "closed_peak_to_sampled_low_usd": "32.85000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4967.15000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/rule": {
+      "closed_net_usd": "-18.02000",
+      "closed_peak_to_sampled_low_usd": "45.20000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4954.80000"
+    },
+    "weekend_inventory/2019-2020/stress/threshold/short": {
+      "closed_net_usd": "-31.38000",
+      "closed_peak_to_sampled_low_usd": "35.40000",
+      "closes_checked": 36,
+      "first_float_breach": null,
+      "unresolved_not_marked": false,
+      "worst_sampled_equity_usd": "4964.60000"
+    }
+  }
+}
