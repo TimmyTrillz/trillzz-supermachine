@@ -13,3 +13,10 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .vscode/
+
+# Never publish prospective tick capture, local MCP tokens, or staged private exports
+.codex/config.toml
+trillzz_prospective_*.csv
+trillzz_full_ticks.csv
+private_capture/
+staged_run_*/
