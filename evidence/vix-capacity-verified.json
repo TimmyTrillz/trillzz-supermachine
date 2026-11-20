@@ -1,0 +1,42 @@
+{
+  "classification": "rejected opportunity screen, no strategy performance",
+  "decision": "reject_low_capacity",
+  "minimum_eligible_each_year": 40,
+  "source": {
+    "actual_publication_times": "unverified",
+    "ev_zip_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e",
+    "observed_closes": 1007,
+    "official_cboe_bytes": "unverified",
+    "vix_mirror_sha256": "570e05630c9a5e7350d0c3dbe3acc58e793cb5248181ab0e949c121cc082fb83"
+  },
+  "years": {
+    "2017": {
+      "eligible": 17,
+      "opening_quotes": 17,
+      "required_net_usd_per_close": "23.53",
+      "shocks": 21,
+      "weekend_excluded": 4
+    },
+    "2018": {
+      "eligible": 42,
+      "opening_quotes": 42,
+      "required_net_usd_per_close": "9.52",
+      "shocks": 53,
+      "weekend_excluded": 10
+    },
+    "2019": {
+      "eligible": 27,
+      "opening_quotes": 27,
+      "required_net_usd_per_close": "14.81",
+      "shocks": 35,
+      "weekend_excluded": 8
+    },
+    "2020": {
+      "eligible": 27,
+      "opening_quotes": 27,
+      "required_net_usd_per_close": "14.81",
+      "shocks": 34,
+      "weekend_excluded": 7
+    }
+  }
+}

@@ -46,5 +46,17 @@
     "promotion_blockers": [
       "no qualifying development candidate"
     ]
+  },
+  "vix_10pct_shock": {
+    "mechanism": "Daily VIX shock as a cross-asset inventory/volatility proxy",
+    "control": "The frozen rule never reached its return test or controls",
+    "development_blockers": [
+      "frozen 40/year requirement failed in three years; permanent rejection",
+      "official Cboe bytes and actual publication timestamps unverified"
+    ],
+    "promotion_blockers": [
+      "no accepted development candidate"
+    ],
+    "evidence": "evidence/vix-capacity-verified.json"
   }
 }

@@ -1,0 +1,221 @@
+{
+  "candidates": {
+    "cftc_weekly_positioning": {
+      "control": "A later distinct use would require release-time alignment and matched non-positioning controls",
+      "development_blockers": [
+        "fixed once-weekly schedule rejected by the independent oracle-capacity screen"
+      ],
+      "mechanism": "Weekly financial futures positioning as a proxy for inventory",
+      "promotion_blockers": [
+        "no qualifying development candidate"
+      ]
+    },
+    "forward_implied_carry": {
+      "control": "Matched spot exposure with carry ranking removed; account for financing and spot P/L separately.",
+      "development_blockers": [
+        "timestamped tenor-specific bid/ask forward quotes",
+        "documented provisional financing, rollover and adverse-cost scenarios",
+        "capacity beyond financing-only sensitivity"
+      ],
+      "mechanism": "Compensation for bearing currency funding and crash risk, conditional on forward pricing and actual spot-CFD financing.",
+      "promotion_blockers": [
+        "authenticated venue terms, costs, calendar and clock",
+        "independent after-cost evidence and authorized untouched validation"
+      ]
+    },
+    "official_fx_intervention": {
+      "control": "Unaffected matched dates and USD pairs at identical session times.",
+      "development_blockers": [
+        "observable information timestamps distinct from delayed execution disclosures",
+        "matched event quotes and adequate independent opportunity capacity"
+      ],
+      "mechanism": "Liquidity and inventory response to identified official currency intervention, distinct from inferred price shocks.",
+      "promotion_blockers": [
+        "authenticated venue terms, costs, calendar and clock",
+        "independent after-cost evidence and authorized untouched validation"
+      ]
+    },
+    "scheduled_macro_surprise": {
+      "control": "Same-clock surprise sign permutation within event type and a delayed placebo after the information window.",
+      "development_blockers": [
+        "pre-release forecast vintages and first-release values with actual public availability times",
+        "matching event-time bid/ask ticks and an explicit clock mapping",
+        "risk-eligible opportunity capacity and falsifiable event specification"
+      ],
+      "mechanism": "Dealer inventory and information repricing after timestamped macro releases, after the restricted window.",
+      "promotion_blockers": [
+        "authenticated venue terms, costs, calendar and clock",
+        "independent after-cost evidence and authorized untouched validation"
+      ]
+    },
+    "vix_10pct_shock": {
+      "control": "The frozen rule never reached its return test or controls",
+      "development_blockers": [
+        "frozen 40/year requirement failed in three years; permanent rejection",
+        "official Cboe bytes and actual publication timestamps unverified"
+      ],
+      "evidence": "evidence/vix-capacity-verified.json",
+      "mechanism": "Daily VIX shock as a cross-asset inventory/volatility proxy",
+      "promotion_blockers": [
+        "no accepted development candidate"
+      ]
+    }
+  },
+  "classification": "documentary intake, not independent authentication or trading permission",
+  "decision": "blocked_before_preregistration",
+  "eligible_for_review": [],
+  "evidence_levels": {
+    "historical_report_only": 15,
+    "reproduced_capacity_only": 1,
+    "reproduced_development": 9
+  },
+  "files": {
+    "AUDUSD_TICKS_OCT2026.zip": {
+      "scope": "Previously inspected October 2026 AUDUSD ticks",
+      "sha256": "eead34cab31d61e2583c1f00533b9366764f7725b1aa185d1ba99644472fa25e"
+    },
+    "TRILLZZ_H1_RESEARCH_HANDOFF_20261120.zip": {
+      "scope": "Provisional cost and source-hour assumptions",
+      "sha256": "01eefe58d3c7a93e7e255c2dbee5b14b3487edac7b39e368db402e0af18897f3"
+    },
+    "evtradelabs-data-2026-11-19.zip": {
+      "attribution_source": "https://evtradelabs.com/data",
+      "declared_coverage": [
+        "AUDUSD/D1/2017",
+        "AUDUSD/D1/2018",
+        "AUDUSD/D1/2019",
+        "AUDUSD/D1/2020"
+      ],
+      "manifest_license": "Free use with attribution to EV Trading Labs",
+      "scope": "EV D1 AUDUSD 2017–2020",
+      "sha256": "7c0629e0ffd16c4556ab04b4440d12719f7eef26534d3a93b7551dd1f207d371"
+    },
+    "evtradelabs-data-2026-11-20.zip": {
+      "attribution_source": "https://evtradelabs.com/data",
+      "declared_coverage": [
+        "AUDUSD/H1/2017",
+        "AUDUSD/H1/2018",
+        "AUDUSD/H1/2019",
+        "AUDUSD/H1/2020",
+        "USDCHF/H1/2017",
+        "USDCHF/H1/2018",
+        "USDCHF/H1/2019",
+        "USDCHF/H1/2020",
+        "USDJPY/H1/2017",
+        "USDJPY/H1/2018",
+        "USDJPY/H1/2019",
+        "USDJPY/H1/2020"
+      ],
+      "manifest_license": "Free use with attribution to EV Trading Labs",
+      "scope": "EV H1 AUDUSD, USDJPY, USDCHF 2017–2020",
+      "sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e"
+    }
+  },
+  "required_net_usd_per_close": {
+    "50": 8.0,
+    "100": 4.0,
+    "200": 2.0,
+    "400": 1.0
+  },
+  "tier_assessment": {
+    "cftc_weekly_positioning": {
+      "declared_blockers": [
+        "fixed once-weekly schedule rejected by the independent oracle-capacity screen"
+      ],
+      "live_status": "outside_research_scope",
+      "missing_references": [
+        "mechanism_evidence",
+        "source_integrity_and_rights_review",
+        "available_time_review",
+        "matched_bid_ask_review",
+        "provisional_cost_and_risk_spec",
+        "capacity_review",
+        "frozen_rule_and_controls"
+      ],
+      "promotion_status": "not_certified_by_this_report",
+      "status": "blocked"
+    },
+    "forward_implied_carry": {
+      "declared_blockers": [
+        "timestamped tenor-specific bid/ask forward quotes",
+        "documented provisional financing, rollover and adverse-cost scenarios",
+        "capacity beyond financing-only sensitivity"
+      ],
+      "live_status": "outside_research_scope",
+      "missing_references": [
+        "mechanism_evidence",
+        "source_integrity_and_rights_review",
+        "available_time_review",
+        "matched_bid_ask_review",
+        "provisional_cost_and_risk_spec",
+        "capacity_review",
+        "frozen_rule_and_controls"
+      ],
+      "promotion_status": "not_certified_by_this_report",
+      "status": "blocked"
+    },
+    "official_fx_intervention": {
+      "declared_blockers": [
+        "observable information timestamps distinct from delayed execution disclosures",
+        "matched event quotes and adequate independent opportunity capacity"
+      ],
+      "live_status": "outside_research_scope",
+      "missing_references": [
+        "mechanism_evidence",
+        "source_integrity_and_rights_review",
+        "available_time_review",
+        "matched_bid_ask_review",
+        "provisional_cost_and_risk_spec",
+        "capacity_review",
+        "frozen_rule_and_controls"
+      ],
+      "promotion_status": "not_certified_by_this_report",
+      "status": "blocked"
+    },
+    "scheduled_macro_surprise": {
+      "declared_blockers": [
+        "pre-release forecast vintages and first-release values with actual public availability times",
+        "matching event-time bid/ask ticks and an explicit clock mapping",
+        "risk-eligible opportunity capacity and falsifiable event specification"
+      ],
+      "live_status": "outside_research_scope",
+      "missing_references": [
+        "mechanism_evidence",
+        "source_integrity_and_rights_review",
+        "available_time_review",
+        "matched_bid_ask_review",
+        "provisional_cost_and_risk_spec",
+        "capacity_review",
+        "frozen_rule_and_controls"
+      ],
+      "promotion_status": "not_certified_by_this_report",
+      "status": "blocked"
+    },
+    "vix_10pct_shock": {
+      "declared_blockers": [
+        "frozen 40/year requirement failed in three years; permanent rejection",
+        "official Cboe bytes and actual publication timestamps unverified"
+      ],
+      "live_status": "outside_research_scope",
+      "missing_references": [
+        "mechanism_evidence",
+        "source_integrity_and_rights_review",
+        "available_time_review",
+        "matched_bid_ask_review",
+        "provisional_cost_and_risk_spec",
+        "capacity_review",
+        "frozen_rule_and_controls"
+      ],
+      "promotion_status": "not_certified_by_this_report",
+      "status": "blocked"
+    }
+  },
+  "visible_overlap_groups": {
+    "calendar_flow": 1,
+    "external_risk_shock": 1,
+    "intraday_flow": 3,
+    "shock_reversal": 2,
+    "trend": 5,
+    "unknown": 13
+  }
+}

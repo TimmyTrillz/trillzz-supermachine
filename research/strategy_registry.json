@@ -263,6 +263,17 @@
       "overlap_group": "unknown",
       "evidence": "audit/ALPHA_EVIDENCE_GATE_REVIEW_20261120.md",
       "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "vix-10pct-shock",
+      "mechanism": "Cross-asset risk shock, VIX close ±10%",
+      "data_exposure": "Mirrored daily VIX 2017–2020, EV AUDUSD H1 entry quotes only, inspected development",
+      "assumptions": "Next calendar day at 00:00 under assumed availability; 1000 AUD, $1000 notional, positive spread; no P/L simulated",
+      "result": "17/42/27/27 eligible against 40/year minimum; no FX outcomes measured",
+      "decision": "frozen_rejected_low_capacity",
+      "overlap_group": "external_risk_shock",
+      "evidence": "evidence/vix-capacity-verified.json",
+      "evidence_level": "reproduced_capacity_only"
     }
   ],
   "coverage_gap": "R04, R05, D08, Phase 49 and S011 are identifiable owner-reported paths, with no primary records. R01 refers to archived research material; R02–R20 except R04/R05 and R22 lack accessible trial identities. R26 is a reported sizing discrepancy. Unknown attempts cannot be counted as independent or inferred to be strategies.",
