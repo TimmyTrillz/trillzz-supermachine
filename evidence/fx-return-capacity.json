@@ -1,0 +1,46 @@
+{
+  "approved_cap_usd": "1000",
+  "assumed_occupied_notional_usd": "1000",
+  "illustrative_cost_usd_per_round_trip": "1",
+  "illustrative_round_trips": "12",
+  "minimum_lot_audusd_example": {
+    "gross_cash_usd_at_annual_5pct_full_occupancy": "35",
+    "illustrative_usd_per_aud": "0.70",
+    "net_pips_to_target_at_usd_0_10_per_pip": "4.0E+3",
+    "notional_usd": "700",
+    "required_cash_yield_pct_at_full_occupancy": "57.14285714285714285714285714"
+  },
+  "scenarios": [
+    {
+      "gross_cash_at_annual_yields_usd": {
+        "1": "10",
+        "3": "30",
+        "5": "50"
+      },
+      "required_cash_yield_pct_before_execution_cost": "40.0",
+      "required_cash_yield_pct_with_execution_cost": "41.200",
+      "utilization": "1"
+    },
+    {
+      "gross_cash_at_annual_yields_usd": {
+        "1": "5.0",
+        "3": "15.0",
+        "5": "25.0"
+      },
+      "required_cash_yield_pct_before_execution_cost": "80.0",
+      "required_cash_yield_pct_with_execution_cost": "82.400",
+      "utilization": "0.5"
+    },
+    {
+      "gross_cash_at_annual_yields_usd": {
+        "1": "2.50",
+        "3": "7.50",
+        "5": "12.50"
+      },
+      "required_cash_yield_pct_before_execution_cost": "160.0",
+      "required_cash_yield_pct_with_execution_cost": "164.800",
+      "utilization": "0.25"
+    }
+  ],
+  "target_usd": "400"
+}
