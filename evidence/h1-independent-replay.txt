@@ -1,0 +1,10 @@
+Source SHA256 89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e bars 74764
+Outcome reject-under-provisional-costs
+False/False/False trades 370 net -144.5971 expect -0.390803 PF 0.579 dd 149.19 blocked {'overlap': 185, 'risk_budget': 2561} symbols {'AUDUSD': 185, 'USDCHF': 185}
+False/False/True trades 280 net -146.6568 expect -0.523774 PF 0.435 dd 146.66 blocked {'overlap': 140, 'risk_budget': 2696} symbols {'AUDUSD': 140, 'USDCHF': 140}
+False/True/False trades 283 net -107.5395 expect -0.379998 PF 0.558 dd 112.14 blocked {'overlap': 142, 'halted': 2691} symbols {'AUDUSD': 142, 'USDCHF': 141}
+False/True/True trades 278 net -145.3535 expect -0.522854 PF 0.439 dd 145.35 blocked {'overlap': 138, 'risk_budget': 2700} symbols {'AUDUSD': 138, 'USDCHF': 139, 'USDJPY': 1}
+True/False/False trades 216 net -146.3923 expect -0.677742 PF 0.329 dd 149.80 blocked {'overlap': 108, 'risk_budget': 2792} symbols {'AUDUSD': 108, 'USDCHF': 108}
+True/False/True trades 155 net -145.4613 expect -0.938460 PF 0.193 dd 145.46 blocked {'overlap': 77, 'risk_budget': 2884} symbols {'AUDUSD': 77, 'USDCHF': 76, 'USDJPY': 2}
+True/True/False trades 214 net -146.2548 expect -0.683434 PF 0.329 dd 149.66 blocked {'overlap': 107, 'risk_budget': 2795} symbols {'AUDUSD': 107, 'USDCHF': 107}
+True/True/True trades 154 net -146.3210 expect -0.950136 PF 0.195 dd 146.32 blocked {'overlap': 77, 'risk_budget': 2885} symbols {'AUDUSD': 77, 'USDCHF': 76, 'USDJPY': 1}

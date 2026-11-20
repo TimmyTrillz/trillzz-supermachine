@@ -1,0 +1,524 @@
+{
+  "archive_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e",
+  "input_sha256": {
+    "h1_source_derived_calendar_DEV_ONLY.json": "e787e7ab3b032ebb3b06a39f8b4b080c4d1088095e11fef2da529f2afe9de778",
+    "h1_terms_PROVISIONAL_NOT_BROKER.json": "9ce102cc5b5f7b2e9d82e06f828756da61d32cce2dcb4b8df0f3c68488abf2e3",
+    "independent_8_scenario_results.json": "8c58b7d09b9e5810e0a0fca9088991ef9388d97394914a747429cf87a2a2f1a4",
+    "source_audit.json": "f02b5f25ff4625cf36a05f0c36c9eda47787366ae39172e754f9eb38e4f71825"
+  },
+  "native_sha256": "2ccc7068b411de15d8707b1b417caf1b5b38e735d3de8e912b00c81f7d60767e",
+  "prereg_sha256": "cf0c1f536dc1a6be6a874bbb4a48b6f84d1824e522cb633458f37a8763e47925",
+  "scenarios": {
+    "False/False/False": {
+      "accepted_by_symbol": {
+        "AUDUSD": 185,
+        "USDCHF": 185
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "149.1928049889913379485927855",
+          "expectancy_usd": "-0.3908028908407835137990623049",
+          "net_usd": "-144.5970696110899001056530528",
+          "profit_factor": "0.5794858810977904865556430578",
+          "trades": 370
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-09-15T10:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "149.1928049889913379485927855",
+        "expectancy_usd": "-0.3908028908407835137990623049",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-144.5970696110899001056530528",
+        "profit_factor": "0.5794858810977904865556430578",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 370,
+        "win_rate": "0.4081081081081081081081081081"
+      },
+      "modeled_commission_usd": "37.00",
+      "peak_closed_equity_usd": "5004.595735377901437842939732",
+      "rejected": {
+        "overlap": 185,
+        "risk_budget": 2561
+      }
+    },
+    "False/False/True": {
+      "accepted_by_symbol": {
+        "AUDUSD": 140,
+        "USDCHF": 140
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "146.6568289230751822506937097",
+          "expectancy_usd": "-0.5237743890109827937524775346",
+          "net_usd": "-146.6568289230751822506937097",
+          "profit_factor": "0.4353073816216825091682478230",
+          "trades": 280
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-07-14T10:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "146.6568289230751822506937097",
+        "expectancy_usd": "-0.5237743890109827937524775346",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-146.6568289230751822506937097",
+        "profit_factor": "0.4353073816216825091682478230",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 280,
+        "win_rate": "0.3857142857142857142857142857"
+      },
+      "modeled_commission_usd": "28.00",
+      "peak_closed_equity_usd": "5000",
+      "rejected": {
+        "overlap": 140,
+        "risk_budget": 2696
+      }
+    },
+    "False/True/False": {
+      "accepted_by_symbol": {
+        "AUDUSD": 142,
+        "USDCHF": 141
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "112.1352009981528236248440361",
+          "expectancy_usd": "-0.3799981117323370522328773972",
+          "net_usd": "-107.5394656202513857819043034",
+          "profit_factor": "0.5580486384339871053893305737",
+          "trades": 283
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-07-18T02:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "112.1352009981528236248440361",
+        "expectancy_usd": "-0.3799981117323370522328773972",
+        "first_protection_breach": "2017-07-18T02:00:00+00:00",
+        "hit_target": false,
+        "net_usd": "-107.5394656202513857819043034",
+        "profit_factor": "0.5580486384339871053893305737",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 283,
+        "win_rate": "0.4134275618374558303886925795"
+      },
+      "modeled_commission_usd": "28.30",
+      "peak_closed_equity_usd": "5004.595735377901437842939732",
+      "rejected": {
+        "halted": 2691,
+        "overlap": 142
+      }
+    },
+    "False/True/True": {
+      "accepted_by_symbol": {
+        "AUDUSD": 138,
+        "USDCHF": 139,
+        "USDJPY": 1
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "145.3534662731948794640840228",
+          "expectancy_usd": "-0.5228541952273197103024605137",
+          "net_usd": "-145.3534662731948794640840228",
+          "profit_factor": "0.4392662655451473581763450875",
+          "trades": 278
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-07-13T10:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "145.3534662731948794640840228",
+        "expectancy_usd": "-0.5228541952273197103024605137",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-145.3534662731948794640840228",
+        "profit_factor": "0.4392662655451473581763450875",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 278,
+        "win_rate": "0.3848920863309352517985611511"
+      },
+      "modeled_commission_usd": "27.80",
+      "peak_closed_equity_usd": "5000",
+      "rejected": {
+        "overlap": 138,
+        "risk_budget": 2700
+      }
+    },
+    "True/False/False": {
+      "accepted_by_symbol": {
+        "AUDUSD": 108,
+        "USDCHF": 108
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "149.7981393245898289443877551",
+          "expectancy_usd": "-0.6777420412894507541564504204",
+          "net_usd": "-146.3922809185213628977932908",
+          "profit_factor": "0.3291049010136161959386344286",
+          "trades": 216
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-05-31T10:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "149.7981393245898289443877551",
+        "expectancy_usd": "-0.6777420412894507541564504204",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-146.3922809185213628977932908",
+        "profit_factor": "0.3291049010136161959386344286",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 216,
+        "win_rate": "0.3333333333333333333333333333"
+      },
+      "modeled_commission_usd": "43.20",
+      "peak_closed_equity_usd": "5003.405858406068466046594464",
+      "rejected": {
+        "overlap": 108,
+        "risk_budget": 2792
+      }
+    },
+    "True/False/True": {
+      "accepted_by_symbol": {
+        "AUDUSD": 77,
+        "USDCHF": 76,
+        "USDJPY": 2
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "145.4612637188574395621349941",
+          "expectancy_usd": "-0.9384597659281125133040967361",
+          "net_usd": "-145.4612637188574395621349941",
+          "profit_factor": "0.1928303749265673568150400067",
+          "trades": 155
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-04-20T03:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "145.4612637188574395621349941",
+        "expectancy_usd": "-0.9384597659281125133040967361",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-145.4612637188574395621349941",
+        "profit_factor": "0.1928303749265673568150400067",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 155,
+        "win_rate": "0.2322580645161290322580645161"
+      },
+      "modeled_commission_usd": "31.00",
+      "peak_closed_equity_usd": "5000",
+      "rejected": {
+        "overlap": 77,
+        "risk_budget": 2884
+      }
+    },
+    "True/True/False": {
+      "accepted_by_symbol": {
+        "AUDUSD": 107,
+        "USDCHF": 107
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "149.6606896499104197365061850",
+          "expectancy_usd": "-0.6834337908590745499528585079",
+          "net_usd": "-146.2548312438419536899117207",
+          "profit_factor": "0.3293123389395780623946728977",
+          "trades": 214
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-05-30T10:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "149.6606896499104197365061850",
+        "expectancy_usd": "-0.6834337908590745499528585079",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-146.2548312438419536899117207",
+        "profit_factor": "0.3293123389395780623946728977",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 214,
+        "win_rate": "0.3364485981308411214953271028"
+      },
+      "modeled_commission_usd": "42.80",
+      "peak_closed_equity_usd": "5003.405858406068466046594464",
+      "rejected": {
+        "overlap": 107,
+        "risk_budget": 2795
+      }
+    },
+    "True/True/True": {
+      "accepted_by_symbol": {
+        "AUDUSD": 77,
+        "USDCHF": 76,
+        "USDJPY": 1
+      },
+      "annual": {
+        "2017": {
+          "closed_drawdown_usd": "146.3210104906097396884304385",
+          "expectancy_usd": "-0.9501364317572061018729249253",
+          "net_usd": "-146.3210104906097396884304385",
+          "profit_factor": "0.1954295906075855177620996192",
+          "trades": 154
+        },
+        "2018": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2019": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        },
+        "2020": {
+          "closed_drawdown_usd": "0",
+          "expectancy_usd": null,
+          "net_usd": "0",
+          "profit_factor": null,
+          "trades": 0
+        }
+      },
+      "final_close": "2017-04-19T02:00:00+00:00",
+      "maximum_accepted_notional_usd": "1000",
+      "metrics": {
+        "breached_floor": false,
+        "closed_drawdown_usd": "146.3210104906097396884304385",
+        "expectancy_usd": "-0.9501364317572061018729249253",
+        "first_protection_breach": null,
+        "hit_target": false,
+        "net_usd": "-146.3210104906097396884304385",
+        "profit_factor": "0.1954295906075855177620996192",
+        "scheduled_signals": 3116,
+        "target_before_floor": "neither",
+        "trades": 154,
+        "win_rate": "0.2402597402597402597402597403"
+      },
+      "modeled_commission_usd": "30.80",
+      "peak_closed_equity_usd": "5000",
+      "rejected": {
+        "overlap": 77,
+        "risk_budget": 2885
+      }
+    }
+  },
+  "source_members": {
+    "AUDUSD/H1/2017.json.gz": {
+      "bars": 6225,
+      "sha256": "d2135f265f164583331e586317a29fc388c9842b42154a31aca9c842e1901b18"
+    },
+    "AUDUSD/H1/2018.json.gz": {
+      "bars": 6226,
+      "sha256": "9aadfca95513d81323668228810cb512563756a4a2027d51ad876f7be831f35c"
+    },
+    "AUDUSD/H1/2019.json.gz": {
+      "bars": 6222,
+      "sha256": "2093d2496e8c7110a50fdcbcb12f5c9499be67a477dff5bc994ead005ccc6507"
+    },
+    "AUDUSD/H1/2020.json.gz": {
+      "bars": 6250,
+      "sha256": "9c9b5824ad321a13cb7c335776c20e8d41e5dec8772f58bcbf0ecddede3e407d"
+    },
+    "USDCHF/H1/2017.json.gz": {
+      "bars": 6225,
+      "sha256": "07e3a9b4be1dcd6b18ea3889fd27fc0ffb0cd7192ec158143d3868cb1654f693"
+    },
+    "USDCHF/H1/2018.json.gz": {
+      "bars": 6226,
+      "sha256": "a69d226bb6d8c7697fa4f9e60b39bfa7d9af1179b07e537ea3592c7c7294cccb"
+    },
+    "USDCHF/H1/2019.json.gz": {
+      "bars": 6219,
+      "sha256": "88101feac451d129c81de60197e7fdb40e6e30152be131595497b670bb086b50"
+    },
+    "USDCHF/H1/2020.json.gz": {
+      "bars": 6250,
+      "sha256": "e387cc2cdb79b0ee21446f48fc8fff4652bf9c5c110f7765b7b35d03da7bfe8b"
+    },
+    "USDJPY/H1/2017.json.gz": {
+      "bars": 6225,
+      "sha256": "cca3884510995265b1461aacb0968d08787e1d46864ba3d49c15f7c18784a97f"
+    },
+    "USDJPY/H1/2018.json.gz": {
+      "bars": 6226,
+      "sha256": "9c7c9b188711de32a142551d9a72a886586f021b6bfa9bce986669e0fc0934fc"
+    },
+    "USDJPY/H1/2019.json.gz": {
+      "bars": 6222,
+      "sha256": "2dc30c7b44e6c5505d7a9428c3e0d01f26c7d545801e55acc5f1d029c8bb77bd"
+    },
+    "USDJPY/H1/2020.json.gz": {
+      "bars": 6248,
+      "sha256": "8d6e5770882972e0c308586ae2cd4022d9da2b5eadd1ed4a5d544c79544de0be"
+    }
+  },
+  "source_row_count": 74764,
+  "status": "reject_under_provisional_costs"
+}
