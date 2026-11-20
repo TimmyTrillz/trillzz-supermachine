@@ -1,0 +1,24 @@
+Python 3.13.5, local ChatGPT Linux container, 2026-11-20 UTC
+COMMAND: python -B -m unittest discover -s tests -p 'test_prospective_tick_intake.py' -v
+14 synthetic regression tests run, 14 passed, 0 failed, 0 skipped.
+TEST NAMES:
+test_any_protected_historical_observation_rejected
+test_backwards_observer_clock_rejected
+test_backwards_source_tick_rejected
+test_bad_bid_ask_retained_but_not_eligible
+test_collector_is_demo_only_and_has_no_order_api
+test_duplicate_destination_is_immutable
+test_empty_input_rejected
+test_future_observation_rejected
+test_invalid_spec_and_wrong_currency_rejected
+test_nonfinite_or_bad_numbers_rejected
+test_spec_later_than_first_tick_rejected
+test_swap_can_legitimately_be_negative
+test_valid_realistic_tick_is_staged_but_not_promoted
+test_wrong_header_and_extra_field_rejected
+
+CHECKSUM COMMAND: sha256sum -c evidence/issue10-source-sha256.txt
+All three local source files matched local SHA256; exact corresponding remote Git blob hashes were confirmed.
+
+NATIVE MT5: UNCOMPILED. No MT5 terminal, real tick tape, broker source, MCP connection, platform tester log, or live orders.
+ALPHA: NOT TESTABLE. No new real price history, no as-published economic release/consensus vintage, no demonstrated expectancy.
