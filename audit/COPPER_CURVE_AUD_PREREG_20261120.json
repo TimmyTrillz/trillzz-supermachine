@@ -1,0 +1,11 @@
+{
+  "name": "Physical copper inventory premium / near-term scarcity (term structure) -> delayed AUDUSD",
+  "pre_result_registration": "Frozen before obtaining any subsequent FX P/L for this signal.",
+  "source": "Same 2017-2020 publicly mirrored LME cash and 3month daily copper as copper-level experiment; explicitly related trial, NOT independent OOS evidence. repo c-harsha/lme git commit 3c4bdb5ddd7d0fb53eea8ec4f4c3d631f0e64ea6 blob 684bbf7898f2e0582792bab65a6ec7fcc1aaaa24",
+  "economics": "LME cash settlement higher than 3-month price is a backwardation/near-term physical scarcity premium; may reflect stronger demand for commodity currencies such as AUD; not equivalent to daily copper-price direction and no existing proof of next-Asian-session FX predictability.",
+  "entry_rule": "For each valid LME copper row dated Monday-Thursday with cash_settlement > three_month, next UTC calendar day at 00:00 buy 1000 AUDUSD. If cash_settlement < three_month, short 1000 AUDUSD. Equal => no trade. Exclude Jan1 Dec25 Dec26 entries independent of future FX quotes. Enter at observed opening bid/ask. Never exclude a decision due to missing future hours; missing exposure bar is unresolved.",
+  "exit": "12 H1 bars later at 12 UTC or 40-pip protective stop, both conservative sampled H1 adverse extrema and threshold/gap cases. No tuning, 1 pip ordinary adverse slippage each side + $0.10 commission per 1000 AUD; stress 2 pips + $0.20; observed bid and ask; no overnight positions.",
+  "risk": "USD5000, +400 target, USD4850 floor, USD1000 total notional, reserve 40pip stop+20pip gap+slippage+commission, USD12.50 or 0.25% equity planned risk per trade, USD50 daily gross cap, single position and halt upon reserve overrun.",
+  "controls": "Sign-reversed same-clock AUDUSD; gross midprice and cost-inclusive stop-free signal economics separately. 2017-18 and 2019-20 dev splits each zero-new-OOS, reject unless both split ordinary and stressed adverse after-cost expectancy positive and no halted path, outperform reversed control.",
+  "qualifications": "Raw LME three-month and cash retrospective source is not a verified 2017-2020 time-of-publication vintage and no broker costs are authenticated; no sealed data or live trades."
+}
