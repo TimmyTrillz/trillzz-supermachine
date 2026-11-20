@@ -1,0 +1,32 @@
+# Independent Issue #9 acceptance audit — 2026-11-20
+
+**Review target:** [codex/issue9-research-assurance](https://github.com/TimmyTrillz/trillzz-supermachine/tree/codex/issue9-research-assurance) at `c073be732a455bf1fcafbcaf50d931f484e7e859`. This review is an independent **source and committed-result inspection**, NOT a replay using privately stored raw FX data, NOT an MQL5 compilation, and NOT a live execution report.
+
+## What has been independently checked
+- Read the full source of `research/issue9_ledger_audit.py`, `research/floating_protection.py`, `research/mt5_paper_ledger.py`, `mt5/TrillzzPaperReplayV2.mq5`, the tests and the delivery report from the exact commit.
+- Independently parsed the committed `evidence/issue9-ledger-audit.json` aggregate: **96 paths; 10,073 checked settled closes; 31 paths flagged unresolved; 0 reported sampled floating-risk breaches; minimum marked equity $4,852.830657847759** in `credit_funding/2017-2018/stress/threshold/short`. This is an internal JSON consistency check, not fresh FX quote replay.
+- All three Issue #8 hypotheses remain rejected under published after-cost development scenarios. 10,073 closes across counterfactual controls and stress paths are NOT independent trading opportunities.
+- `TrillzzPaperReplayV2.mq5` defaults to `EnablePaperReplay=false`, has tester-only gating, and no broker order API. Native compile and tick parity remain **UNVERIFIED**. No live-trading permission.
+
+## P0 modeling defect: account state is reset for every trade in the independent verifier
+In `research/issue9_ledger_audit.py::verify_path`, the local `equity` is carried forward, **but each trade constructs `original_admission = LossAccount(equity)`**. This resets `daily_losses`, `day`, `pending` and the irreversible `halted` state for every new entry. Consequently:
+- Replayed per-trade reserve, sizing, price, settlement and USD conversion can match while the verifier fails to establish a **cumulative gross realized daily-loss threshold** or prior durable halt at the path level.
+- `protect_mark(original_admission, ...)` uses an artificially fresh daily-loss base for each trade. Therefore a reported absence of `floating_daily_cap` in this verifier is **not a full-path independent daily-loss audit**.
+- `case['rejected']` rows are only counted, not independently derived from the original signal schedule; genuine missed/extra proposals and acceptance conditions aren't comprehensively audited.
+- `case['unresolved']` contributes only a boolean. The final open positions in **31 paths** are excluded from quote-based risk checks; the assertion 'zero breaches in sampled settled marks' must NEVER be presented as 'no historical floating breaches'.
+
+**Required correction:** replay `LossAccount` and all reserved/marked state **once per path**, chronologically across accepted and rejected events, without resetting it each trade. Verify day changes, combined realized+floating losses, notional admission, irreversible halt, actual scheduled signals and every rejection. Do NOT retune or modify the original frozen three signal rules, ledger or results to force the new verifier to pass. If any original replay would be marked as unsafe with this corrected approach, report discrepancy and revise the safety verdict only with full evidence.
+
+## Native MT5 V2 evidence gap
+- The independent Python CSV checker verifies **reported ledger events**, not completeness of the historical MT5 tick stream. An omitted tick or incorrect tester clock can alter floating breaches/stops without the CSV checker detecting it.
+- The V2 MQL5 code simply ignores invalid quote events instead of recording a fail-closed diagnostic while virtual exposure is held. Native testing must specify quote staleness and invalid-quote behavior and validate tick time monotonicity and the tester account clock. Tester-only V2 is not a funded EA.
+- Permanent durable restart recovery remains absent. MT5 tick-only floating checks use a provisional `17:00` clock, with actual venue reset, commission, financing, contract terms and position state unverified. The intended MT4 vs MT5 deployment platform still needs account confirmation.
+
+## Acceptance tests and next direct implementation sprint
+1. **Cumulative-state audit regression:** deterministic fixture with same-day multiple closed losers that exceed $50 **in aggregate despite each individual loss fitting**; the corrected verifier must halt and reject later entries. Add a fixture with $48 already realized in a day and $4 currently floating; mark must flag the combined $52 and preserve halt after a later smaller settlement. Check a new risk day never clears irreversible halt.
+2. **Unresolved-position accounting:** mark every available quote until the missing held bar, then output `RISK_UNKNOWN_UNRESOLVED` with last valid timestamp and known lower bound; never invent liquidation. Compare distinct path controls separately.
+3. **Audit full proposal tape:** independently regenerate admitted and rejected candidate clocks from the frozen rule inputs; verify cardinality, timing, order, acceptance, costs, floating and realized state through the entire path. Preserve hashes of all original inputs and ledgers.
+4. **Complete deferred Issue #8/#9 requirements:** approved-vs-`COUNTERFACTUAL_NOT_APPROVED` exposure matrix under unchanged trade/day/floor caps, and event/week-clustered uncertainty with a hard `NOT ESTIMABLE` label when samples are inadequate. Do not permit unapproved cap changes in official replays.
+5. **MT5 testing pack:** build a minimal deterministic AUDUSD virtual signal CSV plus a matching tick CSV fixture, expected journal and independent full-tick oracle; test unsupported symbol, stale/zero/crossed quote, gap, risk reset, early stop, floating mark, reserve breach, held exposure at exit, repeated/descending time, and restart. Compile + local Strategy Tester pass if a genuine MetaEditor exists; otherwise report `NATIVE_UNCOMPILED` and leave a single-copy Windows command/procedure. **Never fabricate native results.**
+
+**GO/NO-GO:** research foundation still NO-GO for funded execution. Do not merge to `main`, open the sealed R21 2014–16 or 2021+ windows, raise risk, place orders, buy accounts or claim profitability. Code work should proceed directly from `c073be7` in a new Codex branch with the three rejected strategies preserved. Deliver new code + tests + real output + exact GitHub commit, not a proposal.
