@@ -1,0 +1,19 @@
+{
+  "strategy_id": "SP500_AUD_NEXT_ASIA_V1",
+  "status": "frozen before inspecting SPY signal-dependent AUDUSD future returns",
+  "mechanism": "S&P 500 equity shocks may reveal global risk appetite and portfolio rebalancing demand with a conditional lag into Asian hours; simultaneous correlation well known, a profitable lag is not established",
+  "source": {
+    "repo": "manisahni/marketdata",
+    "commit": "4621dfc553a5fa52a2e7d6093072f292f0ec47fa",
+    "path": "daily_adjclose.csv",
+    "SPY": "SPY adjusted daily close from yfinance-derived mirror",
+    "FX": "EV 2017-2020 AUDUSD H1 Bid/Ask archive",
+    "FX_SHA256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e"
+  },
+  "signal": "For each NYSE SPY trading date d Monday–Thursday, compute SPY adjusted Close(d)/Close(previous available NYSE date)-1 using only observations known by next UTC calendar day 00:00. If positive then BUY AUDUSD, negative SHORT AUDUSD, exactly zero flat. Enter 00UTC on calendar day d+1 (Tue-Fri); no same-day or future price data in signal. SPY market close 16:00 New York time, 20:00/21:00 UTC (DST-aware), before entry 00UTC. Exclude Jan 1, Dec 25, Dec 26 entry as public-holiday, irrespective of outcomes.",
+  "execution": "One assumed 1000 AUD base unit increment at observed H1 bid/ask next-day 00UTC, slip 1pip entry/exit ordinary 2pip stressed, observed spreads and $0.10/$0.20 RT fee, exit at 12 UTC (12 H1 bars) or 40pip stop; test adverse intrahour-extreme and threshold/gap alternatives. Missing any held hour => unresolved failure not retroactively dropped signal.",
+  "risk": "USD5000 initial, target5400, USD4850 floor, USD1000 aggregate gross max, min($12.50,0.25% current equity) planned stop+20pip reserve per trade, USD50 daily gross loss limit, 1 position at time, halt after reserve overrun. Do not alter any limits.",
+  "controls": "Reversed SPY sign same clocks; constant long/short same clocks; flat; quote-free midprice directional diagnostics with no account halt, separate from governed after-cost backtests.",
+  "gate": "Reject unless BOTH 2017-18 and 2019-20 independent-equity development splits have positive ordinary+stressed adverse expectancy, no capital protection breach and ordinary strategy beats reversed direction and both constant-direction controls. No tuning based on result. Yearly closed-trade counts and target-before-floor required.",
+  "limitations": "Both 2017-20 FX periods heavily inspected, not a pristine holdout; adjusted SPY mirror is 2026 retrospective and may be dividend-revised, raw SPY close first publication unverified; provisional broker volume and fees, H1 extremes not intrahour fills, no 2021+ nor 2014-16 sealed periods."
+}
