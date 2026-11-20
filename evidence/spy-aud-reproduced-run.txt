@@ -1,0 +1,7 @@
+rule/ordinary/adverse/2017-2020 107 -41.69 0.69905 {'date': '2017-07-18T02:00:00+00:00', 'reason': 'reserve_overrun'}
+rule/stress/adverse/2017-2020 30 1.1 1.03348 {'date': '2017-03-01T03:00:00+00:00', 'reason': 'reserve_overrun'}
+rule/ordinary/threshold/2017-2020 312 -143.82 0.65398 None
+rule/ordinary/adverse/2017-2018 107 -41.69 0.69905 {'date': '2017-07-18T02:00:00+00:00', 'reason': 'reserve_overrun'}
+rule/ordinary/adverse/2019-2020 19 -18.06 0.45389 {'date': '2019-02-06T02:00:00+00:00', 'reason': 'reserve_overrun'}
+diagnostic {"count": 796, "gross_mid_usd": 67.22, "after_cost_no_stop_usd": -246.52, "after_cost_no_stop_mean_usd": -0.309698}
+decision reject_frozen

@@ -274,6 +274,28 @@
       "overlap_group": "external_risk_shock",
       "evidence": "evidence/vix-capacity-verified.json",
       "evidence_level": "reproduced_capacity_only"
+    },
+    {
+      "id": "spy-aud-next-asia-v1",
+      "mechanism": "US equity risk transmission to Asian AUDUSD",
+      "overlap_group": "external_risk_shock",
+      "assumptions": "Adjusted SPY close; next-day AUDUSD H1 Bid/Ask; provisional costs",
+      "result": "107 ordinary adverse closes, −$41.69, PF 0.69905, reserve halt; independent replay matched",
+      "evidence": "docs/SP500_AUD_NEXT_ASIA_V1_VERDICT.md",
+      "data_exposure": "2017–2020 previously inspected EV H1 development; same retrospective ETF source archive",
+      "decision": "permanently_rejected",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "shy-usdjpy-next-asia",
+      "mechanism": "US short-rate repricing via SHY Treasury ETF to USDJPY",
+      "overlap_group": "external_rate_repricing",
+      "assumptions": "Adjusted SHY close; next-day USDJPY H1 Bid/Ask; provisional costs, side-specific USD conversion",
+      "result": "Ordinary adverse splits 13/2 closes, −$10.28/−$10.11; both reserve halts",
+      "evidence": "docs/SHY_USDJPY_DEVELOPMENT_VERDICT.md",
+      "data_exposure": "2017–2020 previously inspected EV H1 development; same retrospective ETF source archive",
+      "decision": "permanently_rejected",
+      "evidence_level": "reproduced_development"
     }
   ],
   "coverage_gap": "R04, R05, D08, Phase 49 and S011 are identifiable owner-reported paths, with no primary records. R01 refers to archived research material; R02–R20 except R04/R05 and R22 lack accessible trial identities. R26 is a reported sizing discrepancy. Unknown attempts cannot be counted as independent or inferred to be strategies.",
