@@ -1,0 +1,14 @@
+{
+  "classification": "2017–2020 inspected development; broker terms and FX clock provisional",
+  "ev_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e",
+  "etf_sha256": "8c671f6422042beee1bb4f2dd1aa380cb7f96b7529b482275fc37e53d826f67d",
+  "calendar_sha256": "e787e7ab3b032ebb3b06a39f8b4b080c4d1088095e11fef2da529f2afe9de778",
+  "common": "USD account, $5000 per split, only 1000 base units, $1000 notional, min($12.50,0.25%) risk, $50 daily gross loss, $4850 floor and durable realized-loss halt. 40pip stop plus 20pip gap reserve. Observed quote sides; ordinary one adverse pip per fill and $0.10 round trip; stress two pips and $0.20. Compare threshold/open-gap vs adverse observed extreme. Held invalid or missing quote leaves unresolved risk and blocks all further entries. Provisional UTC market clock and 17:00 UTC risk reset; no entries crossing it. No financing within same provisional day.",
+  "splits": "2017–2018 primary and 2019–2020 development stability with fresh equity per split. No held-out years. Reverse and fixed long/short same-clock controls, identical execution and limits.",
+  "strategies": {
+    "credit_funding": "HYG/LQD adjusted close relative return sign across consecutive observed US closes. High-yield outperformance implies easing corporate credit stress and weaker CHF safe-haven demand; buy USDCHF, otherwise sell when underperforming. Provisional prior US close availability. Next calendar weekday 00:00 UTC only; 12-hour max hold.",
+    "inflation_compensation": "TIP/IEF adjusted close relative return sign across consecutive observed US closes. Positive relative return proxies rising US inflation compensation, potentially weakening USD via lower real returns for a given nominal yield; sell USDJPY when positive, buy when negative. Duration mismatch and real-rate shocks confound this proxy. Provisional prior US close availability. Next calendar weekday 00:00 UTC only; 12-hour max hold.",
+    "weekend_inventory": "AUDUSD Monday 00:00 UTC opening midpoint versus the previous Friday's 20:00 UTC H1 closing midpoint, each observed in archive. Fade closure gap above or equal to 10 pips, or below or equal to minus 10 pips. Weekend liquidity and inventory normalization rationale. Signal uses Monday opening quote, so execution deferred to Monday 01:00 UTC; hold maximum six hours. Skip unavailable defined quotes; do not infer what happened while closed."
+  },
+  "gate": "Reject unless ordinary adverse expectancy is positive and above each measured control in both splits, adverse stress expectancy positive in both, at least one adverse rule close per year, and no unresolved exposure or reserve/cap breach in any adverse rule split. Report all paths, realized annual and split figures, target-before-floor and arithmetic capacity; no retuning."
+}
