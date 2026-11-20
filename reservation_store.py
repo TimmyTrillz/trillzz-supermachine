@@ -68,8 +68,10 @@ class ReservationStore:
             raise ValueError("ledger account mismatch")
         return row[1], row[2]
 
-    def _before_apply(self, db):
-        """Hook run inside apply's write transaction; subclasses may block admission."""
+    def _before_apply(self, db, *, proposal):
+        """Check that the caller is using the store that owns the ledger."""
+        if db.execute("SELECT 1 FROM sqlite_master WHERE type = 'table' AND name = 'research_loss'").fetchone():
+            raise ValueError("durable loss ledger requires DurableLossStore")
 
     def revision(self):
         with self._transaction() as db:
@@ -79,7 +81,7 @@ class ReservationStore:
         """Reconcile and optionally reserve in one transaction. Return new revision."""
         with self._transaction() as db:
             revision, last_observed = self._revision(db)
-            self._before_apply(db)
+            self._before_apply(db, proposal=proposal)
             if (observation.account_id != self.account_id or observation.revision != revision
                     or observation.positions_complete is not True
                     or observation.orders_complete is not True

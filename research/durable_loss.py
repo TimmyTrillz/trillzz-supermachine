@@ -27,9 +27,9 @@ class DurableLossStore(ReservationStore):
             # Any loss-state change supersedes account observations captured earlier.
             db.execute('UPDATE account SET revision = ?', (revision + 1,))
 
-    def _before_apply(self, db):
+    def _before_apply(self, db, *, proposal):
         account = _load(db)
-        if account.halted or account.pending is not None:
+        if proposal is not None and (account.halted or account.pending is not None):
             raise ValueError('research loss account halted or has an unresolved position')
 
 
