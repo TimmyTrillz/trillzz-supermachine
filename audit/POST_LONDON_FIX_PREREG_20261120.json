@@ -1,0 +1,16 @@
+{
+  "title": "Single-leg post-London-fix USD-reversal falsification",
+  "registered_before_outcomes": "2026-11-20",
+  "rationale": "Krohn Mueller Whelan Journal of Finance 2024: USD on average depreciates after London benchmark fixing due to dealer inventory unwinding. Original research also states after-cost liquidity-taking returns negative. This is a direct, cost-aware falsification, distinct from the rejected 09 local hours effect.",
+  "literature": "https://onlinelibrary.wiley.com/doi/full/10.1111/jofi.13306",
+  "data_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e",
+  "period": "2017-2020 previously inspected EV H1 AUDUSD Bid Ask, development only, not blind to this paper",
+  "signal": "All weekdays, 17:00 Europe/London, 1 hour AFTER 16:00 London fix. Long AUDUSD, min 1000 AUD only. No other parameter or directional selection.",
+  "execution": "Enter at 17 London observed ask H1 open +1 ordinary/2 stressed pip; exit at 20 London observed bid H1 close -1 ordinary/2 stressed pip, or a 40pip protective stop. Opposite-side hourly lows trigger stop. Report both threshold/gap and sampled extreme-stop fills. Any missing held H1 hour is unresolved and halts test, never silently exclude because of future quotes.",
+  "clock": "DST-aware Europe/London; require closing time before 17:00 America/New_York rollover and an observed pre-entry quote. Any missing next bar/holiday stop is unresolved and not a hindsight entry filter.",
+  "account": "USD 5000 initial, 5400 target, 4850 equity floor, 1000 aggregate USD gross notional max, min(12.50,0.25% equity) trade reserve, 50 daily gross-loss, one position, 40pip stop+20pip gap reserve, halt after reserve breach.",
+  "costs": "Actual source bid ask, provisional $0.10 USD/1000 AUD RT commission ordinary, $0.20 stress; slippage 1/2 pip adverse per side. No verified funded account cost claims.",
+  "controls": "Exactly same time short AUDUSD control, flat, mid-price no-cost descriptive diagnostic; continuous governed account results and no-halt ungoverned signal-economic attribution, not a tradable return.",
+  "gate": "Reject if adverse ordinary or stressed expectancy nonpositive in either 2017-18 or 2019-20 split, if any reserve breach, any zero-trade calendar year, or doesn't beat same-clock short control. No tuning or new threshold after outcomes.",
+  "risk_notes": "H1 extreme stops are sampled adverse proxies, not true executable intrahour fills. 2017-2019 covered by published paper, cannot call independent OOS. Leave 2014-16 R21 and 2021+ sealed."
+}
