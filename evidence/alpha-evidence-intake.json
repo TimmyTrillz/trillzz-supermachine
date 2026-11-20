@@ -1,0 +1,93 @@
+{
+  "candidates": {
+    "forward_implied_carry": {
+      "control": "Matched spot exposure with carry ranking removed; account for financing and spot P/L separately.",
+      "mechanism": "Compensation for bearing currency funding and crash risk, conditional on forward pricing and actual spot-CFD financing.",
+      "missing": [
+        "point-in-time tenor-specific bid/ask forwards",
+        "dated long/short broker swap and rollover terms",
+        "capacity beyond financing-only sensitivity and verified risk-eligible count"
+      ]
+    },
+    "official_fx_intervention": {
+      "control": "Unaffected matched dates and USD pairs at identical session times.",
+      "mechanism": "Liquidity and inventory response to identified official currency intervention, distinct from inferred price shocks.",
+      "missing": [
+        "time-of-information data, distinguishing execution from later official confirmation",
+        "matched tick quotes and broker costs",
+        "enough independent development events to support the target and credible controls"
+      ]
+    },
+    "scheduled_macro_surprise": {
+      "control": "Same-clock surprise sign permutation within event type and a delayed placebo after the information window.",
+      "mechanism": "Dealer inventory and information repricing after timestamped macro releases, after the restricted window.",
+      "missing": [
+        "immutable pre-release consensus vintages and first-release values",
+        "verified UTC releases and contemporaneous tick Bid/Ask",
+        "authenticated broker costs, reset and news permissions",
+        "measured risk-eligible nonoverlapping frequency and net movement"
+      ]
+    }
+  },
+  "decision": "blocked_before_preregistration",
+  "eligible_for_review": [],
+  "evidence_levels": {
+    "historical_report_only": 10,
+    "reproduced_development": 9
+  },
+  "files": {
+    "AUDUSD_TICKS_OCT2026.zip": {
+      "scope": "Previously inspected October 2026 AUDUSD ticks",
+      "sha256": "eead34cab31d61e2583c1f00533b9366764f7725b1aa185d1ba99644472fa25e"
+    },
+    "TRILLZZ_H1_RESEARCH_HANDOFF_20261120.zip": {
+      "scope": "Provisional cost and source-hour assumptions",
+      "sha256": "01eefe58d3c7a93e7e255c2dbee5b14b3487edac7b39e368db402e0af18897f3"
+    },
+    "evtradelabs-data-2026-11-19.zip": {
+      "attribution_source": "https://evtradelabs.com/data",
+      "declared_coverage": [
+        "AUDUSD/D1/2017",
+        "AUDUSD/D1/2018",
+        "AUDUSD/D1/2019",
+        "AUDUSD/D1/2020"
+      ],
+      "manifest_license": "Free use with attribution to EV Trading Labs",
+      "scope": "EV D1 AUDUSD 2017–2020",
+      "sha256": "7c0629e0ffd16c4556ab04b4440d12719f7eef26534d3a93b7551dd1f207d371"
+    },
+    "evtradelabs-data-2026-11-20.zip": {
+      "attribution_source": "https://evtradelabs.com/data",
+      "declared_coverage": [
+        "AUDUSD/H1/2017",
+        "AUDUSD/H1/2018",
+        "AUDUSD/H1/2019",
+        "AUDUSD/H1/2020",
+        "USDCHF/H1/2017",
+        "USDCHF/H1/2018",
+        "USDCHF/H1/2019",
+        "USDCHF/H1/2020",
+        "USDJPY/H1/2017",
+        "USDJPY/H1/2018",
+        "USDJPY/H1/2019",
+        "USDJPY/H1/2020"
+      ],
+      "manifest_license": "Free use with attribution to EV Trading Labs",
+      "scope": "EV H1 AUDUSD, USDJPY, USDCHF 2017–2020",
+      "sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e"
+    }
+  },
+  "required_net_usd_per_close": {
+    "50": 8.0,
+    "100": 4.0,
+    "200": 2.0,
+    "400": 1.0
+  },
+  "visible_overlap_groups": {
+    "calendar_flow": 1,
+    "intraday_flow": 3,
+    "shock_reversal": 2,
+    "trend": 5,
+    "unknown": 8
+  }
+}

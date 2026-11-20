@@ -1,0 +1,17 @@
+{
+  "scheduled_macro_surprise": {
+    "mechanism": "Dealer inventory and information repricing after timestamped macro releases, after the restricted window.",
+    "missing": ["immutable pre-release consensus vintages and first-release values", "verified UTC releases and contemporaneous tick Bid/Ask", "authenticated broker costs, reset and news permissions", "measured risk-eligible nonoverlapping frequency and net movement"],
+    "control": "Same-clock surprise sign permutation within event type and a delayed placebo after the information window."
+  },
+  "official_fx_intervention": {
+    "mechanism": "Liquidity and inventory response to identified official currency intervention, distinct from inferred price shocks.",
+    "missing": ["time-of-information data, distinguishing execution from later official confirmation", "matched tick quotes and broker costs", "enough independent development events to support the target and credible controls"],
+    "control": "Unaffected matched dates and USD pairs at identical session times."
+  },
+  "forward_implied_carry": {
+    "mechanism": "Compensation for bearing currency funding and crash risk, conditional on forward pricing and actual spot-CFD financing.",
+    "missing": ["point-in-time tenor-specific bid/ask forwards", "dated long/short broker swap and rollover terms", "capacity beyond financing-only sensitivity and verified risk-eligible count"],
+    "control": "Matched spot exposure with carry ranking removed; account for financing and spot P/L separately."
+  }
+}

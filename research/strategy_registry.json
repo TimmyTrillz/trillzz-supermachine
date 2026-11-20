@@ -1,0 +1,216 @@
+{
+  "entries": [
+    {
+      "id": "oct-trend",
+      "mechanism": "trend continuity",
+      "data_exposure": "AUDUSD October 2026 sparse Bid/Ask; inspected development",
+      "assumptions": "Source clock; no USD sizing; observed sides and modeled friction",
+      "result": "\u22121096.40 pips in ordinary friction",
+      "decision": "rejected",
+      "overlap_group": "trend",
+      "evidence": "docs/AUDUSD_STRATEGY_MILESTONE.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "oct-liquidity-shock",
+      "mechanism": "liquidity-shock reversal",
+      "data_exposure": "AUDUSD October 2026 sparse Bid/Ask; inspected development",
+      "assumptions": "Source clock; no USD sizing; observed sides and modeled friction",
+      "result": "\u2212150.40 pips in ordinary friction",
+      "decision": "rejected",
+      "overlap_group": "shock_reversal",
+      "evidence": "docs/AUDUSD_STRATEGY_MILESTONE.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "oct-repricing",
+      "mechanism": "repricing pressure",
+      "data_exposure": "AUDUSD October 2026 sparse Bid/Ask; inspected development",
+      "assumptions": "Source clock; no USD sizing; observed sides and modeled friction",
+      "result": "\u22121596.10 pips in ordinary friction",
+      "decision": "rejected",
+      "overlap_group": "intraday_flow",
+      "evidence": "docs/AUDUSD_STRATEGY_MILESTONE.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "monthly-12m",
+      "mechanism": "Monthly AUDUSD time-series momentum",
+      "data_exposure": "EV AUDUSD D1 2017\u20132020; 2017 warm-up for alternative rules",
+      "assumptions": "3\u00d7ATR; 0.01 assumed minimum; 2 pip cost + 20 pip buffer",
+      "result": "10/35 before costs; 3/35 after buffer; no P/L test",
+      "decision": "rejected_risk_feasibility",
+      "overlap_group": "trend",
+      "evidence": "docs/AUDUSD_D1_DEVELOPMENT.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "d1-breakout",
+      "mechanism": "20-session close breakout",
+      "data_exposure": "EV AUDUSD D1 2017\u20132020; 2017 warm-up for alternative rules",
+      "assumptions": "D1 paired OHLC proxy, assumed costs, $5k limits, no intrahour fills",
+      "result": "213, \u2212$90.23, PF 0.704 at ordinary threshold",
+      "decision": "rejected",
+      "overlap_group": "trend",
+      "evidence": "docs/AUDUSD_D1_DEVELOPMENT.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "d1-shock-fade",
+      "mechanism": "Daily shock reversal",
+      "data_exposure": "EV AUDUSD D1 2017\u20132020; 2017 warm-up for alternative rules",
+      "assumptions": "D1 paired OHLC proxy, assumed costs, $5k limits, no intrahour fills",
+      "result": "39, \u2212$30.52, PF 0.621 at ordinary threshold; governed adverse path 2 closes then 37 blocked",
+      "decision": "rejected",
+      "overlap_group": "shock_reversal",
+      "evidence": "docs/DURABLE_D1_RESEARCH_MILESTONE.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "d1-month-end",
+      "mechanism": "Month-end positioning proxy",
+      "data_exposure": "EV AUDUSD D1 2017\u20132020; 2017 warm-up for alternative rules",
+      "assumptions": "D1 paired OHLC proxy, assumed costs, $5k limits, no intrahour fills; source-derived calendar uses later date labels",
+      "result": "34, \u2212$19.80, PF 0.607 at approved ordinary threshold",
+      "decision": "rejected_calendar_and_performance",
+      "overlap_group": "calendar_flow",
+      "evidence": "docs/DURABLE_D1_RESEARCH_MILESTONE.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "h1-local-hours",
+      "mechanism": "Local-session FX order flow",
+      "data_exposure": "EV H1 AUDUSD, USDJPY and USDCHF 2017\u20132020; inspected development",
+      "assumptions": "Provisional reset, costs and margin; USD-base conversion; one position",
+      "result": "283, \u2212$107.54, PF 0.558 ordinary adverse; overrun halt",
+      "decision": "permanently_rejected",
+      "overlap_group": "intraday_flow",
+      "evidence": "docs/H1_LOCAL_HOURS_VERDICT.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "h4-relative-strength",
+      "mechanism": "Directional single-leg H4 currency ranking",
+      "data_exposure": "EV H1 AUDUSD, USDJPY and USDCHF 2017\u20132020; inspected development; 2017\u201318 vs 2019\u201320 development slices",
+      "assumptions": "20 H4 blocks; one position; provisional execution and source-derived calendar",
+      "result": "97, \u2212$68.70, PF 0.564 and 3, \u2212$5.27, PF 0.479 ordinary adverse; both halt",
+      "decision": "permanently_rejected",
+      "overlap_group": "trend",
+      "evidence": "docs/H4_RELATIVE_STRENGTH_VERDICT.md",
+      "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "EURUSD-V1",
+      "mechanism": "TradingView V1",
+      "data_exposure": "EURUSD dates unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Loss reported",
+      "decision": "reported_reject",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "EURUSD-V2",
+      "mechanism": "TradingView V2",
+      "data_exposure": "EURUSD dates unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Loss reported",
+      "decision": "reported_reject",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "GOLD02",
+      "mechanism": "Gold strategy, exact rule unknown",
+      "data_exposure": "Gold dates unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "35 trades, PF 2.63 on reported terms; 0/35 eligible under strict cap",
+      "decision": "rejected_risk_feasibility",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "D05",
+      "mechanism": "AUDUSD H1 EMA200/ATR breakout",
+      "data_exposure": "AUDUSD H1 dates unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "630 trades, PF 0.83, \u2212$150.07",
+      "decision": "reported_reject",
+      "overlap_group": "trend",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "R21",
+      "mechanism": "Historical development path, exact rule unknown",
+      "data_exposure": "Development dates unresolved; 2014\u20132016 sealed",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Reported 102 trades and conflicting reproduction provenance; failed risk and bootstrap gates",
+      "decision": "rejected_promotion",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "R23",
+      "mechanism": "Historical risk-gated diagnostic",
+      "data_exposure": "Pre-baseline exposure unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Reported +$33.90 base, +$8.50 doubled costs before additional disqualifications",
+      "decision": "rejected_promotion",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "R24",
+      "mechanism": "Historical diagnostic",
+      "data_exposure": "Pre-baseline exposure unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Negative, details missing",
+      "decision": "reported_reject",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "R25",
+      "mechanism": "Historical diagnostic",
+      "data_exposure": "Pre-baseline exposure unknown",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Negative, details missing",
+      "decision": "reported_reject",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "NNFX-2025",
+      "mechanism": "No-Nonsense Forex variant",
+      "data_exposure": "EURUSD 2025, reported only",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "Negative, details missing",
+      "decision": "reported_reject",
+      "overlap_group": "unknown",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    },
+    {
+      "id": "QS02",
+      "mechanism": "Quote replay schedule and execution harness",
+      "data_exposure": "AUDUSD October 2026, reported only",
+      "assumptions": "Original spec, ledger and costs unavailable",
+      "result": "\u2212$14.70 reported; 28/28 harness tests are software evidence",
+      "decision": "reported_reject",
+      "overlap_group": "intraday_flow",
+      "evidence": "PROJECT_STATE.md",
+      "evidence_level": "historical_report_only"
+    }
+  ],
+  "coverage_gap": "R01 refers to archived research material; R02\u2013R20 and R22 lack accessible trial identities; R26 is a sizing discrepancy, not a verified replay. Unknown attempts cannot be counted as independent or inferred to be strategies.",
+  "correlation_policy": "Common archives, period slices, instruments, variants, controls, replays and stress paths are not independent studies. Unknown past exposure is unresolved.",
+  "reserved": "R21 2014\u20132016 sealed; 2021\u20132023 prospective windows and any other reserved years outside authorized development; October 2026 inspected, never pristine."
+}
