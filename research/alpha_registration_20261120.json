@@ -1,0 +1,25 @@
+{
+  "id": "prospective-macro-surprise-postrelease-reaction-v1",
+  "status": "ALPHA_NOT_TESTABLE_YET",
+  "date_registered_utc": "2026-11-20",
+  "hypothesis": "For top-tier USD economic releases, a genuinely surprising signed release combined with confirmed post-release executable spread normalization may predict directional quote repricing persisting after the first high-friction minutes. No assumed profitability or fixed directional return is asserted.",
+  "different_factor_family": "Point-in-time economic-release surprises, not retrospective ETF daily closes, simple session clock, generic H4 relative strength or price-only breakout",
+  "required_evidence": [
+    "Independent economic-calendar release ID and scheduled timestamp (UTC)",
+    "Consensus forecast timestamped before the release, including all revisions and source provenance",
+    "First-public actual value and as-published timestamp, revision metadata and sign convention",
+    "Synchronized demo Bid/Ask real ticks and independently validated broker cost/clock terms",
+    "Explicit surprise-scale normalization, pip value and feasible minimum lot",
+    "Conservative forward-only timestamped transaction cost and financing model"
+  ],
+  "research_window": "Prospectively acquired after 2026-11-20T00:00:00Z; initial stage for quote quality only, evaluation after new untouched events are preregistered",
+  "entry_and_exit": "UNSPECIFIED until source timing and execution feasibility are verified; do not execute a backtest or select parameters using outcome data",
+  "falsification": "Reject if reliable pre-release vintage, real executable timestamps, broker-side prices or minimum-lot feasibility cannot be proved, or subsequent preregistered holdout expectancy does not beat friction and non-event controls",
+  "disallowed_inputs": [
+    "R21 2014-2016 sealed holdout",
+    "Any sealed 2021+ research period",
+    "Retuned SPY, SHY, HYG/LQD or TIP/IEF signals",
+    "Synthetic price history presented as actual market data"
+  ],
+  "permission": "Data observation and research only. No order submission, account connection by the assistant, or funded deployment"
+}
