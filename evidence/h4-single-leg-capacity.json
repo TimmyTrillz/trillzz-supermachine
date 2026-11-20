@@ -1,0 +1,121 @@
+{
+  "archive_sha256": "89b51e8aaaeefa4155a718834fc254fb1ff48db4518d6c2b8b278fd07e84820e",
+  "calendar_sha256": "e787e7ab3b032ebb3b06a39f8b4b080c4d1088095e11fef2da529f2afe9de778",
+  "classification": "provisional quote-only capacity; no strategy outcomes",
+  "joint_complete_h4_blocks": 6016,
+  "max_single_position_increments_by_cap": {
+    "1000": {
+      "1": 5798
+    },
+    "1500": {
+      "1": 1938,
+      "2": 3860
+    },
+    "2000": {
+      "2": 5798
+    }
+  },
+  "member_sha256": {
+    "AUDUSD/H1/2017.json.gz": "d2135f265f164583331e586317a29fc388c9842b42154a31aca9c842e1901b18",
+    "AUDUSD/H1/2018.json.gz": "9aadfca95513d81323668228810cb512563756a4a2027d51ad876f7be831f35c",
+    "AUDUSD/H1/2019.json.gz": "2093d2496e8c7110a50fdcbcb12f5c9499be67a477dff5bc994ead005ccc6507",
+    "AUDUSD/H1/2020.json.gz": "9c9b5824ad321a13cb7c335776c20e8d41e5dec8772f58bcbf0ecddede3e407d",
+    "USDCHF/H1/2017.json.gz": "07e3a9b4be1dcd6b18ea3889fd27fc0ffb0cd7192ec158143d3868cb1654f693",
+    "USDCHF/H1/2018.json.gz": "a69d226bb6d8c7697fa4f9e60b39bfa7d9af1179b07e537ea3592c7c7294cccb",
+    "USDCHF/H1/2019.json.gz": "88101feac451d129c81de60197e7fdb40e6e30152be131595497b670bb086b50",
+    "USDCHF/H1/2020.json.gz": "e387cc2cdb79b0ee21446f48fc8fff4652bf9c5c110f7765b7b35d03da7bfe8b",
+    "USDJPY/H1/2017.json.gz": "cca3884510995265b1461aacb0968d08787e1d46864ba3d49c15f7c18784a97f",
+    "USDJPY/H1/2018.json.gz": "9c7c9b188711de32a142551d9a72a886586f021b6bfa9bce986669e0fc0934fc",
+    "USDJPY/H1/2019.json.gz": "2dc30c7b44e6c5505d7a9428c3e0d01f26c7d545801e55acc5f1d029c8bb77bd",
+    "USDJPY/H1/2020.json.gz": "8d6e5770882972e0c308586ae2cd4022d9da2b5eadd1ed4a5d544c79544de0be"
+  },
+  "required_average_net_usd_per_close": {
+    "50": "8",
+    "100": "4",
+    "200": "2",
+    "400": "1"
+  },
+  "starts_by_year": {
+    "2017": 1451,
+    "2018": 1449,
+    "2019": 1445,
+    "2020": 1453
+  },
+  "starts_with_complete_prior_block": 5798,
+  "symbols": {
+    "AUDUSD": {
+      "increments_by_cap": {
+        "1000": {
+          "1": 5798
+        },
+        "1500": {
+          "1": 1938,
+          "2": 3860
+        },
+        "2000": {
+          "2": 5798
+        }
+      },
+      "quote_samples": 5798,
+      "usd_cost_median": "0.39000",
+      "usd_notional_range": [
+        "556.14000",
+        "810.81000"
+      ],
+      "usd_per_pip_loss_range": [
+        "0.1000",
+        "0.1000"
+      ],
+      "usd_reserve_median": "6.2000"
+    },
+    "USDCHF": {
+      "increments_by_cap": {
+        "1000": {
+          "1": 5798
+        },
+        "1500": {
+          "1": 5798
+        },
+        "2000": {
+          "1": 4708,
+          "2": 1090
+        }
+      },
+      "quote_samples": 5798,
+      "usd_cost_median": "0.4089468003578878574727504962",
+      "usd_notional_range": [
+        "1000",
+        "1000"
+      ],
+      "usd_per_pip_loss_range": [
+        "0.09718550769709220960970300109",
+        "0.1135512002361864964912679127"
+      ],
+      "usd_reserve_median": "6.34769552214347167028555041"
+    },
+    "USDJPY": {
+      "increments_by_cap": {
+        "1000": {
+          "1": 5798
+        },
+        "1500": {
+          "1": 5798
+        },
+        "2000": {
+          "2": 5798
+        }
+      },
+      "quote_samples": 5798,
+      "usd_cost_median": "0.3067824648469809760132340778",
+      "usd_notional_range": [
+        "1000",
+        "1000"
+      ],
+      "usd_per_pip_loss_range": [
+        "0.08460236886632825719120135364",
+        "0.09778229749286189228302108186"
+      ],
+      "usd_reserve_median": "5.69404646738556411237512889"
+    }
+  }
+}
