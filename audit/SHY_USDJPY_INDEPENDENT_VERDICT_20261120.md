@@ -38,7 +38,7 @@ Frozen SHY rule by development year: gross −$35.75 (2017), −$62.60 (2018), �
 
 ## Research reproducibility
 
-The independently executed owner package `TRILLZZ_SHY_USDJPY_INDEPENDENT_REVIEW_20261120.zip`, SHA256 `ee325d09eae7798613b2779a5e7f1b456fca950fd9137423dc743c96d0d91000`, contains:
+The independently executed owner package `TRILLZZ_SHY_USDJPY_INDEPENDENT_REVIEW_20261120.zip`, SHA256 `9b59e21f8de1cda4b59a4da0485f9c9604556332e52fe70cd7743cd90a61cfa1`, contains:
 - `independent_shy_usdjpy_audit_20261120.py` original implementation using separate derived SHY signal date encoding, direct EV ZIP SHA verification, exact 32 modeled paths and full simulated close records
 - `SHY_USDJPY_INDEPENDENT_REPLAY_20261120.json` full output from actual run
 - `shy_full_signal_forensics_20261120.py` descriptive all-clocks economic attribution
@@ -49,3 +49,7 @@ No original owner-private H1 raw quotes or third-party raw ETF CSV were included
 **Decision:** Permanent rejection is the right technical decision. 2017–20 remain extensively inspected development; H1 stop extrema do not prove intrahour fills; ETF dividends/adjusted prices are retrospective; actual funded account contract/reset/financing restrictions unverified. No funded-executable candidate exists yet.
 
 **Next engineering priority:** Stop revisiting SHY and other same-data cross-asset sign variants. Find a distinct mechanism with a defensible economic advantage large enough to survive at least ordinary and stressed modeled friction **before** investing in a full EA. Existing approved internal notional / trade / daily / equity restrictions unchanged. No merge, owner funds, 2014–16 R21 holdout or 2021+ access.
+
+## Post-rejection statistical diagnostic (separate from preregistered gate)
+
+Independently executed a **20,000-replicate week-cluster bootstrap** over **209 nonempty ISO weeks** of the same 707 complete-source-clock signals, seeded `20261120`. A cluster samples whole weeks with replacement to preserve some near-term dependence. The *point estimate and descriptive, unadjusted* percentile confidence interval for SHY-direction gross midpoint is **−$0.1010 per signal**, interval **[−$0.3078, +$0.1078]**. Hence the gross directional signal is *not reliably negative* under this limited uncertainty calculation; it is also **not validated positive**. The corresponding modeled *net* after-cost mean **−$0.4121/signal**, interval **[−$0.6185, −$0.2036]** remains negative. **This analysis is post-rejection and not corrected for repeated hypothesis testing or market regime dependence; do not call it independent statistical significance**. New owner-side audit package includes `shy_week_bootstrap_20261120.py` and `SHY_USDJPY_WEEK_CLUSTER_BOOTSTRAP_20261120.json`. Updated owner ZIP digest is `9b59e21f8de1cda4b59a4da0485f9c9604556332e52fe70cd7743cd90a61cfa1`.
