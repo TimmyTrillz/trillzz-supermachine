@@ -1,0 +1,27 @@
+
+https://evtradelabs.com/data
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP status 000
+curl exit 56
+
+https://evtradelabs.com/
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP status 000
+curl exit 56
+
+https://www.evtradelabs.com/data
+curl: (56) CONNECT tunnel failed, response 403
+end-server HTTP status 000
+curl exit 56
+
+https://github.com/TimmyTrillz/trillzz-supermachine/issues/7
+end-server HTTP status 404
+curl exit 0
+Get "https://api.github.com/repos/TimmyTrillz/trillzz-supermachine/issues/7": Forbidden
+
+Private EV archive members
+AUDUSD/D1/2017.json.gz
+AUDUSD/D1/2018.json.gz
+AUDUSD/D1/2019.json.gz
+AUDUSD/D1/2020.json.gz
+manifest.json
