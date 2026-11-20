@@ -36,6 +36,28 @@ def inventory(root):
     return reports
 
 
+DEVELOPMENT_REFERENCES = (
+    'mechanism_evidence', 'source_integrity_and_rights_review', 'available_time_review',
+    'matched_bid_ask_review', 'provisional_cost_and_risk_spec', 'capacity_review',
+    'frozen_rule_and_controls',
+)
+
+
+def development_status(row):
+    """Report documentary readiness. External evidence still needs human verification."""
+    refs = row.get('development_references', {})
+    missing_refs = [name for name in DEVELOPMENT_REFERENCES
+                    if not isinstance(refs.get(name), str) or not refs[name].strip()]
+    blockers = row.get('development_blockers', [])
+    return dict(
+        status='blocked' if blockers or missing_refs else 'provisional_review_only',
+        declared_blockers=blockers,
+        missing_references=missing_refs,
+        promotion_status='not_certified_by_this_report',
+        live_status='outside_research_scope',
+    )
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('private_archive_root', type=Path)
@@ -45,9 +67,12 @@ def main():
     if len({row['id'] for row in rows}) != len(rows):
         raise ValueError('duplicate strategy registry identifier')
     candidates = json.loads(INTAKE.read_bytes())
-    eligible = [name for name, row in candidates.items() if not row['missing']]
+    review = {name: development_status(row) for name, row in candidates.items()}
+    eligible = [name for name, result in review.items() if result['status'] == 'provisional_review_only']
     print(json.dumps(dict(
-        decision='ready_for_candidate_review' if eligible else 'blocked_before_preregistration',
+        classification='documentary intake, not independent authentication or trading permission',
+        decision='provisional_review_only' if eligible else 'blocked_before_preregistration',
+        tier_assessment=review,
         eligible_for_review=eligible,
         candidates=candidates,
         evidence_levels=Counter(row['evidence_level'] for row in rows),
