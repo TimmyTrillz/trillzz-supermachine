@@ -1,0 +1,14 @@
+Issue #13 external tick custom-symbol converter
+Executed in current Linux container, Python 3.11+
+Command: python -B -m unittest discover -s tests -v
+Directory: /mnt/data/trillzz-bridge
+Result: Ran 11 tests in 0.019s; OK. All data in tests are handcrafted synthetic CSV rows.
+Test cases: valid import and independent reference, no-overwrite, 2016/2021 protected fencing, backward ticks, same-millisecond duplicates, crossed quotes, NaN, bad header, empty input, optional volume columns.
+Locally tested source SHA256:
+f6ed49b04b21e03ea6ce2a8d5d95074eec1c588af42cf2f2dc52bba87277e047  research/dukascopy_mt5_bridge.py
+c4939acb82fdfc96e89dd82413081b7cc8a32e912ea12e3606a75c73863660be  tests/test_dukascopy_mt5_bridge.py
+
+Native imported external real-tick tester executed: NO.
+External historical tick data downloaded: NO.
+Funded broker execution and actual fill parity: UNVERIFIED.
+P&L and strategy profitability demonstrated by this utility: NONE.
