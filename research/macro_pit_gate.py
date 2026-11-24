@@ -172,6 +172,5 @@ def main():
             result['post_release']=post_release_signal(prior,json.loads(a.observed_json.read_text(encoding='utf-8')))
     print(json.dumps(result,indent=2,sort_keys=True))
 
-
 if __name__ == '__main__':
     main()
