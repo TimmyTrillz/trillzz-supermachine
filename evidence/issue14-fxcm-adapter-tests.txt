@@ -1,0 +1,13 @@
+Issue #13 continuation / FXCM alternate-source adapter, 2026-11-24.
+TEST: PYTHONPATH=/mnt/data/fxcm_bridge python -B -m unittest discover -s /mnt/data/fxcm_bridge/tests -v
+RESULT: Ran 12 tests in 0.023s. OK. 12 pass; 0 fail; 0 skipped.
+Tests: cross-quote invalid, non-finite price, bad column schema, missing selected day, no overwrite, supported date boundary (2019-2020), 2018/2021 protection fences, backward tick order, duplicate millisecond rows, sub-millisecond precision rejection, source URI ISO-week validation, normalized day and original-source checksum.
+ALL TEST INPUTS: synthetic hand-authored gzip CSV. NO FXCM or TrueFX market history downloaded in this environment. FXCM weekly archive URL remains PUBLICLY DOCUMENTED but download NOT VERIFIED. A web retrieval and local runtime network request could not confirm the actual .csv.gz.
+GITHUB EXACT FILE CONTENT CHECKED: remote blob  ea92e71a028d6b45c3ea08ea3313023a15f92202 matches the local executed Python source; remote test blob 40f3c59ff32f7f2a89e75b9bda1596d69563f78e matches tested test script.
+SHA-256 exact verified source:
+21124be0a368e31dca67cce023eb03ddf90571bc6ea3beea1fc2749a7bb2aef2  research/fxcm_tick_week_adapter.py
+64005c8467018b6d38e93e4000930450c4611589ec542268dee71955d6b539a9  tests/test_fxcm_tick_week_adapter.py
+NATIVE MT5 EXTERNAL SOURCE IMPORT: NOT RUN.
+INDEPENDENT ORIGINAL TICK PARITY: UNVERIFIED.
+ALPHA: NONE VERIFIED.
+FUNDED EXECUTION: NO-GO.
