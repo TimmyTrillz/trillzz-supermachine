@@ -1,0 +1,69 @@
+{
+  "id": "ISSUE27_THREE_MECHANISM_BATCH_V1",
+  "frozen_utc": "2026-11-24",
+  "data": {
+    "source": "Previously exposed, approved EV Trading Labs-attributed 12-member H1 Bid/Ask OHLC development archive",
+    "symbols": [
+      "AUDUSD",
+      "USDCHF",
+      "USDJPY"
+    ],
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "original_vendor_compressed_hashes": "UNVERIFIED",
+    "original_previous_owner_bundle_sha256": "1d39ef32ccc3b88bbe3b5a35fbe6f21e1fecfebd45068949ac967fdc4ef3f5e2",
+    "adapter": "use locally verified version matching all 12 prior original member hashes; record adapted container hash",
+    "lookahead_label": "DEVELOPMENT_ALREADY_EXPOSED_NOT_HOLDOUT"
+  },
+  "mechanisms": [
+    {
+      "key": "compression_breakout",
+      "hypothesis": "After 12 completed H1 candles with mean range <=70% of preceding 36 H1 candle mean range, a closed H1 candle crossing previous-12-hour Bid range by 1 pip is a directional volatility-expansion continuation.",
+      "direction": "Break upward => buy, break downward => sell",
+      "admission": "48 prior contiguous H1 bars; next actual H1 ask/bid open",
+      "overlap_warning": "trend/volatility breakout family already has previous failed examples, not statistically novel alpha"
+    },
+    {
+      "key": "range_impulse_continuation",
+      "hypothesis": "A large currently closed H1 Bid high-low range >=2.5 times median previous 24 H1 ranges which closes in the upper/lower 20% exhibits short-horizon directional continuation.",
+      "direction": "upper 20% => buy, lower 20% => sell",
+      "admission": "24 prior contiguous H1 bars, current candle fully closed",
+      "overlap_warning": "momentum/volatility expansion shares risk factor with compression breakout; not independent trials"
+    },
+    {
+      "key": "usd_cross_dispersion_reversal",
+      "hypothesis": "In 6-hour USDJPY vs USDCHF changes, when normalized 6h returns are of opposite sign and each >1.2 preceding-24h median hourly ranges, and larger absolute score > smaller by >=0.5, fade the larger-mover USD-base instrument.",
+      "direction": "Buy largest negative mover, sell largest positive mover",
+      "admission": "both complete 24h lookbacks at same completed source timestamp",
+      "overlap_warning": "cross-market relative strength family studied previously, but this tests opposing-sign standardized dispersion and fade rather than lagged same-direction USD lead"
+    }
+  ],
+  "signal_and_costs": {
+    "signal_clock": "only fully closed H1 and prior contiguous H1",
+    "entry": "next exact H1 observed open, long Ask or short Bid",
+    "stop": "40-pip adverse H1 quote extreme, conservatively fill at worst observed hour extreme; broker intrahour fills unverified",
+    "exit": "3 hour holding period, exact next H1 observed Bid/Ask open",
+    "slippage_each_side_pips": [
+      0,
+      1,
+      2
+    ],
+    "roundtrip_commission_usd_at_min_001_lot": "0.14",
+    "trade_size_base_units": 1000,
+    "max_gross_usd_notional": "1000",
+    "max_reservation_usd": "12.50",
+    "no_weekend": "Friday16:00NY to Sunday17:00NY; DST via verified EV UTC source",
+    "provisional_internal_risk_day": "NY17:00 reset, disallow holds crossing"
+  },
+  "analysis_type": "UNCENSORED SHADOW SIGNAL TEST, NEVER SHARED ACCOUNT PNL. 3 mechanisms x 3 extra slippage x original/reverse = 18 comparisons. Each scenario same source; comparisons correlated.",
+  "decision": "All families with <=0 mean after 1pip/side at 0 and normal costs, or gross sample tiny, fail early. Any positive result on repeatedly exposed historical development data is hypothesis-generating only, cannot be promoted without future sealed-day independent validation, 2pip stress and accurate broker fill risk model.",
+  "no_parameter_tuning": true,
+  "no_existing_holdout_opening": true,
+  "no_account_limit_relaxation": true,
+  "validated_profitability": false,
+  "funded_deployment": "NO_GO"
+}
