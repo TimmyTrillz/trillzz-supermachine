@@ -1,0 +1,390 @@
+{
+  "research_id": "FXCM_USDJPY_FIXING_FLOW_2017_2020",
+  "source_type": "public FXCM indicative hourly bid ask ACTIVE-TRADER sample; research-only",
+  "execution_date": "2026-11-24",
+  "run_id": 45485163783,
+  "run_url": "https://github.com/TimmyTrillz/trillzz-supermachine/actions/runs/45485163783",
+  "tested_code_commit": "6c12fd30943fa8dd4f6a44e4ceb253c357eda385",
+  "synthetic_tests_passed": "10/10",
+  "source_years": [
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "source_first": "2017-01-03T00:00:00+00:00",
+  "source_last": "2020-12-31T19:00:00+00:00",
+  "source_hourly_bars_with_valid_open": 22549,
+  "source_week_count": {
+    "downloaded": 207,
+    "missing": 2
+  },
+  "crossed_open_excluded": 2089,
+  "crossed_close_recorded": 1794,
+  "percent_source_crossed_opens": 8.479,
+  "frozen_quality_1percent_gate_passed": false,
+  "manifest_sha256": "a79caff8d4807bc2ec9074a3d7ed278fa1abffd8bbb950089bd9af21d41e4d41",
+  "missing_week_urls": [
+    "https://candledata.fxcorporate.com/H1/USDJPY/2019/1.csv.gz",
+    "https://candledata.fxcorporate.com/H1/USDJPY/2020/1.csv.gz"
+  ],
+  "license_boundary": "No FXCM raw price bars republished; 207 original gzip source SHA-256 URLs retained in GitHub Actions run logs",
+  "hypotheses": [
+    "Tokyo 09:00–10:00 JST long USDJPY with reverse short control",
+    "London fixing 16:00–17:00 Europe/London short USDJPY with reverse long control"
+  ],
+  "scenarios": [
+    {
+      "model": "TOKYO_PREFIX",
+      "direction": "ORIGINAL",
+      "extra_slippage_pips_per_side": "0",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 882,
+      "annual_events": {
+        "2017": 217,
+        "2018": 220,
+        "2019": 220,
+        "2020": 225
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.04823079071271391745984813885",
+        "2018": "-0.1999862695049360046268650711",
+        "2019": "-0.1607122799434148538664874381",
+        "2020": "-0.1349362267257100078958985558"
+      },
+      "mean_net_usd_per_event": "-0.1362589721956699101291403324",
+      "profit_factor": "0.7148030373049995460510022865",
+      "win_rate_percent": "46.03174603174603",
+      "stops": 4,
+      "modelled_reserve_overrun": 1,
+      "exclusions": {
+        "missing_start_or_exit": 159,
+        "settled": 882,
+        "wide_entry_spread": 3
+      }
+    },
+    {
+      "model": "TOKYO_PREFIX",
+      "direction": "ORIGINAL",
+      "extra_slippage_pips_per_side": "1",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 882,
+      "annual_events": {
+        "2017": 217,
+        "2018": 220,
+        "2019": 220,
+        "2020": 225
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.2265415552704871872036580123",
+        "2018": "-0.3809625761220856267860189909",
+        "2019": "-0.3474358967681034603190965471",
+        "2020": "-0.3224380280112189657004395916"
+      },
+      "mean_net_usd_per_event": "-0.3196777072925868322776849388",
+      "profit_factor": "0.4528887239831390870629502234",
+      "win_rate_percent": "38.435374149659864",
+      "stops": 5,
+      "modelled_reserve_overrun": 1,
+      "exclusions": {
+        "missing_start_or_exit": 159,
+        "settled": 882,
+        "wide_entry_spread": 3
+      }
+    },
+    {
+      "model": "TOKYO_PREFIX",
+      "direction": "ORIGINAL",
+      "extra_slippage_pips_per_side": "2",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 882,
+      "annual_events": {
+        "2017": 217,
+        "2018": 220,
+        "2019": 220,
+        "2020": 225
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.4048526070207747143244963513",
+        "2018": "-0.5619391519764447794516322764",
+        "2019": "-0.5309229841397085276980186645",
+        "2020": "-0.5396095459997733440969751969"
+      },
+      "mean_net_usd_per_event": "-0.5098580878900349693913359812",
+      "profit_factor": "0.2805648280952807558463696871",
+      "win_rate_percent": "30.385487528344672",
+      "stops": 7,
+      "modelled_reserve_overrun": 1,
+      "exclusions": {
+        "missing_start_or_exit": 159,
+        "settled": 882,
+        "wide_entry_spread": 3
+      }
+    },
+    {
+      "model": "TOKYO_PREFIX",
+      "direction": "REVERSE_CONTROL",
+      "extra_slippage_pips_per_side": "0",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 882,
+      "annual_events": {
+        "2017": 217,
+        "2018": 220,
+        "2019": 220,
+        "2020": 225
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.2952426556377751565421283483",
+        "2018": "-0.116098090811486621037932932",
+        "2019": "-0.15877947242838886048820205",
+        "2020": "-0.2609191843710498470665419517"
+      },
+      "mean_net_usd_per_event": "-0.2077636470177506014686660848",
+      "profit_factor": "0.6077594234880537188089932882",
+      "win_rate_percent": "41.156462585034014",
+      "stops": 12,
+      "modelled_reserve_overrun": 2,
+      "exclusions": {
+        "missing_start_or_exit": 159,
+        "settled": 882,
+        "wide_entry_spread": 3
+      }
+    },
+    {
+      "model": "TOKYO_PREFIX",
+      "direction": "REVERSE_CONTROL",
+      "extra_slippage_pips_per_side": "1",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 882,
+      "annual_events": {
+        "2017": 217,
+        "2018": 220,
+        "2019": 220,
+        "2020": 225
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.4735598423366787503347735083",
+        "2018": "-0.2970741423179623658011641763",
+        "2019": "-0.3422687148844540051115561638",
+        "2020": "-0.448455505492781005932166452"
+      },
+      "mean_net_usd_per_event": "-0.3903859445662886811317253694",
+      "profit_factor": "0.3947139890374698524313493084",
+      "win_rate_percent": "33.333333333333336",
+      "stops": 12,
+      "modelled_reserve_overrun": 2,
+      "exclusions": {
+        "missing_start_or_exit": 159,
+        "settled": 882,
+        "wide_entry_spread": 3
+      }
+    },
+    {
+      "model": "TOKYO_PREFIX",
+      "direction": "REVERSE_CONTROL",
+      "extra_slippage_pips_per_side": "2",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 882,
+      "annual_events": {
+        "2017": 217,
+        "2018": 220,
+        "2019": 220,
+        "2020": 225
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.6536896900459445701148431396",
+        "2018": "-0.4780504208802546223843080159",
+        "2019": "-0.52575819497734928351342292",
+        "2020": "-0.6359921879918414340399915604"
+      },
+      "mean_net_usd_per_event": "-0.5734544223659945052963944077",
+      "profit_factor": "0.2580234894193087995743720583",
+      "win_rate_percent": "27.43764172335601",
+      "stops": 13,
+      "modelled_reserve_overrun": 2,
+      "exclusions": {
+        "missing_start_or_exit": 159,
+        "settled": 882,
+        "wide_entry_spread": 3
+      }
+    },
+    {
+      "model": "LONDON_POSTFIX",
+      "direction": "ORIGINAL",
+      "extra_slippage_pips_per_side": "0",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 782,
+      "annual_events": {
+        "2017": 201,
+        "2018": 214,
+        "2019": 176,
+        "2020": 191
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.1760022145446280522809444690",
+        "2018": "-0.2032878137331965272359733913",
+        "2019": "-0.2166785246934319681896234962",
+        "2020": "-0.2315539568079374567971077817"
+      },
+      "mean_net_usd_per_event": "-0.2061921526326526547143087789",
+      "profit_factor": "0.5637784687446612573086065993",
+      "win_rate_percent": "37.21227621483376",
+      "stops": 6,
+      "modelled_reserve_overrun": 2,
+      "exclusions": {
+        "missing_start_or_exit": 262,
+        "settled": 782
+      }
+    },
+    {
+      "model": "LONDON_POSTFIX",
+      "direction": "ORIGINAL",
+      "extra_slippage_pips_per_side": "1",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 782,
+      "annual_events": {
+        "2017": 201,
+        "2018": 214,
+        "2019": 176,
+        "2020": 191
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.3542986580946937333718741658",
+        "2018": "-0.3843685881338811494202805274",
+        "2019": "-0.4000611516127746337054192195",
+        "2020": "-0.4191290063116421145576915490"
+      },
+      "mean_net_usd_per_event": "-0.3886615230525012606091555081",
+      "profit_factor": "0.3459467488687588089395158279",
+      "win_rate_percent": "30.17902813299233",
+      "stops": 6,
+      "modelled_reserve_overrun": 2,
+      "exclusions": {
+        "missing_start_or_exit": 262,
+        "settled": 782
+      }
+    },
+    {
+      "model": "LONDON_POSTFIX",
+      "direction": "ORIGINAL",
+      "extra_slippage_pips_per_side": "2",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 782,
+      "annual_events": {
+        "2017": 201,
+        "2018": 214,
+        "2019": 176,
+        "2020": 191
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.5325954201995699271725247920",
+        "2018": "-0.5654495486460320484488365252",
+        "2019": "-0.5834441162983916439755152188",
+        "2020": "-0.6136256004634477141854029288"
+      },
+      "mean_net_usd_per_event": "-0.5728216586028131157018300992",
+      "profit_factor": "0.2145075679131020425167986265",
+      "win_rate_percent": "23.529411764705884",
+      "stops": 7,
+      "modelled_reserve_overrun": 2,
+      "exclusions": {
+        "missing_start_or_exit": 262,
+        "settled": 782
+      }
+    },
+    {
+      "model": "LONDON_POSTFIX",
+      "direction": "REVERSE_CONTROL",
+      "extra_slippage_pips_per_side": "0",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 782,
+      "annual_events": {
+        "2017": 201,
+        "2018": 214,
+        "2019": 176,
+        "2020": 191
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.2482017722810568762007664112",
+        "2018": "-0.1096147331312406283067464440",
+        "2019": "-0.09506479445770030605421911716",
+        "2020": "-0.1395620770720843758483846793"
+      },
+      "mean_net_usd_per_event": "-0.1492760481635566447910253529",
+      "profit_factor": "0.6617069860159209322000968250",
+      "win_rate_percent": "44.373401534526856",
+      "stops": 9,
+      "modelled_reserve_overrun": 5,
+      "exclusions": {
+        "missing_start_or_exit": 262,
+        "settled": 782
+      }
+    },
+    {
+      "model": "LONDON_POSTFIX",
+      "direction": "REVERSE_CONTROL",
+      "extra_slippage_pips_per_side": "1",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 782,
+      "annual_events": {
+        "2017": 201,
+        "2018": 214,
+        "2019": 176,
+        "2020": 191
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.4265016722969064279559565942",
+        "2018": "-0.2906956226372520367402549917",
+        "2019": "-0.2784472324604212361724629830",
+        "2020": "-0.3271275338557738397680613505"
+      },
+      "mean_net_usd_per_event": "-0.3317439530121957402092264022",
+      "profit_factor": "0.3996836748710498813634977980",
+      "win_rate_percent": "33.887468030690535",
+      "stops": 9,
+      "modelled_reserve_overrun": 5,
+      "exclusions": {
+        "missing_start_or_exit": 262,
+        "settled": 782
+      }
+    },
+    {
+      "model": "LONDON_POSTFIX",
+      "direction": "REVERSE_CONTROL",
+      "extra_slippage_pips_per_side": "2",
+      "scheduled_opportunities": 1044,
+      "settled_hypothetical_events": 782,
+      "annual_events": {
+        "2017": 201,
+        "2018": 214,
+        "2019": 176,
+        "2020": 191
+      },
+      "annual_mean_net_usd_per_event": {
+        "2017": "-0.6048018754911881763508752184",
+        "2018": "-0.4717768593130000008324703621",
+        "2019": "-0.4618299626064652925363002638",
+        "2020": "-0.5146934196187850639598098309"
+      },
+      "mean_net_usd_per_event": "-0.5142122013205072408278607412",
+      "profit_factor": "0.2444960782472298066031491582",
+      "win_rate_percent": "25.319693094629155",
+      "stops": 9,
+      "modelled_reserve_overrun": 5,
+      "exclusions": {
+        "missing_start_or_exit": 262,
+        "settled": 782
+      }
+    }
+  ],
+  "verdict": "NO_GO_ALL_12_NEGATIVE_AND_SOURCE_QUALITY_8_48PCT_CROSSED_OPENS_INVALID_FOR_PROMOTION",
+  "statistical_limitations": [
+    "Same source years heavily previously exposed; 0 out-of-sample days",
+    "Not the same broker feed as FundedNext; FXCM 'lowest Active Trader spreads' are indicative",
+    "No tick sequence of stops; conservative H1 bar extremes proxy fill",
+    "No shared account / funded equity path simulated",
+    "2 missing weekly source files; positive quote anomalies widespread",
+    "Provisional $0.14 per 0.01 lot roundtrip commission and 0/1/2 pip extra slip per side, swap not relevant to one-hour hold"
+  ],
+  "funded_deployment": "NO_GO"
+}
