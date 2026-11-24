@@ -218,6 +218,9 @@ def simulate(books,all_candidates,slip,*,opposite=False):
         if not window["admitted"]:
             rejects["pre_entry_weekend_blackout"]+=1
             continue
+        if risk_day(cand.ts+HOLD_HOURS*HOUR)!=d:
+            rejects["risk_day_reset_crossing"]+=1
+            continue
         entry=booksym.get(cand.ts)
         if entry is None:
             rejects["missing_next_hour_entry"]+=1
