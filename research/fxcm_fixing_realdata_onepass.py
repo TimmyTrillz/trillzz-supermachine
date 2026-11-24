@@ -86,8 +86,8 @@ def parse_week(zipped,year,week):
             raise ValueError("non-positive/nonfinite bar price")
         if not(bl<=min(bo,bc)<=max(bo,bc)<=bh and
                al<=min(ao,ac)<=max(ao,ac)<=ah and
-               bo<ao and bc<ac):
-            raise ValueError(f"invalid within-side OHLC/crossed opening or closing quote at {t.isoformat()}: Bid={bo},{bh},{bl},{bc}; Ask={ao},{ah},{al},{ac}")
+               bo<ao):
+            raise ValueError(f"invalid within-side OHLC/crossed OPENING quote at {t.isoformat()}: Bid={bo},{bh},{bl},{bc}; Ask={ao},{ah},{al},{ac}")
         seen.append(Bar(t,*p))
     if not seen:
         raise ValueError(f"no in-year H1 bars for {year}/W{week}")
@@ -229,7 +229,7 @@ def report(books,sources,years):
         "literature":"https://doi.org/10.1111/jofi.13306",
         "hypotheses":"Tokyo 09:00-10:00 JST USDJPY long; London 16:00-17:00 local USDJPY short; original and reversed controls; fixed 40pip stop, 0/1/2 adverse per-side slip",
         "source_years":list(years),"raw_H1_bar_count":len(books),
-        "compressed_weekly_source_count":len(sources),"first":min(books).isoformat(),"last":max(books).isoformat(),
+        "compressed_weekly_source_count":len(sources),"source_crossed_bid_ask_close_count":sum(b.bc>=b.ac for b in books.values()),"first":min(books).isoformat(),"last":max(books).isoformat(),
         "original_gzip_sha256_manifest":sources,
         "warning":"Overlapping hypothesis families; no firm rule or broker fill claims; worst H1 adverse stop fill proxy; no swap due intraday no day rollover; vendor ActiveTrader indicative quotes are not FundedNext spreads; exposed 2017-20 development",
         "scenarios":evaluate(books,years),
