@@ -1,0 +1,16 @@
+2026-11-24, TRILLZZ demo-only prospective tick reference engineering
+Local execution: PYTHONPATH=/mnt/data/trillzz_local python -B -m unittest discover -s /mnt/data/trillzz_local/tests -v
+Python tests: 11 passed, 0 failed, 0 skipped, all handcrafted synthetic records.
+Covered: bid/ask exact match, callback coalescing (permissive subsequence, not guaranteed callback completeness), timestamps/out-of-order, differing flags, duplicate ms, empty input, pre-2026-11-20 rejection, CSV roundtrip, non-finite prices.
+Exact local tested and REMOTE Git blob hashes matched:
+  8ae6aec3074d77420cf1b0ffb5bef9cc1aa74594 research/demo_tick_subsequence.py
+  0c4db2116a09f4b4bd06cf9a01872a497bfc3f23 tests/test_demo_tick_subsequence.py
+Source SHA256:
+  89fecec270b5c81f37f7e6d8eb5d073b6354245045e36b483c367141940a4592 research/demo_tick_subsequence.py
+  dcff681dda82bb43e5fb25a02c41cb3b24942a02a784e89b479fe0e73db9f589 tests/test_demo_tick_subsequence.py
+MT5 TrillzzDemoTickReferenceExport.mq5: source authored, NATIVE UNCOMPILED.
+REFERENCE DEMO REAL TICKS EXPORTED: NO.
+REAL-TICK NATIVE STRATEGY TESTER: NOT RUN.
+ORIGINAL TICK PROVIDER INDEPENDENCE: NO.
+PROFITABILITY ALPHA: NONE VERIFIED.
+FUNDED DEPLOYMENT: NO-GO.
