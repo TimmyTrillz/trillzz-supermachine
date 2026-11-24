@@ -1,0 +1,154 @@
+{
+  "experiment": "ISSUE24_USD_H1_TWO_LEG_LEAD_WEEKEND_ADMISSION_V2",
+  "evidence_type": "USER_PROVIDED_LOCAL_WINDOWS_REPORT_PRIVATE_RAW_JSON_NOT_AVAILABLE_TO_THIS_CHAT",
+  "archive": "EV Trading Labs attributed 12 member H1 AUDUSD USDJPY USDCHF 2017-2020",
+  "source_member_count": 12,
+  "common_valid_hours": 24918,
+  "signals_before_admission": 560,
+  "all_unresolved_positions": 0,
+  "quote_source_clock": "EV provider documentation says UTC Unix seconds at H1 bar open; winter/summer observed session boundaries consistent; exact historic broker sessions unverified",
+  "provisional_commission_rt_at_001_lot_usd": 0.14,
+  "scenario_rows": [
+    {
+      "variant": "original",
+      "slip_each_side_pips": 0,
+      "trades_per_year": [
+        134,
+        110,
+        100,
+        25
+      ],
+      "settled_trades": 369,
+      "net_usd": "-64.54",
+      "reported_expectancy_per_trade_usd": "-0.175",
+      "profit_factor": "0.701",
+      "win_rate_pct": "40.7",
+      "realized_drawdown_usd": "72.06",
+      "conservative_intrabar_marked_drawdown_usd": "72.06",
+      "stop_count": 4,
+      "rejected_signals": 191,
+      "halt_reason": "reserve_overrun",
+      "pre_entry_weekend_vetoes": 22
+    },
+    {
+      "variant": "original",
+      "slip_each_side_pips": 1,
+      "trades_per_year": [
+        134,
+        110,
+        100,
+        25
+      ],
+      "settled_trades": 369,
+      "net_usd": "-139.68",
+      "reported_expectancy_per_trade_usd": "-0.379",
+      "profit_factor": "0.467",
+      "win_rate_pct": "35.5",
+      "realized_drawdown_usd": "146.00",
+      "conservative_intrabar_marked_drawdown_usd": "146.00",
+      "stop_count": 5,
+      "rejected_signals": 191,
+      "halt_reason": "reserve_overrun",
+      "pre_entry_weekend_vetoes": 22
+    },
+    {
+      "variant": "original",
+      "slip_each_side_pips": 2,
+      "trades_per_year": [
+        134,
+        110,
+        11,
+        0
+      ],
+      "settled_trades": 255,
+      "net_usd": "-144.00",
+      "reported_expectancy_per_trade_usd": "-0.565",
+      "profit_factor": "0.322",
+      "win_rate_pct": "30.6",
+      "realized_drawdown_usd": "149.12",
+      "conservative_intrabar_marked_drawdown_usd": "150.57",
+      "stop_count": 3,
+      "rejected_signals": 305,
+      "halt_reason": "none",
+      "pre_entry_weekend_vetoes": 27
+    },
+    {
+      "variant": "opposite",
+      "slip_each_side_pips": 0,
+      "trades_per_year": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "settled_trades": 72,
+      "net_usd": "-28.14",
+      "reported_expectancy_per_trade_usd": "-0.391",
+      "profit_factor": "0.474",
+      "win_rate_pct": "38.9",
+      "realized_drawdown_usd": "28.14",
+      "conservative_intrabar_marked_drawdown_usd": "28.14",
+      "stop_count": 2,
+      "rejected_signals": 488,
+      "halt_reason": "reserve_overrun",
+      "pre_entry_weekend_vetoes": 5
+    },
+    {
+      "variant": "opposite",
+      "slip_each_side_pips": 1,
+      "trades_per_year": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "settled_trades": 72,
+      "net_usd": "-42.54",
+      "reported_expectancy_per_trade_usd": "-0.591",
+      "profit_factor": "0.321",
+      "win_rate_pct": "31.9",
+      "realized_drawdown_usd": "42.54",
+      "conservative_intrabar_marked_drawdown_usd": "42.54",
+      "stop_count": 2,
+      "rejected_signals": 488,
+      "halt_reason": "reserve_overrun",
+      "pre_entry_weekend_vetoes": 5
+    },
+    {
+      "variant": "opposite",
+      "slip_each_side_pips": 2,
+      "trades_per_year": [
+        72,
+        0,
+        0,
+        0
+      ],
+      "settled_trades": 72,
+      "net_usd": "-56.94",
+      "reported_expectancy_per_trade_usd": "-0.791",
+      "profit_factor": "0.199",
+      "win_rate_pct": "23.6",
+      "realized_drawdown_usd": "56.94",
+      "conservative_intrabar_marked_drawdown_usd": "56.94",
+      "stop_count": 2,
+      "rejected_signals": 488,
+      "halt_reason": "reserve_overrun",
+      "pre_entry_weekend_vetoes": 5
+    }
+  ],
+  "unresolved_per_run": 0,
+  "stress_special": {
+    "slip2_original_reserve_notional_blocked": 158,
+    "slip2_original_no_permanent_halt": true,
+    "need_equity_path_for_floor_check": true
+  },
+  "limitations": [
+    "No original EV provider compressed SHA authentication",
+    "Intrahour actual quote sequence and real broker stop fills unavailable",
+    "All data already development exposed",
+    "Real account equity intrabar floor and max-day loss not independently reconstructed from private ledger"
+  ],
+  "decision": "PERMANENT_NO_GO_FOR_FROZEN_USD_LEAD_V2",
+  "positive_alpha_validated": false,
+  "funded_deployment": "NO_GO"
+}
