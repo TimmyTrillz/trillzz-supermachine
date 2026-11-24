@@ -289,6 +289,11 @@ def simulate(books,all_candidates,slip,*,opposite=False):
             pnl=pnl_for_quote(symbol,side,opened,close,slip,b)
             settled=True;end=b.ts;why="next_hour_open_after_3h"
         equity+=pnl
+        # The eventual executable exit quote can be worse than any earlier
+        # held-bar extreme (for example, a gap at the scheduled exit open).
+        # Include settled equity in the minimum-mark and marked-drawdown paths.
+        min_mark_equity=min(min_mark_equity,equity)
+        max_intrabar_dd=max(max_intrabar_dd,peak-equity)
         peak=max(peak,equity)
         max_realized_dd=max(max_realized_dd,peak-equity)
         if pnl<0:
