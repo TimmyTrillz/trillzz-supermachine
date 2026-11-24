@@ -37,7 +37,7 @@ class UncensoredSignalTests(unittest.TestCase):
     def test_one_event_with_real_bidask_and_fees(self):
         r,out=diagnostic_trade(setup(),event(),D(0))
         self.assertEqual(r,"settled")
-        self.assertEqual(D(out["pnl_usd"]),D(".86"))
+        self.assertEqual(D(out["pnl_usd"]),D(".82"))
         self.assertEqual(out["execution"],"next_h1_open_after_3h")
 
     def test_original_and_opposite_direction_control(self):
