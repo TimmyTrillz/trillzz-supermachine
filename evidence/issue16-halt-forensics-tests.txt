@@ -1,0 +1,13 @@
+Local forensic regression log — 2026-11-24
+Directory: /mnt/data/issue16_dev (synthetic tests only, NOT real owner data)
+Command: PYTHONPATH=/mnt/data/issue16_dev python -B -m unittest discover -s /mnt/data/issue16_dev/tests -v
+RESULT: Ran 12 tests in 0.039s — OK, 12 passed, 0 failures, 0 skipped.
+Test cases: exact ledger reconciliation with repeated quote-halt warnings, distinct bad-quote runs, non-exclusive per-side age causes, absence or alteration of halt events, missing or reordered close/entry tick, malformed CSV header/ledger events, native event date fence, genuinely crossed quote classification.
+Source SHA-256:
+c2cb70abf39f5916ea9f0cd485acaa88adb938daddaa9c3e4248e6b08fbed061  research/real_tick_halt_audit.py
+9e0a18c8a46066abdb0b8bc3693c2be784cc93d32880341d1903ca47e78d22f0  tests/test_real_tick_halt_audit.py
+Source Git blob hashes on GitHub:
+bc7ea846712a685a27210f227c5da3ad7ca2caa2 research/real_tick_halt_audit.py
+f2a73918ae1f281be57af74cd95b76278dbe59b3 tests/test_real_tick_halt_audit.py
+Native real-tick owner reported: 937 quote_halt events; 1 open and 1 close_halt; 939 records; full callback tape 261385.
+Actual native files under Windows C: inaccessible here. NO claim of executed forensic report on those real files; 937 real events have NOT been classified by our new tool. Native EA/source unchanged. Funded deployment NO_GO. After-cost alpha not validated.
