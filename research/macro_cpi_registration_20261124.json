@@ -1,0 +1,63 @@
+{
+  "id": "CPI-CORE-MOM-20261210-ONE-EVENT-PILOT",
+  "status": "PRE_REGISTERED_SOURCE_GATE_ONLY_NO_FORECAST_VINTAGE_YET",
+  "registered_date_utc": "2026-11-24",
+  "event": {
+    "event_id": "BLS-CPI-CORE-MOM-2026-11-20261210",
+    "indicator": "US_CORE_CPI_MOM_PERCENT_CHANGE",
+    "reference_period": "November 2026",
+    "scheduled_public_release_utc": "2026-12-10T13:30:00Z",
+    "official_schedule": "https://www.bls.gov/schedule/2026/12_sched.htm?view=full",
+    "actual_source": "https://www.bls.gov/news.release/cpi.htm"
+  },
+  "forecast": {
+    "type": "SURVEY_CONSENSUS_ONLY",
+    "value_units": "percentage points, seasonally adjusted monthly core CPI change",
+    "snapshot_deadline_utc": "2026-12-10T12:30:00Z",
+    "must_have": [
+      "provider publication timestamp earlier than snapshot capture",
+      "provider URL and original bytes SHA256",
+      "GitHub immutable pre-release archive commit independently dated before event",
+      "exact metric, unit, survey scope and as-published reference period",
+      "proven independently authenticated MT5 server clock to UTC mapping"
+    ],
+    "candidate_provider_not_authorized": "https://tradingeconomics.com/api/calendar.aspx",
+    "provider_access_verified": false,
+    "forecast_vintage_acquired": false,
+    "alternative_cleveland_fed_nowcast_is_not_consensus": true
+  },
+  "frozen_exploratory_hypothesis": {
+    "symbol": "AUDUSD",
+    "forecast_surprise_threshold_absolute_percentage_points": "0.10",
+    "surprise_direction": "Core CPI MoM actual - archived survey consensus >= +0.10 pp -> short AUDUSD; <= -0.10 pp -> long AUDUSD; otherwise abstain",
+    "spread_gate_max_pips": "0.8",
+    "entry_window_utc": "T+6 to T+8 minutes after the scheduled announcement, only after verified public actual observed",
+    "other_high_impact_usd_news_during_hold": "abstain",
+    "exit": "one hour after simulated entry or hard 40-pip stop, whichever is first",
+    "position": "0.01 lots AUDUSD, one at a time, USD notional <=1000",
+    "risk": "max $12.50/0.25% equity per stop, $50 internal daily pause, $4850 internal equity floor; stress reserve at least $6.54 including 2 pip adverse fill slippage each side, 20 pip gap buffer and $0.14 commission",
+    "costs": "observed Bid/Ask, provisional $0.14 round trip commission and independent 0/1/2 pip slippage per side; no swap assumed for one hour",
+    "event_outcome_research": "unobservable as of registration. Never use the Nov 23 fixed-hour tape as a surrogate event-day result.",
+    "no_actual_order_execution": true
+  },
+  "controls": [
+    "same-day random signed direction drawn before release conditional on passing same spread gate",
+    "same-clock fixed long and short hypothetical controls",
+    "matched non-event day at same time-of-day, unavailable until future independent data captured"
+  ],
+  "research_gates": {
+    "one_release_not_enough_for_expectancy": true,
+    "event_day_bootstrap_unit": "distinct release days, not individual tick callbacks",
+    "no_live_or_funded_trade": true,
+    "positive_after_cost_edge_not_established": true,
+    "separate_account_feasibility_gate_required": true,
+    "funded_news_rule": "FundedNext funded account currently counts only 40% profit of correlated high-impact trades executed within +/- 5min, with losses 100%; a T+6 entry is a conservative intended avoidance; reverify policy before approval. Challenge not subject to this rule.",
+    "funded_ea_permission": "exact enrolled account and any required EA add-on must be verified"
+  },
+  "disallowed": [
+    "any result backfill from 2021+ sealed prior strategy history",
+    "live order APIs",
+    "unverified after-the-fact forecast",
+    "optimizing on 2026-11-23 hindsight cost curve"
+  ]
+}
