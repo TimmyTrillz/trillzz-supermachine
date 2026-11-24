@@ -1,0 +1,24 @@
+ISSUE #19 POINT-IN-TIME MACRO EVIDENCE GATE — LOCAL EXECUTION 2026-11-24
+
+Host: Python 3.11+ container, not local Windows MT5.
+Command: PYTHONPATH=/mnt/data/trillzz_issue19 python -B -W error -m unittest discover -s /mnt/data/trillzz_issue19/tests -v
+Result: 18/18 PASS, 0 failures, 0 skips, 0 Python warnings.
+
+Exact tested and GitHub published source:
+research/macro_pit_gate.py
+  sha256 69605b5c5f90ceaea0e181bd2d311d5cd2f5d6d83b3cf1d8ccfe165f8a497e37
+  git_blob 526e71614a675928a41c36e9df74ccada16fc5e7
+tests/test_macro_pit_gate.py
+  sha256 0f1746bec439e92e2c78889d0a466bc836d38d8f4de03238a024f77b7602f4c8
+  git_blob 8a12c88bca76d968480e2eafaad8a91cf32f99d5
+
+18 synthetic cases: pre-release time and SHA requirements, nowcast/consensus distinction, source clock evidence, 6-minute news-time gate, 0.8-pip spread, frozen signed +/-0.10 pp threshold, no surprise/abstention, notional cap, official-publication chronology, competing news exclusion, one-hour theoretical exit, $6.54 stressed risk reserve, 12-event yearly income capacity math.
+
+Source external verification:
+Official 2026 BLS December schedule: CPI November data Dec 10 08:30 ET = 13:30 UTC.
+FundedNext help: challenge not subject to News Reward Share; funded account +/-5 mins correlated high impact receives only 40% of profitable news trade reward credit; losses 100%.
+Trading Economics advertises PIT calendar and survey consensus but ACTUAL authorized authenticated vintage NOT ACQUIRED.
+Cleveland Fed nowcast is not survey consensus.
+Original owner MetaQuotes-Demo tick tape and Windows market data NOT examined by this source gate, no new real data test.
+
+NO verified consensus forecast, no event P/L, no live or funded orders, no validated alpha. V2/V3 sources preserved. FROZEN rule is prospective one-event exploratory pilot only, not independently vetted account strategy.
