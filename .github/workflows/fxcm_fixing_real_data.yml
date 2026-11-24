@@ -1,0 +1,30 @@
+name: Real FXCM fixing calendar flow - PREEXPOSED DEV only
+on:
+  push:
+    branches:
+      - research/fx-fixing-realdata-20261124
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  run-one-frozen-real-data-study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Frozen logic and pricing regression tests
+        run: python -B -m unittest tests.test_fxcm_fixing_realdata_onepass -v
+      - name: ACTUAL FXCM 2017-2020 source Bid-Ask H1 research, 12 scenarios
+        run: |
+          python -B -m research.fxcm_fixing_realdata_onepass --start-year 2017 --end-year 2020 --workers 10 > /tmp/fix_results.txt
+          grep '^TRILLZZ_REAL_DATA_RESULT=' /tmp/fix_results.txt
+          grep '^DEVELOPMENT_SCREEN_COMPLETE' /tmp/fix_results.txt
+          # Weekly source hashes stay as private runner job output rather than
+          # committing licensed raw FXCM source bars.
+          echo "Source weekly gzip SHA-256s retained for this run:"
+          grep '^FXCM_WEEKLY_MANIFEST=' /tmp/fix_results.txt
