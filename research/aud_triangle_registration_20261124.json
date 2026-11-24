@@ -1,0 +1,44 @@
+{
+  "id": "AUD_TRIANGLE_LEAD_CAPACITY_V1",
+  "registered_date_utc": "2026-11-24",
+  "status": "PREREGISTERED_PROSPECTIVE_CAPACITY_ONLY",
+  "source": "One MetaQuotes-Demo MT5 terminal, three independently preserved COPY_TICKS_ALL bid/ask streams: AUDUSD, AUDJPY, USDJPY; exact source file SHA-256 and matching server clock; no tick history before the 2026-11-25 numeric server-epoch cutoff",
+  "not_same_as": "Rejected H4 relative strength; cross-rate executable-side implied quote and short-lag direct quote response rather than 4H directional rank",
+  "causality": {
+    "implied_AUDUSD_bid": "AUDJPY_bid / USDJPY_ask",
+    "implied_AUDUSD_ask": "AUDJPY_ask / USDJPY_bid",
+    "long_lead_trigger": "implied_bid - direct_AUDUSD_ask >= 2.0 pips",
+    "short_lead_trigger": "direct_AUDUSD_bid - implied_ask >= 2.0 pips",
+    "event": "only single AUDJPY or USDJPY quote-change event at a unique server millisecond; skip all groups with equal timestamp across symbols; the direct AUDUSD quote and other leg must strictly precede the trigger",
+    "timestamp_age_max_ms": 250,
+    "source_clock_to_UTC_verified": false,
+    "live_arrival_order_verified": false,
+    "lag_before_hypothetical_AUDUSD_entry_ms": 1000,
+    "max_time_wait_for_first_direct_quote_after_lag_ms": 500,
+    "response_window_from_delayed_entry_ms": 60000,
+    "max_time_wait_for_exit_quote_ms": 500,
+    "cooldown_after_accepted_signal_ms": 300000,
+    "direct_quote_execution": "buy at delayed AUDUSD Ask, sell at delayed AUDUSD Bid; exit at adverse opposite side; extra 0/1/2pip per side sensitivity",
+    "commission_roundtrip_at_001_lot_usd": "0.14",
+    "units_AUD": 1000,
+    "max_notional_USD": "1000",
+    "stop_loss_and_full_account_risk_modeled": false,
+    "required_safety_before_any_trade": "40 pip hard stop, $12.50/0.25% cap, $50 daily, $4850 equity floor, $1000 notional, one position, news bans if relevant, independent heartbeat and fill reconciliation; no trade order implementation",
+    "day_limit": "First authorized prospective server-epoch day 2026-11-25 numeric cutoff; one-hour test before full-day segments; research only. No sealed strategy history or other user agents' trade outcome data."
+  },
+  "rejection_gates": [
+    "Reject capacity if any source missing, if symbols not on same DEMO server or if timestamp ordering/quote validity fails",
+    "Reject as executable lead if 1-second delayed direct quote is unavailable or candidate disappears before delayed decision, irrespective of signal-time quote crossing",
+    "Reject viable funding route if independent days and eligible opportunities are too rare for $400 target under 0.01 lot and $1000 notional",
+    "Keep execution/alpha unverified if only broker server tick timestamps but no independently recorded UTC and wall-arrival latencies",
+    "No tuning threshold, age, cooldown, lag or response time after observing study day; evaluate complete future independent days, not thousands of dependent tick observations"
+  ],
+  "controls": [
+    "opposite inferred direction on identical admitted events",
+    "same-time fixed always long/short controls with same fill and costs",
+    "shuffle cross pair temporal alignment only on separate predeclared control copy; NEVER use shuffled tapes as authentic quotes"
+  ],
+  "classification": "DATA_PIPELINE_CODE_UNVERIFIED_UNTIL CI_AND_NATIVE; NOT A LIVE FX TRIANGULAR ARBITRAGE BOT",
+  "alpha_validated": false,
+  "funded_deployment": "NO_GO"
+}
