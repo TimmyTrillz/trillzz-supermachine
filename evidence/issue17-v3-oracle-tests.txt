@@ -1,0 +1,28 @@
+TRILLZZ V3 tick-snapshot validity tests — executed 2026-11-24
+Runner: Linux container, Python 3.11
+Command: PYTHONPATH=/mnt/data/trz_v3 python -B -m unittest discover -s /mnt/data/trz_v3/tests -v
+Result: Ran 14 tests in 0.007s; OK, 14 passed, 0 failures, 0 skips.
+
+Exact tested files verified against published GitHub contents:
+research/v3_tick_oracle.py
+  git_blob=1ade38bdcba8186629b1acf027873c47973c98c5
+  sha256=f001e88c4c76dc2c147098ddfefe6d6790b3ded8b8372ffcc3bbd0016262379b
+tests/test_v3_tick_oracle.py
+  git_blob=ff813efd9356b96724a1439117a77291186ccbe0
+  sha256=58de602c60928eb9e2fd2ba1ebf34a930b9975c0b68f02c427db2df0b81cee21
+mt5/TrillzzPaperReplayV3TickValidity.mq5
+  git_blob=3a31d3e1fd973674e2bf41e2aed083f2ecd5cf55
+  source inspection only; MQL5 NOT COMPILED in this environment.
+
+Test coverage: unchanged but positive uncrossed Bid/Ask >2 seconds; crossed/zero quote faults and one-time halt; terminal unresolved with reserve retained; backward timestamp and irreversible halt; float loss; conservative fixed notional gate; risk-day-independent no-feed-heartbeat inference; native CSV comparator tolerance/error; signal format and protected older data fence.
+
+Evidence status:
+V2 native 2026-11-23 full-day execution 261385 callbacks / 939 events = owner-reported PASS.
+V2 real local 937 quote-halt diagnosis = owner-reported PASS; all 937 valid uncrossed but unchanged-side quotes.
+V3 Python synthetic regressions = executed PASS.
+V3 native MetaEditor compilation = NOT RUN.
+V3 native real tick replay = NOT RUN.
+V3 native event ledger comparison = NOT RUN.
+Real no-new-tick transport/heartbeat verification = NOT IMPLEMENTED.
+FundedNext parity and profitability = NOT VALIDATED.
+No live orders, funding accounts, or risk increases.
