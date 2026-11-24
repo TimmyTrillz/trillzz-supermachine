@@ -47,7 +47,8 @@ def weeks(year):
 def decode_timestamp(value):
     s=value.strip()
     t=None
-    for f in ("%Y-%m-%d %H:%M:%S","%m/%d/%Y %H:%M:%S",
+    for f in ("%Y-%m-%d %H:%M:%S.%f","%m/%d/%Y %H:%M:%S.%f",
+              "%Y-%m-%d %H:%M:%S","%m/%d/%Y %H:%M:%S",
               "%Y-%m-%d %H:%M","%m/%d/%Y %H:%M"):
         try:
             t=datetime.strptime(s,f).replace(tzinfo=UTC)
