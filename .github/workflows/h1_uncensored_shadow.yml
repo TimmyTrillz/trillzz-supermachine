@@ -1,0 +1,21 @@
+name: Issue 26 - signal-only H1 rejection censoring diagnostic
+on:
+  push:
+    branches:
+      - research/issue26-uncensored-signal-diagnostic-20261124
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  shadow-data-free-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify shadow-events cannot be reported as portfolio alpha
+        run: python -B -m unittest tests.test_fx_weekly_admission tests.test_h1_failed_auction_v1 tests.test_h1_failed_auction_uncensored_shadow -v
