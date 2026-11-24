@@ -1,0 +1,21 @@
+name: AUDUSD USDCHF USDJPY H1 failed auction - synthetic code gates
+on:
+  push:
+    branches:
+      - research/issue25-h1-failed-auction-20261124
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Verify no-lookahead, side-based risk and H1 source
+        run: python -B -m unittest tests.test_fx_weekly_admission tests.test_h1_failed_auction_v1 -v
