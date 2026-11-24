@@ -25,13 +25,13 @@ class BatchTests(unittest.TestCase):
         out=evaluate(ts,[s],s.mechanism,D(0))
         self.assertEqual(out["eligible_settled_trades"],1)
         self.assertEqual(out["first_five_development_trades"][0]["entry_ms"],T+61200)
-        self.assertEqual(out["net_usd"],str(D(".82")))
+        self.assertEqual(D(out["net_usd"]),D(".82"))
 
     def test_spread_and_slippage_exact(self):
         s=Signal("barrier_failed_acceptance",T+60000,1,5)
         ts=[q(61200),q(360000+62000,".7010",".7011")]
         out=evaluate(ts,[s],s.mechanism,D(1))
-        self.assertEqual(out["net_usd"],str(D(".62")))
+        self.assertEqual(D(out["net_usd"]),D(".62"))
         self.assertEqual(out["stressed_pretrade_reserve_usd"],str(D("6.34")))
 
     def test_reverse_control_uses_same_signal(self):
@@ -39,15 +39,15 @@ class BatchTests(unittest.TestCase):
         ts=[q(61200),q(360000+62000,".7010",".7011")]
         a=evaluate(ts,[s],s.mechanism,D(0))
         b=evaluate(ts,[s],s.mechanism,D(0),reverse=True)
-        self.assertEqual(a["net_usd"],str(D(".82")))
-        self.assertEqual(b["net_usd"],str(D("-1.24")))
+        self.assertEqual(D(a["net_usd"]),D(".82"))
+        self.assertEqual(D(b["net_usd"]),D("-1.24"))
 
     def test_stop_gap_is_filled_at_adverse_actual_quote(self):
         s=Signal("barrier_failed_acceptance",T+60000,1,15)
         ts=[q(61200),q(65000,".6950",".6951")]
         a=evaluate(ts,[s],s.mechanism,D(0))
         self.assertEqual(a["close_reasons"],{"stop":1})
-        self.assertEqual(a["net_usd"],str(D("-5.18")))
+        self.assertEqual(D(a["net_usd"]),D("-5.18"))
 
     def test_no_delayed_entry_does_not_invent_fill(self):
         s=Signal("barrier_failed_acceptance",T+60000,1,5)
