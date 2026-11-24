@@ -19,7 +19,7 @@ One separate $5,000 virtual account per scenario across all three symbols; 0.01 
 Use the same LOCAL Windows Codex on `LAPTOP-LRE6PSA8`:
 1. Checkout branch `research/issue25-h1-failed-auction-20261124` and read frozen spec `research/h1_failed_auction_registration_20261124.json`. Preserve frozen native V3, Issue23/24 source ZIPs, source member hashes and completed rejected USD-lead report.
 2. Identify the original **existing** EV 12-member H1 ZIP used by prior studies. Require its exact byte SHA-256. Do not substitute a new market-data vendor. Independently verify original local bundle SHA against the original private file. Provider's upstream compressed-file hash remains unverified even if internal members match.
-3. Run all **31** deterministic tests first:
+3. Run all **32** deterministic tests first:
 
 ```powershell
 python -B -m unittest tests.test_fx_weekly_admission tests.test_h1_failed_auction_v1 -v
@@ -37,4 +37,4 @@ Replace placeholders; never claim a placeholder was executed. The loader validat
 6. **Fail quickly and definitively** if any year has fewer than 40 settled trades, if any normal/stressed after-cost expectancy <=0, if opposite is as good/better, if unexplained/unresolved held gaps, or if the risk reserve/floor is breached. NO parameter search or extra clock variants on that same EV tape. If development passes, register truly future untouched data prior to OOS checks; no promotion on 2017–20 alone.
 7. Keep independent Issue #17 future 3-pair tick triangulation separate and continue it when eligible. This new H1 market-structure study is another **single development candidate** under the already heavily tested 2017–20 archive, not a replacement for independent future verification.
 
-**Status:** Module implemented; 31/31 synthetic tests passed CI; actual 2017–20 EV market P/L **NOT YET MEASURED** in the ChatGPT session. Original Issue24 USD-lead permanently rejected. V3 and approved funded account not touched. Funded deployment NO-GO.
+**Status:** Module implemented; 32/32 synthetic tests passed CI; actual 2017–20 EV market P/L **NOT YET MEASURED** in the ChatGPT session. Original Issue24 USD-lead permanently rejected. V3 and approved funded account not touched. Funded deployment NO-GO.
