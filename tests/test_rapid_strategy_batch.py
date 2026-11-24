@@ -9,7 +9,7 @@ from research.rapid_strategy_batch import (
     evaluate,batch,load_ticks,source_sha,FEE_USD,HEADER,
 )
 
-def q(ms,bid=".7000",ask=".7001"):
+def q(ms,bid=".7000",ask=".70004"):
     return Tick(T+ms,D(bid),D(ask))
 
 def mkbar(k,c,hi=None,lo=None,n=10,spread=".3"):
@@ -25,13 +25,13 @@ class BatchTests(unittest.TestCase):
         out=evaluate(ts,[s],s.mechanism,D(0))
         self.assertEqual(out["eligible_settled_trades"],1)
         self.assertEqual(out["first_five_development_trades"][0]["entry_ms"],T+61200)
-        self.assertEqual(out["net_usd"],str(D(".76")))
+        self.assertEqual(out["net_usd"],str(D(".82")))
 
     def test_spread_and_slippage_exact(self):
         s=Signal("barrier_failed_acceptance",T+60000,1,5)
         ts=[q(61200),q(360000+62000,".7010",".7011")]
         out=evaluate(ts,[s],s.mechanism,D(1))
-        self.assertEqual(out["net_usd"],str(D(".56")))
+        self.assertEqual(out["net_usd"],str(D(".62")))
         self.assertEqual(out["stressed_pretrade_reserve_usd"],str(D("6.34")))
 
     def test_reverse_control_uses_same_signal(self):
@@ -39,7 +39,7 @@ class BatchTests(unittest.TestCase):
         ts=[q(61200),q(360000+62000,".7010",".7011")]
         a=evaluate(ts,[s],s.mechanism,D(0))
         b=evaluate(ts,[s],s.mechanism,D(0),reverse=True)
-        self.assertEqual(a["net_usd"],str(D(".76")))
+        self.assertEqual(a["net_usd"],str(D(".82")))
         self.assertEqual(b["net_usd"],str(D("-1.24")))
 
     def test_stop_gap_is_filled_at_adverse_actual_quote(self):
@@ -47,7 +47,7 @@ class BatchTests(unittest.TestCase):
         ts=[q(61200),q(65000,".6950",".6951")]
         a=evaluate(ts,[s],s.mechanism,D(0))
         self.assertEqual(a["close_reasons"],{"stop":1})
-        self.assertEqual(a["net_usd"],str(D("-5.24")))
+        self.assertEqual(a["net_usd"],str(D("-5.18")))
 
     def test_no_delayed_entry_does_not_invent_fill(self):
         s=Signal("barrier_failed_acceptance",T+60000,1,5)
@@ -63,7 +63,7 @@ class BatchTests(unittest.TestCase):
 
     def test_notional_cap(self):
         s=Signal("barrier_failed_acceptance",T+60000,1,5)
-        a=evaluate([q(61200,"1.1000","1.1001")],[s],s.mechanism,D(0))
+        a=evaluate([q(61200,"1.1000","1.10004")],[s],s.mechanism,D(0))
         self.assertEqual(a["rejected"]["notional"],1)
 
     def test_no_double_position_overlaps(self):
@@ -120,8 +120,8 @@ class BatchTests(unittest.TestCase):
             f=Path(temp)/"a.csv"
             with f.open("w",newline="") as h:
                 w=csv.writer(h,delimiter=";");w.writerow(HEADER)
-                w.writerow((T,".7",".7001",1,1,1))
-                w.writerow((T-1,".7",".7001",1,1,1))
+                w.writerow((T+2,".7",".7001",1,1,1))
+                w.writerow((T+1,".7",".7001",1,1,1))
             digest=source_sha(f)
             with self.assertRaisesRegex(ValueError,"backwards"):
                 load_ticks(f,expected_sha=digest,expected_count=2)
