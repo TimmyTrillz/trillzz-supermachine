@@ -141,7 +141,7 @@ def fetch_all(years=YEARS,workers=10):
             raw_bars[b.ts]=b
     excluded=sum(s["invalid_crossed_open_rows_excluded"] for s in sources)
     missing=sum(s["status"]=="source_404_missing" for s in sources)
-    if missing>D(len(sources))*.05:
+    if missing>D(len(sources))*D(".05"):
         raise ValueError("FXCM data quality failure: >5% weekly source files unavailable")
     if excluded>len(raw_bars)*D(".01"):
         raise ValueError("FXCM source quality failure: >1% opening quote rows crossed")
