@@ -86,8 +86,8 @@ def parse_week(zipped,year,week):
             raise ValueError("non-positive/nonfinite bar price")
         if not(bl<=min(bo,bc)<=max(bo,bc)<=bh and
                al<=min(ao,ac)<=max(ao,ac)<=ah and
-               bo<ao and bc<ac and bh<=ah and bl<=al):
-            raise ValueError("invalid/crossed price sides")
+               bo<ao and bc<ac):
+            raise ValueError("invalid within-side OHLC or crossed open/close prices")
         seen.append(Bar(t,*p))
     if not seen:
         raise ValueError(f"no in-year H1 bars for {year}/W{week}")
