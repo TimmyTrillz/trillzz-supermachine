@@ -1,0 +1,19 @@
+{
+  "id": "H1_PRIOR_12H_FAILED_AUCTION_V1",
+  "registered_utc_date": "2026-11-24",
+  "data": "Same already inspected EV Trading Labs attributed 12 member H1 bid+ask OHLC development archive AUDUSD USDCHF USDJPY 2017–2020, NOT reserved holdout",
+  "source_quality": "Exact ZIP SHA-256 provided by local owner, exact 12 member list + licensed source manifest, chronological positive bid+ask OHLC, UTC schema explicitly verified; source compressed provider original signatures still unverified",
+  "mechanism": "Intra-hour liquidity runs a prior 12-contiguous-H1-bar range extreme and then fails to maintain acceptance beyond it, potentially forcing breakout positions to reverse",
+  "signal": "After hour H1 closes, prior 12 H1 bars have complete consecutive timestamps. Sell if last H1 Bid high exceeds prior 12h Bid high by >=1 pip but last Bid close ends >=1 pip back BELOW prior high. Buy symmetric prior 12h LOW sweep and close >=1 pip ABOVE prior low. Both sweeps same hour or neither = abstain.",
+  "entry": "H1 immediately after signal bar closes, next H1 ask open for buy and bid open for sell, 0/1/2 adverse pips per side slippage",
+  "weekend": "Reject entry whose planned 3-hour hold intersects Fri 16:00 to Sun 17:00 New York using audited EV UTC time. Reject if crosses a provisional NY 17:00 internal risk-day reset. Historical broker sessions unverified.",
+  "positions": "One shared $5000 virtual account per simulation across all three pairs. Cross-pair same-ts priority AUDUSD then USDCHF then USDJPY fixed ex ante; no overlap, no martingale.",
+  "exit": "40pip adverse-side stop if touched by ANY of the three held hourly bars; conservatively fill at ACTUAL adverse extreme (even worse than stop), not imaginary stop print. Otherwise exit using bid/ask OPEN exactly at +3h, if available. Any missing in-session future H1 bar while exposed => unresolved permanent halt, not backfilled.",
+  "economics": "$0.14 round-trip provisional 0.01 lot forex commission; 0/1/2 pips adverse slippage each side; 1000 AUD / CHF-base USD1000 / JPY USD1000 gross notional max $1000. Converted USD profits conservatively through actual USDCHF or USDJPY quotes.",
+  "risk": "max $12.50/0.25% equity pretrade risk reservation (40 stop+20 gap buffer+2 slip and fee), $50 internal daily loss pause, absolute equity floor $4850, one virtual position, permanent halt on severe risk overrun; opening and intrabar adverse marks measured.",
+  "evaluation": "Exactly 6 simulations (original vs opposite x 0/1/2 slippage) across FULL 2017–2020 approved development. Report signals, yearly settled counts, rejects, each run full trade ledger, cost, PF, expectancy, win%, realized/intrabar drawdown and absolute min marked equity. NO tuning after outcomes.",
+  "minimum_gate": "At least 40 settled trades in EVERY year AND positive mean net under 1pip AND 2pip stress (and better than opposite control), zero unresolved exposures, no reserve/floor overruns. Even passing is development-only; require unexposed future multi-day verification.",
+  "not_claiming": "strategy is original or independent of every old market-structure/shock-reversal family; it is a distinct explicit H1 auction-level rule but shares reversal risk with failed earlier shock fades. One more failed variant must be rejected, not tuned.",
+  "positive_expectancy_validated": false,
+  "funded_deployment": "NO_GO"
+}
