@@ -1,0 +1,17 @@
+TRILLZZ research cost frontier tool — executed test transcript, 2026-11-24
+Test host: current sandbox Python, not Windows native MT5.
+Command: PYTHONPATH=/mnt/data/trz_alpha_work python -B -m unittest discover -s /mnt/data/trz_alpha_work/tests -v
+First test run: 12 pass, 1 fail due to a TEST EXPECTATION arithmetic mistake: expected -0.74 instead of correct -0.94 USD (short entry 0.6999, exit 0.7007, 1000 AUD units, minus 0.14 USD commission). Corrected TEST expectation; no production implementation change needed.
+FINAL RUN: 13 tests, all PASS, 0 failures, 0 skipped.
+Tests: bid-ask long/short; $0.14 fees; side slippage; opt-out hindsight disclosure; nonanticipative scheduled entry/exit clock; day-end fence; 0.01 lot $1000 cap; frozen 3 horizons times 3 costs; CSV schema and reversed timestamps; crossed quotes; protected prior time fence; bounded fill delay; original-file SHA256.
+Exact source hash:
+  research/clock_cost_frontier.py
+  Git blob a0661908c3a1d91599f036bd925175e63e993bd4
+  SHA256 13eaf38fcd7d0ffbdc41ed42520eec70b377428da85196d1c4abc38a5b9bf6ec
+  tests/test_clock_cost_frontier.py
+  Git blob bb5b0e6da7b658d5fb7f35662ba59b98fa6d739b
+  SHA256 6ba063e144cd375ebb5be3fda99ecda96423711d8a30ce03d7fab501be7b1461
+The exact GitHub contents were fetched and matched the tested Git blob IDs.
+IMPORTANT: Test fixtures are handcrafted, synthetic quotes. The 261,385 real tick private tape from local Windows laptop was NOT available to this sandbox, so no actual cost frontier result has yet been measured. Hindsight scheduled-clock profit is a diagnostic only, NOT an executable predictive strategy, not an upper bound on arbitrary entry/exit policies, and NOT alpha validation.
+V3 owner-reported native result: 261,385/261,385 callbacks; 2/2 native/python event parity; 13,422 unchanged yet valid snapshots; no quote halts. Broker/funded parity UNKNOWN.
+No trades or live connection; Funded deployment NO-GO.
