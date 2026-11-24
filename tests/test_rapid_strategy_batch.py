@@ -32,7 +32,7 @@ class BatchTests(unittest.TestCase):
         ts=[q(61200),q(360000+62000,".7010",".7011")]
         out=evaluate(ts,[s],s.mechanism,D(1))
         self.assertEqual(D(out["net_usd"]),D(".62"))
-        self.assertEqual(out["stressed_pretrade_reserve_usd"],str(D("6.34")))
+        self.assertEqual(D(out["stressed_pretrade_reserve_usd"]),D("6.34"))
 
     def test_reverse_control_uses_same_signal(self):
         s=Signal("anti_persistence_regime",T+60000,1,5)
