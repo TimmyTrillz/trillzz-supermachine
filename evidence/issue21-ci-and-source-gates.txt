@@ -1,0 +1,9 @@
+ISSUE #21 AUD-cross triangulation intake, GitHub Actions deterministic regression evidence.
+Initial synthetic CI run https://github.com/TimmyTrillz/trillzz-supermachine/actions/runs/45447523023 FAILED 14/16 due two TEST EXPECTATION mistakes: (1) expected only one missing snapshot when both USDJPY and AUDJPY triggers lack a preceding direct tick, (2) assumed no cross event when AUDJPY price-change flags are unset, overlooking earlier USDJPY update. Fixed only assertions; production screening Python unchanged.
+SUCCESSFUL GitHub Actions Python 3.11 run:
+https://github.com/TimmyTrillz/trillzz-supermachine/actions/runs/45447649537
+Commit cf746dfea4323008be243e0b72ae7e441581634b
+Exact results: Ran 16 tests in 0.006s; OK, all 16 pass, 0 fail, 0 skipped.
+Tests: true Bid/Ask cross pricing, direct long/short directions, 0.01-lot commission/slippage, strictly prior quote as-of cutoff, 250ms age, no same-millisecond causal ordering, missed delayed entry or 60sec exit, symbols missing, fixed $1000 notional cap, invalid/crossed quotes, allowed future server epoch, monotonic timestamps, quote flag triggers and source SHA/CSV.
+No actual three-symbol market ticks were acquired and original prospective tick data are unavailable at this time. No trade or native MQL5 test. Three-symbol exporter authored but remains UNCOMPILED, source-to-UTC and receipt latency UNVERIFIED. The screening model does NOT simulate stop path, daily risk, swap or actual broker fills.
+V2 and V3 evidence preserved. No alpha, funded deployment NO-GO.
