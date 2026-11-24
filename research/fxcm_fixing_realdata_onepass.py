@@ -87,7 +87,7 @@ def parse_week(zipped,year,week):
         if not(bl<=min(bo,bc)<=max(bo,bc)<=bh and
                al<=min(ao,ac)<=max(ao,ac)<=ah and
                bo<ao and bc<ac):
-            raise ValueError("invalid within-side OHLC or crossed open/close prices")
+            raise ValueError(f"invalid within-side OHLC/crossed opening or closing quote at {t.isoformat()}: Bid={bo},{bh},{bl},{bc}; Ask={ao},{ah},{al},{ac}")
         seen.append(Bar(t,*p))
     if not seen:
         raise ValueError(f"no in-year H1 bars for {year}/W{week}")
