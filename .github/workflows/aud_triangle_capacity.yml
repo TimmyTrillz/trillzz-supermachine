@@ -1,0 +1,21 @@
+name: AUD triangulation capacity - synthetic regression only
+on:
+  push:
+    branches:
+      - research/issue21-aud-cross-triangulation-20261124
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test only deterministic hand-authored quote fixtures
+        run: python -B -m unittest tests.test_aud_triangle_capacity -v
