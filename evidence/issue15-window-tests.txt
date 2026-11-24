@@ -1,0 +1,18 @@
+TRILLZZ one-day native real-tick / five-minute window engineering utility — 2026-11-24
+Local test execution environment: Python 3.11, sandbox Linux; from /mnt/data/trillzz_window: python -B -m unittest discover -s tests -v
+RESULT: Ran 16 tests in 0.024s, OK (16 pass, 0 failure, 0 skip). All fixtures HAND-AUTHORED SYNTHETIC, no actual MetaQuotes demo ticks or broker credentials in this repository.
+Original existing companion research/demo_tick_subsequence.py is reused; not modified.
+16 tested cases: window inside larger day, time window inclusive/exclusive, callback ordered subsequence, flag mismatch, timestamp mismatch, count and anchor mismatch, SHA mismatch, duplicates, reversed whole-tape clock even outside window, nonfinite quote, invalid flags, no callback, 2026-11-20 source date fence and maximum one-hour selection.
+Exact local TESTED Git blobs, validated against remote:
+e6c975366a9a47cc443158fe97e6cf28f8304c44  research/demo_tick_window.py
+fd9ebeda88b1bb3eecb12dcdbc5a4220dd915951  tests/test_demo_tick_window.py
+Exact local tested SHA-256:
+971359c816527cb7a32ba82dff20c3fc372e016b92442d4b6504c376eb8390d4  research/demo_tick_window.py
+4104e255abae081addbeba808b285f6ed33e8a2a1204a41ca32231133ea67edd  tests/test_demo_tick_window.py
+Owner-reported demo reference ticks: 1149, first 1795428000042, last 1795428299985, SHA256 7bf2aa6f2c9b17fcce533f7efe4ec960ae7682fb0bcc2d0b614d93894ddf95db.
+Owner-reported 0-error native exporter compile; NOT INDEPENDENTLY INSPECTED by this session.
+NATIVE REAL-TICK STRATEGY TESTER: NOT RUN in this environment.
+SOURCE CALLBACK SUBSEQUENCE: NOT RUN against actual source/callback pairs.
+INDEPENDENT PROVIDER / FULL-DAY P/L PARITY: UNVERIFIED.
+ALPHA: NOT VALIDATED.
+FUNDED ORDERS: NO GO.
