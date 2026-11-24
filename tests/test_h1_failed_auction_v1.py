@@ -105,6 +105,19 @@ class StructureGateTests(unittest.TestCase):
         self.assertLess(D(r['net_usd']),D('-5'))
         self.assertTrue(r['permanent_halt'])
 
+    def test_scheduled_exit_gap_marks_equity_floor_and_halts(self):
+        books=simple_books(exit_bid='.9000')
+        # The short trade is stopped only by hourly observed adverse highs
+        # during its hold; an unanticipated gap at the 3h exit open is settled
+        # at the real worse quote, never at a fabricated fixed exit price.
+        r=simulate(books,[emitted()],D(0))
+        self.assertEqual(r['settled_trades'],1)
+        self.assertEqual(r['stops'],0)
+        self.assertTrue(r['permanent_halt'])
+        self.assertLess(D(r['min_conservative_marked_equity_usd']),D(4850))
+        self.assertGreaterEqual(D(r['max_conservative_intrabar_drawdown_usd']),
+                                D(r['max_realized_drawdown_usd']))
+
     def test_same_account_overlap(self):
         books=simple_books()
         r=simulate(books,[emitted(),emitted(at=MON+HOUR)],D(0))
