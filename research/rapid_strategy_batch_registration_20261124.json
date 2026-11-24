@@ -1,0 +1,78 @@
+{
+  "id": "TRILLZZ_QUICK_ALPHA_BATCH_20261124_V1",
+  "registered_on": "2026-11-24",
+  "original_tape_purpose": "development software/market plausibility only, one exposed day, not OOS evidence",
+  "input": {
+    "pair": "AUDUSD",
+    "source": "MetaQuotes-Demo original full-day native V2/V3 callback tape",
+    "date_numeric_server_epoch": "[1795392000000,1795478400000)",
+    "utc_offset_independently_verified": false,
+    "expected_sha256": "170539b7a5028daa3e37f8db6fd8541cb42c7ca8e03073a97daead01b73d0900",
+    "expected_rows": 261385
+  },
+  "candidate_families": [
+    {
+      "id": "BARRIER_FAILED_ACCEPTANCE",
+      "mechanism": "Failed acceptance beyond fixed 10-pip whole-price grid, not a directional breakout",
+      "feature": "One fully closed minute's high/low crosses 10-pip barrier at least 1 pip; closes at least 1 pip back onto its prior side; preceding minute was on prior side",
+      "direction": "Fade false upward/downward acceptance",
+      "hold_minutes": 15,
+      "thresholds": "10 pip level spacing; 1 pip over and 1 pip back; final spread <=0.6 pip"
+    },
+    {
+      "id": "ANTI_PERSISTENCE_REGIME",
+      "mechanism": "Negative lag-one autocorrelation of closed one-minute mid-price returns, hypothesized short-horizon anti-persistence",
+      "feature": "12 contiguous closed one-minute returns, signed adjacent product sum / squared-return sum <= -0.35; current one-minute move magnitude >=1 pip",
+      "direction": "Opposite last minute close-to-close move",
+      "hold_minutes": 5,
+      "thresholds": "-0.35 signed normalized lag-1 product; 1 pip move; final spread <=0.8 pip"
+    },
+    {
+      "id": "QUOTE_ARRIVAL_ACCELERATION",
+      "mechanism": "Changes in quote arrival intensity, not signed bid/ask update pressure or actual traded volume",
+      "feature": "Number of actual current-minute callbacks at least 3 times median of prior 10 contiguous full minutes; last mid-price close move >=2 pips",
+      "direction": "Last complete one-minute drift direction",
+      "hold_minutes": 15,
+      "thresholds": "3x quote arrival count, >=2 pip drift, final spread <=0.6 pip"
+    }
+  ],
+  "account_and_execution": {
+    "fee_roundtrip_usd_at_001_lot": "0.14",
+    "slippage_pips_per_side": [
+      0,
+      1,
+      2
+    ],
+    "buy_at": "actual next eligible Ask + slippage",
+    "sell_at": "actual next eligible Bid - slippage",
+    "signal_delay_ms": 1000,
+    "signal_max_entry_wait_ms": 10000,
+    "max_entry_spread_pips": "0.8",
+    "stop_pips": "40",
+    "risk_reserve": "40pip+20pip gap+2*slippage+1.4pip equivalent fee times $0.1/pip",
+    "stop_fill": "actual first adverse executable-side quote crossing stop, not assumed trigger price",
+    "time_exit": "first executable-side tick at or after hold expiry; no manufactured fills",
+    "one_position_per_candidate": true,
+    "position_size_lots": "0.01",
+    "maximum_notional_usd": "1000",
+    "maximum_risk_usd": "12.50 or 0.25% equity",
+    "daily_loss_pause_usd": "50, conservatively not reset within development day",
+    "equity_floor_usd": "4850",
+    "after_risk_critical_event": "no further entries; virtual exposure still held for first valid market tick stop/time",
+    "fee_real_venue_confirmed": false
+  },
+  "controls": [
+    "Same emitted timestamps, opposite hypothetical direction with identical risk/cost/stop/hold",
+    "Compare gross and after-cost expectancy by scenario; do not choose post hoc reverse signal without new preregistration"
+  ],
+  "expected_runs": 18,
+  "no_lookahead": "All features known at CLOSED minute boundary, fill at >= boundary+1000ms. No current-minute future quote used in signal.",
+  "acceptance": {
+    "development_20261123": "Smoke screen only; no promotion regardless of day profits",
+    "future_requirement": "Freeze before future-day data, evaluate at least 20 independent unseen trading days with day-level uncertainty, realistic spread, fee, slippage, stop, one shared-account capital constraints, risk and news filters",
+    "do_not_reoptimize_if_negative": true,
+    "do_not_use": "sealed 2014–2016 R21/2021–2023 strategy holdouts, other agent hidden outcomes, same-day parameter search"
+  },
+  "alpha_validated": false,
+  "funded_deployment": "NO_GO"
+}
