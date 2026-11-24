@@ -1,0 +1,368 @@
+{
+  "experiment": "ISSUE27_THREE_MECHANISM_BATCH_V1",
+  "evidence_class": "OWNER_REPORTED_LOCAL_WINDOWS_EXECUTION_NOT_INDEPENDENTLY_REPLAYED_FROM_PRIVATE_RAW_EVENTS",
+  "report_date": "2026-11-24",
+  "original_provider_zip_sha256": "1d39ef32ccc3b88bbe3b5a35fbe6f21e1fecfebd45068949ac967fdc4ef3f5e2",
+  "adapted_loader_zip_sha256": "dfde8b418b31070e1f9bc7c086e2426b176d74baee22fc51d699d661ea71bfc0",
+  "original_member_count": 12,
+  "original_member_hashes_reportedly_matched_prior_local_manifest": true,
+  "original_vendor_compressed_hash_independently_confirmed": false,
+  "market": "EV Trading Labs-attributed AUDUSD USDCHF USDJPY H1 2017–2020 completed Bid/Ask OHLC",
+  "execution": "Hypothetical overlapping events, side-specific observed Bid/Ask open, 40-pip stop at conservative H1 quote extreme, next H1 at 3h exit, $0.14 RT 0.01 lot commission, 0/1/2-pip adverse slippage per side; no tradable account aggregation",
+  "test_report": "Local Windows 30 synthetic regression tests passed; GitHub CI previously independently verified synthetic program tests",
+  "scenarios": [
+    {
+      "mechanism": "compression_breakout",
+      "direction": "original",
+      "slippage_pips_per_side": 0,
+      "signals": 965,
+      "settled_hypothetical_events": 949,
+      "mean_net_usd_per_event": "-0.351",
+      "profit_factor": "0.578",
+      "win_rate_percent": "42.15",
+      "modeled_stops": 45,
+      "modeled_reserve_overruns": 5,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "compression_breakout",
+      "direction": "opposite",
+      "slippage_pips_per_side": 0,
+      "signals": 965,
+      "settled_hypothetical_events": 949,
+      "mean_net_usd_per_event": "-0.164",
+      "profit_factor": "0.771",
+      "win_rate_percent": "44.68",
+      "modeled_stops": 25,
+      "modeled_reserve_overruns": 3,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "compression_breakout",
+      "direction": "original",
+      "slippage_pips_per_side": 1,
+      "signals": 965,
+      "settled_hypothetical_events": 949,
+      "mean_net_usd_per_event": "-0.558",
+      "profit_factor": "0.419",
+      "win_rate_percent": "35.93",
+      "modeled_stops": 49,
+      "modeled_reserve_overruns": 5,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "compression_breakout",
+      "direction": "opposite",
+      "slippage_pips_per_side": 1,
+      "signals": 965,
+      "settled_hypothetical_events": 949,
+      "mean_net_usd_per_event": "-0.365",
+      "profit_factor": "0.563",
+      "win_rate_percent": "40.04",
+      "modeled_stops": 26,
+      "modeled_reserve_overruns": 3,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "compression_breakout",
+      "direction": "original",
+      "slippage_pips_per_side": 2,
+      "signals": 965,
+      "settled_hypothetical_events": 949,
+      "mean_net_usd_per_event": "-0.759",
+      "profit_factor": "0.306",
+      "win_rate_percent": "32.24",
+      "modeled_stops": 54,
+      "modeled_reserve_overruns": 5,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "compression_breakout",
+      "direction": "opposite",
+      "slippage_pips_per_side": 2,
+      "signals": 965,
+      "settled_hypothetical_events": 949,
+      "mean_net_usd_per_event": "-0.566",
+      "profit_factor": "0.412",
+      "win_rate_percent": "33.51",
+      "modeled_stops": 29,
+      "modeled_reserve_overruns": 3,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "direction": "original",
+      "slippage_pips_per_side": 0,
+      "signals": 1682,
+      "settled_hypothetical_events": 1494,
+      "mean_net_usd_per_event": "-0.322",
+      "profit_factor": "0.625",
+      "win_rate_percent": "42.57",
+      "modeled_stops": 77,
+      "modeled_reserve_overruns": 14,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "direction": "opposite",
+      "slippage_pips_per_side": 0,
+      "signals": 1682,
+      "settled_hypothetical_events": 1494,
+      "mean_net_usd_per_event": "-0.275",
+      "profit_factor": "0.677",
+      "win_rate_percent": "46.39",
+      "modeled_stops": 78,
+      "modeled_reserve_overruns": 21,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "direction": "original",
+      "slippage_pips_per_side": 1,
+      "signals": 1682,
+      "settled_hypothetical_events": 1494,
+      "mean_net_usd_per_event": "-0.532",
+      "profit_factor": "0.462",
+      "win_rate_percent": "37.55",
+      "modeled_stops": 85,
+      "modeled_reserve_overruns": 14,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "direction": "opposite",
+      "slippage_pips_per_side": 1,
+      "signals": 1682,
+      "settled_hypothetical_events": 1494,
+      "mean_net_usd_per_event": "-0.478",
+      "profit_factor": "0.507",
+      "win_rate_percent": "40.09",
+      "modeled_stops": 84,
+      "modeled_reserve_overruns": 21,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "direction": "original",
+      "slippage_pips_per_side": 2,
+      "signals": 1682,
+      "settled_hypothetical_events": 1494,
+      "mean_net_usd_per_event": "-0.733",
+      "profit_factor": "0.346",
+      "win_rate_percent": "32.53",
+      "modeled_stops": 94,
+      "modeled_reserve_overruns": 14,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "direction": "opposite",
+      "slippage_pips_per_side": 2,
+      "signals": 1682,
+      "settled_hypothetical_events": 1494,
+      "mean_net_usd_per_event": "-0.682",
+      "profit_factor": "0.380",
+      "win_rate_percent": "33.94",
+      "modeled_stops": 96,
+      "modeled_reserve_overruns": 21,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "direction": "original",
+      "slippage_pips_per_side": 0,
+      "signals": 397,
+      "settled_hypothetical_events": 318,
+      "mean_net_usd_per_event": "-0.199",
+      "profit_factor": "0.752",
+      "win_rate_percent": "45.60",
+      "modeled_stops": 20,
+      "modeled_reserve_overruns": 4,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "direction": "opposite",
+      "slippage_pips_per_side": 0,
+      "signals": 397,
+      "settled_hypothetical_events": 318,
+      "mean_net_usd_per_event": "-0.342",
+      "profit_factor": "0.612",
+      "win_rate_percent": "40.25",
+      "modeled_stops": 17,
+      "modeled_reserve_overruns": 3,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "direction": "original",
+      "slippage_pips_per_side": 1,
+      "signals": 397,
+      "settled_hypothetical_events": 318,
+      "mean_net_usd_per_event": "-0.395",
+      "profit_factor": "0.569",
+      "win_rate_percent": "40.25",
+      "modeled_stops": 21,
+      "modeled_reserve_overruns": 4,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "direction": "opposite",
+      "slippage_pips_per_side": 1,
+      "signals": 397,
+      "settled_hypothetical_events": 318,
+      "mean_net_usd_per_event": "-0.536",
+      "profit_factor": "0.464",
+      "win_rate_percent": "37.74",
+      "modeled_stops": 17,
+      "modeled_reserve_overruns": 3,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "direction": "original",
+      "slippage_pips_per_side": 2,
+      "signals": 397,
+      "settled_hypothetical_events": 318,
+      "mean_net_usd_per_event": "-0.589",
+      "profit_factor": "0.433",
+      "win_rate_percent": "34.91",
+      "modeled_stops": 21,
+      "modeled_reserve_overruns": 4,
+      "modeled_losses_over_12_50": 0
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "direction": "opposite",
+      "slippage_pips_per_side": 2,
+      "signals": 397,
+      "settled_hypothetical_events": 318,
+      "mean_net_usd_per_event": "-0.738",
+      "profit_factor": "0.350",
+      "win_rate_percent": "31.76",
+      "modeled_stops": 20,
+      "modeled_reserve_overruns": 3,
+      "modeled_losses_over_12_50": 0
+    }
+  ],
+  "sample_by_mechanism": [
+    {
+      "mechanism": "compression_breakout",
+      "raw_signals": 965,
+      "settled": 949,
+      "rejections": {
+        "weekend": 6,
+        "spread": 5,
+        "risk_day_reset": 4,
+        "missing_next_hour": 1,
+        "missing_held_or_exit_hour": 0
+      },
+      "by_year": [
+        {
+          "year": 2017,
+          "events": 243,
+          "distinct_risk_days": 104
+        },
+        {
+          "year": 2018,
+          "events": 205,
+          "distinct_risk_days": 103
+        },
+        {
+          "year": 2019,
+          "events": 233,
+          "distinct_risk_days": 97
+        },
+        {
+          "year": 2020,
+          "events": 268,
+          "distinct_risk_days": 107
+        }
+      ],
+      "events_per_active_risk_day": 2.3090024330900243
+    },
+    {
+      "mechanism": "range_impulse_continuation",
+      "raw_signals": 1682,
+      "settled": 1494,
+      "rejections": {
+        "weekend": 16,
+        "spread": 16,
+        "risk_day_reset": 155,
+        "missing_next_hour": 1,
+        "missing_held_or_exit_hour": 0
+      },
+      "by_year": [
+        {
+          "year": 2017,
+          "events": 376,
+          "distinct_risk_days": 159
+        },
+        {
+          "year": 2018,
+          "events": 361,
+          "distinct_risk_days": 161
+        },
+        {
+          "year": 2019,
+          "events": 426,
+          "distinct_risk_days": 154
+        },
+        {
+          "year": 2020,
+          "events": 331,
+          "distinct_risk_days": 133
+        }
+      ],
+      "events_per_active_risk_day": 2.4612850082372324
+    },
+    {
+      "mechanism": "usd_cross_dispersion_reversal",
+      "raw_signals": 397,
+      "settled": 318,
+      "rejections": {
+        "weekend": 17,
+        "spread": 4,
+        "risk_day_reset": 58,
+        "missing_next_hour": 0,
+        "missing_held_or_exit_hour": 0
+      },
+      "by_year": [
+        {
+          "year": 2017,
+          "events": 73,
+          "distinct_risk_days": 39
+        },
+        {
+          "year": 2018,
+          "events": 70,
+          "distinct_risk_days": 45
+        },
+        {
+          "year": 2019,
+          "events": 89,
+          "distinct_risk_days": 50
+        },
+        {
+          "year": 2020,
+          "events": 86,
+          "distinct_risk_days": 51
+        }
+      ],
+      "events_per_active_risk_day": 1.718918918918919
+    }
+  ],
+  "findings": [
+    "All 18 scenarios have negative mean net USD per hypothetical event",
+    "All six original/opposite directions at 0 pips extra slip are negative; none suitable for promotion",
+    "All mechanisms also negative at 1 and 2 pips additional slippage per side",
+    "0 untouched validation days; this is heavily used in-sample development research",
+    "H1 worst-extreme stop price is not synchronized broker tick fill"
+  ],
+  "decision": "PERMANENT_NO_GO_FOR_ALL_THREE_FROZEN_MECHANISMS",
+  "next_priority": "Complete previously registered prospective AUDJPY/USDJPY direct AUDUSD triangular cross quote source capture after fresh native TimeCurrent >=1795568400; no time-gate override",
+  "previous_V3_unchanged": true,
+  "live_or_funded_orders": false,
+  "validated_positive_expectancy": false
+}
