@@ -104,10 +104,15 @@ def parse_week(zipped,year,week):
 def fetch_one(year,week):
     url=URL.format(year=year,week=week)
     req=Request(url,headers={"User-Agent":"TRILLZZ-Research/1.0 PublicFXCMCandleAudit"})
-    with urlopen(req,timeout=35) as result:
-        content=result.read(4000001)
-        if len(content)>4000000:
-            raise ValueError(f"oversized feed {url}")
+    try:
+        with urlopen(req,timeout=35) as result:
+            content=result.read(4000001)
+            if len(content)>4000000:
+                raise ValueError(f"oversized feed {url}")
+    except HTTPError as e:
+        if e.code==404:
+            return year,week,url,None,[],0,0
+        raise
     bars,invalid_opens,crossed_closes=parse_week(content,year,week)
     return year,week,url,hashlib.sha256(content).hexdigest(),bars,invalid_opens,crossed_closes
 
@@ -126,14 +131,18 @@ def fetch_all(years=YEARS,workers=10):
     sources=[]
     for y,w in files:
         _,_,url,digest,bs,invalid_opens,crossed_closes=result[(y,w)]
-        sources.append({"year":y,"week":w,"source":url,"sha256_original_gzip":digest,
+        sources.append({"year":y,"week":w,"source":url,"status":"verified_gzip" if bs else "source_404_missing",
+                        "sha256_original_gzip":digest,
                         "bars":len(bs),"invalid_crossed_open_rows_excluded":invalid_opens,
                         "crossed_close_rows_recorded_not_used":crossed_closes,
-                        "first":bs[0].ts.isoformat(),"last":bs[-1].ts.isoformat()})
+                        "first":bs[0].ts.isoformat() if bs else None,"last":bs[-1].ts.isoformat() if bs else None})
         for b in bs:
             if b.ts in raw_bars:raise ValueError("cross-week overlapping source hour")
             raw_bars[b.ts]=b
     excluded=sum(s["invalid_crossed_open_rows_excluded"] for s in sources)
+    missing=sum(s["status"]=="source_404_missing" for s in sources)
+    if missing>D(len(sources))*.05:
+        raise ValueError("FXCM data quality failure: >5% weekly source files unavailable")
     if excluded>len(raw_bars)*D(".01"):
         raise ValueError("FXCM source quality failure: >1% opening quote rows crossed")
     return raw_bars,sources
@@ -241,7 +250,7 @@ def report(books,sources,years):
         "literature":"https://doi.org/10.1111/jofi.13306",
         "hypotheses":"Tokyo 09:00-10:00 JST USDJPY long; London 16:00-17:00 local USDJPY short; original and reversed controls; fixed 40pip stop, 0/1/2 adverse per-side slip",
         "source_years":list(years),"raw_H1_bar_count":len(books),
-        "compressed_weekly_source_count":len(sources),"source_crossed_open_count_excluded":sum(s["invalid_crossed_open_rows_excluded"] for s in sources),"source_crossed_bid_ask_close_count":sum(b.bc>=b.ac for b in books.values()),"first":min(books).isoformat(),"last":max(books).isoformat(),
+        "compressed_weekly_source_count":sum(s["status"]=="verified_gzip" for s in sources),"missing_weekly_source_count":sum(s["status"]=="source_404_missing" for s in sources),"source_crossed_open_count_excluded":sum(s["invalid_crossed_open_rows_excluded"] for s in sources),"source_crossed_bid_ask_close_count":sum(b.bc>=b.ac for b in books.values()),"first":min(books).isoformat(),"last":max(books).isoformat(),
         "original_gzip_sha256_manifest":sources,
         "warning":"Overlapping hypothesis families; no firm rule or broker fill claims; worst H1 adverse stop fill proxy; no swap due intraday no day rollover; vendor ActiveTrader indicative quotes are not FundedNext spreads; exposed 2017-20 development",
         "scenarios":evaluate(books,years),
