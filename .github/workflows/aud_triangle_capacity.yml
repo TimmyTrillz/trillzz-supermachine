@@ -18,4 +18,4 @@ jobs:
         with:
           python-version: '3.11'
       - name: Test only deterministic hand-authored quote fixtures
-        run: python -B -m unittest tests.test_aud_triangle_capacity -v
+        run: python -B -m unittest tests.test_aud_triangle_capacity tests.test_triangle_first_hour_integrity -v
