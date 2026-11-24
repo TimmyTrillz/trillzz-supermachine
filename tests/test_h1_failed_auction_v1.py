@@ -98,7 +98,7 @@ class StructureGateTests(unittest.TestCase):
 
     def test_stop_fills_at_adverse_H1_extreme_not_stop_price(self):
         books=simple_books()
-        books['AUDUSD'][MON+HOUR]=b(MON+HOUR,'.7000',low='.6900',high='.7001')
+        books['AUDUSD'][MON+HOUR]=b(MON+HOUR,'.7000',low='.6990',high='.7100')
         r=simulate(books,[emitted()],D(0))
         self.assertEqual(r['settled_trades'],1)
         self.assertEqual(r['stops'],1)
