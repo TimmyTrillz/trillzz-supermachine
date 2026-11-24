@@ -1,0 +1,110 @@
+{
+  "study": "ISSUE26_H1_PRIOR_12H_FAILED_AUCTION_UNCENSORED_SHADOW",
+  "date_reported": "2026-11-24",
+  "source_status": "owner-reported from local Windows files, raw files unavailable in this connected GitHub context",
+  "original_bundle_sha256": "1d39ef32ccc3b88bbe3b5a35fbe6f21e1fecfebd45068949ac967fdc4ef3f5e2",
+  "original_source_members": 12,
+  "candidates_per_scenario": 6204,
+  "settled_shadow_events_per_scenario": 5393,
+  "shadow_risk_days_with_events": 1018,
+  "years": [
+    {
+      "year": 2017,
+      "eligible_shadow_events": 1510,
+      "days": 251
+    },
+    {
+      "year": 2018,
+      "eligible_shadow_events": 1361,
+      "days": 256
+    },
+    {
+      "year": 2019,
+      "eligible_shadow_events": 1126,
+      "days": 252
+    },
+    {
+      "year": 2020,
+      "eligible_shadow_events": 1396,
+      "days": 259
+    }
+  ],
+  "exclusions_per_scenario": {
+    "risk_day_crossing": 512,
+    "weekend_blackout": 179,
+    "invalid_or_wide_spread": 119,
+    "missing_next_hour_entry": 1
+  },
+  "scenarios": [
+    {
+      "direction": "original",
+      "slip_pips_per_side": 0,
+      "mean_net_usd_per_event": "-0.268",
+      "profit_factor": "0.658",
+      "win_rate_percent": "43.46",
+      "modeled_stops": 245,
+      "modeled_reserve_overruns": 33,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "direction": "opposite",
+      "slip_pips_per_side": 0,
+      "mean_net_usd_per_event": "-0.252",
+      "profit_factor": "0.674",
+      "win_rate_percent": "43.02",
+      "modeled_stops": 219,
+      "modeled_reserve_overruns": 30,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "direction": "original",
+      "slip_pips_per_side": 1,
+      "mean_net_usd_per_event": "-0.466",
+      "profit_factor": "0.483",
+      "win_rate_percent": "37.47",
+      "modeled_stops": 258,
+      "modeled_reserve_overruns": 32,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "direction": "opposite",
+      "slip_pips_per_side": 1,
+      "mean_net_usd_per_event": "-0.450",
+      "profit_factor": "0.495",
+      "win_rate_percent": "37.05",
+      "modeled_stops": 233,
+      "modeled_reserve_overruns": 30,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "direction": "original",
+      "slip_pips_per_side": 2,
+      "mean_net_usd_per_event": "-0.666",
+      "profit_factor": "0.356",
+      "win_rate_percent": "31.80",
+      "modeled_stops": 277,
+      "modeled_reserve_overruns": 31,
+      "modeled_losses_over_12_50": 1
+    },
+    {
+      "direction": "opposite",
+      "slip_pips_per_side": 2,
+      "mean_net_usd_per_event": "-0.649",
+      "profit_factor": "0.365",
+      "win_rate_percent": "31.43",
+      "modeled_stops": 254,
+      "modeled_reserve_overruns": 30,
+      "modeled_losses_over_12_50": 1
+    }
+  ],
+  "reason": "Negative mean hypothetical after-cost event P/L in EVERY original/opposite direction and 0/1/2 pip per-side slippage; user reports negative results in each 2017–2020 year even at zero added slippage. Signal is not profitable in the development sample.",
+  "account_result": "Original six funded-limit account simulators remain permanently NO-GO; all permanent halts in 2017. Shadow event sums are NOT portfolio P/L because overlapping and post-halt events are included.",
+  "observed_broker_fills_verified": false,
+  "original_vendor_archived_compressed_hashes_independently_verified": false,
+  "source_sha_and_member_hashes_reported_matched_local_prior_records": true,
+  "local_regression_tests_reported_passed": "44/44",
+  "decision": "PERMANENTLY_RETIRED_DO_NOT_RETUNE_OR_OPEN_PROTECTED_HOLDOUT",
+  "future_priority": "ISSUE17_PROSPECTIVE_AUDJPY_USDJPY_AUDUSD_TRIANGLE",
+  "positive_alpha_validated": false,
+  "funded_deployment": "NO_GO"
+}
