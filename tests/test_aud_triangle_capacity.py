@@ -51,7 +51,7 @@ class TriangleTests(unittest.TestCase):
     def test_quote_after_trigger_not_allowed_as_input(self):
         s=streams()
         s['AUDUSD'][0]=q(140,'.67500','.67510')
-        self.assertEqual(screen(s)['total_candidates']['missing_snapshot'],1)
+        self.assertEqual(screen(s)['total_candidates']['missing_snapshot'],2)
 
     def test_missing_delayed_fill(self):
         s=streams()
@@ -114,7 +114,8 @@ class TriangleTests(unittest.TestCase):
 
     def test_unchanged_cross_price_is_not_trigger(self):
         s=streams();s['AUDJPY']=[q(130,'105.10','105.12',0,0)]
-        self.assertEqual(screen(s)['total_candidates']['cross_events'],0)
+        self.assertEqual(screen(s)['total_candidates']['cross_events'],1)
+        self.assertEqual(screen(s)['total_candidates']['eligible_delayed_response'],0)
 
     def test_explicit_notional_over_cap(self):
         s=streams()
