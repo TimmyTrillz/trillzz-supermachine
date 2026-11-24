@@ -1,0 +1,23 @@
+name: Issue 22 reported PnL summary integrity (not raw-tape verification)
+on:
+  push:
+    branches:
+      - research/issue23-forward-alpha-gates-20261124
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  summary-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test owner-reported 18-row economic arithmetic, no alpha inference
+        run: python -B -m unittest tests.test_issue22_summary_audit -v
+      - name: Write machine-readable consistency verdict
+        run: python -B -m research.issue22_summary_audit --owner-reported-summary evidence/issue22-owner-reported-18-scenarios.json
