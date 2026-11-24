@@ -1,0 +1,208 @@
+{
+  "experiment": "ISSUE25_H1_PRIOR_12H_FAILED_AUCTION_V1",
+  "evidence_type": "OWNER_REPORTED_LOCAL_WINDOWS_RESULTS_PRIVATE_RAW_TAPE_NOT_DIRECTLY_INSPECTED_BY_ASSISTANT",
+  "source": {
+    "original_bundle_sha256": "1d39ef32ccc3b88bbe3b5a35fbe6f21e1fecfebd45068949ac967fdc4ef3f5e2",
+    "pair_symbols": [
+      "AUDUSD",
+      "USDCHF",
+      "USDJPY"
+    ],
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020
+    ],
+    "member_count": 12,
+    "member_hashes_owner_reported_match": true,
+    "original_provider_compressed_hashes_verified": false
+  },
+  "signal_total_per_scenario": 6204,
+  "signal_counts": {
+    "AUDUSD": 1986,
+    "USDCHF": 2153,
+    "USDJPY": 2065
+  },
+  "all_scenarios": [
+    {
+      "direction": "original",
+      "slip_pips_per_side": 0,
+      "settled_years": [
+        9,
+        0,
+        0,
+        0
+      ],
+      "settled_total": 9,
+      "net_usd": "-15.98",
+      "reported_mean_usd_per_trade": "-1.78",
+      "profit_factor": "0.226",
+      "win_rate_percent": "44.44",
+      "max_realized_and_conservative_intrabar_drawdown_usd": "15.98",
+      "min_equity_usd": "4984.02",
+      "stops": 3,
+      "reported_rejections": {
+        "wide_spread": 3,
+        "overlap": 8,
+        "risk_day_crossing": 2,
+        "weekend_blackout": 0,
+        "after_permanent_halt": 6182
+      },
+      "rejected_total": 6195,
+      "reported_settled_plus_rejected": 6204
+    },
+    {
+      "direction": "opposite",
+      "slip_pips_per_side": 0,
+      "settled_years": [
+        45,
+        0,
+        0,
+        0
+      ],
+      "settled_total": 45,
+      "net_usd": "-28.53",
+      "reported_mean_usd_per_trade": "-0.63",
+      "profit_factor": "0.533",
+      "win_rate_percent": "42.22",
+      "max_realized_and_conservative_intrabar_drawdown_usd": "34.77",
+      "min_equity_usd": "4971.47",
+      "stops": 7,
+      "reported_rejections": {
+        "wide_spread": 3,
+        "overlap": 43,
+        "risk_day_crossing": 9,
+        "weekend_blackout": 4,
+        "after_permanent_halt": 6100
+      },
+      "rejected_total": 6159,
+      "reported_settled_plus_rejected": 6204
+    },
+    {
+      "direction": "original",
+      "slip_pips_per_side": 1,
+      "settled_years": [
+        67,
+        0,
+        0,
+        0
+      ],
+      "settled_total": 67,
+      "net_usd": "-34.35",
+      "reported_mean_usd_per_trade": "-0.51",
+      "profit_factor": "0.588",
+      "win_rate_percent": "47.76",
+      "max_realized_and_conservative_intrabar_drawdown_usd": "35.48",
+      "min_equity_usd": "4965.65",
+      "stops": 10,
+      "reported_rejections": {
+        "wide_spread": 6,
+        "overlap": 68,
+        "risk_day_crossing": 10,
+        "weekend_blackout": 4,
+        "after_permanent_halt": 6049
+      },
+      "rejected_total": 6137,
+      "reported_settled_plus_rejected": 6204
+    },
+    {
+      "direction": "opposite",
+      "slip_pips_per_side": 1,
+      "settled_years": [
+        45,
+        0,
+        0,
+        0
+      ],
+      "settled_total": 45,
+      "net_usd": "-37.08",
+      "reported_mean_usd_per_trade": "-0.82",
+      "profit_factor": "0.440",
+      "win_rate_percent": "40.00",
+      "max_realized_and_conservative_intrabar_drawdown_usd": "41.80",
+      "min_equity_usd": "4962.92",
+      "stops": 7,
+      "reported_rejections": {
+        "wide_spread": 3,
+        "overlap": 43,
+        "risk_day_crossing": 9,
+        "weekend_blackout": 4,
+        "after_permanent_halt": 6100
+      },
+      "rejected_total": 6159,
+      "reported_settled_plus_rejected": 6204
+    },
+    {
+      "direction": "original",
+      "slip_pips_per_side": 2,
+      "settled_years": [
+        67,
+        0,
+        0,
+        0
+      ],
+      "settled_total": 67,
+      "net_usd": "-47.23",
+      "reported_mean_usd_per_trade": "-0.70",
+      "profit_factor": "0.476",
+      "win_rate_percent": "46.27",
+      "max_realized_and_conservative_intrabar_drawdown_usd": "47.23",
+      "min_equity_usd": "4952.77",
+      "stops": 10,
+      "reported_rejections": {
+        "wide_spread": 6,
+        "overlap": 68,
+        "risk_day_crossing": 10,
+        "weekend_blackout": 4,
+        "after_permanent_halt": 6049
+      },
+      "rejected_total": 6137,
+      "reported_settled_plus_rejected": 6204
+    },
+    {
+      "direction": "opposite",
+      "slip_pips_per_side": 2,
+      "settled_years": [
+        45,
+        0,
+        0,
+        0
+      ],
+      "settled_total": 45,
+      "net_usd": "-47.86",
+      "reported_mean_usd_per_trade": "-1.06",
+      "profit_factor": "0.350",
+      "win_rate_percent": "35.56",
+      "max_realized_and_conservative_intrabar_drawdown_usd": "50.10",
+      "min_equity_usd": "4952.14",
+      "stops": 8,
+      "reported_rejections": {
+        "wide_spread": 3,
+        "overlap": 43,
+        "risk_day_crossing": 9,
+        "weekend_blackout": 4,
+        "after_permanent_halt": 6100
+      },
+      "rejected_total": 6159,
+      "reported_settled_plus_rejected": 6204
+    }
+  ],
+  "reported_preentry_2pip_original_reserve_usd": "5.80",
+  "reported_2pip_original_settled_loss_causing_halt_usd": "-9.53",
+  "risk_limits": {
+    "per_trade_usd": "12.50",
+    "internal_equity_floor": "4850",
+    "model_loss_overran_pretrade_reserve": true,
+    "model_loss_not_necessarily_over_12_50_hard_cap": true,
+    "zero_equity_floor_breaches_owner_reported": true,
+    "zero_unresolved_positions_owner_reported": true
+  },
+  "execution_quality": {
+    "H1_stop_fill": "bar adverse extreme, not broker first-stop crossing execution",
+    "intrahour_order_verification": false
+  },
+  "interpretation": "ALL SIX FUNDABLE SHARED_ACCOUNT REPLAYS NO_GO. MOST LATER SIGNALS CENSORED AFTER FIRST 2017 PERMANENT LOSS-RESERVE HALT. THIS DOES NOT ESTABLISH THE FULL PERIOD SIGNAL EXPECTANCY.",
+  "funded_deployment": "NO_GO",
+  "positive_alpha_validated": false
+}
