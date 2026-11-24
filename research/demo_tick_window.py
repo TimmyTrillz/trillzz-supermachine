@@ -17,7 +17,7 @@ from research.demo_tick_subsequence import FIELDS, START_MS, reconcile
 def sha256_file(path):
     h = sha256()
     with Path(path).open('rb') as f:
-        for piece in iter(lambda f.read(1024 * 1024), b''):
+        for piece in iter(lambda: f.read(1024 * 1024), b''):
             h.update(piece)
     return h.hexdigest()
 
