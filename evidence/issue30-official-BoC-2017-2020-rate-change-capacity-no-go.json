@@ -1,0 +1,71 @@
+{
+  "USD400_needed_net_per_event_if_all_traded": 50,
+  "annual_changes": {
+    "2017": 2,
+    "2018": 3,
+    "2019": 0,
+    "2020": 3
+  },
+  "backtest_done": false,
+  "capacity_gate": "FAIL_40_YEARLY_OPPORTUNITIES",
+  "events": [
+    {
+      "day": "2017-07-12",
+      "from_percent": 0.5,
+      "to_percent": 0.75
+    },
+    {
+      "day": "2017-09-06",
+      "from_percent": 0.75,
+      "to_percent": 1
+    },
+    {
+      "day": "2018-01-17",
+      "from_percent": 1,
+      "to_percent": 1.25
+    },
+    {
+      "day": "2018-07-11",
+      "from_percent": 1.25,
+      "to_percent": 1.5
+    },
+    {
+      "day": "2018-10-24",
+      "from_percent": 1.5,
+      "to_percent": 1.75
+    },
+    {
+      "day": "2020-03-04",
+      "from_percent": 1.75,
+      "to_percent": 1.25
+    },
+    {
+      "day": "2020-03-16",
+      "from_percent": 1.25,
+      "to_percent": 0.75
+    },
+    {
+      "day": "2020-03-27",
+      "from_percent": 0.75,
+      "to_percent": 0.25
+    }
+  ],
+  "illustrative_required_net_pips_per_event": 675,
+  "observations": 1065,
+  "one_pip_USD_for_001_USDCAD_at_135": 0.07407407407407407,
+  "raw_sha256": "182322c7d894e6b5486deb2bd30fbc76531a2e94c42ad24a6d85125323bb1a44",
+  "source": "https://www.bankofcanada.ca/valet/observations/V39079?start_date=2016-12-01&end_date=2020-12-31",
+  "total_rate_changing_events": 8,
+  "trades_based_on_archival_rate_change_only": 0,
+  "label": "BEHAVIOURAL_HYPOTHESIS_NOT_BACKTESTED___REAL_ORIGINAL_BOC_RATE_CHANGE_COUNTS",
+  "decision": "NO_GO_FOR_BOC_RATE_CHANGE_ONLY_2017_2020_LOW_EVENT_CAPACITY",
+  "economic_mechanism": "Immediately following actual Bank of Canada policy target CHANGE, trade short USDCAD for hikes and long USDCAD for cuts, conditional on verified publication time and ordinary execution",
+  "rejection_reason": "8 total 2017–2020 events, 2019 zero; USD 0.01 lot ~0.074 USD/pip, phase-one $400 would require $50 net per event = ~675 net pips/event; no reasonable 2-hour strategy capacity without extreme risk or after-the-fact filters",
+  "research_caveats": [
+    "BoC Valet observations can be revision-corrected; actual historic policy decision publication time/consensus not sourced",
+    "No FX prices accessed for this hypothesis, so directional expectancy is UNMEASURED",
+    "40 events/year is internal comparative research criterion, not a FundedNext rule",
+    "Capital limit $12.50 per trade, one shared position; no live orders"
+  ],
+  "execution": false
+}
