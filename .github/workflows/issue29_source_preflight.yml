@@ -1,4 +1,4 @@
-name: Issue29 USDCAD external source preflight
+name: Issue29 USDCAD FXCM original tick source and EIA WTI data preflight
 on:
   push:
     branches: [research/issue29-oil-cad-lagged-macro-20261125]
@@ -6,37 +6,36 @@ on:
 permissions:
   contents: read
 jobs:
-  audit-public-source:
+  audit-sources:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Check native FRED WTI, Dukascopy real bid ask source formatting
+      - run: pip install xlrd==2.0.2
+      - name: Original EIA .xls inspection and FXCM real USDCAD tick schema
         run: |
           python - <<'PY'
-          import urllib.request,lzma,struct,hashlib,csv,io
-          for u in ('https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2016-12-01&coed=2020-12-31',
-                    'https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls',
-                    'https://datafeed.dukascopy.com/datafeed/USDCAD/2017/00/03/14h_ticks.bi5'):
+          import urllib.request,gzip,hashlib,io,xlrd
+          urls=[
+            'https://www.eia.gov/dnav/pet/hist_xls/RWTCd.xls',
+            'https://tickdata.fxcorporate.com/USDCAD/2017/1.csv.gz',
+            'https://tickdata.fxcorporate.com/USDCAD/2017/2.csv.gz']
+          for u in urls:
             print('SOURCE',u,flush=True)
             try:
-              r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=20)
-              raw=r.read(2000001)
-              print('HTTP',r.status,'bytes',len(raw),'sha256',hashlib.sha256(raw).hexdigest(),flush=True)
-              if 'fred.' in u:
-                print('CSV_HEADER',raw[:140],flush=True)
-                rows=list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
-                print('FRED_ROWS',len(rows), 'FIRST',rows[0], 'LAST',rows[-1],flush=True)
-              elif 'eia.gov' in u:
-                print('EIA_XLS_HEADER',raw[:16],flush=True)
+              q=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'})
+              with urllib.request.urlopen(q,timeout=30) as r:raw=r.read(15000001)
+              print('SOURCE_BYTES',len(raw),'SHA256',hashlib.sha256(raw).hexdigest(),flush=True)
+              if u.endswith('.xls'):
+                book=xlrd.open_workbook(file_contents=raw)
+                for s in book.sheets():
+                  print('EIA_SHEET',s.name,'ROWS',s.nrows,'COLS',s.ncols,flush=True)
+                  for i in range(min(12,s.nrows)):print('EIA_ROW',i,s.row_values(i)[:6],flush=True)
               else:
-                x=lzma.decompress(raw)
-                print('BI5_BYTES',len(x),'RECORDS',len(x)//20,'REMAINDER',len(x)%20,flush=True)
-                row=[struct.unpack('>IIIff',x[i:i+20]) for i in range(0,min(100,len(x)),20)]
-                print('BI5_FIRST_RECORDS',row,flush=True)
-            except Exception as e:
-              print('SOURCE_FAILURE',type(e).__name__,str(e),flush=True)
+                z=gzip.decompress(raw)
+                print('TICK_GZIP_DECOMPRESSED_BYTES',len(z),'HEAD',z[:550],flush=True)
+            except Exception as e: print('FAIL',type(e).__name__,str(e),flush=True)
           PY
