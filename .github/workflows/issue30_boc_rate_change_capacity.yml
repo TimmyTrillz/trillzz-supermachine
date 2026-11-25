@@ -1,0 +1,43 @@
+name: Issue30 Bank of Canada target-rate-change directional capacity audit
+on:
+  push:
+    branches: [research/issue29-oil-cad-lagged-macro-20261125]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  count-actual-official-rate-repricing-events:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Count actual 2017-2020 BoC overnight target revisions (not all calendar meetings)
+        run: |
+          python - <<'PY'
+          import urllib.request,json,hashlib,datetime
+          u='https://www.bankofcanada.ca/valet/observations/V39079?start_date=2016-12-01&end_date=2020-12-31'
+          q=urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0 (Research-only policy archival audit)'})
+          with urllib.request.urlopen(q,timeout=25) as r:raw=r.read(3000001)
+          if len(raw)>3000000:raise ValueError('official source oversized')
+          obj=json.loads(raw)
+          arr=obj.get('observations',[])
+          if not arr:raise ValueError('No rate observations in official BoC source')
+          old=None;counts={str(y):0 for y in range(2017,2021)};changes=[]
+          for a in arr:
+            day=datetime.date.fromisoformat(a['d'])
+            p=a.get('V39079')
+            if not p or 'v' not in p:continue
+            rate=float(p['v'])
+            if old is not None and rate!=old and str(day.year) in counts:
+              counts[str(day.year)]+=1
+              changes.append({'day':day.isoformat(),'from_percent':old,'to_percent':rate})
+            old=rate
+          total=sum(counts.values())
+          # A 0.01-lot USD/CAD pip is ~USD0.074 at 1.35 USDCAD (illustration).
+          # Even at 32 scheduled meetings across 2017-20, 400/32=$12.50/event.
+          # Only rate CHANGE meetings are eligible, so actual required mean higher.
+          print('TRILLZZ_BOC_OFFICIAL_CAPACITY_RESULT='+json.dumps({'source':u,'raw_sha256':hashlib.sha256(raw).hexdigest(),'observations':len(arr),'annual_changes':counts,'events':changes,'total_rate_changing_events':total,'USD400_needed_net_per_event_if_all_traded':400/total if total else None,'one_pip_USD_for_001_USDCAD_at_135':(1000*0.0001)/1.35,'illustrative_required_net_pips_per_event':((400/total)/((1000*0.0001)/1.35)) if total else None,'trades_based_on_archival_rate_change_only':0,'backtest_done':False,'capacity_gate':'FAIL_40_YEARLY_OPPORTUNITIES' if any(x<40 for x in counts.values()) else 'CHECK_PRICES'},sort_keys=True))
+          PY
