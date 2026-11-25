@@ -329,6 +329,28 @@
       "decision": "permanently_rejected",
       "evidence": "docs/ISSUE8_PROFITABILITY_LAB.md",
       "evidence_level": "reproduced_development"
+    },
+    {
+      "id": "issue29-energy-terms-of-trade-usdcad",
+      "mechanism": "Prior-week EIA WTI spot-price change predicts next Tuesday USDCAD directional repricing",
+      "data_exposure": "2017–2020 EIA WTI source and FXCM H1 USDCAD (new cross-market pairing but years already used for FX development)",
+      "assumptions": "12+ day delayed WTI observations, 0.01 USD1000 notional, modelled 35pip H1 worst-extreme stop, USD0.14 RT and 0/1/2pip side slippage, FXCM quote anomalies and no verified EIA historical vintages",
+      "result": "173 eligible shadow events; original net event −USD0.298/−0.461/−0.633 (0/1/2pip); reverse −USD0.380/−0.537/−0.693; six PF values all <1; >1% quote source anomalies",
+      "decision": "permanently_rejected",
+      "overlap_group": "commodity_terms_of_trade",
+      "evidence": "evidence/issue29-real-EIA-oil-FXCM-USDCAD-six-scenario-no-go.json",
+      "evidence_level": "executed_historical_bidask_source_failed_promotion_quality"
+    },
+    {
+      "id": "issue30-boc-rate-change-postdecision",
+      "mechanism": "Bank of Canada post-announcement overnight policy target-change directional drift in USDCAD",
+      "data_exposure": "Original BoC Valet V39079 2017–2020 publication-date capacity only; no spot price outcomes",
+      "assumptions": "Only actual rate changes after announcement; 0.01 lot USD1000 exposure; USD400 target feasibility before trading or price series",
+      "result": "8 change events total: 2017=2, 2018=3, 2019=0, 2020=3; USD50 net/event and ~675 net pips/event required for $400 across 4 years at 0.01 lot (illustrative 1.35 quote)",
+      "decision": "rejected_capacity_no_return_test",
+      "overlap_group": "central_bank_rate_change",
+      "evidence": "evidence/issue30-official-BoC-2017-2020-rate-change-capacity-no-go.json",
+      "evidence_level": "official_source_capacity_only"
     }
   ],
   "coverage_gap": "R04, R05, D08, Phase 49 and S011 are identifiable owner-reported paths, with no primary records. R01 refers to archived research material; R02–R20 except R04/R05 and R22 lack accessible trial identities. R26 is a reported sizing discrepancy. Unknown attempts cannot be counted as independent or inferred to be strategies.",
