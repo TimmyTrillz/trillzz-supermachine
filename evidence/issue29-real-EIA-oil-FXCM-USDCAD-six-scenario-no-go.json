@@ -1,0 +1,168 @@
+{
+  "experiment": "ISSUE29_PRIOR_WEEK_WTI_LAGGED_DIRECTIONAL_USDCAD",
+  "decision": "PERMANENT_NO_GO_ALL_SIX_SCENARIOS_NEGATIVE_OVERALL_AND_SOURCE_QUALITY_FAIL",
+  "reference_run": "https://github.com/TimmyTrillz/trillzz-supermachine/actions/runs/45632974340",
+  "tested_branch_commit": "b17d8b4de2d9978535e3bbd373dbc1da0ffb2535",
+  "reproducibility_class": "Original EIA source + FXCM provider historical Bid/Ask H1 real market data; in-sample development only, no broker executions, no actual FundedNext account simulation",
+  "synthetic_tests_passed": 12,
+  "actual_historical_data_test_passed": true,
+  "original_EIA_SHA256": "1ec9ba4840eb0bdd1b755d25310155e32efe5cd905d9a6f4d0f28e29053f8355",
+  "original_FXCM_weekly_manifest_SHA256": "3c840d208a75eee112308b61b58c23c4e6d4054f83ceb7bb724e25d2a76bef8f",
+  "original_source_files": 209,
+  "observed_quote_hours": 24061,
+  "quarantined_crossed_open_hours": 575,
+  "strict_1pct_source_quality_gate_passed": false,
+  "missing_source_weeks": 2,
+  "calendar_slots": 209,
+  "settled_event_slots": 173,
+  "rejections": {
+    "invalid_or_wide_entry_spread": 4,
+    "missing_exact_hour": 22,
+    "unavailable_EIA_baseline": 10
+  },
+  "economic_signals": "EIA WTI daily price 12 and 19 calendar days before each Tuesday 14:00 UTC; if up short USDCAD, if down buy; hold 2h, 35-pip worst-H1-extreme stop; reverse side control",
+  "position_size": "0.01 standard USDCAD lot = $1000 notional",
+  "costs": "Real H1 BidAsk, provisional $0.14 roundtrip, 0/1/2 pip side slippage",
+  "risk": "$12.50 reserved per position, 1000USD notional cap, 20pip gap reserve, no full account shared-equity simulation",
+  "source_and_point_in_time_limits": [
+    "Source EIA retrospective XLS not original date-stamped point-in-time releases; 12-day conservative info lag mitigates but does not validate",
+    "FXCM indicative source not FundedNext executable quotes; 575 crossed H1 openings excluded across 2017-2020 (>1% of total); missing 2 weekly provider files",
+    "H1 bar extremes not tick stop chronology and worst-extreme fill proxy is conservative and may be inaccurate",
+    "2017-2020 exposed development, 0 untouched OOS days"
+  ],
+  "scenarios": [
+    {
+      "direction": "original",
+      "slip_pips_per_side": "0",
+      "settled_events": 173,
+      "mean_net_usd": "-0.2981128227705884617845189950",
+      "pf": "0.6800855081813463874804289494",
+      "win_rate_pct": "45.08670520231214",
+      "per_year_events": {
+        "2017": 42,
+        "2018": 48,
+        "2019": 41,
+        "2020": 42
+      },
+      "per_year_mean": {
+        "2017": "-0.6404026106440396299242047345",
+        "2018": "0.1971224810948112290725974576",
+        "2019": "-0.3470662206244526500851833771",
+        "2020": "-0.4740183985526314231880320660"
+      },
+      "stops": 25,
+      "reserve_overrun": 6
+    },
+    {
+      "direction": "original",
+      "slip_pips_per_side": "1",
+      "settled_events": 173,
+      "mean_net_usd": "-0.4606734046153166426992813048",
+      "pf": "0.5524296452874398901634767112",
+      "win_rate_pct": "40.46242774566474",
+      "per_year_events": {
+        "2017": 42,
+        "2018": 48,
+        "2019": 41,
+        "2020": 42
+      },
+      "per_year_mean": {
+        "2017": "-0.8200214841396273966997675743",
+        "2018": "0.02736673582882277624434819758",
+        "2019": "-0.4976245628272678040554602549",
+        "2020": "-0.6230141168678795671200064440"
+      },
+      "stops": 27,
+      "reserve_overrun": 6
+    },
+    {
+      "direction": "original",
+      "slip_pips_per_side": "2",
+      "settled_events": 173,
+      "mean_net_usd": "-0.6326685108849642981239506879",
+      "pf": "0.4455060958660786240545559823",
+      "win_rate_pct": "37.57225433526011",
+      "per_year_events": {
+        "2017": 42,
+        "2018": 48,
+        "2019": 41,
+        "2020": 42
+      },
+      "per_year_mean": {
+        "2017": "-0.9739508179052181989448462652",
+        "2018": "-0.1432943108280205813277614533",
+        "2019": "-0.6481832027505049588296870805",
+        "2020": "-0.8355257094896182858097668064"
+      },
+      "stops": 29,
+      "reserve_overrun": 6
+    },
+    {
+      "direction": "reverse_control",
+      "slip_pips_per_side": "0",
+      "settled_events": 173,
+      "mean_net_usd": "-0.3796019835935104805916249641",
+      "pf": "0.6135226384323495609072653477",
+      "win_rate_pct": "44.50867052023121",
+      "per_year_events": {
+        "2017": 42,
+        "2018": 48,
+        "2019": 41,
+        "2020": 42
+      },
+      "per_year_mean": {
+        "2017": "-0.1769807764420133953080250755",
+        "2018": "-0.8802598873321268646635161188",
+        "2019": "-0.05182178636458513185901119212",
+        "2020": "-0.3300186361481588245082341198"
+      },
+      "stops": 25,
+      "reserve_overrun": 7
+    },
+    {
+      "direction": "reverse_control",
+      "slip_pips_per_side": "1",
+      "settled_events": 173,
+      "mean_net_usd": "-0.5366424481796484069046621084",
+      "pf": "0.4996837595980189092483188165",
+      "win_rate_pct": "42.19653179190752",
+      "per_year_events": {
+        "2017": 42,
+        "2018": 48,
+        "2019": 41,
+        "2020": 42
+      },
+      "per_year_mean": {
+        "2017": "-0.3308435613387732658813085007",
+        "2018": "-1.047821583495393164071012338",
+        "2019": "-0.2080173959782053550083740347",
+        "2020": "-0.4790372551420334713509442871"
+      },
+      "stops": 28,
+      "reserve_overrun": 6
+    },
+    {
+      "direction": "reverse_control",
+      "slip_pips_per_side": "2",
+      "settled_events": 173,
+      "mean_net_usd": "-0.6934490053570949501933134902",
+      "pf": "0.4065518439282655377501746891",
+      "win_rate_pct": "38.15028901734104",
+      "per_year_events": {
+        "2017": 42,
+        "2018": 48,
+        "2019": 41,
+        "2020": 42
+      },
+      "per_year_mean": {
+        "2017": "-0.5136230867369847538280627212",
+        "2018": "-1.202601785736423085551739809",
+        "2019": "-0.3585678830847186441897620610",
+        "2020": "-0.618293794333387957247639145"
+      },
+      "stops": 29,
+      "reserve_overrun": 6
+    }
+  ],
+  "approved_live_execution": false
+}
