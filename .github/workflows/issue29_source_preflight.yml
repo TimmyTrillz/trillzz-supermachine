@@ -1,0 +1,40 @@
+name: Issue29 USDCAD external source preflight
+on:
+  push:
+    branches: [research/issue29-oil-cad-lagged-macro-20261125]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-public-source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check native FRED WTI, Dukascopy real bid ask source formatting
+        run: |
+          python - <<'PY'
+          import urllib.request,lzma,struct,hashlib,csv,io
+          for u in ('https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO',
+                    'https://datafeed.dukascopy.com/datafeed/USDCAD/2017/00/03/14h_ticks.bi5'):
+            print('SOURCE',u,flush=True)
+            try:
+              r=urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'Mozilla/5.0'}),timeout=20)
+              raw=r.read(2000001)
+              print('HTTP',r.status,'bytes',len(raw),'sha256',hashlib.sha256(raw).hexdigest(),flush=True)
+              if 'fred.' in u:
+                print('CSV_HEADER',raw[:140],flush=True)
+                rows=list(csv.DictReader(io.StringIO(raw.decode('utf-8-sig'))))
+                print('FRED_ROWS',len(rows), 'FIRST',rows[0], 'LAST',rows[-1],flush=True)
+              else:
+                x=lzma.decompress(raw)
+                print('BI5_BYTES',len(x),'RECORDS',len(x)//20,'REMAINDER',len(x)%20,flush=True)
+                row=[struct.unpack('>IIIff',x[i:i+20]) for i in range(0,min(100,len(x)),20)]
+                print('BI5_FIRST_RECORDS',row,flush=True)
+            except Exception as e:
+              print('SOURCE_FAILURE',type(e).__name__,str(e),flush=True)
+              raise
+          PY
