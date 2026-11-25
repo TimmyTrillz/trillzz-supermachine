@@ -1,0 +1,26 @@
+name: Issue29 EIA WTI lagged impact on real FXCM USDCAD H1 2017-2020
+on:
+  push:
+    branches: [research/issue29-oil-cad-lagged-macro-20261125]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  real-data-single-frozen-macro-screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Parse real official EIA Excel source
+        run: pip install xlrd==2.0.2
+      - name: Macro chronology and no-peek pricing unit tests (synthetic only)
+        run: python -B -m unittest tests.test_oil_cad_fxcm_macro_v1 -v
+      - name: Execute 2017-2020 real official EIA WTI x independent USDCAD bid-ask development diagnostic
+        run: |
+          python -B -m research.oil_cad_fxcm_macro_v1 --start-year 2017 --end-year 2020 --workers 10 > /tmp/trillzz_macro_29.log
+          grep '^TRILLZZ_REAL_MACRO_RESULTS=' /tmp/trillzz_macro_29.log
+          grep '^TRILLZZ_ORIGINAL_FXCM_GZIP_MANIFEST=' /tmp/trillzz_macro_29.log
+          echo "REAL DATA SCREEN FINISHED; no actual broker orders"
