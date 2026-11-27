@@ -1,0 +1,35 @@
+{
+  "scenarios": {
+    "baseline": {
+      "events": 369,
+      "controls": 379,
+      "pairs": 183,
+      "match_rate": 0.4959349593495935,
+      "by_year": {
+        "2023": 127,
+        "2024": 82,
+        "2025": 96,
+        "2026": 64
+      },
+      "small_events": 45
+    },
+    "stress": {
+      "events": 346,
+      "controls": 358,
+      "pairs": 164,
+      "match_rate": 0.47398843930635837,
+      "by_year": {
+        "2023": 127,
+        "2024": 82,
+        "2025": 73,
+        "2026": 64
+      },
+      "small_events": 39
+    }
+  },
+  "passed": false,
+  "hashes": {
+    "preflight-rows.jsonl": "d0dcb1c10ed88585f3fe5fcabe6e3e2bbc25d4193fc340ef4f89160d284b2b9e",
+    "pairs.jsonl": "b80df93150d0639326d5f7d21aae6ecffbd07e61c4818cdd2d993cfe67c6921f"
+  }
+}

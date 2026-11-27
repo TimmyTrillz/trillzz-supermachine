@@ -1,0 +1,25 @@
+# Frozen EUR/USD large-breakout exhaustion study
+
+One development-only hypothesis. A large directional M15 close outside a recent range may exhaust immediate buying or selling. If it does, fading that impulse should produce a larger signed retracement than fading an otherwise similar, smaller breakout. Measure the subsequent paths before designing any EA, stop or position size.
+
+## Clock and instrument
+
+Use MetaQuotes-Demo EUR/USD bid/ask ticks from 2 January 2023 through 30 October 2026. No queries on or after 1 November 2026. Evaluate completed M15 bid bars on London weekdays at 08:45–10:30 and 14:00–16:00, every 15 minutes inclusive. Call these London morning and overlap. Use the existing explicitly mapped London and broker daylight-saving clocks. All four preceding M15 bars and the signal bar must be populated.
+
+## Event and control candidates
+
+- Combine the high and low of the four completed M15 bars immediately preceding the signal bar. Their prior range must be 8–35 pips inclusive.
+- The signal candle body must be at least 70% of its high–low range. For a bullish signal, the close must exceed the preceding high by at least one pip. Assign the forecast direction short. For a bearish signal, the close must be at least one pip below the preceding low. Assign long.
+- **Event:** absolute signal body is 10–18 pips inclusive. **Control candidate:** absolute body is at least 5 pips and below 10 pips. The range, body-share, break and direction rules are identical.
+- Require calendar coverage throughout the common observation window and reject a decision if any covered high-impact EUR or USD event falls within 15 minutes before it through 75 minutes 35 seconds after it. Use the historical proxy from the existing project. This permits the 60-minute horizon with entry and exit quote tolerances outside the blackout.
+- For each scenario take the first quote with both sides valid in the first 30 seconds after the decision, using spread at most 1.2 pips baseline and 0.8 pip stress. Enter long at ask and short at bid. At 15, 30 and 60 minutes after that quote, use the first valid quote at or within five seconds after the horizon. All three exits must be present. Stress uses its stricter eligibility and charges an extra 0.5 pip each side plus half the observed entry spread. Both scenarios deduct $14 per round trip per standard lot, equal to 1.4 pips. Costs are added to observed executable round trips. No account orders, stops or targets are part of this study.
+
+## Selection, matching and dependence
+
+Record every eligible event before sampling. Report how many same-day adjacent event windows overlap at 60 minutes, then select the first eligible event across both sessions per London date for the main sample. Match chronologically without replacement separately under baseline and stress. A control must lie in the same calendar quarter, session and forecast direction, on a date without an eligible event for that scenario, at a London time within 15 minutes of the paired decision. Its prior range width must differ by at most six pips and its breakout overshoot by at most three pips. Allow one control per date. Choose the smallest sum of absolute width and overshoot differences in points. Break ties by clock distance, calendar distance, then timestamp. Document unmatched events and matching balance.
+
+For each horizon report mean signed midpoint return, executable price return before commission, net event and control returns, and the mean paired event-minus-control net difference. Report median maximum favorable and adverse excursions from the entry to each exit using the executable liquidation quote, anchored at zero. Summarize by event year and session and report all eligible event counts, first-per-day event counts and matched counts by year. Keep the date and clock for every pair, all three outcome rows and contributing spreads. The three outcomes on the same entry are dependent and reported as related horizons. Resample entire matched calendar-quarter clusters together for 2,000 seeded percentile intervals using seed 20261126. Exact same-quarter matching and unique event/control dates keep their pairs inside the same cluster. A small number of quarter clusters and in-sample development still limit interpretation.
+
+## Advancement screen
+
+The 30-minute horizon is primary. Require positive event mean net and positive paired improvement under both cost scenarios. Require the quarter-bootstrap 95% lower bounds for stressed net and stressed paired improvement above zero, with at least eight stressed quarter clusters and positive stressed net in at least three calendar years. Require an annualized stressed first-event pace of at least 50 for a planning estimate of 100 fresh opportunities within two years. The 15- and 60-minute horizons are descriptive. Keep the validation interval sealed regardless of the result. Preserve the $12.50 planned risk and the original Stellar Lite profitability, drawdown and phase gates for any later EA.

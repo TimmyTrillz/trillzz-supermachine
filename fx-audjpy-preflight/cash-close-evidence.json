@@ -1,0 +1,243 @@
+{
+  "years": [
+    {
+      "year": 2018,
+      "cash_close_dates": 251,
+      "provisional_entry_dates_18_new_york": 199,
+      "verified_end_to_end": 0
+    },
+    {
+      "year": 2019,
+      "cash_close_dates": 252,
+      "provisional_entry_dates_18_new_york": 201,
+      "verified_end_to_end": 0
+    },
+    {
+      "year": 2020,
+      "cash_close_dates": 253,
+      "provisional_entry_dates_18_new_york": 204,
+      "verified_end_to_end": 0
+    },
+    {
+      "year": 2021,
+      "cash_close_dates": 252,
+      "provisional_entry_dates_18_new_york": 202,
+      "verified_end_to_end": 0
+    },
+    {
+      "year": 2022,
+      "cash_close_dates": 251,
+      "provisional_entry_dates_18_new_york": 200,
+      "verified_end_to_end": 0
+    },
+    {
+      "year": 2023,
+      "cash_close_dates": 250,
+      "provisional_entry_dates_18_new_york": 199,
+      "verified_end_to_end": 0
+    },
+    {
+      "year": 2024,
+      "cash_close_dates": 252,
+      "provisional_entry_dates_18_new_york": 200,
+      "verified_end_to_end": 0
+    }
+  ],
+  "early_close_checks": [
+    {
+      "date": "2018-11-23",
+      "series_has_close": true,
+      "close_utc": "2018-11-23T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    },
+    {
+      "date": "2019-11-29",
+      "series_has_close": true,
+      "close_utc": "2019-11-29T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    },
+    {
+      "date": "2020-11-27",
+      "series_has_close": true,
+      "close_utc": "2020-11-27T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    },
+    {
+      "date": "2021-11-26",
+      "series_has_close": true,
+      "close_utc": "2021-11-26T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    },
+    {
+      "date": "2022-11-25",
+      "series_has_close": true,
+      "close_utc": "2022-11-25T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    },
+    {
+      "date": "2023-11-24",
+      "series_has_close": true,
+      "close_utc": "2023-11-24T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    },
+    {
+      "date": "2024-11-29",
+      "series_has_close": true,
+      "close_utc": "2024-11-29T18:00:00+00:00",
+      "close_to_provisional_cutoff_minutes": 300,
+      "publication_before_cutoff_verified": false
+    }
+  ],
+  "fx_independent_clock_anchors": [
+    {
+      "date": "2018-06-01",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 232,
+      "first_30_seconds_quotes": 28,
+      "burst_over_baseline_rate": 1.21
+    },
+    {
+      "date": "2018-06-01",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 392,
+      "first_30_seconds_quotes": 117,
+      "burst_over_baseline_rate": 2.98
+    },
+    {
+      "date": "2018-06-12",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 130,
+      "first_30_seconds_quotes": 14,
+      "burst_over_baseline_rate": 1.08
+    },
+    {
+      "date": "2018-06-12",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 302,
+      "first_30_seconds_quotes": 106,
+      "burst_over_baseline_rate": 3.51
+    },
+    {
+      "date": "2018-06-01",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 318,
+      "first_30_seconds_quotes": 51,
+      "burst_over_baseline_rate": 1.6
+    },
+    {
+      "date": "2018-06-01",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 384,
+      "first_30_seconds_quotes": 113,
+      "burst_over_baseline_rate": 2.94
+    },
+    {
+      "date": "2018-06-12",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 188,
+      "first_30_seconds_quotes": 25,
+      "burst_over_baseline_rate": 1.33
+    },
+    {
+      "date": "2018-06-12",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 365,
+      "first_30_seconds_quotes": 102,
+      "burst_over_baseline_rate": 2.79
+    },
+    {
+      "date": "2024-06-07",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 263,
+      "first_30_seconds_quotes": 19,
+      "burst_over_baseline_rate": 0.72
+    },
+    {
+      "date": "2024-06-07",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 701,
+      "first_30_seconds_quotes": 358,
+      "burst_over_baseline_rate": 5.11
+    },
+    {
+      "date": "2024-06-12",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 259,
+      "first_30_seconds_quotes": 26,
+      "burst_over_baseline_rate": 1.0
+    },
+    {
+      "date": "2024-06-12",
+      "pair": "AUDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 588,
+      "first_30_seconds_quotes": 285,
+      "burst_over_baseline_rate": 4.85
+    },
+    {
+      "date": "2024-06-07",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 526,
+      "first_30_seconds_quotes": 37,
+      "burst_over_baseline_rate": 0.7
+    },
+    {
+      "date": "2024-06-07",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 866,
+      "first_30_seconds_quotes": 316,
+      "burst_over_baseline_rate": 3.65
+    },
+    {
+      "date": "2024-06-12",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -5,
+      "raw_anchor": "07:30",
+      "preceding_5_min_quotes": 585,
+      "first_30_seconds_quotes": 93,
+      "burst_over_baseline_rate": 1.59
+    },
+    {
+      "date": "2024-06-12",
+      "pair": "USDJPY",
+      "utc_offset_hypothesis": -4,
+      "raw_anchor": "08:30",
+      "preceding_5_min_quotes": 650,
+      "first_30_seconds_quotes": 294,
+      "burst_over_baseline_rate": 4.52
+    }
+  ]
+}

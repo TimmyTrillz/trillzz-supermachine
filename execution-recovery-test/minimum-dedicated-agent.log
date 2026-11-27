@@ -1,0 +1,138 @@
+[orb-recovery-restart-4429a7c0/logs/20261127.log]
+DS	0	15:28:16.561	Startup	successfully initialized from start config "C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0\retry.ini"
+ER	0	15:28:16.892	Terminal	MetaTrader 5 x64 build 6331 started for MetaQuotes Ltd.
+CI	0	15:28:16.892	Terminal	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 2 / 13 Gb memory, 220 / 474 Gb disk, UAC, GMT+0
+GP	0	15:28:16.892	Terminal	C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0
+CI	0	15:28:16.892	Terminal	launched with C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0\retry.ini
+JD	3	15:28:16.897	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+HQ	0	15:28:41.871	Network	'[demo-login]': authorized on MetaQuotes-Demo through Access Point EU 3 (ping: 24.32 ms, build 6361)
+EN	0	15:28:42.499	Network	'[demo-login]': terminal synchronized with MetaQuotes Ltd.: 3 positions, 0 orders, 13207 symbols, 0 spreads
+MP	0	15:28:42.499	Network	'[demo-login]': trading has been enabled, demo account - hedging mode
+MD	0	15:28:42.499	Network	'[demo-login]': balance management has been disabled - demo account
+HG	0	15:28:45.088	Tester	automatic testing started
+JP	0	15:28:52.664	Tester	last test passed with result "successfully finished" in 0:00:03.334
+KF	0	15:28:57.727	Terminal	exit with code 0
+DO	0	15:28:57.741	Network	'[demo-login]': disconnected from MetaQuotes-Demo
+FE	0	15:28:58.121	Terminal	stopped with 0
+MQ	0	15:28:58.176	Terminal	shutdown with 0
+[Tester/logs/20261127.log]
+RK	0	15:28:31.141	Tester	Local network farm switched off
+RP	0	15:28:31.141	Tester	Cloud servers switched off
+OF	0	15:28:43.301	Tester	"StellarLiteORBRecovery.ex5" X64
+IN	0	15:28:45.248	Tester	EURUSD: history data begins from 2006.08.25 00:00
+ED	0	15:28:45.334	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+OH	0	15:28:46.339	Tester	EURUSD: preliminary downloading of history ticks completed, 164.06 Kb in 0:00:01.094 (149.97 Kb/sec)
+HF	0	15:28:46.339	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+QO	0	15:28:46.340	Tester	EURUSD: history data begins from 2006.08.25 00:00
+RI	0	15:28:46.340	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+JP	0	15:28:46.366	Core 1	agent process started on 127.0.0.1:31044
+QG	0	15:28:46.366	Core 1	connecting to 127.0.0.1:31044
+DQ	0	15:28:47.411	Core 1	connected
+OK	0	15:28:47.451	Core 1	authorized (agent build 6331)
+OP	0	15:28:47.459	Tester	EURUSD,M15 (MetaQuotes-Demo): testing of Experts\StellarLiteORBRecovery.ex5 from 2025.01.01 00:00 to 2025.04.01 00:00
+QQ	0	15:28:47.538	Core 1	common synchronization completed
+JG	0	15:28:47.571	Core 1	EURUSD: ticks synchronized already [43 bytes]
+EN	0	15:28:50.879	Core 1	MetaTester 5 started on 127.0.0.1:31044
+HG	0	15:28:50.879	Core 1	cloud network mode is off
+IS	0	15:28:50.879	Core 1	initialization finished
+NJ	0	15:28:50.879	Core 1	login (build 6331)
+QF	0	15:28:50.879	Core 1	9148 bytes of account info loaded
+OR	0	15:28:50.879	Core 1	1478 bytes of tester parameters loaded
+JF	0	15:28:50.879	Core 1	10436 bytes of input parameters loaded
+HS	0	15:28:50.879	Core 1	51480 bytes of symbols list loaded (13207 symbols)
+QF	0	15:28:50.879	Core 1	expert file added: Experts\StellarLiteORBRecovery.ex5. 59240 bytes loaded
+OG	0	15:28:50.879	Core 1	file added: Files\stellar-news.csv. 23461 bytes loaded
+FL	0	15:28:50.879	Core 1	2050 Mb available, 25 blocks set for ticks generating
+KN	0	15:28:50.879	Core 1	initial deposit 5000.00 USD, leverage 1:100
+NG	0	15:28:50.879	Core 1	successfully initialized
+LK	0	15:28:50.879	Core 1	132 Kb of total initialization data received
+KD	0	15:28:50.879	Core 1	AMD Ryzen 5 7520U with Radeon, 14069 MB
+KQ	0	15:28:50.879	Core 1	EURUSD: symbol to be synchronized
+DR	0	15:28:50.879	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CN	0	15:28:50.879	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+EH	0	15:28:50.879	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.04.01
+JD	0	15:28:50.879	Core 1	EURUSD: ticks synchronization started
+QS	0	15:28:50.879	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+DF	0	15:28:50.879	Core 1	EURUSD: history ticks synchronized from 2025.01.02 to 2025.03.31
+PH	0	15:28:50.879	Core 1	EURUSD,M15: history cache allocated for 31069 bars and contains 24897 bars from 2024.01.02 00:00 to 2024.12.31 23:45
+CK	0	15:28:50.879	Core 1	EURUSD,M15: history begins from 2024.01.02 00:00
+QL	0	15:28:50.879	Core 1	EURUSD,M15 (MetaQuotes-Demo): generating based on real ticks
+OK	0	15:28:50.879	Core 1	EURUSD,M15: testing of Experts\StellarLiteORBRecovery.ex5 from 2025.01.01 00:00 to 2025.04.01 00:00 started with inputs:
+FQ	0	15:28:50.879	Core 1	  Mode=1
+GO	0	15:28:50.879	Core 1	  Allocation=5000.0
+EF	0	15:28:50.879	Core 1	  VerifiedLossFloor=4600.0
+CO	0	15:28:50.879	Core 1	  FirmRiskPercent=3.0
+QS	0	15:28:50.879	Core 1	  MinimumDays=2
+LI	0	15:28:50.879	Core 1	  ApprovedLogin=0
+ES	0	15:28:50.879	Core 1	  PhaseStartedServer=0
+NJ	0	15:28:50.879	Core 1	  EnableAccountOrders=false
+PK	0	15:28:50.879	Core 1	  Magic=26011205
+MS	0	15:28:50.879	Core 1	  WinterOffsetHours=2
+FD	0	15:28:50.879	Core 1	  ServerUsesUsDst=true
+DR	0	15:28:50.879	Core 1	  CommissionPerLot=14.0
+FO	0	15:28:50.879	Core 1	  TesterChargePerLot=14.0
+CJ	0	15:28:50.879	Core 1	  ExtraSlippagePips=0.0
+EP	0	15:28:50.879	Core 1	  SpreadMultiplier=1.0
+NJ	0	15:28:50.879	Core 1	  ResearchWithoutCalendar=false
+RP	0	15:28:50.879	Core 1	  NewsFile=stellar-news.csv
+DM	0	15:28:50.879	Core 1	  AuditFile=orb-agent-minimum-5d8bf3.csv
+CN	0	15:28:50.879	Core 1	  TestRestarts=false
+IL	0	15:28:50.879	Core 1	  TestMinimumLot=0.20
+NG	0	15:28:50.879	Core 1	2025.01.01 00:00:00   RECOVERY init restored_intent=0 blocked=0
+HM	0	15:28:50.879	Core 1	EURUSD : real ticks begin from 2025.01.02 00:00:00
+NO	0	15:28:50.879	Core 1	2025.01.03 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=32.60000000 minimum=0.20000000
+GN	0	15:28:50.879	Core 1	2025.01.06 11:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=41.60000000 minimum=0.20000000
+IN	0	15:28:50.879	Core 1	2025.01.08 11:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=25.60000000 minimum=0.20000000
+DM	0	15:28:50.879	Core 1	2025.01.08 11:30:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=16.80000000 minimum=0.20000000
+OM	0	15:28:50.879	Core 1	2025.01.09 11:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=26.20000000 minimum=0.20000000
+QM	0	15:28:50.879	Core 1	2025.01.10 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=20.40000000 minimum=0.20000000
+CL	0	15:28:50.879	Core 1	2025.01.16 11:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=32.00000000 minimum=0.20000000
+ML	0	15:28:50.879	Core 1	2025.01.17 12:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=22.20000000 minimum=0.20000000
+JL	0	15:28:50.879	Core 1	2025.01.21 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=34.80000000 minimum=0.20000000
+OS	0	15:28:50.879	Core 1	2025.01.22 11:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=18.40000000 minimum=0.20000000
+HS	0	15:28:50.879	Core 1	2025.01.23 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=25.80000000 minimum=0.20000000
+IR	0	15:28:50.879	Core 1	2025.01.29 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=28.60000000 minimum=0.20000000
+JR	0	15:28:50.879	Core 1	2025.01.30 11:15:01   VERIFY minimum_skip budget=12.50000000 minimum_risk=31.00000000 minimum=0.20000000
+GR	0	15:28:50.879	Core 1	2025.02.04 11:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=28.00000000 minimum=0.20000000
+QQ	0	15:28:50.879	Core 1	2025.02.05 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=18.20000000 minimum=0.20000000
+DQ	0	15:28:50.879	Core 1	2025.02.06 11:30:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=19.20000000 minimum=0.20000000
+MQ	0	15:28:50.879	Core 1	2025.02.07 11:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=22.40000000 minimum=0.20000000
+HP	0	15:28:50.879	Core 1	2025.02.10 11:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=17.00000000 minimum=0.20000000
+PP	0	15:28:50.879	Core 1	2025.02.11 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=21.20000000 minimum=0.20000000
+EG	0	15:28:50.879	Core 1	2025.02.13 11:30:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=16.20000000 minimum=0.20000000
+MG	0	15:28:50.879	Core 1	2025.02.13 12:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=18.60000000 minimum=0.20000000
+MG	0	15:28:50.879	Core 1	2025.02.14 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=21.60000000 minimum=0.20000000
+LF	0	15:28:50.879	Core 1	2025.02.14 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=15.80000000 minimum=0.20000000
+KF	0	15:28:50.879	Core 1	2025.02.14 12:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=17.60000000 minimum=0.20000000
+LF	0	15:28:50.879	Core 1	2025.02.20 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=29.80000000 minimum=0.20000000
+OE	0	15:28:50.879	Core 1	2025.02.20 12:30:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=19.40000000 minimum=0.20000000
+PE	0	15:28:50.879	Core 1	2025.02.27 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=20.20000000 minimum=0.20000000
+PD	0	15:28:50.879	Core 1	2025.02.27 12:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=18.40000000 minimum=0.20000000
+FD	0	15:28:50.879	Core 1	2025.03.03 11:15:01   VERIFY minimum_skip budget=12.50000000 minimum_risk=35.20000000 minimum=0.20000000
+LD	0	15:28:50.879	Core 1	2025.03.06 12:30:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=17.20000000 minimum=0.20000000
+CK	0	15:28:50.879	Core 1	2025.03.07 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=17.40000000 minimum=0.20000000
+QK	0	15:28:50.879	Core 1	2025.03.11 12:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=33.60000000 minimum=0.20000000
+IK	0	15:28:50.879	Core 1	2025.03.14 11:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=21.80000000 minimum=0.20000000
+GJ	0	15:28:50.879	Core 1	2025.03.14 12:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=27.00000000 minimum=0.20000000
+KJ	0	15:28:50.879	Core 1	2025.03.17 11:45:01   VERIFY minimum_skip budget=12.50000000 minimum_risk=27.60000000 minimum=0.20000000
+RI	0	15:28:50.879	Core 1	2025.03.18 12:30:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=27.40000000 minimum=0.20000000
+KI	0	15:28:50.879	Core 1	2025.03.19 12:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=21.00000000 minimum=0.20000000
+HI	0	15:28:50.879	Core 1	2025.03.24 12:30:01   VERIFY minimum_skip budget=12.50000000 minimum_risk=29.20000000 minimum=0.20000000
+PH	0	15:28:50.879	Core 1	2025.03.27 13:00:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=18.60000000 minimum=0.20000000
+KH	0	15:28:50.879	Core 1	2025.03.31 10:45:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=27.00000000 minimum=0.20000000
+CH	0	15:28:50.879	Core 1	2025.03.31 11:15:00   VERIFY minimum_skip budget=12.50000000 minimum_risk=29.40000000 minimum=0.20000000
+LR	0	15:28:50.879	Core 1	2025.03.31 23:59:58   VERIFY summary pass=1 submissions=0 duplicates=0 minimum_skips=41 open=0 closed=0 blocked=0
+RN	0	15:28:50.879	Core 1	final balance 5000.00 USD
+OH	0	15:28:50.879	Core 1	OnTester result 1
+OH	0	15:28:50.879	Core 1	EURUSD,M15: 3936371 ticks, 6029 bars generated. Environment synchronized in 0:00:00.100. Test passed in 0:00:03.334 (including ticks preprocessing 0:00:00.547).
+KL	0	15:28:50.879	Core 1	EURUSD,M15: total time from login to stop testing 0:00:03.434 (including 0:00:00.100 for history data synchronization)
+LM	0	15:28:50.879	Core 1	244 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+LS	0	15:28:50.879	Core 1	log file "C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0\Tester\Agent-127.0.0.1-31044\logs\20261127.log" written
+MK	0	15:28:51.180	Tester	automatic testing finished
+NQ	0	15:28:51.181	Core 1	connection closed
+Snapshot history/EURUSD/2024.hcc unchanged=True
+Snapshot history/EURUSD/2025.hcc unchanged=True
+Snapshot ticks/EURUSD/202501.tkc unchanged=True
+Snapshot ticks/EURUSD/202502.tkc unchanged=True
+Snapshot ticks/EURUSD/202503.tkc unchanged=True
+Runner requested_port=31044 restored_snapshot=True timed_out=False summary_seen=True

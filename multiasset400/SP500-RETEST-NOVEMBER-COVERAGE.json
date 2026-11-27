@@ -1,0 +1,126 @@
+{
+  "label": "november",
+  "first": "2026-11-02",
+  "end": "2026-11-25",
+  "scheduled": 18,
+  "complete": 18,
+  "ticks": 1195346,
+  "sources": [
+    {
+      "file": "202611.tkc",
+      "symbol": "US500",
+      "sha256": "0ee000f05560d9443e3c069c3518af5ad16d2f0b4c6dd6ab8ced3c042d406890",
+      "blocks": 44,
+      "raw_records": 3432138,
+      "sessions": 18
+    }
+  ],
+  "defects": {},
+  "sessions": [
+    {
+      "date": "2026-11-02",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-04",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-06",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-09",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        885,
+        1,
+        24.38499999999899
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-18",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-20",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-24",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2026-11-25",
+      "defects": [],
+      "state": "no_setup"
+    }
+  ],
+  "inputs": {
+    "SP500-RETEST-PROTOCOL.md": "11d0dcc85666c78365bc7ffe46625c96ad9b2d342ba2e53bc835fae796d0feb1",
+    "PORTFOLIO-PROTOCOL.md": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+    "portfolio_tape.py": "36caeb1fc832fd2b2d981fcd89dc1461d37a8f1eaae331aaa46eaf2f07a6a4f2",
+    "portfolio_score.py": "c2c8228d2d775be0d54cbd5a092237dd1e35b97794869cd7c1fd033f73daa9a2",
+    "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+    "confirmed.py": "15ed8aeb7104709badb524950747971ec8ca118a1f6ae0fe89a38dc22ff1685e",
+    "run.py": "fc956cdceb38758a77fa6c05dda182e669a71fa30be8930dec53f9ce29c0be4d",
+    "news-2026-11.csv": "a6997ca30b312f026df0f10ef1a633222f998b4a9798d531b9a7e0dfb2cb8994"
+  }
+}

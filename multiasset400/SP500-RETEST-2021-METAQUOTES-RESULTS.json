@@ -1,0 +1,1603 @@
+{
+  "results": {
+    "0.01": {
+      "fixed": {
+        "status": "inactivity",
+        "start": "2021-01-04",
+        "end": "2021-09-20",
+        "outcome_date": "2021-02-19",
+        "stopped_leg": null,
+        "net": 3.29,
+        "lowest_equity": 4964.54,
+        "worst_intraday": -35.46,
+        "peak": 3.29,
+        "peak_date": "2021-01-20",
+        "maximum_gap": {
+          "start": "2021-01-20",
+          "end": "2021-02-19",
+          "days": 30
+        },
+        "last_fill": "2021-01-20",
+        "trade_days": 1,
+        "trades": [
+          {
+            "date": "2021-01-20",
+            "leg": "sp500",
+            "lot": 0.53,
+            "pnl": 3.286,
+            "balance": 5003.286,
+            "entry_ms": 1611179102477,
+            "exit_ms": 1611182701285,
+            "day_low": -35.457,
+            "equity_low": 4964.543
+          }
+        ],
+        "skipped": []
+      },
+      "full_diagnostic": {
+        "status": "sample_ended",
+        "start": "2021-01-04",
+        "end": "2021-09-20",
+        "outcome_date": "2021-09-20",
+        "stopped_leg": null,
+        "net": 96.35,
+        "lowest_equity": 4950.68,
+        "worst_intraday": -35.46,
+        "peak": 96.35,
+        "peak_date": "2021-07-16",
+        "maximum_gap": {
+          "start": "2021-07-16",
+          "end": "2021-09-20",
+          "days": 66
+        },
+        "last_fill": "2021-07-16",
+        "trade_days": 10,
+        "trades": [
+          {
+            "date": "2021-01-20",
+            "leg": "sp500",
+            "lot": 0.53,
+            "pnl": 3.286,
+            "balance": 5003.286,
+            "entry_ms": 1611179102477,
+            "exit_ms": 1611182701285,
+            "day_low": -35.457,
+            "equity_low": 4964.543
+          },
+          {
+            "date": "2021-03-01",
+            "leg": "sp500",
+            "lot": 0.35,
+            "pnl": -29.4,
+            "balance": 4973.886,
+            "entry_ms": 1614633301466,
+            "exit_ms": 1614638701110,
+            "day_low": -29.4,
+            "equity_low": 4973.886
+          },
+          {
+            "date": "2021-04-21",
+            "leg": "sp500",
+            "lot": 0.51,
+            "pnl": 33.66,
+            "balance": 5007.546,
+            "entry_ms": 1619039701521,
+            "exit_ms": 1619045102913,
+            "day_low": -23.205,
+            "equity_low": 4950.681
+          },
+          {
+            "date": "2021-05-14",
+            "leg": "sp500",
+            "lot": 0.39,
+            "pnl": -12.168,
+            "balance": 4995.378,
+            "entry_ms": 1621026902124,
+            "exit_ms": 1621032301227,
+            "day_low": -17.199,
+            "equity_low": 4990.347
+          },
+          {
+            "date": "2021-06-04",
+            "leg": "sp500",
+            "lot": 0.73,
+            "pnl": 31.536,
+            "balance": 5026.914,
+            "entry_ms": 1622839501673,
+            "exit_ms": 1622846701760,
+            "day_low": -6.132,
+            "equity_low": 4989.246
+          },
+          {
+            "date": "2021-06-21",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -8.856,
+            "balance": 5018.058,
+            "entry_ms": 1624308304261,
+            "exit_ms": 1624315501060,
+            "day_low": -16.318,
+            "equity_low": 5010.596
+          },
+          {
+            "date": "2021-06-22",
+            "leg": "sp500",
+            "lot": 0.54,
+            "pnl": 30.672,
+            "balance": 5048.73,
+            "entry_ms": 1624398301223,
+            "exit_ms": 1624401901026,
+            "day_low": -10.854,
+            "equity_low": 5007.204
+          },
+          {
+            "date": "2021-07-09",
+            "leg": "sp500",
+            "lot": 0.62,
+            "pnl": -2.976,
+            "balance": 5045.754,
+            "entry_ms": 1625867101092,
+            "exit_ms": 1625870703991,
+            "day_low": -3.968,
+            "equity_low": 5044.762
+          },
+          {
+            "date": "2021-07-12",
+            "leg": "sp500",
+            "lot": 0.71,
+            "pnl": -4.686,
+            "balance": 5041.068,
+            "entry_ms": 1626125407512,
+            "exit_ms": 1626129911318,
+            "day_low": -19.028,
+            "equity_low": 5026.726
+          },
+          {
+            "date": "2021-07-16",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": 55.28,
+            "balance": 5096.348,
+            "entry_ms": 1626470101214,
+            "exit_ms": 1626475503215,
+            "day_low": -16.16,
+            "equity_low": 5024.908
+          }
+        ],
+        "skipped": []
+      },
+      "all_positive_observed_pnl": 154.43,
+      "eligible_at_full_risk": [
+        "2021-01-20",
+        "2021-03-01",
+        "2021-04-21",
+        "2021-05-14",
+        "2021-06-04",
+        "2021-06-21",
+        "2021-06-22",
+        "2021-07-09",
+        "2021-07-12",
+        "2021-07-16"
+      ]
+    },
+    "0.10": {
+      "fixed": {
+        "status": "inactivity",
+        "start": "2021-01-04",
+        "end": "2021-09-20",
+        "outcome_date": "2021-02-19",
+        "stopped_leg": null,
+        "net": 3.29,
+        "lowest_equity": 4964.54,
+        "worst_intraday": -35.46,
+        "peak": 3.29,
+        "peak_date": "2021-01-20",
+        "maximum_gap": {
+          "start": "2021-01-20",
+          "end": "2021-02-19",
+          "days": 30
+        },
+        "last_fill": "2021-01-20",
+        "trade_days": 1,
+        "trades": [
+          {
+            "date": "2021-01-20",
+            "leg": "sp500",
+            "lot": 0.53,
+            "pnl": 3.286,
+            "balance": 5003.286,
+            "entry_ms": 1611179102477,
+            "exit_ms": 1611182701285,
+            "day_low": -35.457,
+            "equity_low": 4964.543
+          }
+        ],
+        "skipped": []
+      },
+      "full_diagnostic": {
+        "status": "sample_ended",
+        "start": "2021-01-04",
+        "end": "2021-09-20",
+        "outcome_date": "2021-09-20",
+        "stopped_leg": null,
+        "net": 96.35,
+        "lowest_equity": 4950.68,
+        "worst_intraday": -35.46,
+        "peak": 96.35,
+        "peak_date": "2021-07-16",
+        "maximum_gap": {
+          "start": "2021-07-16",
+          "end": "2021-09-20",
+          "days": 66
+        },
+        "last_fill": "2021-07-16",
+        "trade_days": 10,
+        "trades": [
+          {
+            "date": "2021-01-20",
+            "leg": "sp500",
+            "lot": 0.53,
+            "pnl": 3.286,
+            "balance": 5003.286,
+            "entry_ms": 1611179102477,
+            "exit_ms": 1611182701285,
+            "day_low": -35.457,
+            "equity_low": 4964.543
+          },
+          {
+            "date": "2021-03-01",
+            "leg": "sp500",
+            "lot": 0.35,
+            "pnl": -29.4,
+            "balance": 4973.886,
+            "entry_ms": 1614633301466,
+            "exit_ms": 1614638701110,
+            "day_low": -29.4,
+            "equity_low": 4973.886
+          },
+          {
+            "date": "2021-04-21",
+            "leg": "sp500",
+            "lot": 0.51,
+            "pnl": 33.66,
+            "balance": 5007.546,
+            "entry_ms": 1619039701521,
+            "exit_ms": 1619045102913,
+            "day_low": -23.205,
+            "equity_low": 4950.681
+          },
+          {
+            "date": "2021-05-14",
+            "leg": "sp500",
+            "lot": 0.39,
+            "pnl": -12.168,
+            "balance": 4995.378,
+            "entry_ms": 1621026902124,
+            "exit_ms": 1621032301227,
+            "day_low": -17.199,
+            "equity_low": 4990.347
+          },
+          {
+            "date": "2021-06-04",
+            "leg": "sp500",
+            "lot": 0.73,
+            "pnl": 31.536,
+            "balance": 5026.914,
+            "entry_ms": 1622839501673,
+            "exit_ms": 1622846701760,
+            "day_low": -6.132,
+            "equity_low": 4989.246
+          },
+          {
+            "date": "2021-06-21",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -8.856,
+            "balance": 5018.058,
+            "entry_ms": 1624308304261,
+            "exit_ms": 1624315501060,
+            "day_low": -16.318,
+            "equity_low": 5010.596
+          },
+          {
+            "date": "2021-06-22",
+            "leg": "sp500",
+            "lot": 0.54,
+            "pnl": 30.672,
+            "balance": 5048.73,
+            "entry_ms": 1624398301223,
+            "exit_ms": 1624401901026,
+            "day_low": -10.854,
+            "equity_low": 5007.204
+          },
+          {
+            "date": "2021-07-09",
+            "leg": "sp500",
+            "lot": 0.62,
+            "pnl": -2.976,
+            "balance": 5045.754,
+            "entry_ms": 1625867101092,
+            "exit_ms": 1625870703991,
+            "day_low": -3.968,
+            "equity_low": 5044.762
+          },
+          {
+            "date": "2021-07-12",
+            "leg": "sp500",
+            "lot": 0.71,
+            "pnl": -4.686,
+            "balance": 5041.068,
+            "entry_ms": 1626125407512,
+            "exit_ms": 1626129911318,
+            "day_low": -19.028,
+            "equity_low": 5026.726
+          },
+          {
+            "date": "2021-07-16",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": 55.28,
+            "balance": 5096.348,
+            "entry_ms": 1626470101214,
+            "exit_ms": 1626475503215,
+            "day_low": -16.16,
+            "equity_low": 5024.908
+          }
+        ],
+        "skipped": []
+      },
+      "all_positive_observed_pnl": 154.43,
+      "eligible_at_full_risk": [
+        "2021-01-20",
+        "2021-03-01",
+        "2021-04-21",
+        "2021-05-14",
+        "2021-06-04",
+        "2021-06-21",
+        "2021-06-22",
+        "2021-07-09",
+        "2021-07-12",
+        "2021-07-16"
+      ]
+    }
+  },
+  "fills": [
+    {
+      "date": "2021-01-20",
+      "leg": "sp500",
+      "minute": 885,
+      "stop": 7.442499999999882,
+      "pnl": 6.200000000002547,
+      "low": -66.899999999996,
+      "risk": 93.15599999999613,
+      "margin_per_lot": 3856.9899999999993,
+      "fee": 0.0,
+      "spread": 0.6999999999998181,
+      "side": 1,
+      "entry_ms": 1611179102477,
+      "exit_ms": 1611182701285,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-03-01",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 12.12250000000006,
+      "pnl": -83.99999999999727,
+      "low": -83.99999999999727,
+      "risk": 142.77200000000065,
+      "margin_per_lot": 3910.35,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": 1,
+      "entry_ms": 1614633301466,
+      "exit_ms": 1614638701110,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-04-21",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 7.962499999999409,
+      "pnl": 65.99999999998909,
+      "low": -45.500000000010914,
+      "risk": 96.17999999999338,
+      "margin_per_lot": 4164.450000000001,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": 1,
+      "entry_ms": 1619039701521,
+      "exit_ms": 1619045102913,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-05-14",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 10.887500000000001,
+      "pnl": -31.199999999999818,
+      "low": -44.099999999998545,
+      "risk": 126.14000000000254,
+      "margin_per_lot": 4177.41,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1621026902124,
+      "exit_ms": 1621032301227,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-06-04",
+      "leg": "sp500",
+      "minute": 825,
+      "stop": 5.297499999999764,
+      "pnl": 43.20000000001073,
+      "low": -8.39999999999236,
+      "risk": 62.13199999999481,
+      "margin_per_lot": 4226.139999999999,
+      "fee": 0.0,
+      "spread": 0.1999999999998181,
+      "side": 1,
+      "entry_ms": 1622839501673,
+      "exit_ms": 1622846701760,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-06-21",
+      "leg": "sp500",
+      "minute": 825,
+      "stop": 10.204999999999291,
+      "pnl": -21.59999999998945,
+      "low": -39.799999999995634,
+      "risk": 119.89599999998697,
+      "margin_per_lot": 4223.179999999999,
+      "fee": 0.0,
+      "spread": 0.3999999999996362,
+      "side": 1,
+      "entry_ms": 1624308304261,
+      "exit_ms": 1624315501060,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-06-22",
+      "leg": "sp500",
+      "minute": 885,
+      "stop": 7.8650000000002365,
+      "pnl": 56.800000000002,
+      "low": -20.100000000002183,
+      "risk": 92.28800000000518,
+      "margin_per_lot": 4243.91,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1624398301223,
+      "exit_ms": 1624401901026,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-07-09",
+      "leg": "sp500",
+      "minute": 885,
+      "stop": 6.857499999999527,
+      "pnl": -4.800000000015643,
+      "low": -6.400000000003274,
+      "risk": 79.60400000000489,
+      "margin_per_lot": 4367.740000000001,
+      "fee": 0.0,
+      "spread": 0.2000000000007276,
+      "side": 1,
+      "entry_ms": 1625867101092,
+      "exit_ms": 1625870703991,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-07-12",
+      "leg": "sp500",
+      "minute": 870,
+      "stop": 4.354999999999291,
+      "pnl": -6.599999999998545,
+      "low": -26.799999999993815,
+      "risk": 54.37599999998696,
+      "margin_per_lot": 4384.28,
+      "fee": 0.0,
+      "spread": 0.3999999999996362,
+      "side": 1,
+      "entry_ms": 1626125407512,
+      "exit_ms": 1626129911318,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2021-07-16",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 10.757500000000709,
+      "pnl": 138.20000000001073,
+      "low": -40.39999999999054,
+      "risk": 123.28400000000539,
+      "margin_per_lot": 4341.360000000001,
+      "fee": 0.0,
+      "spread": 0.1999999999998181,
+      "side": -1,
+      "entry_ms": 1626470101214,
+      "exit_ms": 1626475503215,
+      "quick": false,
+      "reason": "time"
+    }
+  ],
+  "coverage": {
+    "label": "2021",
+    "feed": "metaquotes",
+    "first": "2021-01-04",
+    "end": "2021-09-20",
+    "scheduled": 180,
+    "complete": 174,
+    "ticks": 5077737,
+    "sources": [
+      {
+        "file": "202101.tkc",
+        "symbol": "US500",
+        "sha256": "bdf770565a6650416535eec488b6bfcf4f81a3f13302839d1997d695c1663f44",
+        "blocks": 20,
+        "raw_records": 1586481,
+        "sessions": 19
+      },
+      {
+        "file": "202102.tkc",
+        "symbol": "US500",
+        "sha256": "79c729afdffb122f1666c63772c27ee51e1fb495261362e659d74e4c96dcec15",
+        "blocks": 20,
+        "raw_records": 1511127,
+        "sessions": 19
+      },
+      {
+        "file": "202103.tkc",
+        "symbol": "US500",
+        "sha256": "d725bb3be6df6558d134244a7c32a2ebdaad206ff846db6bd777a13fb2587d05",
+        "blocks": 23,
+        "raw_records": 2227344,
+        "sessions": 23
+      },
+      {
+        "file": "202104.tkc",
+        "symbol": "US500",
+        "sha256": "18c66ffd4942e0e59d6a518fcaea9f5e24f28dbba2d5c3c188ba37dc3e9c99fb",
+        "blocks": 22,
+        "raw_records": 841966,
+        "sessions": 21
+      },
+      {
+        "file": "202105.tkc",
+        "symbol": "US500",
+        "sha256": "1c06f68f0ce274f1c9149eb80551614c8c98bee6373c6ee009168aef704afbfb",
+        "blocks": 21,
+        "raw_records": 1192174,
+        "sessions": 20
+      },
+      {
+        "file": "202106.tkc",
+        "symbol": "US500",
+        "sha256": "74e3e176e399879847b701f17cfc255af40d6b7866f03b37e1267c5fc161d94b",
+        "blocks": 22,
+        "raw_records": 826721,
+        "sessions": 22
+      },
+      {
+        "file": "202107.tkc",
+        "symbol": "US500",
+        "sha256": "98a8e5efd13d4dad789d23aec94d62ba203fe219939d98661ab18d5c4320e384",
+        "blocks": 22,
+        "raw_records": 1039374,
+        "sessions": 21
+      },
+      {
+        "file": "202108.tkc",
+        "symbol": "US500",
+        "sha256": "4234d8396be1a7a50addbd91dd408abb3c5e5ea9eb06055eaceba6b87b9e0451",
+        "blocks": 22,
+        "raw_records": 832760,
+        "sessions": 22
+      },
+      {
+        "file": "202109.tkc",
+        "symbol": "US500",
+        "sha256": "56f43da7c535200dfb69c0a99ebaadce9b71dd30eb31cd2af2e08edbbb8ffeb3",
+        "blocks": 22,
+        "raw_records": 1207851,
+        "sessions": 13
+      }
+    ],
+    "defects": {
+      "missing_m15_bars": 6,
+      "intraday_tick_gap": 6
+    },
+    "sessions": [
+      {
+        "date": "2021-01-04",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-05",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-06",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-07",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-11",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-12",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-13",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-14",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-15",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-20",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          885,
+          1,
+          7.442499999999882
+        ]
+      },
+      {
+        "date": "2021-01-21",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-22",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-25",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-27",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-28",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-01-29",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-01",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-02",
+        "defects": [
+          "missing_m15_bars",
+          "intraday_tick_gap"
+        ],
+        "state": "missing_signal_bars"
+      },
+      {
+        "date": "2021-02-03",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-04",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-05",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-09",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-10",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-11",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-12",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-16",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-17",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-18",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-22",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-23",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-24",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-25",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-02-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-01",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          855,
+          1,
+          12.12250000000006
+        ]
+      },
+      {
+        "date": "2021-03-02",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-03",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-04",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-05",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-09",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-10",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-11",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-12",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-15",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-16",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-17",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-18",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-22",
+        "defects": [
+          "missing_m15_bars",
+          "intraday_tick_gap"
+        ],
+        "state": "missing_signal_bars"
+      },
+      {
+        "date": "2021-03-23",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-24",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-25",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-29",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-30",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-03-31",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-01",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-05",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-06",
+        "defects": [
+          "missing_m15_bars",
+          "intraday_tick_gap"
+        ],
+        "state": "missing_signal_bars"
+      },
+      {
+        "date": "2021-04-07",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-09",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-12",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-13",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-14",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-15",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-16",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-20",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-21",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          855,
+          1,
+          7.962499999999409
+        ]
+      },
+      {
+        "date": "2021-04-22",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-23",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-27",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-28",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-29",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-04-30",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-03",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-04",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-05",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-06",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-07",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-10",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-11",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-12",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-13",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-14",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          855,
+          1,
+          10.887500000000001
+        ]
+      },
+      {
+        "date": "2021-05-17",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-18",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-20",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-21",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-24",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-25",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-27",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-05-28",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-01",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-02",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-03",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-04",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          825,
+          1,
+          5.297499999999764
+        ]
+      },
+      {
+        "date": "2021-06-07",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-09",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-10",
+        "defects": [
+          "missing_m15_bars",
+          "intraday_tick_gap"
+        ],
+        "state": "missing_signal_bars"
+      },
+      {
+        "date": "2021-06-11",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-14",
+        "defects": [
+          "missing_m15_bars",
+          "intraday_tick_gap"
+        ],
+        "state": "missing_signal_bars"
+      },
+      {
+        "date": "2021-06-15",
+        "defects": [
+          "missing_m15_bars",
+          "intraday_tick_gap"
+        ],
+        "state": "missing_signal_bars"
+      },
+      {
+        "date": "2021-06-16",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-17",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-18",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-21",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          825,
+          1,
+          10.204999999999291
+        ]
+      },
+      {
+        "date": "2021-06-22",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          885,
+          1,
+          7.8650000000002365
+        ]
+      },
+      {
+        "date": "2021-06-23",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-24",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-25",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-28",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-29",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-06-30",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-01",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-02",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-06",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-07",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-09",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          885,
+          1,
+          6.857499999999527
+        ]
+      },
+      {
+        "date": "2021-07-12",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          870,
+          1,
+          4.354999999999291
+        ]
+      },
+      {
+        "date": "2021-07-13",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-14",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-15",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-16",
+        "defects": [],
+        "state": "executable",
+        "signal": [
+          855,
+          -1,
+          10.757500000000709
+        ]
+      },
+      {
+        "date": "2021-07-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-20",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-21",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-22",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-23",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-27",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-28",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-29",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-07-30",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-02",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-03",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-04",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-05",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-06",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-09",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-10",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-11",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-12",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-13",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-16",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-17",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-18",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-19",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-20",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-23",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-24",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-25",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-26",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-27",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-30",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-08-31",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-01",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-02",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-03",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-07",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-08",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-09",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-10",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-13",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-14",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-15",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-16",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-17",
+        "defects": [],
+        "state": "no_setup"
+      },
+      {
+        "date": "2021-09-20",
+        "defects": [],
+        "state": "no_setup"
+      }
+    ],
+    "inputs": {
+      "SP500-RETEST-PROTOCOL.md": "11d0dcc85666c78365bc7ffe46625c96ad9b2d342ba2e53bc835fae796d0feb1",
+      "PORTFOLIO-PROTOCOL.md": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+      "portfolio_tape.py": "f2abf666f8b308f2ec433e0602f8c76fceb41f9311e9644aab2e7a63c1a30197",
+      "portfolio_score.py": "c2c8228d2d775be0d54cbd5a092237dd1e35b97794869cd7c1fd033f73daa9a2",
+      "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+      "confirmed.py": "15ed8aeb7104709badb524950747971ec8ca118a1f6ae0fe89a38dc22ff1685e",
+      "run.py": "fc956cdceb38758a77fa6c05dda182e669a71fa30be8930dec53f9ce29c0be4d",
+      "NEWS-2020-2021.csv": "4e46959aea8b87004533fcfa5fb3468f7eaba789552940e25aafead9925ba093"
+    }
+  }
+}

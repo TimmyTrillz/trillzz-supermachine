@@ -1,0 +1,342 @@
+{
+  "window": [
+    "2023-01-02",
+    "2026-11-01"
+  ],
+  "end_exclusive": true,
+  "primary_horizon_minutes": 30,
+  "calendar_ceiling_per_year": 12,
+  "calendar_ceiling_years_for_100": 8.333333333333334,
+  "observed_publications_per_year": 11.748329163688348,
+  "scenarios": {
+    "baseline": {
+      "verified_release_count": 45,
+      "release_status_counts": {
+        "eligible": 41,
+        "direction_below_five_pips": 4
+      },
+      "eligible_release_count": 41,
+      "eligible_control_count": 124,
+      "matched_pairs": 2,
+      "unmatched_releases": 39,
+      "observed_eligible_events_per_year": 10.704033238027161,
+      "years_for_100_eligible_events": 9.34227293360225,
+      "all_eligible_release": {
+        "n": 41,
+        "early_pips": -3.3780487804878048,
+        "signed_mid_pips": -0.8146341463414632,
+        "executable_pips": -1.0780487804878047,
+        "net_pips": -2.478048780487805,
+        "median_mfe_pips": 10.1,
+        "median_mae_pips": 11.1,
+        "entry_spread_pips": 0.2682926829268293
+      },
+      "all_eligible_quarter_clusters": 16,
+      "all_eligible_net_ci": [
+        -7.261,
+        2.8182
+      ],
+      "matched_release": {
+        "n": 2,
+        "early_pips": 9.925,
+        "signed_mid_pips": -9.725,
+        "executable_pips": -9.8,
+        "net_pips": -11.2,
+        "median_mfe_pips": 6.1,
+        "median_mae_pips": 16.05,
+        "entry_spread_pips": 0.05
+      },
+      "matched_control": {
+        "n": 2,
+        "early_pips": 7.575,
+        "signed_mid_pips": 7.525,
+        "executable_pips": 7.5,
+        "net_pips": 6.1,
+        "median_mfe_pips": 12.05,
+        "median_mae_pips": 4.25,
+        "entry_spread_pips": 0.0
+      },
+      "mean_absolute_early_move_difference_pips": 2.3500000000000005,
+      "paired_net_increment_pips": -17.3,
+      "matched_quarter_clusters": 2,
+      "matched_ci_95": {
+        "event_net": [
+          -21.9,
+          -0.5
+        ],
+        "net_difference": [
+          -34.0,
+          -0.6
+        ]
+      },
+      "overlapping_windows_within_scenario": 0,
+      "by_year": {
+        "2023": {
+          "verified_releases": 12,
+          "eligible_release": {
+            "n": 11,
+            "early_pips": -5.590909090909091,
+            "signed_mid_pips": 5.077272727272728,
+            "executable_pips": 5.00909090909091,
+            "net_pips": 3.6090909090909093,
+            "median_mfe_pips": 16.6,
+            "median_mae_pips": 5.9,
+            "entry_spread_pips": 0.11818181818181818
+          },
+          "matched_release": {
+            "n": 0,
+            "early_pips": null,
+            "signed_mid_pips": null,
+            "executable_pips": null,
+            "net_pips": null,
+            "median_mfe_pips": null,
+            "median_mae_pips": null,
+            "entry_spread_pips": null
+          },
+          "paired_net_delta": null
+        },
+        "2024": {
+          "verified_releases": 12,
+          "eligible_release": {
+            "n": 10,
+            "early_pips": -9.86,
+            "signed_mid_pips": -2.17,
+            "executable_pips": -2.41,
+            "net_pips": -3.8099999999999996,
+            "median_mfe_pips": 9.6,
+            "median_mae_pips": 12.9,
+            "entry_spread_pips": 0.24
+          },
+          "matched_release": {
+            "n": 1,
+            "early_pips": 9.3,
+            "signed_mid_pips": -20.4,
+            "executable_pips": -20.5,
+            "net_pips": -21.9,
+            "median_mfe_pips": 3.1,
+            "median_mae_pips": 21.0,
+            "entry_spread_pips": 0.1
+          },
+          "paired_net_delta": -34.0
+        },
+        "2025": {
+          "verified_releases": 11,
+          "eligible_release": {
+            "n": 10,
+            "early_pips": -1.2750000000000008,
+            "signed_mid_pips": 0.46000000000000013,
+            "executable_pips": -0.16999999999999996,
+            "net_pips": -1.57,
+            "median_mfe_pips": 13.600000000000001,
+            "median_mae_pips": 13.0,
+            "entry_spread_pips": 0.62
+          },
+          "matched_release": {
+            "n": 1,
+            "early_pips": 10.55,
+            "signed_mid_pips": 0.95,
+            "executable_pips": 0.9,
+            "net_pips": -0.5,
+            "median_mfe_pips": 9.1,
+            "median_mae_pips": 11.1,
+            "entry_spread_pips": 0.0
+          },
+          "paired_net_delta": -0.6
+        },
+        "2026": {
+          "verified_releases": 10,
+          "eligible_release": {
+            "n": 10,
+            "early_pips": 3.4349999999999996,
+            "signed_mid_pips": -7.215000000000001,
+            "executable_pips": -7.3500000000000005,
+            "net_pips": -8.75,
+            "median_mfe_pips": 4.4,
+            "median_mae_pips": 9.45,
+            "entry_spread_pips": 0.11
+          },
+          "matched_release": {
+            "n": 0,
+            "early_pips": null,
+            "signed_mid_pips": null,
+            "executable_pips": null,
+            "net_pips": null,
+            "median_mfe_pips": null,
+            "median_mae_pips": null,
+            "entry_spread_pips": null
+          },
+          "paired_net_delta": null
+        }
+      }
+    },
+    "stress": {
+      "verified_release_count": 45,
+      "release_status_counts": {
+        "eligible": 41,
+        "direction_below_five_pips": 4
+      },
+      "eligible_release_count": 41,
+      "eligible_control_count": 112,
+      "matched_pairs": 2,
+      "unmatched_releases": 39,
+      "observed_eligible_events_per_year": 10.704033238027161,
+      "years_for_100_eligible_events": 9.34227293360225,
+      "all_eligible_release": {
+        "n": 41,
+        "early_pips": -3.3780487804878048,
+        "signed_mid_pips": -0.9707317073170731,
+        "executable_pips": -1.2146341463414634,
+        "net_pips": -3.729268292682927,
+        "median_mfe_pips": 10.1,
+        "median_mae_pips": 11.1,
+        "entry_spread_pips": 0.22926829268292684
+      },
+      "all_eligible_quarter_clusters": 16,
+      "all_eligible_net_ci": [
+        -8.5192,
+        1.5763
+      ],
+      "matched_release": {
+        "n": 2,
+        "early_pips": 9.925,
+        "signed_mid_pips": -9.725,
+        "executable_pips": -9.8,
+        "net_pips": -12.225,
+        "median_mfe_pips": 6.1,
+        "median_mae_pips": 16.05,
+        "entry_spread_pips": 0.05
+      },
+      "matched_control": {
+        "n": 2,
+        "early_pips": 7.575,
+        "signed_mid_pips": 7.525,
+        "executable_pips": 7.5,
+        "net_pips": 5.1,
+        "median_mfe_pips": 12.05,
+        "median_mae_pips": 4.25,
+        "entry_spread_pips": 0.0
+      },
+      "mean_absolute_early_move_difference_pips": 2.3500000000000005,
+      "paired_net_increment_pips": -17.325,
+      "matched_quarter_clusters": 2,
+      "matched_ci_95": {
+        "event_net": [
+          -22.95,
+          -1.5
+        ],
+        "net_difference": [
+          -34.05,
+          -0.6
+        ]
+      },
+      "overlapping_windows_within_scenario": 0,
+      "by_year": {
+        "2023": {
+          "verified_releases": 12,
+          "eligible_release": {
+            "n": 11,
+            "early_pips": -5.590909090909091,
+            "signed_mid_pips": 5.077272727272728,
+            "executable_pips": 5.00909090909091,
+            "net_pips": 2.5500000000000003,
+            "median_mfe_pips": 16.6,
+            "median_mae_pips": 5.9,
+            "entry_spread_pips": 0.11818181818181818
+          },
+          "matched_release": {
+            "n": 0,
+            "early_pips": null,
+            "signed_mid_pips": null,
+            "executable_pips": null,
+            "net_pips": null,
+            "median_mfe_pips": null,
+            "median_mae_pips": null,
+            "entry_spread_pips": null
+          },
+          "paired_net_delta": null
+        },
+        "2024": {
+          "verified_releases": 12,
+          "eligible_release": {
+            "n": 10,
+            "early_pips": -9.86,
+            "signed_mid_pips": -2.17,
+            "executable_pips": -2.41,
+            "net_pips": -4.93,
+            "median_mfe_pips": 9.6,
+            "median_mae_pips": 12.9,
+            "entry_spread_pips": 0.24
+          },
+          "matched_release": {
+            "n": 1,
+            "early_pips": 9.3,
+            "signed_mid_pips": -20.4,
+            "executable_pips": -20.5,
+            "net_pips": -22.95,
+            "median_mfe_pips": 3.1,
+            "median_mae_pips": 21.0,
+            "entry_spread_pips": 0.1
+          },
+          "paired_net_delta": -34.05
+        },
+        "2025": {
+          "verified_releases": 11,
+          "eligible_release": {
+            "n": 10,
+            "early_pips": -1.2750000000000008,
+            "signed_mid_pips": -0.18000000000000022,
+            "executable_pips": -0.7299999999999998,
+            "net_pips": -3.36,
+            "median_mfe_pips": 12.7,
+            "median_mae_pips": 13.0,
+            "entry_spread_pips": 0.46
+          },
+          "matched_release": {
+            "n": 1,
+            "early_pips": 10.55,
+            "signed_mid_pips": 0.95,
+            "executable_pips": 0.9,
+            "net_pips": -1.5,
+            "median_mfe_pips": 9.1,
+            "median_mae_pips": 11.1,
+            "entry_spread_pips": 0.0
+          },
+          "paired_net_delta": -0.6
+        },
+        "2026": {
+          "verified_releases": 10,
+          "eligible_release": {
+            "n": 10,
+            "early_pips": 3.4349999999999996,
+            "signed_mid_pips": -7.215000000000001,
+            "executable_pips": -7.3500000000000005,
+            "net_pips": -9.805,
+            "median_mfe_pips": 4.4,
+            "median_mae_pips": 9.45,
+            "entry_spread_pips": 0.11
+          },
+          "matched_release": {
+            "n": 0,
+            "early_pips": null,
+            "signed_mid_pips": null,
+            "executable_pips": null,
+            "net_pips": null,
+            "median_mfe_pips": null,
+            "median_mae_pips": null,
+            "entry_spread_pips": null
+          },
+          "paired_net_delta": null
+        }
+      }
+    }
+  },
+  "gates": {
+    "annual_50_eligible_stressed_releases": false,
+    "baseline_matched_positive_net_and_increment": false,
+    "stress_matched_positive_net_and_increment": false,
+    "stress_lower_confidence_bounds_positive": false,
+    "at_least_eight_stress_matched_quarters": false,
+    "at_least_three_stress_positive_years": false
+  },
+  "advance_to_ea_design": false
+}

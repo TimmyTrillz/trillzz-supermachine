@@ -1,0 +1,5 @@
+scenario,event_date,control_date,quarter,weekday,side,event_early_pips,event_signed_mid_pips,event_executable_pips,event_net_pips,event_mfe_pips,event_mae_pips,event_entry_spread_pips,control_early_pips,control_signed_mid_pips,control_executable_pips,control_net_pips,control_mfe_pips,control_mae_pips,control_entry_spread_pips,paired_net_delta_pips
+baseline,2024-03-08,2024-02-09,2024-Q1,4,1,9.3,-20.4,-20.5,-21.9,3.1,21.0,0.1,9.15,13.55,13.5,12.1,14.3,3.6,0.0,-34.0
+baseline,2025-11-20,2025-10-09,2025-Q4,3,1,10.55,0.95,0.9,-0.5,9.1,11.1,0.0,6.0,1.5,1.5,0.1,9.8,4.9,0.0,-0.6
+stress,2024-03-08,2024-02-09,2024-Q1,4,1,9.3,-20.4,-20.5,-22.95,3.1,21.0,0.1,9.15,13.55,13.5,11.1,14.3,3.6,0.0,-34.05
+stress,2025-11-20,2025-10-09,2025-Q4,3,1,10.55,0.95,0.9,-1.5,9.1,11.1,0.0,6.0,1.5,1.5,-0.9,9.8,4.9,0.0,-0.6

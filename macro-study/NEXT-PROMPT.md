@@ -1,0 +1,5 @@
+# Next copy-paste prompt
+
+Continue my EUR/USD MT5 research. Read macro-study/RESULTS.md and event-study/RESULTS.md. Keep all earlier work archived. The monthly Employment Situation family cannot produce 100 fresh dates inside two years, and its continuation averaged -3.73 pips under stress across 41 eligible releases. Only two controls matched.
+
+Before viewing returns, count the calendar opportunities and define a minimum acceptable control-match rate for one recurring session event with a credible path to 50 eligible dates per year. Use the first 15-minute EUR/USD move after the 09:30 US Eastern cash open as the candidate mechanism. Freeze the direction and move-size rules, one primary horizon, the matched non-release control definition, cost assumptions, and all advancement gates. Preflight event and control counts before interpreting P&L. Preserve November 2026 onward. Use broker bid/ask quotes and report event frequency, gross/net returns, matched increment, excursions, dependence, cluster uncertainty and the verdict. Carry forward the original $12.50 planned risk and Stellar Lite gates for any later EA. Deliver the code, data and next copy-paste prompt.

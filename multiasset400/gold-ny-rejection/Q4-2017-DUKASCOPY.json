@@ -1,0 +1,2118 @@
+{
+  "year": 2017,
+  "venue": "dukascopy",
+  "dates": [
+    "2017-10-02",
+    "2017-10-03",
+    "2017-10-04",
+    "2017-10-05",
+    "2017-10-06",
+    "2017-10-09",
+    "2017-10-10",
+    "2017-10-11",
+    "2017-10-12",
+    "2017-10-13",
+    "2017-10-16",
+    "2017-10-17",
+    "2017-10-18",
+    "2017-10-19",
+    "2017-10-20",
+    "2017-10-23",
+    "2017-10-24",
+    "2017-10-25",
+    "2017-10-26",
+    "2017-10-27",
+    "2017-10-30",
+    "2017-10-31",
+    "2017-11-01",
+    "2017-11-02",
+    "2017-11-03",
+    "2017-11-06",
+    "2017-11-07",
+    "2017-11-08",
+    "2017-11-09",
+    "2017-11-10",
+    "2017-11-13",
+    "2017-11-14",
+    "2017-11-15",
+    "2017-11-16",
+    "2017-11-17",
+    "2017-11-20",
+    "2017-11-21",
+    "2017-11-22",
+    "2017-11-27",
+    "2017-11-28",
+    "2017-11-29",
+    "2017-11-30",
+    "2017-12-01",
+    "2017-12-04",
+    "2017-12-05",
+    "2017-12-06",
+    "2017-12-07",
+    "2017-12-08",
+    "2017-12-11",
+    "2017-12-12",
+    "2017-12-13",
+    "2017-12-14",
+    "2017-12-15",
+    "2017-12-18",
+    "2017-12-19",
+    "2017-12-20",
+    "2017-12-21",
+    "2017-12-22",
+    "2017-12-26",
+    "2017-12-27",
+    "2017-12-28",
+    "2017-12-29"
+  ],
+  "coverage": {
+    "no_signal": 45,
+    "signal": 3,
+    "missing_current_quotes": 1,
+    "missing_prior_levels": 13
+  },
+  "executions": {
+    "clear": 2,
+    "blocked": 1
+  },
+  "logs": [
+    {
+      "date": "2017-10-02",
+      "prior_date": "2017-09-29",
+      "levels": [
+        1290.4115000000002,
+        1275.945
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-03",
+      "prior_date": "2017-10-02",
+      "levels": [
+        1280.25,
+        1269.605
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-04",
+      "prior_date": "2017-10-03",
+      "levels": [
+        1274.755,
+        1268.413
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-05",
+      "prior_date": "2017-10-04",
+      "levels": [
+        1282.2815,
+        1270.6950000000002
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-06",
+      "prior_date": "2017-10-05",
+      "levels": [
+        1279.06,
+        1266.5535
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-09",
+      "prior_date": "2017-10-06",
+      "levels": [
+        1276.725,
+        1260.6925
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-10",
+      "prior_date": "2017-10-09",
+      "levels": [
+        1285.5465,
+        1275.385
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-11",
+      "prior_date": "2017-10-10",
+      "levels": [
+        1294.29,
+        1282.205
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-12",
+      "prior_date": "2017-10-11",
+      "levels": [
+        1293.595,
+        1284.65
+      ],
+      "state": "signal",
+      "minute": 570,
+      "side": -1,
+      "stop": 1.0,
+      "execution": "clear"
+    },
+    {
+      "date": "2017-10-13",
+      "prior_date": "2017-10-12",
+      "levels": [
+        1297.545,
+        1289.75
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-16",
+      "prior_date": "2017-10-13",
+      "levels": [
+        1303.87,
+        1291.0635
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-17",
+      "prior_date": "2017-10-16",
+      "levels": [
+        1306.105,
+        1290.597
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-18",
+      "prior_date": "2017-10-17",
+      "levels": [
+        1296.3635,
+        1281.568
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-19",
+      "prior_date": "2017-10-18",
+      "levels": [
+        1288.94,
+        1277.079
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-20",
+      "prior_date": "2017-10-19",
+      "levels": [
+        1290.569,
+        1276.7185
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-23",
+      "prior_date": "2017-10-20",
+      "levels": [
+        1291.17,
+        1278.0315
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-24",
+      "prior_date": "2017-10-23",
+      "levels": [
+        1283.3400000000001,
+        1272.6335
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-25",
+      "prior_date": "2017-10-24",
+      "levels": [
+        1283.725,
+        1273.8049999999998
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-26",
+      "prior_date": "2017-10-25",
+      "levels": [
+        1280.02,
+        1271.101
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-27",
+      "prior_date": "2017-10-26",
+      "levels": [
+        1282.5990000000002,
+        1265.777
+      ],
+      "state": "signal",
+      "minute": 570,
+      "side": 1,
+      "stop": 2.2974624999998583,
+      "execution": "clear"
+    },
+    {
+      "date": "2017-10-30",
+      "prior_date": "2017-10-27",
+      "levels": [
+        1274.2024999999999,
+        1263.78
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-10-31",
+      "prior_date": "2017-10-30",
+      "levels": [
+        1278.8899999999999,
+        1269.05
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-01",
+      "prior_date": "2017-10-31",
+      "levels": [
+        1278.2085,
+        1267.7649999999999
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-02",
+      "prior_date": "2017-11-01",
+      "levels": [
+        1280.944,
+        1268.0610000000001
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-03",
+      "prior_date": "2017-11-02",
+      "levels": [
+        1284.165,
+        1273.4135
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-06",
+      "prior_date": "2017-11-03",
+      "levels": [
+        1280.4415,
+        1265.5905
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-07",
+      "prior_date": "2017-11-06",
+      "levels": [
+        1282.97,
+        1266.1599999999999
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-08",
+      "prior_date": "2017-11-07",
+      "levels": [
+        1282.0,
+        1271.9735
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-09",
+      "prior_date": "2017-11-08",
+      "levels": [
+        1287.255,
+        1276.0
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-10",
+      "prior_date": "2017-11-09",
+      "levels": [
+        1288.8400000000001,
+        1280.045
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-13",
+      "prior_date": "2017-11-10",
+      "levels": [
+        1287.145,
+        1273.487
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-14",
+      "prior_date": "2017-11-13",
+      "levels": [
+        1279.827,
+        1274.376
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-15",
+      "prior_date": "2017-11-14",
+      "levels": [
+        1283.67,
+        1269.995
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-16",
+      "prior_date": "2017-11-15",
+      "levels": [
+        1289.5615,
+        1276.7795
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-17",
+      "prior_date": "2017-11-16",
+      "levels": [
+        1281.851,
+        1275.19
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-20",
+      "prior_date": "2017-11-17",
+      "levels": [
+        1297.03,
+        1278.375
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-21",
+      "prior_date": "2017-11-20",
+      "levels": [
+        1294.8685,
+        1274.675
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-22",
+      "prior_date": "2017-11-21",
+      "levels": [
+        1284.81,
+        1276.389
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-27",
+      "prior_date": "2017-11-22",
+      "levels": [
+        1294.77,
+        1279.156
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-28",
+      "prior_date": "2017-11-27",
+      "levels": [
+        1299.27,
+        1286.825
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-29",
+      "prior_date": "2017-11-28",
+      "levels": [
+        1297.504,
+        1290.7150000000001
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-11-30",
+      "prior_date": "2017-11-29",
+      "levels": [
+        1296.75,
+        1282.1100000000001
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-12-01",
+      "prior_date": "2017-11-30",
+      "levels": [
+        1285.356,
+        1270.4650000000001
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-12-04",
+      "prior_date": "2017-12-01",
+      "levels": [
+        1289.3185,
+        1271.7150000000001
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-12-05",
+      "prior_date": "2017-12-04",
+      "levels": [
+        1277.23,
+        1271.1515
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-12-06",
+      "prior_date": "2017-12-05",
+      "levels": [
+        1277.125,
+        1261.045
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-12-07",
+      "prior_date": "2017-12-06",
+      "levels": [
+        1269.3385,
+        1262.635
+      ],
+      "state": "no_signal"
+    },
+    {
+      "date": "2017-12-08",
+      "prior_date": "2017-12-07",
+      "levels": [
+        1264.555,
+        1244.0065
+      ],
+      "state": "signal",
+      "minute": 525,
+      "side": 1,
+      "stop": 5.256625000000116,
+      "execution": "blocked"
+    },
+    {
+      "date": "2017-12-11",
+      "prior_date": "2017-12-08",
+      "levels": [
+        1252.4319999999998,
+        1243.739
+      ],
+      "state": "missing_current_quotes"
+    },
+    {
+      "date": "2017-12-12",
+      "prior_date": "2017-12-11",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-13",
+      "prior_date": "2017-12-12",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-14",
+      "prior_date": "2017-12-13",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-15",
+      "prior_date": "2017-12-14",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-18",
+      "prior_date": "2017-12-15",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-19",
+      "prior_date": "2017-12-18",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-20",
+      "prior_date": "2017-12-19",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-21",
+      "prior_date": "2017-12-20",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-22",
+      "prior_date": "2017-12-21",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-26",
+      "prior_date": "2017-12-22",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-27",
+      "prior_date": "2017-12-26",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-28",
+      "prior_date": "2017-12-27",
+      "levels": null,
+      "state": "missing_prior_levels"
+    },
+    {
+      "date": "2017-12-29",
+      "prior_date": "2017-12-28",
+      "levels": null,
+      "state": "missing_prior_levels"
+    }
+  ],
+  "quote_sources": [
+    {
+      "file": "2017-09-28.bi5",
+      "raw_records": 203667,
+      "sha256": "b797ea765df7d3ff98f651cc8c4adaf3cc69858c23b1805e5e13070ae862b56b"
+    },
+    {
+      "file": "2017-09-29.bi5",
+      "raw_records": 191144,
+      "sha256": "43960b60c8f30dd250a8596e6f5c4c004d8d6d1ddbb2091217cb9a20b8d06c79"
+    },
+    {
+      "file": "2017-10-01.bi5",
+      "raw_records": 7513,
+      "sha256": "b8cb93d453f526eafed7a18158526a41460ba01dfd8b0fe79cb75497ddd3f394"
+    },
+    {
+      "file": "2017-10-02.bi5",
+      "raw_records": 185733,
+      "sha256": "8e63e3272a345e41d5bb404fa58d70343865b6d086b4d0039b37ee4557f8e5c0"
+    },
+    {
+      "file": "2017-10-03.bi5",
+      "raw_records": 167098,
+      "sha256": "a0ae9f3c29cbedd01afd143190c397b51c55539ffa948d1a3937b1da310089bb"
+    },
+    {
+      "file": "2017-10-04.bi5",
+      "raw_records": 173713,
+      "sha256": "45e8c70e627fbfe3721c9191499802b52055621547b345f27dc901530f9f5ad1"
+    },
+    {
+      "file": "2017-10-05.bi5",
+      "raw_records": 166885,
+      "sha256": "4a37c22d8ba18eaaca72bde57e82ca52a42a8f88322e559eda8a93d186a617ff"
+    },
+    {
+      "file": "2017-10-06.bi5",
+      "raw_records": 178882,
+      "sha256": "15e7f78038bd7888bb4458e95718c0360563631606546ace7fa687773ca2724a"
+    },
+    {
+      "file": "2017-10-08.bi5",
+      "raw_records": 6698,
+      "sha256": "dad05edb73ef11ec3a49e975d30a3c54af72ef04e324d2275b3b43af6639eb58"
+    },
+    {
+      "file": "2017-10-09.bi5",
+      "raw_records": 156955,
+      "sha256": "760714f8f39450efe34e0c860597e89945295560bd16456519a5a9c9c58d1a80"
+    },
+    {
+      "file": "2017-10-10.bi5",
+      "raw_records": 197940,
+      "sha256": "f18e3c9e7d16b7bc7936f99a7d7e826226a73a123015f4e6122f53de88cfb873"
+    },
+    {
+      "file": "2017-10-11.bi5",
+      "raw_records": 197304,
+      "sha256": "374de99f0c4e4c02e17e0502ed214b84863b5b6611ec8dee1f5424878bda6ae1"
+    },
+    {
+      "file": "2017-10-12.bi5",
+      "raw_records": 181476,
+      "sha256": "93d6277f59e338d0cc981323187a70dd03f3847ee812e873365dd0deec3e4d2d"
+    },
+    {
+      "file": "2017-10-13.bi5",
+      "raw_records": 188250,
+      "sha256": "5c6696f45f7f76d222097511ec68b9cd7395d31c6eeaf99d6111de0f4c41953f"
+    },
+    {
+      "file": "2017-10-15.bi5",
+      "raw_records": 8369,
+      "sha256": "b97d3dda50cc26102a49136936122868941e427d0e79e93dcd26bf79c9e386d2"
+    },
+    {
+      "file": "2017-10-16.bi5",
+      "raw_records": 185166,
+      "sha256": "50ba6226b0900b2b85fc41decc8442518021b8e0b945950aebe6f28fc3ac259a"
+    },
+    {
+      "file": "2017-10-17.bi5",
+      "raw_records": 192366,
+      "sha256": "6673daeb90cf154f928d269f73cf6d9c36180f044835f5e6abadab6525be7688"
+    },
+    {
+      "file": "2017-10-18.bi5",
+      "raw_records": 181423,
+      "sha256": "f701d12dcd9340317f79be3009076922a55bd2de2bd37f102d806a1c865fa19f"
+    },
+    {
+      "file": "2017-10-19.bi5",
+      "raw_records": 222000,
+      "sha256": "4ed1ff22c2e47a2e1ec8e66fa7290f8f27fa86ab62f43dc8a44f5b1903a60b78"
+    },
+    {
+      "file": "2017-10-20.bi5",
+      "raw_records": 203986,
+      "sha256": "01334790859d8e12a1ccfbec7dc935ba4e0861b764d9c55039ca8dc43851de53"
+    },
+    {
+      "file": "2017-10-22.bi5",
+      "raw_records": 9568,
+      "sha256": "51a83c96206a173acb26a6bc7acb29de084b14c25ed822880fbb2d6e6f1cb605"
+    },
+    {
+      "file": "2017-10-23.bi5",
+      "raw_records": 186861,
+      "sha256": "57d7b1c07cefd5c3195a0cefefa6a23244ac038a0f90fb03624b8167d20cab9d"
+    },
+    {
+      "file": "2017-10-24.bi5",
+      "raw_records": 192485,
+      "sha256": "e9979ee5cc3d32eba0a4e7bcabf15297c3049ac5c489360b18a386fba1ff42fa"
+    },
+    {
+      "file": "2017-10-25.bi5",
+      "raw_records": 214953,
+      "sha256": "a11146f5d614f896d2619f546201f860e072e85fe11b497ae5ab049c76c8d4ba"
+    },
+    {
+      "file": "2017-10-26.bi5",
+      "raw_records": 217425,
+      "sha256": "26bc27a6068476ce816d792af1da0b0febc7c13a9d9eaba17ddd40a7c5861e7a"
+    },
+    {
+      "file": "2017-10-27.bi5",
+      "raw_records": 200533,
+      "sha256": "3eb2b2f5a673f35b32ee6502f9652598f125e78e59edc3af637002a69c9b9771"
+    },
+    {
+      "file": "2017-10-29.bi5",
+      "raw_records": 6919,
+      "sha256": "802941cd3d6750dd938601217ff0afe6a446e1cc5c40fe356c7b64b6f0887834"
+    },
+    {
+      "file": "2017-10-30.bi5",
+      "raw_records": 177979,
+      "sha256": "95fdfbeb8ec31ff6b46b562fb604731ed612ec93720f1be938321c0fab62157b"
+    },
+    {
+      "file": "2017-10-31.bi5",
+      "raw_records": 179964,
+      "sha256": "d66063386a02a873e0bdff59d694690163422350ea2bd699da46bf46812fd386"
+    },
+    {
+      "file": "2017-11-01.bi5",
+      "raw_records": 213749,
+      "sha256": "90eb6862a27ecffac308addbd65648c9ea46105a8ba5ead49676783edb13fab7"
+    },
+    {
+      "file": "2017-11-02.bi5",
+      "raw_records": 213507,
+      "sha256": "8c5ed8e2187459295e575907221f9e6af114f442390b49c6ad91c7b2e040484b"
+    },
+    {
+      "file": "2017-11-03.bi5",
+      "raw_records": 170953,
+      "sha256": "b58e2430d3ebc37dfc0eb137168ae22647cd45cf3435853a68547e1231e0422b"
+    },
+    {
+      "file": "2017-11-05.bi5",
+      "raw_records": 4920,
+      "sha256": "6b526c06a63e5107d00ee7fb09086621fc723982140856171fa7bff656438973"
+    },
+    {
+      "file": "2017-11-06.bi5",
+      "raw_records": 207639,
+      "sha256": "c5c24b047bb91de119526ffcc476a069059c5829a7d63b033113c99e7133c347"
+    },
+    {
+      "file": "2017-11-07.bi5",
+      "raw_records": 210171,
+      "sha256": "0ffc8c628c08b7aec9fcfda939f7b74a2e1e9452ce5e2ea009195e7f7411b82c"
+    },
+    {
+      "file": "2017-11-08.bi5",
+      "raw_records": 206602,
+      "sha256": "2e7b7f8cf386a900306adf0876d0cac4d116dadd877460b7ee167e3d2b3b8761"
+    },
+    {
+      "file": "2017-11-09.bi5",
+      "raw_records": 247744,
+      "sha256": "6bf72cfc8dfb64f708b2b7b6e4324a39d084452de27ed623e2146c878e0f9841"
+    },
+    {
+      "file": "2017-11-10.bi5",
+      "raw_records": 210386,
+      "sha256": "c88c4e505c07d11d9d35310123e95a6da2f677757d3bb6a7806e795a7499fbb2"
+    },
+    {
+      "file": "2017-11-12.bi5",
+      "raw_records": 3824,
+      "sha256": "3781f3a589ed505356771f135ad61899c5276edf79a4d4526afbf24d09a30a33"
+    },
+    {
+      "file": "2017-11-13.bi5",
+      "raw_records": 183120,
+      "sha256": "ad065c2ef641da7dde8d88d1a3a887d6d8bee682be1321528616ec422d5f8ccb"
+    },
+    {
+      "file": "2017-11-14.bi5",
+      "raw_records": 206766,
+      "sha256": "4192f352883c5508a44fac5e93431eaf0c5c3c6c35428a25849ec11293297392"
+    },
+    {
+      "file": "2017-11-15.bi5",
+      "raw_records": 227016,
+      "sha256": "5f9a87bf3bd4b8a861382a23b812cccaa238c54939365eab116b0a7c2a163d05"
+    },
+    {
+      "file": "2017-11-16.bi5",
+      "raw_records": 197345,
+      "sha256": "421e524353d3133bc48fa5b90e1e7dd25ea88e9ae17153107e8f096c26227e5c"
+    },
+    {
+      "file": "2017-11-17.bi5",
+      "raw_records": 207554,
+      "sha256": "2e67b03efdc757755bb30807a7ae41f15f82569f82b4deaa613b63a7e02cf33c"
+    },
+    {
+      "file": "2017-11-19.bi5",
+      "raw_records": 6786,
+      "sha256": "d8e91127bfa5fdad5f0f175082702bcdc17a6354e28a15ad16b82058fb158503"
+    },
+    {
+      "file": "2017-11-20.bi5",
+      "raw_records": 216168,
+      "sha256": "2c8553fce8a22f80dbc20484efd2feaa2135179eeb082d933d924e53ed375854"
+    },
+    {
+      "file": "2017-11-21.bi5",
+      "raw_records": 200000,
+      "sha256": "8598a3327430ea4dceabfadea28f48ae4acad578c2e06df07722cae6fa149e70"
+    },
+    {
+      "file": "2017-11-22.bi5",
+      "raw_records": 210707,
+      "sha256": "c3851558c7c3839a24c341bf70855747573dad5d916419abefafb9a402716093"
+    },
+    {
+      "file": "2017-11-26.bi5",
+      "raw_records": 3420,
+      "sha256": "ec016fd0fafb6c48a288ec4ecc4d69a9e201d2234671bffb2de0072bc04d83f1"
+    },
+    {
+      "file": "2017-11-27.bi5",
+      "raw_records": 179301,
+      "sha256": "6275dcdeb73b66468e3f7db8a740dc8cdf5ed64fe5ac82fbfbbe2e54a4e01f74"
+    },
+    {
+      "file": "2017-11-28.bi5",
+      "raw_records": 196156,
+      "sha256": "721963d712a88936b849580fb7ff1a4b9a5cc38f667b4f84be042a0c204d3ef9"
+    },
+    {
+      "file": "2017-11-29.bi5",
+      "raw_records": 223544,
+      "sha256": "90679ba8e46ecc48ea8d7c7962a1bb927018b480deb7fc967a6a8209d0d7284f"
+    },
+    {
+      "file": "2017-11-30.bi5",
+      "raw_records": 232081,
+      "sha256": "5c8d57033d46d552e32d3058e5a173e7f3d04be92da8bb19289c20f789612bea"
+    },
+    {
+      "file": "2017-12-01.bi5",
+      "raw_records": 241982,
+      "sha256": "408fbd6795be892bd42c5d23132dd310f96ad870cbf59557b4d2b2874e55e09a"
+    },
+    {
+      "file": "2017-12-03.bi5",
+      "raw_records": 7156,
+      "sha256": "d2cfd023e3294f76a1aa5c43f6632803a9bc1fd8b7d2c1b00b05de3acbe4acf9"
+    },
+    {
+      "file": "2017-12-04.bi5",
+      "raw_records": 204692,
+      "sha256": "f7170c16c73b4391637c2c8179f10579a7ca652195ecab8c6da62dd36df80032"
+    },
+    {
+      "file": "2017-12-05.bi5",
+      "raw_records": 207787,
+      "sha256": "c2ac7afe51b03b2b7a4e6233956a343e29531f83c196978332b9c942965c407a"
+    },
+    {
+      "file": "2017-12-06.bi5",
+      "raw_records": 230002,
+      "sha256": "3649aa29f5f3299c5d304a836720e0ea771e325ea98328913f744c702441e769"
+    },
+    {
+      "file": "2017-12-07.bi5",
+      "raw_records": 235394,
+      "sha256": "35bbba195962d9283f87c7e75221957f1e0fc69f78847562a6563872c0157208"
+    },
+    {
+      "file": "2017-12-08.bi5",
+      "raw_records": 200024,
+      "sha256": "1572ec235b17b07e24b641b33c24cf8a4f533e16f98780b9a9ce2fd6b56f447f"
+    },
+    {
+      "file": "2017-12-10.bi5",
+      "raw_records": 4148,
+      "sha256": "c6b4b09a15333703396fe22cecd3bf8b9007a81eafa85e0ae357214d7cdca643"
+    },
+    {
+      "file": "2017-12-11.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-12.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-13.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-14.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-15.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-17.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-18.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-19.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-20.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-21.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-22.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-25.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-26.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-27.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-28.bi5",
+      "raw_records": 0,
+      "absent": false
+    },
+    {
+      "file": "2017-12-29.bi5",
+      "raw_records": 0,
+      "absent": false
+    }
+  ],
+  "gold_fills": {
+    "stellar_lite_per_side": [
+      {
+        "date": "2017-10-12",
+        "time": 570,
+        "leg": "gold_rejection",
+        "stop": 1.0,
+        "pnl": -121.19605873999544,
+        "low": -121.19605873999544,
+        "risk": 144.79421428000302,
+        "margin_per_lot": 12928.373000000001,
+        "fee": 4.656058740000001,
+        "spread": 0.20100000000002183,
+        "side": -1,
+        "entry_ms": 1507825801011,
+        "exit_ms": 1507826116603,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2017-10-27",
+        "time": 570,
+        "leg": "gold_rejection",
+        "stop": 2.2974624999998583,
+        "pnl": -249.10028866002222,
+        "low": -249.10028866002222,
+        "risk": 288.6202497199885,
+        "margin_per_lot": 12679.027,
+        "fee": 4.56028866,
+        "spread": 0.19100000000003092,
+        "side": 1,
+        "entry_ms": 1509121801373,
+        "exit_ms": 1509123633554,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "opening_formula": [
+      {
+        "date": "2017-10-12",
+        "time": 570,
+        "leg": "gold_rejection",
+        "stop": 1.0,
+        "pnl": -118.60853967999543,
+        "low": -118.60853967999543,
+        "risk": 142.208539680003,
+        "margin_per_lot": 12928.373000000001,
+        "fee": 2.06853968,
+        "spread": 0.20100000000002183,
+        "side": -1,
+        "entry_ms": 1507825801011,
+        "exit_ms": 1507826116603,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2017-10-27",
+        "time": 570,
+        "leg": "gold_rejection",
+        "stop": 2.2974624999998583,
+        "pnl": -246.56864432002223,
+        "low": -246.56864432002223,
+        "risk": 286.0844443199885,
+        "margin_per_lot": 12679.027,
+        "fee": 2.02864432,
+        "spread": 0.19100000000003092,
+        "side": 1,
+        "entry_ms": 1509121801373,
+        "exit_ms": 1509123633554,
+        "quick": false,
+        "reason": "stop"
+      }
+    ]
+  },
+  "accounts": {
+    "stellar_lite_per_side": {
+      "0.01": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": 12.35,
+          "lowest_equity": 4954.63,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-26",
+            "end": "2017-11-27",
+            "days": 32
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5041.0715,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 5023.4945
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4995.9365,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4995.9365
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 5003.9965,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4986.3265
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 5012.3485,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4980.6685
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -71.43,
+          "lowest_equity": 4928.57,
+          "worst_intraday": -42.35,
+          "peak": 0.0,
+          "peak_date": "2017-10-02",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-12-29",
+            "days": 63
+          },
+          "last_fill": "2017-10-27",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -29.0871,
+              "balance": 4970.9129,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -29.0871,
+              "equity_low": 4970.9129
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -42.347,
+              "balance": 4928.5659,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -42.347,
+              "equity_low": 4928.5659
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -59.09,
+          "lowest_equity": 4909.23,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-11-27",
+            "days": 31
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 8,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -29.0871,
+              "balance": 5022.5244,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -29.0871,
+              "equity_low": 5022.5244
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5011.9844,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 4994.4074
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4966.8494,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4966.8494
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -42.347,
+              "balance": 4924.5024,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -42.347,
+              "equity_low": 4924.5024
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 4932.5624,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4914.8924
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 4940.9144,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4909.2344
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2017-10-27",
+            "leg": "gold_rejection",
+            "lot": 0.17,
+            "pnl": -42.347,
+            "balance": 4924.5024,
+            "entry_ms": 1509121801373,
+            "exit_ms": 1509123633554,
+            "day_low": -42.347,
+            "equity_low": 4924.5024
+          }
+        ],
+        "gold_commissions": 1.8927
+      },
+      "0.10": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": 12.35,
+          "lowest_equity": 4954.63,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-26",
+            "end": "2017-11-27",
+            "days": 32
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5041.0715,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 5023.4945
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4995.9365,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4995.9365
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 5003.9965,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4986.3265
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 5012.3485,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4980.6685
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -71.43,
+          "lowest_equity": 4928.57,
+          "worst_intraday": -42.35,
+          "peak": 0.0,
+          "peak_date": "2017-10-02",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-12-29",
+            "days": 63
+          },
+          "last_fill": "2017-10-27",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -29.0871,
+              "balance": 4970.9129,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -29.0871,
+              "equity_low": 4970.9129
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -42.347,
+              "balance": 4928.5659,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -42.347,
+              "equity_low": 4928.5659
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -59.09,
+          "lowest_equity": 4909.23,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-11-27",
+            "days": 31
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 8,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -29.0871,
+              "balance": 5022.5244,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -29.0871,
+              "equity_low": 5022.5244
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5011.9844,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 4994.4074
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4966.8494,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4966.8494
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -42.347,
+              "balance": 4924.5024,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -42.347,
+              "equity_low": 4924.5024
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 4932.5624,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4914.8924
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 4940.9144,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4909.2344
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2017-10-27",
+            "leg": "gold_rejection",
+            "lot": 0.17,
+            "pnl": -42.347,
+            "balance": 4924.5024,
+            "entry_ms": 1509121801373,
+            "exit_ms": 1509123633554,
+            "day_low": -42.347,
+            "equity_low": 4924.5024
+          }
+        ],
+        "gold_commissions": 1.8927
+      }
+    },
+    "opening_formula": {
+      "0.01": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": 12.35,
+          "lowest_equity": 4954.63,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-26",
+            "end": "2017-11-27",
+            "days": 32
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5041.0715,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 5023.4945
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4995.9365,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4995.9365
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 5003.9965,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4986.3265
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 5012.3485,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4980.6685
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -70.38,
+          "lowest_equity": 4929.62,
+          "worst_intraday": -41.92,
+          "peak": 0.0,
+          "peak_date": "2017-10-02",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-12-29",
+            "days": 63
+          },
+          "last_fill": "2017-10-27",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -28.466,
+              "balance": 4971.534,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -28.466,
+              "equity_low": 4971.534
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -41.9167,
+              "balance": 4929.6173,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -41.9167,
+              "equity_low": 4929.6173
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -58.03,
+          "lowest_equity": 4910.29,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-11-27",
+            "days": 31
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 8,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -28.466,
+              "balance": 5023.1455,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -28.466,
+              "equity_low": 5023.1455
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5012.6055,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 4995.0285
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4967.4705,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4967.4705
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -41.9167,
+              "balance": 4925.5538,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -41.9167,
+              "equity_low": 4925.5538
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 4933.6138,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4915.9438
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 4941.9658,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4910.2858
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2017-10-27",
+            "leg": "gold_rejection",
+            "lot": 0.17,
+            "pnl": -41.9167,
+            "balance": 4925.5538,
+            "entry_ms": 1509121801373,
+            "exit_ms": 1509123633554,
+            "day_low": -41.9167,
+            "equity_low": 4925.5538
+          }
+        ],
+        "gold_commissions": 0.8413
+      },
+      "0.10": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": 12.35,
+          "lowest_equity": 4954.63,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-26",
+            "end": "2017-11-27",
+            "days": 32
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5041.0715,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 5023.4945
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4995.9365,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4995.9365
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 5003.9965,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4986.3265
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 5012.3485,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4980.6685
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -70.38,
+          "lowest_equity": 4929.62,
+          "worst_intraday": -41.92,
+          "peak": 0.0,
+          "peak_date": "2017-10-02",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-12-29",
+            "days": 63
+          },
+          "last_fill": "2017-10-27",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -28.466,
+              "balance": 4971.534,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -28.466,
+              "equity_low": 4971.534
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -41.9167,
+              "balance": 4929.6173,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -41.9167,
+              "equity_low": 4929.6173
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2017-10-02",
+          "end": "2017-12-29",
+          "outcome_date": "2017-12-29",
+          "stopped_leg": null,
+          "net": -58.03,
+          "lowest_equity": 4910.29,
+          "worst_intraday": -45.14,
+          "peak": 51.61,
+          "peak_date": "2017-10-10",
+          "maximum_gap": {
+            "start": "2017-10-27",
+            "end": "2017-11-27",
+            "days": 31
+          },
+          "last_fill": "2017-12-21",
+          "trade_days": 8,
+          "trades": [
+            {
+              "date": "2017-10-04",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -41.08,
+              "balance": 4958.92,
+              "entry_ms": 1507137902833,
+              "exit_ms": 1507138522080,
+              "day_low": -42.12,
+              "equity_low": 4957.88
+            },
+            {
+              "date": "2017-10-10",
+              "leg": "fade",
+              "lot": 0.38,
+              "pnl": 92.6915,
+              "balance": 5051.6115,
+              "entry_ms": 1507657801783,
+              "exit_ms": 1507659617503,
+              "day_low": -4.294,
+              "equity_low": 4954.626
+            },
+            {
+              "date": "2017-10-12",
+              "leg": "gold_rejection",
+              "lot": 0.24,
+              "pnl": -28.466,
+              "balance": 5023.1455,
+              "entry_ms": 1507825801011,
+              "exit_ms": 1507826116603,
+              "day_low": -28.466,
+              "equity_low": 5023.1455
+            },
+            {
+              "date": "2017-10-19",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": -10.54,
+              "balance": 5012.6055,
+              "entry_ms": 1508434501113,
+              "exit_ms": 1508448601007,
+              "day_low": -28.117,
+              "equity_low": 4995.0285
+            },
+            {
+              "date": "2017-10-26",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -45.135,
+              "balance": 4967.4705,
+              "entry_ms": 1509037505567,
+              "exit_ms": 1509039086307,
+              "day_low": -45.135,
+              "equity_low": 4967.4705
+            },
+            {
+              "date": "2017-10-27",
+              "leg": "gold_rejection",
+              "lot": 0.17,
+              "pnl": -41.9167,
+              "balance": 4925.5538,
+              "entry_ms": 1509121801373,
+              "exit_ms": 1509123633554,
+              "day_low": -41.9167,
+              "equity_low": 4925.5538
+            },
+            {
+              "date": "2017-11-27",
+              "leg": "fade",
+              "lot": 0.31,
+              "pnl": 8.06,
+              "balance": 4933.6138,
+              "entry_ms": 1511806501223,
+              "exit_ms": 1511818201197,
+              "day_low": -9.61,
+              "equity_low": 4915.9438
+            },
+            {
+              "date": "2017-12-21",
+              "leg": "fade",
+              "lot": 0.24,
+              "pnl": 8.352,
+              "balance": 4941.9658,
+              "entry_ms": 1513878004963,
+              "exit_ms": 1513891801680,
+              "day_low": -23.328,
+              "equity_low": 4910.2858
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2017-10-27",
+            "leg": "gold_rejection",
+            "lot": 0.17,
+            "pnl": -41.9167,
+            "balance": 4925.5538,
+            "entry_ms": 1509121801373,
+            "exit_ms": 1509123633554,
+            "day_low": -41.9167,
+            "equity_low": 4925.5538
+          }
+        ],
+        "gold_commissions": 0.8413
+      }
+    }
+  },
+  "qualifies": false,
+  "provenance": {
+    "Q4-2017.json": "4a8eee516e064172079a76d5a908b89a15983f8a8ff985757c6245da98f9365e",
+    "NEWS-2017Q4.csv": "eb41d99130c8b38e9d9c43633a023bac47353ca73160478b73fe15e7df239fbd",
+    "replay_gold.py": "bf0eb7aae466f4ab69b126fd0ec4763078ebc970bf024e5fada68f75c5e9f016",
+    "PROTOCOL.md": "75ae4aac44a82cfca9e08b77948bf9942e356680ec72940504b028cfb4552bca",
+    "collect.py": "d7cabd0320440ac4deb3c7e5d62f8c2dc9b8519f488d5675782f02fbf1522ae1"
+  }
+}

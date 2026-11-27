@@ -1,0 +1,6331 @@
+{
+  "feed": "metaquotes",
+  "label": "2025",
+  "rows": 208,
+  "quotes": 26768276,
+  "sources": [
+    {
+      "file": "202501.tkc",
+      "symbol": "USTEC",
+      "sha256": "f0c8359e7c9c59a2802f3915e345853c7d8a28231d7896fbdf98dc33efc11786",
+      "blocks": 23,
+      "raw_records": 98277338,
+      "sessions": 19
+    },
+    {
+      "file": "202502.tkc",
+      "symbol": "USTEC",
+      "sha256": "8fc6ff4cb65b947f99e94af10fc9c4078d4c2cee872d86de77e9385392a90439",
+      "blocks": 20,
+      "raw_records": 5480747,
+      "sessions": 19
+    },
+    {
+      "file": "202503.tkc",
+      "symbol": "USTEC",
+      "sha256": "e6ce775fadcea071461cd4fe3f37852f592f80cfe8da9ca4960a331b53948f94",
+      "blocks": 21,
+      "raw_records": 8523684,
+      "sessions": 21
+    },
+    {
+      "file": "202504.tkc",
+      "symbol": "USTEC",
+      "sha256": "7a70c8e3edac8a3a33ef9f6fc7e2f3a1a36362a5ce24137d6d1b76136e42d239",
+      "blocks": 21,
+      "raw_records": 10411226,
+      "sessions": 21
+    },
+    {
+      "file": "202505.tkc",
+      "symbol": "USTEC",
+      "sha256": "8c29bb8f64e75580e1c6fe5e031ce1d0f7f726f76e2a4bf6da1a8470a2bb1628",
+      "blocks": 22,
+      "raw_records": 9321753,
+      "sessions": 21
+    },
+    {
+      "file": "202506.tkc",
+      "symbol": "USTEC",
+      "sha256": "a7275cf986b21a9e64b1ef8538f697814ef130bf6f5c95f7729d48a0e4354664",
+      "blocks": 21,
+      "raw_records": 7096700,
+      "sessions": 20
+    },
+    {
+      "file": "202507.tkc",
+      "symbol": "USTEC",
+      "sha256": "a71635061baba7f7833d91430a545633f2c45cf31b41910ca4b67114907b9534",
+      "blocks": 12,
+      "raw_records": 2489612,
+      "sessions": 9
+    },
+    {
+      "file": "202508.tkc",
+      "missing": true
+    },
+    {
+      "file": "202509.tkc",
+      "symbol": "USTEC",
+      "sha256": "776a983ab4e6fde397b74ab2b31a1162878aeeacf0882a6d2504d34375f9f7d8",
+      "blocks": 16,
+      "raw_records": 3901458,
+      "sessions": 16
+    },
+    {
+      "file": "202510.tkc",
+      "symbol": "USTEC",
+      "sha256": "845fe82c22892a7a9b26e5eb2a615d119a3b537dd0ae80aaaf13ee32944c4ada",
+      "blocks": 23,
+      "raw_records": 7285119,
+      "sessions": 23
+    }
+  ],
+  "provenance": {
+    "RECENT-FADE-PROTOCOL.md": "d3d2572382cfe55633e61c57e672b63cea330d60c0ca184aefcb0cb53f424a2c",
+    "recent_fade.py": "c7985645ce2ceb2a037f9f1cb2b510fd6a861068307ef22a0e94cc879295fc8e",
+    "fade.py": "3ae8d71af8224d5fd849bcd83c0e58bcb70343f0d8431058fd7ec117599b5233",
+    "confirmed.py": "2082bbecc8a857c1dc0d09c9b59d5818f01681d858a7ff285c371679cbf57308",
+    "run.py": "0abd4beb3bc3d5e01ff69f14fe358f477763507515b4dc14938879754a4efc2e",
+    "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+    "replay.py": "5882150eecd9f42632ccc867c040ac513a34484e3251650c47ae492b467c804a",
+    "news-2026-11.csv": "a6997ca30b312f026df0f10ef1a633222f998b4a9798d531b9a7e0dfb2cb8994",
+    "stellar-news.csv": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f"
+  },
+  "status_counts": {
+    "covered": 161,
+    "missing_exit_quotes": 18,
+    "incomplete_signal_bars": 8,
+    "archive_unavailable": 21
+  },
+  "day_log": [
+    {
+      "date": "2025-01-02",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-03",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-06",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-01-07",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-08",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        1,
+        87.68275000000486
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-01-10",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        650,
+        1,
+        242.69225000000242
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-01-13",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-14",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        610,
+        1,
+        106.38249999999535
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-01-15",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-16",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        1,
+        82.06174999999985
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-01-17",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-21",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-22",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-23",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-24",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-01-27",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-28",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-29",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-30",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-01-31",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-03",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        1,
+        206.97074999999913
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-02-04",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-05",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-06",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        640,
+        -1,
+        91.43624999999739
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-02-07",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-10",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-11",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-12",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-13",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-14",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-18",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-19",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-20",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-21",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-24",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-25",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-26",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-27",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-02-28",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-03",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-04",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-05",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-06",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-07",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-10",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        630,
+        1,
+        127.40249999999978
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-03-11",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        675,
+        -1,
+        224.09999999999854
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-03-12",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        630,
+        1,
+        143.69250000000102
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-03-13",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-14",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-17",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-18",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-19",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        610,
+        1,
+        77.6356250000038
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "blocked",
+          "modes": []
+        },
+        "combined": {
+          "news": "blocked",
+          "modes": []
+        }
+      }
+    },
+    {
+      "date": "2025-03-20",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-21",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        615,
+        -1,
+        74.93749999999636
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-03-24",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-25",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-26",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-27",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        610,
+        -1,
+        70.85000000000036
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-03-28",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-03-31",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-01",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        635,
+        1,
+        99.63874999999844
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-02",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-03",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-04",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        665,
+        1,
+        415.753125
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-07",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-08",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        655,
+        -1,
+        190.00625000000363
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-09",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-10",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-11",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        635,
+        1,
+        164.86750000000183
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-14",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-15",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-16",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        610,
+        1,
+        86.98312499999938
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-17",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        675,
+        1,
+        168.44500000000136
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-21",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-04-22",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-23",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-04-24",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-25",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        -1,
+        118.00562499999815
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-04-28",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-29",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-04-30",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        605,
+        1,
+        79.21249999999964
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "blocked",
+          "modes": []
+        },
+        "combined": {
+          "news": "blocked",
+          "modes": []
+        }
+      }
+    },
+    {
+      "date": "2025-05-01",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        605,
+        1,
+        49.29687499999564
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "blocked",
+          "modes": []
+        },
+        "combined": {
+          "news": "blocked",
+          "modes": []
+        }
+      }
+    },
+    {
+      "date": "2025-05-02",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-05",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-06",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        605,
+        1,
+        59.19187499999816
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-05-07",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-08",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-09",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-12",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-13",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-14",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-15",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-16",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-19",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-20",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-21",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-22",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        655,
+        -1,
+        138.6712499999957
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-05-23",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        620,
+        -1,
+        76.16250000000218
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-05-27",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-28",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-29",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-05-30",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-02",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-03",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-06-04",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-05",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": [
+        640,
+        1,
+        95.54312499999814
+      ],
+      "combined_source": "sweep",
+      "executions": {
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "sweep": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-06-06",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-09",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-10",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-11",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-12",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-13",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        640,
+        1,
+        106.72499999999854
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-06-16",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-17",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        -1,
+        37.44999999999891
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-06-18",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-20",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-23",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-24",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-25",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        635,
+        1,
+        39.212500000001455
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-06-26",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-06-27",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-06-30",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-01",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        -1,
+        61.15499999999865
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-07-02",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-07",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-08",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        605,
+        1,
+        26.690000000000055
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-07-09",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-10",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-11",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-14",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-15",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-07-16",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-17",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-18",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-21",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-22",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-23",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-24",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-25",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-28",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-29",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-30",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-07-31",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-08-01",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-04",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-05",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-06",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-07",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-08",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-11",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-12",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-13",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-14",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-15",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-18",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-19",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-20",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-21",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-22",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-25",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-26",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-27",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-28",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-08-29",
+      "status": "archive_unavailable"
+    },
+    {
+      "date": "2025-09-02",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-09-03",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-09-04",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-09-05",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-09-08",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2025-09-09",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-10",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-11",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-12",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-15",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-16",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-17",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-18",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-19",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-22",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-09-23",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-24",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-25",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-09-26",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": [
+        605,
+        -1,
+        64.43000000000129
+      ],
+      "combined_source": "sweep",
+      "executions": {
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "sweep": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-09-29",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-09-30",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-01",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-02",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-03",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-06",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-07",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-08",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-09",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-10",
+      "status": "incomplete_signal_bars"
+    },
+    {
+      "date": "2025-10-13",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        -1,
+        83.12500000000072
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-10-14",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-15",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-16",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-17",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        640,
+        -1,
+        161.10749999999916
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-10-20",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-21",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-22",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        665,
+        1,
+        133.3974999999985
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-10-23",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-24",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        625,
+        -1,
+        40.24999999999818
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2025-10-27",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-28",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-29",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-30",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2025-10-31",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    }
+  ],
+  "fill_ledger": {
+    "original": [
+      {
+        "date": "2025-01-08",
+        "mode": "base",
+        "time": 625,
+        "stop": 87.68275000000486,
+        "pnl": -876.1999999999898,
+        "low": -882.0999999999913,
+        "risk": 993.2468000000442,
+        "margin_per_lot": 21072.69,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736357100262,
+        "exit_ms": 1736364454862,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-08",
+        "mode": "stress",
+        "time": 625,
+        "stop": 87.68275000000486,
+        "pnl": -915.3999999999542,
+        "low": -915.3999999999542,
+        "risk": 993.2468000000442,
+        "margin_per_lot": 21074.339999999997,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736357101066,
+        "exit_ms": 1736364455669,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-10",
+        "mode": "base",
+        "time": 650,
+        "stop": 242.69225000000242,
+        "pnl": -80.0,
+        "low": -2179.5999999999913,
+        "risk": 2729.353200000017,
+        "margin_per_lot": 20876.27,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736531400273,
+        "exit_ms": 1736544600469,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-01-10",
+        "mode": "stress",
+        "time": 650,
+        "stop": 242.69225000000242,
+        "pnl": -56.69999999996435,
+        "low": -2156.0999999999694,
+        "risk": 2729.353200000017,
+        "margin_per_lot": 20873.92,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736531401067,
+        "exit_ms": 1736544601070,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-01-14",
+        "mode": "base",
+        "time": 610,
+        "stop": 106.38249999999535,
+        "pnl": -1076.1999999999898,
+        "low": -1083.299999999981,
+        "risk": 1202.6839999999377,
+        "margin_per_lot": 20852.8,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736874600433,
+        "exit_ms": 1736876373281,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-14",
+        "mode": "stress",
+        "time": 610,
+        "stop": 106.38249999999535,
+        "pnl": -1064.2000000000007,
+        "low": -1081.1000000000058,
+        "risk": 1202.6839999999377,
+        "margin_per_lot": 20854.58,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736874601016,
+        "exit_ms": 1736876320069,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-16",
+        "mode": "base",
+        "time": 625,
+        "stop": 82.06174999999985,
+        "pnl": -845.0,
+        "low": -845.0,
+        "risk": 930.2915999999881,
+        "margin_per_lot": 21209.11,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1737048300424,
+        "exit_ms": 1737052936474,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-16",
+        "mode": "stress",
+        "time": 625,
+        "stop": 82.06174999999985,
+        "pnl": -873.0000000000109,
+        "low": -873.0000000000109,
+        "risk": 930.2915999999881,
+        "margin_per_lot": 21211.010000000002,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1737048301006,
+        "exit_ms": 1737052937072,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-02-03",
+        "mode": "base",
+        "time": 625,
+        "stop": 206.97074999999913,
+        "pnl": 1735.099999999984,
+        "low": -372.09999999999127,
+        "risk": 2329.27239999998,
+        "margin_per_lot": 21176.27,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1738603500277,
+        "exit_ms": 1738618200351,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-02-03",
+        "mode": "stress",
+        "time": 625,
+        "stop": 206.97074999999913,
+        "pnl": 1697.1000000000095,
+        "low": -406.09999999996944,
+        "risk": 2329.27239999998,
+        "margin_per_lot": 21179.67,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1738603501050,
+        "exit_ms": 1738618201159,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-02-06",
+        "mode": "base",
+        "time": 640,
+        "stop": 91.43624999999739,
+        "pnl": -387.3999999999796,
+        "low": -813.2999999999811,
+        "risk": 1035.2859999999605,
+        "margin_per_lot": 21630.93,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": -1,
+        "entry_ms": 1738863600297,
+        "exit_ms": 1738877400648,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-02-06",
+        "mode": "stress",
+        "time": 640,
+        "stop": 91.43624999999739,
+        "pnl": -400.39999999999054,
+        "low": -829.7999999999956,
+        "risk": 1035.2859999999605,
+        "margin_per_lot": 21629.28,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": -1,
+        "entry_ms": 1738863601218,
+        "exit_ms": 1738877401045,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-10",
+        "mode": "base",
+        "time": 630,
+        "stop": 127.40249999999978,
+        "pnl": -1291.9999999999927,
+        "low": -1315.4999999999927,
+        "risk": 1436.7080000000076,
+        "margin_per_lot": 19598.45,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741627800279,
+        "exit_ms": 1741633346900,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-10",
+        "mode": "stress",
+        "time": 630,
+        "stop": 127.40249999999978,
+        "pnl": -1248.8000000000357,
+        "low": -1305.9000000000015,
+        "risk": 1436.7080000000076,
+        "margin_per_lot": 19597.49,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741627801073,
+        "exit_ms": 1741633347537,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-11",
+        "mode": "base",
+        "time": 675,
+        "stop": 224.09999999999854,
+        "pnl": -2326.0000000000073,
+        "low": -2326.0000000000073,
+        "risk": 2519.719999999994,
+        "margin_per_lot": 19310.55,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": -1,
+        "entry_ms": 1741716900300,
+        "exit_ms": 1741725745659,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-11",
+        "mode": "stress",
+        "time": 675,
+        "stop": 224.09999999999854,
+        "pnl": -2303.8000000000357,
+        "low": -2338.9000000000306,
+        "risk": 2519.719999999994,
+        "margin_per_lot": 19309.109999999997,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": -1,
+        "entry_ms": 1741716901109,
+        "exit_ms": 1741725746292,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-12",
+        "mode": "base",
+        "time": 630,
+        "stop": 143.69250000000102,
+        "pnl": 909.9999999999782,
+        "low": -171.50000000001455,
+        "risk": 1619.1560000000213,
+        "margin_per_lot": 19497.350000000002,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741800600283,
+        "exit_ms": 1741815000273,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-12",
+        "mode": "stress",
+        "time": 630,
+        "stop": 143.69250000000102,
+        "pnl": 902.1999999999862,
+        "low": -205.90000000000146,
+        "risk": 1619.1560000000213,
+        "margin_per_lot": 19500.79,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741800601076,
+        "exit_ms": 1741815001157,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-21",
+        "mode": "base",
+        "time": 615,
+        "stop": 74.93749999999636,
+        "pnl": -732.0000000000364,
+        "low": -757.5000000000364,
+        "risk": 853.2999999999594,
+        "margin_per_lot": 19545.149999999998,
+        "fee": 0.0,
+        "spread": 1.0,
+        "side": -1,
+        "entry_ms": 1742577300286,
+        "exit_ms": 1742581087079,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-21",
+        "mode": "stress",
+        "time": 615,
+        "stop": 74.93749999999636,
+        "pnl": -738.5999999999876,
+        "low": -753.0500000000029,
+        "risk": 855.3999999999287,
+        "margin_per_lot": 19545.595,
+        "fee": 0.0,
+        "spread": 1.1499999999978172,
+        "side": -1,
+        "entry_ms": 1742577301054,
+        "exit_ms": 1742581087683,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-27",
+        "mode": "base",
+        "time": 610,
+        "stop": 70.85000000000036,
+        "pnl": 377.2999999999811,
+        "low": -259.59999999999127,
+        "risk": 808.2200000000448,
+        "margin_per_lot": 19948.39,
+        "fee": 0.0,
+        "spread": 1.0500000000029104,
+        "side": -1,
+        "entry_ms": 1743095400295,
+        "exit_ms": 1743111000261,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-27",
+        "mode": "stress",
+        "time": 610,
+        "stop": 70.85000000000036,
+        "pnl": 364.1999999999789,
+        "low": -276.3999999999942,
+        "risk": 810.3200000000141,
+        "margin_per_lot": 19946.71,
+        "fee": 0.0,
+        "spread": 1.2000000000007276,
+        "side": -1,
+        "entry_ms": 1743095401083,
+        "exit_ms": 1743111001050,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-04-01",
+        "mode": "base",
+        "time": 635,
+        "stop": 99.63874999999844,
+        "pnl": 2192.052499999966,
+        "low": -74.30000000000291,
+        "risk": 1142.5540000000028,
+        "margin_per_lot": 19176.83,
+        "fee": 0.0,
+        "spread": 1.9000000000014552,
+        "side": 1,
+        "entry_ms": 1743528900295,
+        "exit_ms": 1743531258481,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-01",
+        "mode": "stress",
+        "time": 635,
+        "stop": 99.63874999999844,
+        "pnl": 2192.052499999966,
+        "low": -85.14999999999418,
+        "risk": 1129.2539999999926,
+        "margin_per_lot": 19177.915,
+        "fee": 0.0,
+        "spread": 0.9500000000007276,
+        "side": 1,
+        "entry_ms": 1743528901085,
+        "exit_ms": 1743531271104,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-04",
+        "mode": "base",
+        "time": 665,
+        "stop": 415.753125,
+        "pnl": -4141.899999999987,
+        "low": -4160.199999999968,
+        "risk": 4678.83499999998,
+        "margin_per_lot": 17893.17,
+        "fee": 0.0,
+        "spread": 1.5999999999985448,
+        "side": 1,
+        "entry_ms": 1743789900311,
+        "exit_ms": 1743797780093,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-04",
+        "mode": "stress",
+        "time": 665,
+        "stop": 415.753125,
+        "pnl": -4173.500000000015,
+        "low": -4173.500000000015,
+        "risk": 4670.4349999999995,
+        "margin_per_lot": 17900.2,
+        "fee": 0.0,
+        "spread": 1.0,
+        "side": 1,
+        "entry_ms": 1743789901109,
+        "exit_ms": 1743797766127,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-08",
+        "mode": "base",
+        "time": 655,
+        "stop": 190.00625000000363,
+        "pnl": 4180.137500000081,
+        "low": -48.30000000001746,
+        "risk": 2144.170000000061,
+        "margin_per_lot": 18037.82,
+        "fee": 0.0,
+        "spread": 1.1500000000014552,
+        "side": -1,
+        "entry_ms": 1744134900450,
+        "exit_ms": 1744141084512,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-08",
+        "mode": "stress",
+        "time": 655,
+        "stop": 190.00625000000363,
+        "pnl": 4180.137500000081,
+        "low": -43.70000000002619,
+        "risk": 2143.470000000071,
+        "margin_per_lot": 18038.28,
+        "fee": 0.0,
+        "spread": 1.1000000000021828,
+        "side": -1,
+        "entry_ms": 1744134901052,
+        "exit_ms": 1744141084913,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-11",
+        "mode": "base",
+        "time": 635,
+        "stop": 164.86750000000183,
+        "pnl": 3627.0850000000405,
+        "low": -988.9000000000306,
+        "risk": 1880.8160000000307,
+        "margin_per_lot": 18276.440000000002,
+        "fee": 0.0,
+        "spread": 2.4500000000007276,
+        "side": 1,
+        "entry_ms": 1744392900297,
+        "exit_ms": 1744404027493,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-11",
+        "mode": "stress",
+        "time": 635,
+        "stop": 164.86750000000183,
+        "pnl": 3627.0850000000405,
+        "low": -1013.2500000000073,
+        "risk": 1885.0160000000205,
+        "margin_per_lot": 18278.875,
+        "fee": 0.0,
+        "spread": 2.75,
+        "side": 1,
+        "entry_ms": 1744392901079,
+        "exit_ms": 1744404028697,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-16",
+        "mode": "base",
+        "time": 610,
+        "stop": 86.98312499999938,
+        "pnl": -916.1000000000276,
+        "low": -919.800000000032,
+        "risk": 997.3110000000133,
+        "margin_per_lot": 18455.280000000002,
+        "fee": 0.0,
+        "spread": 1.6500000000014552,
+        "side": 1,
+        "entry_ms": 1744823400295,
+        "exit_ms": 1744835481687,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-16",
+        "mode": "stress",
+        "time": 610,
+        "stop": 86.98312499999938,
+        "pnl": -927.4000000000015,
+        "low": -937.7000000000044,
+        "risk": 989.6109999999726,
+        "margin_per_lot": 18457.07,
+        "fee": 0.0,
+        "spread": 1.0999999999985448,
+        "side": 1,
+        "entry_ms": 1744823401099,
+        "exit_ms": 1744835482286,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-17",
+        "mode": "base",
+        "time": 675,
+        "stop": 168.44500000000136,
+        "pnl": 645.8999999999869,
+        "low": -1002.2999999999956,
+        "risk": 1906.1840000000352,
+        "margin_per_lot": 18289.23,
+        "fee": 0.0,
+        "spread": 1.4000000000014552,
+        "side": 1,
+        "entry_ms": 1744913700302,
+        "exit_ms": 1744925400279,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-04-17",
+        "mode": "stress",
+        "time": 675,
+        "stop": 168.44500000000136,
+        "pnl": 615.4000000000487,
+        "low": -1032.049999999981,
+        "risk": 1909.6839999999843,
+        "margin_per_lot": 18292.204999999998,
+        "fee": 0.0,
+        "spread": 1.6499999999978172,
+        "side": 1,
+        "entry_ms": 1744913701099,
+        "exit_ms": 1744925401082,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-04-25",
+        "mode": "base",
+        "time": 625,
+        "stop": 118.00562499999815,
+        "pnl": -1198.6999999999607,
+        "low": -1198.6999999999607,
+        "risk": 1353.8629999999691,
+        "margin_per_lot": 19185.690000000002,
+        "fee": 0.0,
+        "spread": 2.2999999999992724,
+        "side": -1,
+        "entry_ms": 1745601900279,
+        "exit_ms": 1745609020081,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-25",
+        "mode": "stress",
+        "time": 625,
+        "stop": 118.00562499999815,
+        "pnl": -1190.1999999999935,
+        "low": -1190.1999999999935,
+        "risk": 1336.3629999999691,
+        "margin_per_lot": 19179.965,
+        "fee": 0.0,
+        "spread": 1.0499999999992724,
+        "side": -1,
+        "entry_ms": 1745601901094,
+        "exit_ms": 1745609010516,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-05-06",
+        "mode": "base",
+        "time": 605,
+        "stop": 59.19187499999816,
+        "pnl": 1302.2212499999596,
+        "low": -90.89999999996508,
+        "risk": 676.2489999999896,
+        "margin_per_lot": 19701.989999999998,
+        "fee": 0.0,
+        "spread": 0.9500000000007276,
+        "side": 1,
+        "entry_ms": 1746551100285,
+        "exit_ms": 1746553530711,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-05-06",
+        "mode": "stress",
+        "time": 605,
+        "stop": 59.19187499999816,
+        "pnl": 1302.2212499999596,
+        "low": -118.09999999997672,
+        "risk": 681.1489999999692,
+        "margin_per_lot": 19704.71,
+        "fee": 0.0,
+        "spread": 1.2999999999992724,
+        "side": 1,
+        "entry_ms": 1746551101100,
+        "exit_ms": 1746553562890,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-05-22",
+        "mode": "base",
+        "time": 655,
+        "stop": 138.6712499999957,
+        "pnl": -939.0000000000146,
+        "low": -1270.0,
+        "risk": 1570.6179999999517,
+        "margin_per_lot": 21128.6,
+        "fee": 0.0,
+        "spread": 1.25,
+        "side": -1,
+        "entry_ms": 1747936500415,
+        "exit_ms": 1747949400341,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-05-22",
+        "mode": "stress",
+        "time": 655,
+        "stop": 138.6712499999957,
+        "pnl": -923.7999999999156,
+        "low": -1272.899999999936,
+        "risk": 1569.917999999911,
+        "margin_per_lot": 21128.310000000005,
+        "fee": 0.0,
+        "spread": 1.1999999999970896,
+        "side": -1,
+        "entry_ms": 1747936501140,
+        "exit_ms": 1747949401108,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-05-23",
+        "mode": "base",
+        "time": 620,
+        "stop": 76.16250000000218,
+        "pnl": -797.4000000000015,
+        "low": -797.4000000000015,
+        "risk": 868.4200000000042,
+        "margin_per_lot": 20864.73,
+        "fee": 0.0,
+        "spread": 1.0999999999985448,
+        "side": -1,
+        "entry_ms": 1748020800311,
+        "exit_ms": 1748030758919,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-05-23",
+        "mode": "stress",
+        "time": 620,
+        "stop": 76.16250000000218,
+        "pnl": -822.9000000000196,
+        "low": -822.9000000000196,
+        "risk": 868.420000000055,
+        "margin_per_lot": 20864.28,
+        "fee": 0.0,
+        "spread": 1.1000000000021828,
+        "side": -1,
+        "entry_ms": 1748020801116,
+        "exit_ms": 1748030759504,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-13",
+        "mode": "base",
+        "time": 640,
+        "stop": 106.72499999999854,
+        "pnl": -437.79999999996653,
+        "low": -475.8999999999651,
+        "risk": 1212.119999999943,
+        "margin_per_lot": 21693.339999999997,
+        "fee": 0.0,
+        "spread": 1.1999999999970896,
+        "side": 1,
+        "entry_ms": 1749836400288,
+        "exit_ms": 1749850200322,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-06-13",
+        "mode": "stress",
+        "time": 640,
+        "stop": 106.72499999999854,
+        "pnl": -445.2000000000007,
+        "low": -481.1000000000058,
+        "risk": 1213.5199999999736,
+        "margin_per_lot": 21693.86,
+        "fee": 0.0,
+        "spread": 1.2999999999992724,
+        "side": 1,
+        "entry_ms": 1749836401013,
+        "exit_ms": 1749850201159,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-06-17",
+        "mode": "base",
+        "time": 625,
+        "stop": 37.44999999999891,
+        "pnl": 823.899999999976,
+        "low": -323.7999999999738,
+        "risk": 432.0399999999572,
+        "margin_per_lot": 21864.22,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1750181100333,
+        "exit_ms": 1750190502094,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-06-17",
+        "mode": "stress",
+        "time": 625,
+        "stop": 37.44999999999891,
+        "pnl": 823.899999999976,
+        "low": -331.3000000000102,
+        "risk": 432.04000000000815,
+        "margin_per_lot": 21863.469999999998,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1750181101127,
+        "exit_ms": 1750190505098,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-06-25",
+        "mode": "base",
+        "time": 635,
+        "stop": 39.212500000001455,
+        "pnl": -421.59999999999854,
+        "low": -421.59999999999854,
+        "risk": 451.78000000003664,
+        "margin_per_lot": 22282.18,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1750872900365,
+        "exit_ms": 1750874641502,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-25",
+        "mode": "stress",
+        "time": 635,
+        "stop": 39.212500000001455,
+        "pnl": -417.6000000000204,
+        "low": -426.3000000000102,
+        "risk": 451.78000000003664,
+        "margin_per_lot": 22282.83,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1750872901078,
+        "exit_ms": 1750874642236,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-07-01",
+        "mode": "base",
+        "time": 625,
+        "stop": 61.15499999999865,
+        "pnl": 1345.4099999999703,
+        "low": -52.79999999998836,
+        "risk": 697.5359999999544,
+        "margin_per_lot": 22580.22,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1751390700297,
+        "exit_ms": 1751393280457,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-07-01",
+        "mode": "stress",
+        "time": 625,
+        "stop": 61.15499999999865,
+        "pnl": 1345.4099999999703,
+        "low": -89.29999999996653,
+        "risk": 697.5359999999544,
+        "margin_per_lot": 22576.570000000003,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1751390701108,
+        "exit_ms": 1751393281309,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-07-08",
+        "mode": "base",
+        "time": 605,
+        "stop": 26.690000000000055,
+        "pnl": -279.60000000002765,
+        "low": -279.60000000002765,
+        "risk": 311.528000000021,
+        "margin_per_lot": 22700.88,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1751994300303,
+        "exit_ms": 1751994344369,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-07-08",
+        "mode": "stress",
+        "time": 605,
+        "stop": 26.690000000000055,
+        "pnl": -277.6000000000204,
+        "low": -292.300000000032,
+        "risk": 311.528000000021,
+        "margin_per_lot": 22702.33,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1751994301141,
+        "exit_ms": 1751994344978,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-13",
+        "mode": "base",
+        "time": 625,
+        "stop": 83.12500000000072,
+        "pnl": -837.6000000000204,
+        "low": -873.8000000000102,
+        "risk": 943.6000000000286,
+        "margin_per_lot": 24661.42,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1760376300344,
+        "exit_ms": 1760383450952,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-13",
+        "mode": "stress",
+        "time": 625,
+        "stop": 83.12500000000072,
+        "pnl": -836.6000000000349,
+        "low": -836.6000000000349,
+        "risk": 943.6000000000286,
+        "margin_per_lot": 24660.17,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1760376301157,
+        "exit_ms": 1760383184402,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-17",
+        "mode": "base",
+        "time": 640,
+        "stop": 161.10749999999916,
+        "pnl": -1636.5999999999985,
+        "low": -1636.5999999999985,
+        "risk": 1817.004000000011,
+        "margin_per_lot": 24635.32,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1760722800340,
+        "exit_ms": 1760729432145,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-17",
+        "mode": "stress",
+        "time": 640,
+        "stop": 161.10749999999916,
+        "pnl": -1589.5999999999658,
+        "low": -1613.299999999981,
+        "risk": 1817.0039999999603,
+        "margin_per_lot": 24634.570000000003,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1760722801136,
+        "exit_ms": 1760729413957,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-22",
+        "mode": "base",
+        "time": 665,
+        "stop": 133.3974999999985,
+        "pnl": -1390.600000000013,
+        "low": -1390.600000000013,
+        "risk": 1506.6520000000037,
+        "margin_per_lot": 25019.18,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1761156300337,
+        "exit_ms": 1761157385760,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-22",
+        "mode": "stress",
+        "time": 665,
+        "stop": 133.3974999999985,
+        "pnl": -1395.600000000013,
+        "low": -1404.300000000003,
+        "risk": 1506.6520000000037,
+        "margin_per_lot": 25019.83,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1761156301129,
+        "exit_ms": 1761157386528,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-24",
+        "mode": "base",
+        "time": 625,
+        "stop": 40.24999999999818,
+        "pnl": -391.59999999999854,
+        "low": -408.8000000000102,
+        "risk": 463.40000000000003,
+        "margin_per_lot": 25367.32,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1761326700348,
+        "exit_ms": 1761335469338,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-24",
+        "mode": "stress",
+        "time": 625,
+        "stop": 40.24999999999818,
+        "pnl": -401.5999999999367,
+        "low": -404.29999999996653,
+        "risk": 463.39999999994905,
+        "margin_per_lot": 25367.770000000004,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1761326701141,
+        "exit_ms": 1761335470144,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "combined": [
+      {
+        "date": "2025-01-08",
+        "mode": "base",
+        "time": 625,
+        "stop": 87.68275000000486,
+        "pnl": -876.1999999999898,
+        "low": -882.0999999999913,
+        "risk": 993.2468000000442,
+        "margin_per_lot": 21072.69,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736357100262,
+        "exit_ms": 1736364454862,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-08",
+        "mode": "stress",
+        "time": 625,
+        "stop": 87.68275000000486,
+        "pnl": -915.3999999999542,
+        "low": -915.3999999999542,
+        "risk": 993.2468000000442,
+        "margin_per_lot": 21074.339999999997,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736357101066,
+        "exit_ms": 1736364455669,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-10",
+        "mode": "base",
+        "time": 650,
+        "stop": 242.69225000000242,
+        "pnl": -80.0,
+        "low": -2179.5999999999913,
+        "risk": 2729.353200000017,
+        "margin_per_lot": 20876.27,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736531400273,
+        "exit_ms": 1736544600469,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-01-10",
+        "mode": "stress",
+        "time": 650,
+        "stop": 242.69225000000242,
+        "pnl": -56.69999999996435,
+        "low": -2156.0999999999694,
+        "risk": 2729.353200000017,
+        "margin_per_lot": 20873.92,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736531401067,
+        "exit_ms": 1736544601070,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-01-14",
+        "mode": "base",
+        "time": 610,
+        "stop": 106.38249999999535,
+        "pnl": -1076.1999999999898,
+        "low": -1083.299999999981,
+        "risk": 1202.6839999999377,
+        "margin_per_lot": 20852.8,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736874600433,
+        "exit_ms": 1736876373281,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-14",
+        "mode": "stress",
+        "time": 610,
+        "stop": 106.38249999999535,
+        "pnl": -1064.2000000000007,
+        "low": -1081.1000000000058,
+        "risk": 1202.6839999999377,
+        "margin_per_lot": 20854.58,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1736874601016,
+        "exit_ms": 1736876320069,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-16",
+        "mode": "base",
+        "time": 625,
+        "stop": 82.06174999999985,
+        "pnl": -845.0,
+        "low": -845.0,
+        "risk": 930.2915999999881,
+        "margin_per_lot": 21209.11,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1737048300424,
+        "exit_ms": 1737052936474,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-01-16",
+        "mode": "stress",
+        "time": 625,
+        "stop": 82.06174999999985,
+        "pnl": -873.0000000000109,
+        "low": -873.0000000000109,
+        "risk": 930.2915999999881,
+        "margin_per_lot": 21211.010000000002,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1737048301006,
+        "exit_ms": 1737052937072,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-02-03",
+        "mode": "base",
+        "time": 625,
+        "stop": 206.97074999999913,
+        "pnl": 1735.099999999984,
+        "low": -372.09999999999127,
+        "risk": 2329.27239999998,
+        "margin_per_lot": 21176.27,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1738603500277,
+        "exit_ms": 1738618200351,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-02-03",
+        "mode": "stress",
+        "time": 625,
+        "stop": 206.97074999999913,
+        "pnl": 1697.1000000000095,
+        "low": -406.09999999996944,
+        "risk": 2329.27239999998,
+        "margin_per_lot": 21179.67,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": 1,
+        "entry_ms": 1738603501050,
+        "exit_ms": 1738618201159,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-02-06",
+        "mode": "base",
+        "time": 640,
+        "stop": 91.43624999999739,
+        "pnl": -387.3999999999796,
+        "low": -813.2999999999811,
+        "risk": 1035.2859999999605,
+        "margin_per_lot": 21630.93,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": -1,
+        "entry_ms": 1738863600297,
+        "exit_ms": 1738877400648,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-02-06",
+        "mode": "stress",
+        "time": 640,
+        "stop": 91.43624999999739,
+        "pnl": -400.39999999999054,
+        "low": -829.7999999999956,
+        "risk": 1035.2859999999605,
+        "margin_per_lot": 21629.28,
+        "fee": 0.0,
+        "spread": 0.7999999999992724,
+        "side": -1,
+        "entry_ms": 1738863601218,
+        "exit_ms": 1738877401045,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-10",
+        "mode": "base",
+        "time": 630,
+        "stop": 127.40249999999978,
+        "pnl": -1291.9999999999927,
+        "low": -1315.4999999999927,
+        "risk": 1436.7080000000076,
+        "margin_per_lot": 19598.45,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741627800279,
+        "exit_ms": 1741633346900,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-10",
+        "mode": "stress",
+        "time": 630,
+        "stop": 127.40249999999978,
+        "pnl": -1248.8000000000357,
+        "low": -1305.9000000000015,
+        "risk": 1436.7080000000076,
+        "margin_per_lot": 19597.49,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741627801073,
+        "exit_ms": 1741633347537,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-11",
+        "mode": "base",
+        "time": 675,
+        "stop": 224.09999999999854,
+        "pnl": -2326.0000000000073,
+        "low": -2326.0000000000073,
+        "risk": 2519.719999999994,
+        "margin_per_lot": 19310.55,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": -1,
+        "entry_ms": 1741716900300,
+        "exit_ms": 1741725745659,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-11",
+        "mode": "stress",
+        "time": 675,
+        "stop": 224.09999999999854,
+        "pnl": -2303.8000000000357,
+        "low": -2338.9000000000306,
+        "risk": 2519.719999999994,
+        "margin_per_lot": 19309.109999999997,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": -1,
+        "entry_ms": 1741716901109,
+        "exit_ms": 1741725746292,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-12",
+        "mode": "base",
+        "time": 630,
+        "stop": 143.69250000000102,
+        "pnl": 909.9999999999782,
+        "low": -171.50000000001455,
+        "risk": 1619.1560000000213,
+        "margin_per_lot": 19497.350000000002,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741800600283,
+        "exit_ms": 1741815000273,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-12",
+        "mode": "stress",
+        "time": 630,
+        "stop": 143.69250000000102,
+        "pnl": 902.1999999999862,
+        "low": -205.90000000000146,
+        "risk": 1619.1560000000213,
+        "margin_per_lot": 19500.79,
+        "fee": 0.0,
+        "spread": 0.7000000000007276,
+        "side": 1,
+        "entry_ms": 1741800601076,
+        "exit_ms": 1741815001157,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-21",
+        "mode": "base",
+        "time": 615,
+        "stop": 74.93749999999636,
+        "pnl": -732.0000000000364,
+        "low": -757.5000000000364,
+        "risk": 853.2999999999594,
+        "margin_per_lot": 19545.149999999998,
+        "fee": 0.0,
+        "spread": 1.0,
+        "side": -1,
+        "entry_ms": 1742577300286,
+        "exit_ms": 1742581087079,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-21",
+        "mode": "stress",
+        "time": 615,
+        "stop": 74.93749999999636,
+        "pnl": -738.5999999999876,
+        "low": -753.0500000000029,
+        "risk": 855.3999999999287,
+        "margin_per_lot": 19545.595,
+        "fee": 0.0,
+        "spread": 1.1499999999978172,
+        "side": -1,
+        "entry_ms": 1742577301054,
+        "exit_ms": 1742581087683,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-03-27",
+        "mode": "base",
+        "time": 610,
+        "stop": 70.85000000000036,
+        "pnl": 377.2999999999811,
+        "low": -259.59999999999127,
+        "risk": 808.2200000000448,
+        "margin_per_lot": 19948.39,
+        "fee": 0.0,
+        "spread": 1.0500000000029104,
+        "side": -1,
+        "entry_ms": 1743095400295,
+        "exit_ms": 1743111000261,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-03-27",
+        "mode": "stress",
+        "time": 610,
+        "stop": 70.85000000000036,
+        "pnl": 364.1999999999789,
+        "low": -276.3999999999942,
+        "risk": 810.3200000000141,
+        "margin_per_lot": 19946.71,
+        "fee": 0.0,
+        "spread": 1.2000000000007276,
+        "side": -1,
+        "entry_ms": 1743095401083,
+        "exit_ms": 1743111001050,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-04-01",
+        "mode": "base",
+        "time": 635,
+        "stop": 99.63874999999844,
+        "pnl": 2192.052499999966,
+        "low": -74.30000000000291,
+        "risk": 1142.5540000000028,
+        "margin_per_lot": 19176.83,
+        "fee": 0.0,
+        "spread": 1.9000000000014552,
+        "side": 1,
+        "entry_ms": 1743528900295,
+        "exit_ms": 1743531258481,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-01",
+        "mode": "stress",
+        "time": 635,
+        "stop": 99.63874999999844,
+        "pnl": 2192.052499999966,
+        "low": -85.14999999999418,
+        "risk": 1129.2539999999926,
+        "margin_per_lot": 19177.915,
+        "fee": 0.0,
+        "spread": 0.9500000000007276,
+        "side": 1,
+        "entry_ms": 1743528901085,
+        "exit_ms": 1743531271104,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-04",
+        "mode": "base",
+        "time": 665,
+        "stop": 415.753125,
+        "pnl": -4141.899999999987,
+        "low": -4160.199999999968,
+        "risk": 4678.83499999998,
+        "margin_per_lot": 17893.17,
+        "fee": 0.0,
+        "spread": 1.5999999999985448,
+        "side": 1,
+        "entry_ms": 1743789900311,
+        "exit_ms": 1743797780093,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-04",
+        "mode": "stress",
+        "time": 665,
+        "stop": 415.753125,
+        "pnl": -4173.500000000015,
+        "low": -4173.500000000015,
+        "risk": 4670.4349999999995,
+        "margin_per_lot": 17900.2,
+        "fee": 0.0,
+        "spread": 1.0,
+        "side": 1,
+        "entry_ms": 1743789901109,
+        "exit_ms": 1743797766127,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-08",
+        "mode": "base",
+        "time": 655,
+        "stop": 190.00625000000363,
+        "pnl": 4180.137500000081,
+        "low": -48.30000000001746,
+        "risk": 2144.170000000061,
+        "margin_per_lot": 18037.82,
+        "fee": 0.0,
+        "spread": 1.1500000000014552,
+        "side": -1,
+        "entry_ms": 1744134900450,
+        "exit_ms": 1744141084512,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-08",
+        "mode": "stress",
+        "time": 655,
+        "stop": 190.00625000000363,
+        "pnl": 4180.137500000081,
+        "low": -43.70000000002619,
+        "risk": 2143.470000000071,
+        "margin_per_lot": 18038.28,
+        "fee": 0.0,
+        "spread": 1.1000000000021828,
+        "side": -1,
+        "entry_ms": 1744134901052,
+        "exit_ms": 1744141084913,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-11",
+        "mode": "base",
+        "time": 635,
+        "stop": 164.86750000000183,
+        "pnl": 3627.0850000000405,
+        "low": -988.9000000000306,
+        "risk": 1880.8160000000307,
+        "margin_per_lot": 18276.440000000002,
+        "fee": 0.0,
+        "spread": 2.4500000000007276,
+        "side": 1,
+        "entry_ms": 1744392900297,
+        "exit_ms": 1744404027493,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-11",
+        "mode": "stress",
+        "time": 635,
+        "stop": 164.86750000000183,
+        "pnl": 3627.0850000000405,
+        "low": -1013.2500000000073,
+        "risk": 1885.0160000000205,
+        "margin_per_lot": 18278.875,
+        "fee": 0.0,
+        "spread": 2.75,
+        "side": 1,
+        "entry_ms": 1744392901079,
+        "exit_ms": 1744404028697,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-04-16",
+        "mode": "base",
+        "time": 610,
+        "stop": 86.98312499999938,
+        "pnl": -916.1000000000276,
+        "low": -919.800000000032,
+        "risk": 997.3110000000133,
+        "margin_per_lot": 18455.280000000002,
+        "fee": 0.0,
+        "spread": 1.6500000000014552,
+        "side": 1,
+        "entry_ms": 1744823400295,
+        "exit_ms": 1744835481687,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-16",
+        "mode": "stress",
+        "time": 610,
+        "stop": 86.98312499999938,
+        "pnl": -927.4000000000015,
+        "low": -937.7000000000044,
+        "risk": 989.6109999999726,
+        "margin_per_lot": 18457.07,
+        "fee": 0.0,
+        "spread": 1.0999999999985448,
+        "side": 1,
+        "entry_ms": 1744823401099,
+        "exit_ms": 1744835482286,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-17",
+        "mode": "base",
+        "time": 675,
+        "stop": 168.44500000000136,
+        "pnl": 645.8999999999869,
+        "low": -1002.2999999999956,
+        "risk": 1906.1840000000352,
+        "margin_per_lot": 18289.23,
+        "fee": 0.0,
+        "spread": 1.4000000000014552,
+        "side": 1,
+        "entry_ms": 1744913700302,
+        "exit_ms": 1744925400279,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-04-17",
+        "mode": "stress",
+        "time": 675,
+        "stop": 168.44500000000136,
+        "pnl": 615.4000000000487,
+        "low": -1032.049999999981,
+        "risk": 1909.6839999999843,
+        "margin_per_lot": 18292.204999999998,
+        "fee": 0.0,
+        "spread": 1.6499999999978172,
+        "side": 1,
+        "entry_ms": 1744913701099,
+        "exit_ms": 1744925401082,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-04-25",
+        "mode": "base",
+        "time": 625,
+        "stop": 118.00562499999815,
+        "pnl": -1198.6999999999607,
+        "low": -1198.6999999999607,
+        "risk": 1353.8629999999691,
+        "margin_per_lot": 19185.690000000002,
+        "fee": 0.0,
+        "spread": 2.2999999999992724,
+        "side": -1,
+        "entry_ms": 1745601900279,
+        "exit_ms": 1745609020081,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-04-25",
+        "mode": "stress",
+        "time": 625,
+        "stop": 118.00562499999815,
+        "pnl": -1190.1999999999935,
+        "low": -1190.1999999999935,
+        "risk": 1336.3629999999691,
+        "margin_per_lot": 19179.965,
+        "fee": 0.0,
+        "spread": 1.0499999999992724,
+        "side": -1,
+        "entry_ms": 1745601901094,
+        "exit_ms": 1745609010516,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-05-06",
+        "mode": "base",
+        "time": 605,
+        "stop": 59.19187499999816,
+        "pnl": 1302.2212499999596,
+        "low": -90.89999999996508,
+        "risk": 676.2489999999896,
+        "margin_per_lot": 19701.989999999998,
+        "fee": 0.0,
+        "spread": 0.9500000000007276,
+        "side": 1,
+        "entry_ms": 1746551100285,
+        "exit_ms": 1746553530711,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-05-06",
+        "mode": "stress",
+        "time": 605,
+        "stop": 59.19187499999816,
+        "pnl": 1302.2212499999596,
+        "low": -118.09999999997672,
+        "risk": 681.1489999999692,
+        "margin_per_lot": 19704.71,
+        "fee": 0.0,
+        "spread": 1.2999999999992724,
+        "side": 1,
+        "entry_ms": 1746551101100,
+        "exit_ms": 1746553562890,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-05-22",
+        "mode": "base",
+        "time": 655,
+        "stop": 138.6712499999957,
+        "pnl": -939.0000000000146,
+        "low": -1270.0,
+        "risk": 1570.6179999999517,
+        "margin_per_lot": 21128.6,
+        "fee": 0.0,
+        "spread": 1.25,
+        "side": -1,
+        "entry_ms": 1747936500415,
+        "exit_ms": 1747949400341,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-05-22",
+        "mode": "stress",
+        "time": 655,
+        "stop": 138.6712499999957,
+        "pnl": -923.7999999999156,
+        "low": -1272.899999999936,
+        "risk": 1569.917999999911,
+        "margin_per_lot": 21128.310000000005,
+        "fee": 0.0,
+        "spread": 1.1999999999970896,
+        "side": -1,
+        "entry_ms": 1747936501140,
+        "exit_ms": 1747949401108,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-05-23",
+        "mode": "base",
+        "time": 620,
+        "stop": 76.16250000000218,
+        "pnl": -797.4000000000015,
+        "low": -797.4000000000015,
+        "risk": 868.4200000000042,
+        "margin_per_lot": 20864.73,
+        "fee": 0.0,
+        "spread": 1.0999999999985448,
+        "side": -1,
+        "entry_ms": 1748020800311,
+        "exit_ms": 1748030758919,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-05-23",
+        "mode": "stress",
+        "time": 620,
+        "stop": 76.16250000000218,
+        "pnl": -822.9000000000196,
+        "low": -822.9000000000196,
+        "risk": 868.420000000055,
+        "margin_per_lot": 20864.28,
+        "fee": 0.0,
+        "spread": 1.1000000000021828,
+        "side": -1,
+        "entry_ms": 1748020801116,
+        "exit_ms": 1748030759504,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-05",
+        "mode": "base",
+        "time": 640,
+        "stop": 95.54312499999814,
+        "pnl": -983.0000000000291,
+        "low": -987.0000000000073,
+        "risk": 1087.5829999999792,
+        "margin_per_lot": 21755.15,
+        "fee": 0.0,
+        "spread": 1.25,
+        "side": 1,
+        "entry_ms": 1749145200294,
+        "exit_ms": 1749153157068,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-05",
+        "mode": "stress",
+        "time": 640,
+        "stop": 95.54312499999814,
+        "pnl": -1112.799999999992,
+        "low": -1112.799999999992,
+        "risk": 1086.8829999999894,
+        "margin_per_lot": 21751.84,
+        "fee": 0.0,
+        "spread": 1.2000000000007276,
+        "side": 1,
+        "entry_ms": 1749145201068,
+        "exit_ms": 1749153162072,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-13",
+        "mode": "base",
+        "time": 640,
+        "stop": 106.72499999999854,
+        "pnl": -437.79999999996653,
+        "low": -475.8999999999651,
+        "risk": 1212.119999999943,
+        "margin_per_lot": 21693.339999999997,
+        "fee": 0.0,
+        "spread": 1.1999999999970896,
+        "side": 1,
+        "entry_ms": 1749836400288,
+        "exit_ms": 1749850200322,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-06-13",
+        "mode": "stress",
+        "time": 640,
+        "stop": 106.72499999999854,
+        "pnl": -445.2000000000007,
+        "low": -481.1000000000058,
+        "risk": 1213.5199999999736,
+        "margin_per_lot": 21693.86,
+        "fee": 0.0,
+        "spread": 1.2999999999992724,
+        "side": 1,
+        "entry_ms": 1749836401013,
+        "exit_ms": 1749850201159,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2025-06-17",
+        "mode": "base",
+        "time": 625,
+        "stop": 37.44999999999891,
+        "pnl": 823.899999999976,
+        "low": -323.7999999999738,
+        "risk": 432.0399999999572,
+        "margin_per_lot": 21864.22,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1750181100333,
+        "exit_ms": 1750190502094,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-06-17",
+        "mode": "stress",
+        "time": 625,
+        "stop": 37.44999999999891,
+        "pnl": 823.899999999976,
+        "low": -331.3000000000102,
+        "risk": 432.04000000000815,
+        "margin_per_lot": 21863.469999999998,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1750181101127,
+        "exit_ms": 1750190505098,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-06-25",
+        "mode": "base",
+        "time": 635,
+        "stop": 39.212500000001455,
+        "pnl": -421.59999999999854,
+        "low": -421.59999999999854,
+        "risk": 451.78000000003664,
+        "margin_per_lot": 22282.18,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1750872900365,
+        "exit_ms": 1750874641502,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-25",
+        "mode": "stress",
+        "time": 635,
+        "stop": 39.212500000001455,
+        "pnl": -417.6000000000204,
+        "low": -426.3000000000102,
+        "risk": 451.78000000003664,
+        "margin_per_lot": 22282.83,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1750872901078,
+        "exit_ms": 1750874642236,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-07-01",
+        "mode": "base",
+        "time": 625,
+        "stop": 61.15499999999865,
+        "pnl": 1345.4099999999703,
+        "low": -52.79999999998836,
+        "risk": 697.5359999999544,
+        "margin_per_lot": 22580.22,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1751390700297,
+        "exit_ms": 1751393280457,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-07-01",
+        "mode": "stress",
+        "time": 625,
+        "stop": 61.15499999999865,
+        "pnl": 1345.4099999999703,
+        "low": -89.29999999996653,
+        "risk": 697.5359999999544,
+        "margin_per_lot": 22576.570000000003,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1751390701108,
+        "exit_ms": 1751393281309,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-07-08",
+        "mode": "base",
+        "time": 605,
+        "stop": 26.690000000000055,
+        "pnl": -279.60000000002765,
+        "low": -279.60000000002765,
+        "risk": 311.528000000021,
+        "margin_per_lot": 22700.88,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1751994300303,
+        "exit_ms": 1751994344369,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-07-08",
+        "mode": "stress",
+        "time": 605,
+        "stop": 26.690000000000055,
+        "pnl": -277.6000000000204,
+        "low": -292.300000000032,
+        "risk": 311.528000000021,
+        "margin_per_lot": 22702.33,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1751994301141,
+        "exit_ms": 1751994344978,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-09-26",
+        "mode": "base",
+        "time": 605,
+        "stop": 64.43000000000129,
+        "pnl": 1417.4600000000285,
+        "low": -32.79999999998836,
+        "risk": 734.2160000000348,
+        "margin_per_lot": 24447.32,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1758906300386,
+        "exit_ms": 1758907590942,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-09-26",
+        "mode": "stress",
+        "time": 605,
+        "stop": 64.43000000000129,
+        "pnl": 1417.4600000000285,
+        "low": -51.300000000010186,
+        "risk": 734.2160000000348,
+        "margin_per_lot": 24445.469999999998,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1758906301141,
+        "exit_ms": 1758907611545,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-10-13",
+        "mode": "base",
+        "time": 625,
+        "stop": 83.12500000000072,
+        "pnl": -837.6000000000204,
+        "low": -873.8000000000102,
+        "risk": 943.6000000000286,
+        "margin_per_lot": 24661.42,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1760376300344,
+        "exit_ms": 1760383450952,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-13",
+        "mode": "stress",
+        "time": 625,
+        "stop": 83.12500000000072,
+        "pnl": -836.6000000000349,
+        "low": -836.6000000000349,
+        "risk": 943.6000000000286,
+        "margin_per_lot": 24660.17,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1760376301157,
+        "exit_ms": 1760383184402,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-17",
+        "mode": "base",
+        "time": 640,
+        "stop": 161.10749999999916,
+        "pnl": -1636.5999999999985,
+        "low": -1636.5999999999985,
+        "risk": 1817.004000000011,
+        "margin_per_lot": 24635.32,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1760722800340,
+        "exit_ms": 1760729432145,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-17",
+        "mode": "stress",
+        "time": 640,
+        "stop": 161.10749999999916,
+        "pnl": -1589.5999999999658,
+        "low": -1613.299999999981,
+        "risk": 1817.0039999999603,
+        "margin_per_lot": 24634.570000000003,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1760722801136,
+        "exit_ms": 1760729413957,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-22",
+        "mode": "base",
+        "time": 665,
+        "stop": 133.3974999999985,
+        "pnl": -1390.600000000013,
+        "low": -1390.600000000013,
+        "risk": 1506.6520000000037,
+        "margin_per_lot": 25019.18,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1761156300337,
+        "exit_ms": 1761157385760,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-22",
+        "mode": "stress",
+        "time": 665,
+        "stop": 133.3974999999985,
+        "pnl": -1395.600000000013,
+        "low": -1404.300000000003,
+        "risk": 1506.6520000000037,
+        "margin_per_lot": 25019.83,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": 1,
+        "entry_ms": 1761156301129,
+        "exit_ms": 1761157386528,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-24",
+        "mode": "base",
+        "time": 625,
+        "stop": 40.24999999999818,
+        "pnl": -391.59999999999854,
+        "low": -408.8000000000102,
+        "risk": 463.40000000000003,
+        "margin_per_lot": 25367.32,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1761326700348,
+        "exit_ms": 1761335469338,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-10-24",
+        "mode": "stress",
+        "time": 625,
+        "stop": 40.24999999999818,
+        "pnl": -401.5999999999367,
+        "low": -404.29999999996653,
+        "risk": 463.39999999994905,
+        "margin_per_lot": 25367.770000000004,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1761326701141,
+        "exit_ms": 1761335470144,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "sweep": [
+      {
+        "date": "2025-06-05",
+        "mode": "base",
+        "time": 640,
+        "stop": 95.54312499999814,
+        "pnl": -983.0000000000291,
+        "low": -987.0000000000073,
+        "risk": 1087.5829999999792,
+        "margin_per_lot": 21755.15,
+        "fee": 0.0,
+        "spread": 1.25,
+        "side": 1,
+        "entry_ms": 1749145200294,
+        "exit_ms": 1749153157068,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-06-05",
+        "mode": "stress",
+        "time": 640,
+        "stop": 95.54312499999814,
+        "pnl": -1112.799999999992,
+        "low": -1112.799999999992,
+        "risk": 1086.8829999999894,
+        "margin_per_lot": 21751.84,
+        "fee": 0.0,
+        "spread": 1.2000000000007276,
+        "side": 1,
+        "entry_ms": 1749145201068,
+        "exit_ms": 1749153162072,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2025-09-26",
+        "mode": "base",
+        "time": 605,
+        "stop": 64.43000000000129,
+        "pnl": 1417.4600000000285,
+        "low": -32.79999999998836,
+        "risk": 734.2160000000348,
+        "margin_per_lot": 24447.32,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1758906300386,
+        "exit_ms": 1758907590942,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2025-09-26",
+        "mode": "stress",
+        "time": 605,
+        "stop": 64.43000000000129,
+        "pnl": 1417.4600000000285,
+        "low": -51.300000000010186,
+        "risk": 734.2160000000348,
+        "margin_per_lot": 24445.469999999998,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1758906301141,
+        "exit_ms": 1758907611545,
+        "quick": false,
+        "reason": "target"
+      }
+    ]
+  },
+  "results": {
+    "original": {
+      "base_0.01_10": {
+        "performance": {
+          "eligible_fills": 30,
+          "net": -91.83,
+          "after_top5": -481.06,
+          "median_gap": 5.0,
+          "max_gap": 97,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 30,
+              "net": -91.83
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4889.3,
+            "net": -110.7,
+            "lowest_equity": 4862.65,
+            "worst_intraday_pnl": -44.1,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -43.81,
+                "balance": 4956.19,
+                "low": -44.105
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.8,
+                "balance": 4955.39,
+                "low": -21.796
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -43.048,
+                "balance": 4912.342,
+                "low": -43.332
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -42.25,
+                "balance": 4870.092,
+                "low": -42.25
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 34.702,
+                "balance": 4904.794,
+                "low": -7.442
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -15.496,
+                "balance": 4889.298,
+                "low": -32.532
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4889.3,
+                "net": -110.7,
+                "lowest_equity": 4862.65,
+                "worst_intraday_pnl": -44.1,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -43.81,
+                    "balance": 4956.19,
+                    "low": -44.105
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.8,
+                    "balance": 4955.39,
+                    "low": -21.796
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -43.048,
+                    "balance": 4912.342,
+                    "low": -43.332
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -42.25,
+                    "balance": 4870.092,
+                    "low": -42.25
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 34.702,
+                    "balance": 4904.794,
+                    "low": -7.442
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -15.496,
+                    "balance": 4889.298,
+                    "low": -32.532
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 236.16
+        }
+      },
+      "base_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.01_25": {
+        "performance": {
+          "eligible_fills": 30,
+          "net": -73.63,
+          "after_top5": -520.88,
+          "median_gap": 5.0,
+          "max_gap": 97,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 30,
+              "net": -73.63
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4889.3,
+            "net": -110.7,
+            "lowest_equity": 4862.65,
+            "worst_intraday_pnl": -44.1,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -43.81,
+                "balance": 4956.19,
+                "low": -44.105
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.8,
+                "balance": 4955.39,
+                "low": -21.796
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -43.048,
+                "balance": 4912.342,
+                "low": -43.332
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -42.25,
+                "balance": 4870.092,
+                "low": -42.25
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 34.702,
+                "balance": 4904.794,
+                "low": -7.442
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -15.496,
+                "balance": 4889.298,
+                "low": -32.532
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4889.3,
+                "net": -110.7,
+                "lowest_equity": 4862.65,
+                "worst_intraday_pnl": -44.1,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -43.81,
+                    "balance": 4956.19,
+                    "low": -44.105
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.8,
+                    "balance": 4955.39,
+                    "low": -21.796
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -43.048,
+                    "balance": 4912.342,
+                    "low": -43.332
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -42.25,
+                    "balance": 4870.092,
+                    "low": -42.25
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 34.702,
+                    "balance": 4904.794,
+                    "low": -7.442
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -15.496,
+                    "balance": 4889.298,
+                    "low": -32.532
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 300.23
+        }
+      },
+      "base_0.10_25": {
+        "performance": {
+          "eligible_fills": 4,
+          "net": -31.26,
+          "after_top5": -121.88,
+          "median_gap": 13.0,
+          "max_gap": 108,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 4,
+              "net": -31.26
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 90.63
+        }
+      },
+      "stress_0.01_10": {
+        "performance": {
+          "eligible_fills": 30,
+          "net": -97.2,
+          "after_top5": -486.43,
+          "median_gap": 5.0,
+          "max_gap": 97,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 30,
+              "net": -97.2
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4885.37,
+            "net": -114.63,
+            "lowest_equity": 4859.32,
+            "worst_intraday_pnl": -45.77,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -45.77,
+                "balance": 4954.23,
+                "low": -45.77
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.567,
+                "balance": 4953.663,
+                "low": -21.561
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -42.568,
+                "balance": 4911.095,
+                "low": -43.244
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -43.65,
+                "balance": 4867.445,
+                "low": -43.65
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 33.942,
+                "balance": 4901.387,
+                "low": -8.122
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -16.016,
+                "balance": 4885.371,
+                "low": -33.192
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4885.37,
+                "net": -114.63,
+                "lowest_equity": 4859.32,
+                "worst_intraday_pnl": -45.77,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -45.77,
+                    "balance": 4954.23,
+                    "low": -45.77
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.567,
+                    "balance": 4953.663,
+                    "low": -21.561
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -42.568,
+                    "balance": 4911.095,
+                    "low": -43.244
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -43.65,
+                    "balance": 4867.445,
+                    "low": -43.65
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 33.942,
+                    "balance": 4901.387,
+                    "low": -8.122
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -16.016,
+                    "balance": 4885.371,
+                    "low": -33.192
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 233.23
+        }
+      },
+      "stress_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_25": {
+        "performance": {
+          "eligible_fills": 30,
+          "net": -79.2,
+          "after_top5": -526.45,
+          "median_gap": 5.0,
+          "max_gap": 97,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 30,
+              "net": -79.2
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4885.37,
+            "net": -114.63,
+            "lowest_equity": 4859.32,
+            "worst_intraday_pnl": -45.77,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -45.77,
+                "balance": 4954.23,
+                "low": -45.77
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.567,
+                "balance": 4953.663,
+                "low": -21.561
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -42.568,
+                "balance": 4911.095,
+                "low": -43.244
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -43.65,
+                "balance": 4867.445,
+                "low": -43.65
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 33.942,
+                "balance": 4901.387,
+                "low": -8.122
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -16.016,
+                "balance": 4885.371,
+                "low": -33.192
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4885.37,
+                "net": -114.63,
+                "lowest_equity": 4859.32,
+                "worst_intraday_pnl": -45.77,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -45.77,
+                    "balance": 4954.23,
+                    "low": -45.77
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.567,
+                    "balance": 4953.663,
+                    "low": -21.561
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -42.568,
+                    "balance": 4911.095,
+                    "low": -43.244
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -43.65,
+                    "balance": 4867.445,
+                    "low": -43.65
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 33.942,
+                    "balance": 4901.387,
+                    "low": -8.122
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -16.016,
+                    "balance": 4885.371,
+                    "low": -33.192
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 297.54
+        }
+      },
+      "stress_0.10_25": {
+        "performance": {
+          "eligible_fills": 4,
+          "net": -31.56,
+          "after_top5": -122.18,
+          "median_gap": 13.0,
+          "max_gap": 108,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 4,
+              "net": -31.56
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 90.63
+        }
+      }
+    },
+    "combined": {
+      "base_0.01_10": {
+        "performance": {
+          "eligible_fills": 32,
+          "net": -60.28,
+          "after_top5": -453.11,
+          "median_gap": 5.0,
+          "max_gap": 80,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 32,
+              "net": -60.28
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4889.3,
+            "net": -110.7,
+            "lowest_equity": 4862.65,
+            "worst_intraday_pnl": -44.1,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -43.81,
+                "balance": 4956.19,
+                "low": -44.105
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.8,
+                "balance": 4955.39,
+                "low": -21.796
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -43.048,
+                "balance": 4912.342,
+                "low": -43.332
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -42.25,
+                "balance": 4870.092,
+                "low": -42.25
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 34.702,
+                "balance": 4904.794,
+                "low": -7.442
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -15.496,
+                "balance": 4889.298,
+                "low": -32.532
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4889.3,
+                "net": -110.7,
+                "lowest_equity": 4862.65,
+                "worst_intraday_pnl": -44.1,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -43.81,
+                    "balance": 4956.19,
+                    "low": -44.105
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.8,
+                    "balance": 4955.39,
+                    "low": -21.796
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -43.048,
+                    "balance": 4912.342,
+                    "low": -43.332
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -42.25,
+                    "balance": 4870.092,
+                    "low": -42.25
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 34.702,
+                    "balance": 4904.794,
+                    "low": -7.442
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -15.496,
+                    "balance": 4889.298,
+                    "low": -32.532
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 234.33
+        }
+      },
+      "base_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.01_25": {
+        "performance": {
+          "eligible_fills": 32,
+          "net": -27.9,
+          "after_top5": -476.59,
+          "median_gap": 5.0,
+          "max_gap": 80,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 32,
+              "net": -27.9
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4889.3,
+            "net": -110.7,
+            "lowest_equity": 4862.65,
+            "worst_intraday_pnl": -44.1,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -43.81,
+                "balance": 4956.19,
+                "low": -44.105
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.8,
+                "balance": 4955.39,
+                "low": -21.796
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -43.048,
+                "balance": 4912.342,
+                "low": -43.332
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -42.25,
+                "balance": 4870.092,
+                "low": -42.25
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 34.702,
+                "balance": 4904.794,
+                "low": -7.442
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -15.496,
+                "balance": 4889.298,
+                "low": -32.532
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4889.3,
+                "net": -110.7,
+                "lowest_equity": 4862.65,
+                "worst_intraday_pnl": -44.1,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -43.81,
+                    "balance": 4956.19,
+                    "low": -44.105
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.8,
+                    "balance": 4955.39,
+                    "low": -21.796
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -43.048,
+                    "balance": 4912.342,
+                    "low": -43.332
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -42.25,
+                    "balance": 4870.092,
+                    "low": -42.25
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 34.702,
+                    "balance": 4904.794,
+                    "low": -7.442
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -15.496,
+                    "balance": 4889.298,
+                    "low": -32.532
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 260.91
+        }
+      },
+      "base_0.10_25": {
+        "performance": {
+          "eligible_fills": 4,
+          "net": -31.26,
+          "after_top5": -121.88,
+          "median_gap": 13.0,
+          "max_gap": 108,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 4,
+              "net": -31.26
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 90.63
+        }
+      },
+      "stress_0.01_10": {
+        "performance": {
+          "eligible_fills": 32,
+          "net": -70.84,
+          "after_top5": -463.67,
+          "median_gap": 5.0,
+          "max_gap": 80,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 32,
+              "net": -70.84
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4885.37,
+            "net": -114.63,
+            "lowest_equity": 4859.32,
+            "worst_intraday_pnl": -45.77,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -45.77,
+                "balance": 4954.23,
+                "low": -45.77
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.567,
+                "balance": 4953.663,
+                "low": -21.561
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -42.568,
+                "balance": 4911.095,
+                "low": -43.244
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -43.65,
+                "balance": 4867.445,
+                "low": -43.65
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 33.942,
+                "balance": 4901.387,
+                "low": -8.122
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -16.016,
+                "balance": 4885.371,
+                "low": -33.192
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4885.37,
+                "net": -114.63,
+                "lowest_equity": 4859.32,
+                "worst_intraday_pnl": -45.77,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -45.77,
+                    "balance": 4954.23,
+                    "low": -45.77
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.567,
+                    "balance": 4953.663,
+                    "low": -21.561
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -42.568,
+                    "balance": 4911.095,
+                    "low": -43.244
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -43.65,
+                    "balance": 4867.445,
+                    "low": -43.65
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 33.942,
+                    "balance": 4901.387,
+                    "low": -8.122
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -16.016,
+                    "balance": 4885.371,
+                    "low": -33.192
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 232.31
+        }
+      },
+      "stress_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_25": {
+        "performance": {
+          "eligible_fills": 32,
+          "net": -38.66,
+          "after_top5": -487.35,
+          "median_gap": 5.0,
+          "max_gap": 80,
+          "gaps_at_least_30": 2,
+          "years": {
+            "2025": {
+              "trades": 32,
+              "net": -38.66
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 4885.37,
+            "net": -114.63,
+            "lowest_equity": 4859.32,
+            "worst_intraday_pnl": -45.77,
+            "trades": [
+              {
+                "date": "2025-01-08",
+                "lot": 0.05,
+                "pnl": -45.77,
+                "balance": 4954.23,
+                "low": -45.77
+              },
+              {
+                "date": "2025-01-10",
+                "lot": 0.01,
+                "pnl": -0.567,
+                "balance": 4953.663,
+                "low": -21.561
+              },
+              {
+                "date": "2025-01-14",
+                "lot": 0.04,
+                "pnl": -42.568,
+                "balance": 4911.095,
+                "low": -43.244
+              },
+              {
+                "date": "2025-01-16",
+                "lot": 0.05,
+                "pnl": -43.65,
+                "balance": 4867.445,
+                "low": -43.65
+              },
+              {
+                "date": "2025-02-03",
+                "lot": 0.02,
+                "pnl": 33.942,
+                "balance": 4901.387,
+                "low": -8.122
+              },
+              {
+                "date": "2025-02-06",
+                "lot": 0.04,
+                "pnl": -16.016,
+                "balance": 4885.371,
+                "low": -33.192
+              }
+            ]
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 4885.37,
+                "net": -114.63,
+                "lowest_equity": 4859.32,
+                "worst_intraday_pnl": -45.77,
+                "trades": [
+                  {
+                    "date": "2025-01-08",
+                    "lot": 0.05,
+                    "pnl": -45.77,
+                    "balance": 4954.23,
+                    "low": -45.77
+                  },
+                  {
+                    "date": "2025-01-10",
+                    "lot": 0.01,
+                    "pnl": -0.567,
+                    "balance": 4953.663,
+                    "low": -21.561
+                  },
+                  {
+                    "date": "2025-01-14",
+                    "lot": 0.04,
+                    "pnl": -42.568,
+                    "balance": 4911.095,
+                    "low": -43.244
+                  },
+                  {
+                    "date": "2025-01-16",
+                    "lot": 0.05,
+                    "pnl": -43.65,
+                    "balance": 4867.445,
+                    "low": -43.65
+                  },
+                  {
+                    "date": "2025-02-03",
+                    "lot": 0.02,
+                    "pnl": 33.942,
+                    "balance": 4901.387,
+                    "low": -8.122
+                  },
+                  {
+                    "date": "2025-02-06",
+                    "lot": 0.04,
+                    "pnl": -16.016,
+                    "balance": 4885.371,
+                    "low": -33.192
+                  }
+                ]
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 253.02
+        }
+      },
+      "stress_0.10_25": {
+        "performance": {
+          "eligible_fills": 4,
+          "net": -31.56,
+          "after_top5": -122.18,
+          "median_gap": 13.0,
+          "max_gap": 108,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 4,
+              "net": -31.56
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 90.63
+        }
+      }
+    },
+    "sweep": {
+      "base_0.01_10": {
+        "performance": {
+          "eligible_fills": 2,
+          "net": 31.55,
+          "after_top5": -39.32,
+          "median_gap": 113.0,
+          "max_gap": 113,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 2,
+              "net": 31.55
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 70.87
+        }
+      },
+      "base_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.01_25": {
+        "performance": {
+          "eligible_fills": 2,
+          "net": 45.73,
+          "after_top5": -39.32,
+          "median_gap": 113.0,
+          "max_gap": 113,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 2,
+              "net": 45.73
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 85.05
+        }
+      },
+      "base_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_10": {
+        "performance": {
+          "eligible_fills": 2,
+          "net": 26.36,
+          "after_top5": -44.51,
+          "median_gap": 113.0,
+          "max_gap": 113,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 2,
+              "net": 26.36
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 70.87
+        }
+      },
+      "stress_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_25": {
+        "performance": {
+          "eligible_fills": 2,
+          "net": 40.54,
+          "after_top5": -44.51,
+          "median_gap": 113.0,
+          "max_gap": 113,
+          "gaps_at_least_30": 1,
+          "years": {
+            "2025": {
+              "trades": 2,
+              "net": 40.54
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 85.05
+        }
+      },
+      "stress_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "inactivity",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [
+            {
+              "start": "2025-01-02",
+              "end": "2025-09-23",
+              "result": {
+                "status": "inactivity",
+                "end_balance": 5000.0,
+                "net": 0.0,
+                "lowest_equity": 5000.0,
+                "worst_intraday_pnl": 0.0,
+                "trades": []
+              }
+            }
+          ],
+          "passes_fixed": 0,
+          "starts_180": 29,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      }
+    }
+  }
+}

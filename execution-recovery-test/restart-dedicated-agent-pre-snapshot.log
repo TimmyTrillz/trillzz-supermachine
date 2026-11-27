@@ -1,0 +1,471 @@
+[orb-recovery-restart-4429a7c0/logs/20261127.log]
+LI	0	15:26:56.363	Startup	successfully initialized from start config "C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0\retry.ini"
+OH	0	15:26:57.040	Terminal	MetaTrader 5 x64 build 6331 started for MetaQuotes Ltd.
+PG	0	15:26:57.041	Terminal	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 221 / 474 Gb disk, UAC, GMT+0
+RJ	0	15:26:57.041	Terminal	C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0
+RG	0	15:26:57.041	Terminal	launched with C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0\retry.ini
+DJ	3	15:26:57.050	MCP	bind error on 127.0.0.1:22346 [Only one usage of each socket address (protocol/network address/port) is normally permitted. (10048)]
+QF	0	15:27:09.239	Network	'[demo-login]': authorized on MetaQuotes-Demo through Access Point EU 3 (ping: 24.32 ms, build 6361)
+RH	0	15:27:09.795	Network	'[demo-login]': terminal synchronized with MetaQuotes Ltd.: 3 positions, 0 orders, 13207 symbols, 0 spreads
+NG	0	15:27:09.795	Network	'[demo-login]': trading has been enabled, demo account - hedging mode
+JJ	0	15:27:09.795	Network	'[demo-login]': balance management has been disabled - demo account
+HQ	0	15:27:11.653	Tester	automatic testing started
+QK	0	15:27:19.876	Tester	last test passed with result "successfully finished" in 0:00:03.925
+LL	0	15:27:25.618	Terminal	exit with code 0
+NI	0	15:27:25.660	Network	'[demo-login]': disconnected from MetaQuotes-Demo
+ES	0	15:27:25.981	Terminal	stopped with 0
+NK	0	15:27:26.005	Terminal	shutdown with 0
+[Tester/logs/20261127.log]
+FD	0	15:27:04.003	Tester	Local network farm switched off
+FM	0	15:27:04.003	Tester	Cloud servers switched off
+DE	0	15:27:10.099	Tester	"StellarLiteORBRecovery.ex5" X64
+OK	0	15:27:11.811	Tester	EURUSD: history data begins from 2006.08.25 00:00
+CI	0	15:27:11.857	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+HM	0	15:27:12.861	Tester	EURUSD: preliminary downloading of history ticks completed, 158.28 Kb in 0:00:01.047 (151.18 Kb/sec)
+NS	0	15:27:12.861	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+IL	0	15:27:12.861	Tester	EURUSD: history data begins from 2006.08.25 00:00
+GE	0	15:27:12.862	Tester	EURUSD: ticks data begins from 2025.01.02 00:00
+HM	0	15:27:12.925	Core 1	agent process started on 127.0.0.1:31043
+NJ	0	15:27:12.926	Core 1	connecting to 127.0.0.1:31043
+JN	0	15:27:13.970	Core 1	connected
+HN	0	15:27:14.031	Core 1	authorized (agent build 6331)
+PG	0	15:27:14.046	Tester	EURUSD,M15 (MetaQuotes-Demo): testing of Experts\StellarLiteORBRecovery.ex5 from 2025.01.01 00:00 to 2025.04.01 00:00
+OR	0	15:27:14.135	Core 1	common synchronization completed
+PR	0	15:27:14.169	Core 1	EURUSD: ticks synchronized already [43 bytes]
+PM	0	15:27:18.074	Core 1	MetaTester 5 started on 127.0.0.1:31043
+HD	0	15:27:18.074	Core 1	cloud network mode is off
+IF	0	15:27:18.074	Core 1	initialization finished
+FO	0	15:27:18.074	Core 1	login (build 6331)
+MK	0	15:27:18.074	Core 1	9148 bytes of account info loaded
+KM	0	15:27:18.074	Core 1	1478 bytes of tester parameters loaded
+JI	0	15:27:18.074	Core 1	10436 bytes of input parameters loaded
+DL	0	15:27:18.074	Core 1	51480 bytes of symbols list loaded (13207 symbols)
+IE	0	15:27:18.074	Core 1	expert file added: Experts\StellarLiteORBRecovery.ex5. 59240 bytes loaded
+GK	0	15:27:18.074	Core 1	file added: Files\stellar-news.csv. 23461 bytes loaded
+NQ	0	15:27:18.074	Core 1	1781 Mb available, 21 blocks set for ticks generating
+OK	0	15:27:18.074	Core 1	initial deposit 5000.00 USD, leverage 1:100
+RR	0	15:27:18.074	Core 1	successfully initialized
+LH	0	15:27:18.074	Core 1	132 Kb of total initialization data received
+OQ	0	15:27:18.074	Core 1	AMD Ryzen 5 7520U with Radeon, 14069 MB
+OD	0	15:27:18.074	Core 1	EURUSD: symbol to be synchronized
+HQ	0	15:27:18.074	Core 1	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+GM	0	15:27:18.074	Core 1	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+IE	0	15:27:18.074	Core 1	EURUSD: history synchronized from 2024.01.02 to 2025.04.01
+RS	0	15:27:18.074	Core 1	EURUSD: ticks synchronization started
+ID	0	15:27:18.074	Core 1	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+HK	0	15:27:18.074	Core 1	EURUSD: history ticks synchronized from 2025.01.02 to 2025.03.31
+PM	0	15:27:18.074	Core 1	EURUSD,M15: history cache allocated for 31069 bars and contains 24897 bars from 2024.01.02 00:00 to 2024.12.31 23:45
+GN	0	15:27:18.074	Core 1	EURUSD,M15: history begins from 2024.01.02 00:00
+IO	0	15:27:18.074	Core 1	EURUSD,M15 (MetaQuotes-Demo): generating based on real ticks
+KF	0	15:27:18.074	Core 1	EURUSD,M15: testing of Experts\StellarLiteORBRecovery.ex5 from 2025.01.01 00:00 to 2025.04.01 00:00 started with inputs:
+FD	0	15:27:18.074	Core 1	  Mode=1
+CP	0	15:27:18.074	Core 1	  Allocation=5000.0
+IS	0	15:27:18.074	Core 1	  VerifiedLossFloor=4600.0
+KH	0	15:27:18.074	Core 1	  FirmRiskPercent=3.0
+IP	0	15:27:18.074	Core 1	  MinimumDays=2
+LD	0	15:27:18.074	Core 1	  ApprovedLogin=0
+EF	0	15:27:18.074	Core 1	  PhaseStartedServer=0
+RO	0	15:27:18.074	Core 1	  EnableAccountOrders=false
+LH	0	15:27:18.074	Core 1	  Magic=26011205
+EN	0	15:27:18.074	Core 1	  WinterOffsetHours=2
+NQ	0	15:27:18.074	Core 1	  ServerUsesUsDst=true
+HG	0	15:27:18.074	Core 1	  CommissionPerLot=14.0
+JR	0	15:27:18.074	Core 1	  TesterChargePerLot=14.0
+GE	0	15:27:18.074	Core 1	  ExtraSlippagePips=0.0
+IS	0	15:27:18.074	Core 1	  SpreadMultiplier=1.0
+NM	0	15:27:18.074	Core 1	  ResearchWithoutCalendar=false
+JD	0	15:27:18.074	Core 1	  NewsFile=stellar-news.csv
+PS	0	15:27:18.074	Core 1	  AuditFile=orb-agent-restart-3a894d.csv
+RE	0	15:27:18.074	Core 1	  TestRestarts=true
+QS	0	15:27:18.074	Core 1	  TestMinimumLot=0.0
+JK	0	15:27:18.074	Core 1	2025.01.01 00:00:00   RECOVERY init restored_intent=0 blocked=0
+LQ	0	15:27:18.074	Core 1	EURUSD : real ticks begin from 2025.01.02 00:00:00
+IJ	0	15:27:18.074	Core 1	2025.01.03 11:15:00   market buy 0.07 EURUSD sl: 1.02792 tp: 1.03224 (1.02932 / 1.02936)
+NG	0	15:27:18.074	Core 1	2025.01.03 11:15:00   deal #2 buy 0.07 EURUSD at 1.02936 done (based on order #2)
+NJ	0	15:27:18.074	Core 1	2025.01.03 11:15:00   deal performed [#2 buy 0.07 EURUSD at 1.02936]
+KL	0	15:27:18.074	Core 1	2025.01.03 11:15:00   order performed buy 0.07 at 1.02936 [#2 buy 0.07 EURUSD at 1.02936]
+JS	0	15:27:18.074	Core 1	2025.01.03 11:15:00   CTrade::OrderSend: market buy 0.07 EURUSD sl: 1.02792 tp: 1.03224 [done at 1.02936]
+OR	0	15:27:18.074	Core 1	2025.01.03 11:15:00   VERIFY submit number=1 london_day=20091 budget=12.50000000 order=2 result=10009
+ML	0	15:27:18.074	Core 1	2025.01.03 12:57:15   stop loss triggered #2 buy 0.07 EURUSD 1.02936 sl: 1.02792 tp: 1.03224 [#3 sell 0.07 EURUSD at 1.02792]
+NL	0	15:27:18.074	Core 1	2025.01.03 12:57:15   deal #3 sell 0.07 EURUSD at 1.02791 done (based on order #3)
+KP	0	15:27:18.074	Core 1	2025.01.03 12:57:15   deal performed [#3 sell 0.07 EURUSD at 1.02791]
+DQ	0	15:27:18.074	Core 1	2025.01.03 12:57:15   order performed sell 0.07 at 1.02791 [#3 sell 0.07 EURUSD at 1.02792]
+MJ	0	15:27:18.074	Core 1	2025.01.03 12:57:16   RECOVERY closed position=2 budget=12.50000000 resumed=0
+MK	0	15:27:18.074	Core 1	2025.01.06 11:00:00   market buy 0.06 EURUSD sl: 1.03316 tp: 1.03883 (1.03501 / 1.03505)
+KG	0	15:27:18.074	Core 1	2025.01.06 11:00:00   deal #4 buy 0.06 EURUSD at 1.03505 done (based on order #4)
+QK	0	15:27:18.074	Core 1	2025.01.06 11:00:00   deal performed [#4 buy 0.06 EURUSD at 1.03505]
+PM	0	15:27:18.074	Core 1	2025.01.06 11:00:00   order performed buy 0.06 at 1.03505 [#4 buy 0.06 EURUSD at 1.03505]
+IR	0	15:27:18.074	Core 1	2025.01.06 11:00:00   CTrade::OrderSend: market buy 0.06 EURUSD sl: 1.03316 tp: 1.03883 [done at 1.03505]
+RM	0	15:27:18.074	Core 1	2025.01.06 11:00:00   VERIFY submit number=2 london_day=20094 budget=12.50000000 order=4 result=10009
+LS	0	15:27:18.074	Core 1	2025.01.06 13:02:38   stop loss triggered #4 buy 0.06 EURUSD 1.03505 sl: 1.03316 tp: 1.03883 [#5 sell 0.06 EURUSD at 1.03316]
+NM	0	15:27:18.074	Core 1	2025.01.06 13:02:38   deal #5 sell 0.06 EURUSD at 1.03314 done (based on order #5)
+EP	0	15:27:18.074	Core 1	2025.01.06 13:02:38   deal performed [#5 sell 0.06 EURUSD at 1.03314]
+FQ	0	15:27:18.074	Core 1	2025.01.06 13:02:38   order performed sell 0.06 at 1.03314 [#5 sell 0.06 EURUSD at 1.03316]
+FK	0	15:27:18.074	Core 1	2025.01.06 13:02:39   RECOVERY closed position=4 budget=12.50000000 resumed=0
+CK	0	15:27:18.074	Core 1	2025.01.08 11:00:00   market sell 0.09 EURUSD sl: 1.03292 tp: 1.02965 (1.03183 / 1.03187)
+RI	0	15:27:18.074	Core 1	2025.01.08 11:00:00   deal #6 sell 0.09 EURUSD at 1.03183 done (based on order #6)
+LS	0	15:27:18.074	Core 1	2025.01.08 11:00:00   deal performed [#6 sell 0.09 EURUSD at 1.03183]
+LR	0	15:27:18.074	Core 1	2025.01.08 11:00:00   order performed sell 0.09 at 1.03183 [#6 sell 0.09 EURUSD at 1.03183]
+GM	0	15:27:18.074	Core 1	2025.01.08 11:00:00   CTrade::OrderSend: market sell 0.09 EURUSD sl: 1.03292 tp: 1.02965 [done at 1.03183]
+EM	0	15:27:18.074	Core 1	2025.01.08 11:00:00   VERIFY submit number=3 london_day=20096 budget=12.50000000 order=6 result=10009
+FR	0	15:27:18.074	Core 1	2025.01.08 13:30:39   take profit triggered #6 sell 0.09 EURUSD 1.03183 sl: 1.03292 tp: 1.02965 [#7 buy 0.09 EURUSD at 1.02965]
+HR	0	15:27:18.074	Core 1	2025.01.08 13:30:39   deal #7 buy 0.09 EURUSD at 1.02961 done (based on order #7)
+CO	0	15:27:18.074	Core 1	2025.01.08 13:30:39   deal performed [#7 buy 0.09 EURUSD at 1.02961]
+JF	0	15:27:18.074	Core 1	2025.01.08 13:30:39   order performed buy 0.09 at 1.02961 [#7 buy 0.09 EURUSD at 1.02965]
+MK	0	15:27:18.074	Core 1	2025.01.08 13:30:40   RECOVERY closed position=6 budget=12.50000000 resumed=0
+PD	0	15:27:18.074	Core 1	2025.01.09 11:00:00   market buy 0.09 EURUSD sl: 1.02968 tp: 1.03304 (1.03076 / 1.03080)
+OE	0	15:27:18.074	Core 1	2025.01.09 11:00:00   deal #8 buy 0.09 EURUSD at 1.03080 done (based on order #8)
+IL	0	15:27:18.074	Core 1	2025.01.09 11:00:00   deal performed [#8 buy 0.09 EURUSD at 1.03080]
+MR	0	15:27:18.074	Core 1	2025.01.09 11:00:00   order performed buy 0.09 at 1.03080 [#8 buy 0.09 EURUSD at 1.03080]
+OQ	0	15:27:18.074	Core 1	2025.01.09 11:00:00   CTrade::OrderSend: market buy 0.09 EURUSD sl: 1.02968 tp: 1.03304 [done at 1.03080]
+PL	0	15:27:18.074	Core 1	2025.01.09 11:00:00   VERIFY submit number=4 london_day=20097 budget=12.50000000 order=8 result=10009
+DR	0	15:27:18.074	Core 1	2025.01.09 13:20:04   stop loss triggered #8 buy 0.09 EURUSD 1.03080 sl: 1.02968 tp: 1.03304 [#9 sell 0.09 EURUSD at 1.02968]
+RN	0	15:27:18.074	Core 1	2025.01.09 13:20:04   deal #9 sell 0.09 EURUSD at 1.02967 done (based on order #9)
+EN	0	15:27:18.074	Core 1	2025.01.09 13:20:04   deal performed [#9 sell 0.09 EURUSD at 1.02967]
+QG	0	15:27:18.074	Core 1	2025.01.09 13:20:04   order performed sell 0.09 at 1.02967 [#9 sell 0.09 EURUSD at 1.02968]
+NH	0	15:27:18.074	Core 1	2025.01.09 13:20:05   RECOVERY closed position=8 budget=12.50000000 resumed=0
+KE	0	15:27:18.074	Core 1	2025.01.10 10:45:00   market buy 0.12 EURUSD sl: 1.03002 tp: 1.03251 (1.03080 / 1.03085)
+LD	0	15:27:18.074	Core 1	2025.01.10 10:45:00   deal #10 buy 0.12 EURUSD at 1.03085 done (based on order #10)
+IN	0	15:27:18.074	Core 1	2025.01.10 10:45:00   deal performed [#10 buy 0.12 EURUSD at 1.03085]
+FP	0	15:27:18.074	Core 1	2025.01.10 10:45:00   order performed buy 0.12 at 1.03085 [#10 buy 0.12 EURUSD at 1.03085]
+CQ	0	15:27:18.074	Core 1	2025.01.10 10:45:00   CTrade::OrderSend: market buy 0.12 EURUSD sl: 1.03002 tp: 1.03251 [done at 1.03085]
+OL	0	15:27:18.074	Core 1	2025.01.10 10:45:00   VERIFY submit number=5 london_day=20098 budget=12.50000000 order=10 result=10009
+DR	0	15:27:18.074	Core 1	2025.01.10 10:45:03   RECOVERY init restored_intent=1 blocked=0
+QI	0	15:27:18.074	Core 1	2025.01.10 10:45:03   RECOVERY restored position=10 budget=12.50000000 fill=1.03085 stop=1.03002 volume=0.12000000 opened=2025.01.10 10:45:00 owned=1
+KO	0	15:27:18.074	Core 1	2025.01.10 10:45:03   VERIFY restart case=open pass=1 entered=1 blocked=1 before=5 after=5 budget_before=12.50000000 budget_after=12.50000000 tracked=10 london=2025.01.10 08:45:03 in_entry_window=1
+OG	0	15:27:18.074	Core 1	2025.01.10 11:01:26   stop loss triggered #10 buy 0.12 EURUSD 1.03085 sl: 1.03002 tp: 1.03251 [#11 sell 0.12 EURUSD at 1.03002]
+FQ	0	15:27:18.074	Core 1	2025.01.10 11:01:26   deal #11 sell 0.12 EURUSD at 1.03002 done (based on order #11)
+NO	0	15:27:18.074	Core 1	2025.01.10 11:01:26   deal performed [#11 sell 0.12 EURUSD at 1.03002]
+NF	0	15:27:18.074	Core 1	2025.01.10 11:01:26   order performed sell 0.12 at 1.03002 [#11 sell 0.12 EURUSD at 1.03002]
+IE	0	15:27:18.074	Core 1	2025.01.10 11:01:27   RECOVERY closed position=10 budget=12.50000000 resumed=1
+CK	0	15:27:18.074	Core 1	2025.01.10 11:01:28   RECOVERY init restored_intent=0 blocked=0
+JL	0	15:27:18.074	Core 1	2025.01.10 11:01:28   VERIFY restart case=closed pass=1 entered=1 blocked=1 before=5 after=5 budget_before=0.00000000 budget_after=0.00000000 tracked=0 london=2025.01.10 09:01:28 in_entry_window=1
+IG	0	15:27:18.074	Core 1	2025.01.16 11:45:00   market sell 0.07 EURUSD sl: 1.02970 tp: 1.02547 (1.02829 / 1.02834)
+FE	0	15:27:18.074	Core 1	2025.01.16 11:45:00   deal #12 sell 0.07 EURUSD at 1.02829 done (based on order #12)
+GD	0	15:27:18.074	Core 1	2025.01.16 11:45:00   deal performed [#12 sell 0.07 EURUSD at 1.02829]
+OJ	0	15:27:18.074	Core 1	2025.01.16 11:45:00   order performed sell 0.07 at 1.02829 [#12 sell 0.07 EURUSD at 1.02829]
+EQ	0	15:27:18.074	Core 1	2025.01.16 11:45:00   CTrade::OrderSend: market sell 0.07 EURUSD sl: 1.02970 tp: 1.02547 [done at 1.02829]
+MR	0	15:27:18.074	Core 1	2025.01.16 11:45:00   VERIFY submit number=6 london_day=20104 budget=12.50000000 order=12 result=10009
+KN	0	15:27:18.074	Core 1	2025.01.16 14:00:00   market buy 0.07 EURUSD, close #12 (1.02900 / 1.02905)
+IP	0	15:27:18.074	Core 1	2025.01.16 14:00:00   deal #13 buy 0.07 EURUSD at 1.02905 done (based on order #13)
+MR	0	15:27:18.074	Core 1	2025.01.16 14:00:00   deal performed [#13 buy 0.07 EURUSD at 1.02905]
+ND	0	15:27:18.074	Core 1	2025.01.16 14:00:00   order performed buy 0.07 at 1.02905 [#13 buy 0.07 EURUSD at 1.02905]
+LF	0	15:27:18.074	Core 1	2025.01.16 14:00:00   CTrade::OrderSend: market buy 0.07 position #12 EURUSD [done at 1.02905]
+KE	0	15:27:18.074	Core 1	2025.01.16 14:00:00   RECOVERY closed position=12 budget=12.50000000 resumed=0
+CF	0	15:27:18.074	Core 1	2025.01.17 12:00:00   market buy 0.11 EURUSD sl: 1.02881 tp: 1.03157 (1.02967 / 1.02973)
+JS	0	15:27:18.074	Core 1	2025.01.17 12:00:00   deal #14 buy 0.11 EURUSD at 1.02973 done (based on order #14)
+OM	0	15:27:18.074	Core 1	2025.01.17 12:00:00   deal performed [#14 buy 0.11 EURUSD at 1.02973]
+NS	0	15:27:18.074	Core 1	2025.01.17 12:00:00   order performed buy 0.11 at 1.02973 [#14 buy 0.11 EURUSD at 1.02973]
+LG	0	15:27:18.074	Core 1	2025.01.17 12:00:00   CTrade::OrderSend: market buy 0.11 EURUSD sl: 1.02881 tp: 1.03157 [done at 1.02973]
+FM	0	15:27:18.074	Core 1	2025.01.17 12:00:00   VERIFY submit number=7 london_day=20105 budget=12.50000000 order=14 result=10009
+GN	0	15:27:18.074	Core 1	2025.01.17 14:00:00   market sell 0.11 EURUSD, close #14 (1.03044 / 1.03049)
+JF	0	15:27:18.074	Core 1	2025.01.17 14:00:00   deal #15 sell 0.11 EURUSD at 1.03044 done (based on order #15)
+RD	0	15:27:18.074	Core 1	2025.01.17 14:00:00   deal performed [#15 sell 0.11 EURUSD at 1.03044]
+MM	0	15:27:18.074	Core 1	2025.01.17 14:00:00   order performed sell 0.11 at 1.03044 [#15 sell 0.11 EURUSD at 1.03044]
+ES	0	15:27:18.074	Core 1	2025.01.17 14:00:00   CTrade::OrderSend: market sell 0.11 position #14 EURUSD [done at 1.03044]
+IS	0	15:27:18.074	Core 1	2025.01.17 14:00:01   RECOVERY closed position=14 budget=12.50000000 resumed=0
+DR	0	15:27:18.074	Core 1	2025.01.21 10:45:00   market sell 0.07 EURUSD sl: 1.03690 tp: 1.03225 (1.03535 / 1.03539)
+JR	0	15:27:18.074	Core 1	2025.01.21 10:45:00   deal #16 sell 0.07 EURUSD at 1.03535 done (based on order #16)
+GI	0	15:27:18.074	Core 1	2025.01.21 10:45:00   deal performed [#16 sell 0.07 EURUSD at 1.03535]
+PI	0	15:27:18.074	Core 1	2025.01.21 10:45:00   order performed sell 0.07 at 1.03535 [#16 sell 0.07 EURUSD at 1.03535]
+GF	0	15:27:18.074	Core 1	2025.01.21 10:45:00   CTrade::OrderSend: market sell 0.07 EURUSD sl: 1.03690 tp: 1.03225 [done at 1.03535]
+KG	0	15:27:18.074	Core 1	2025.01.21 10:45:00   VERIFY submit number=8 london_day=20109 budget=12.50000000 order=16 result=10009
+PK	0	15:27:18.074	Core 1	2025.01.21 11:45:00   market buy 0.07 EURUSD, close #16 (1.03460 / 1.03464)
+PS	0	15:27:18.074	Core 1	2025.01.21 11:45:00   deal #17 buy 0.07 EURUSD at 1.03464 done (based on order #17)
+HM	0	15:27:18.074	Core 1	2025.01.21 11:45:00   deal performed [#17 buy 0.07 EURUSD at 1.03464]
+RS	0	15:27:18.074	Core 1	2025.01.21 11:45:00   order performed buy 0.07 at 1.03464 [#17 buy 0.07 EURUSD at 1.03464]
+IE	0	15:27:18.074	Core 1	2025.01.21 11:45:00   CTrade::OrderSend: market buy 0.07 position #16 EURUSD [done at 1.03464]
+OH	0	15:27:18.074	Core 1	2025.01.21 11:45:00   RECOVERY closed position=16 budget=12.50000000 resumed=0
+MK	0	15:27:18.074	Core 1	2025.01.22 11:00:00   market buy 0.13 EURUSD sl: 1.04162 tp: 1.04381 (1.04231 / 1.04235)
+RF	0	15:27:18.074	Core 1	2025.01.22 11:00:00   deal #18 buy 0.13 EURUSD at 1.04235 done (based on order #18)
+KH	0	15:27:18.074	Core 1	2025.01.22 11:00:00   deal performed [#18 buy 0.13 EURUSD at 1.04235]
+EN	0	15:27:18.074	Core 1	2025.01.22 11:00:00   order performed buy 0.13 at 1.04235 [#18 buy 0.13 EURUSD at 1.04235]
+PR	0	15:27:18.074	Core 1	2025.01.22 11:00:00   CTrade::OrderSend: market buy 0.13 EURUSD sl: 1.04162 tp: 1.04381 [done at 1.04235]
+CN	0	15:27:18.074	Core 1	2025.01.22 11:00:00   VERIFY submit number=9 london_day=20110 budget=12.50000000 order=18 result=10009
+DR	0	15:27:18.074	Core 1	2025.01.22 11:53:52   take profit triggered #18 buy 0.13 EURUSD 1.04235 sl: 1.04162 tp: 1.04381 [#19 sell 0.13 EURUSD at 1.04381]
+HM	0	15:27:18.074	Core 1	2025.01.22 11:53:52   deal #19 sell 0.13 EURUSD at 1.04384 done (based on order #19)
+HS	0	15:27:18.074	Core 1	2025.01.22 11:53:52   deal performed [#19 sell 0.13 EURUSD at 1.04384]
+NR	0	15:27:18.074	Core 1	2025.01.22 11:53:52   order performed sell 0.13 at 1.04384 [#19 sell 0.13 EURUSD at 1.04381]
+EI	0	15:27:18.074	Core 1	2025.01.22 11:53:53   RECOVERY closed position=18 budget=12.50000000 resumed=0
+QK	0	15:27:18.074	Core 1	2025.01.23 11:15:00   market buy 0.09 EURUSD sl: 1.03924 tp: 1.04254 (1.04030 / 1.04034)
+CG	0	15:27:18.074	Core 1	2025.01.23 11:15:00   deal #20 buy 0.09 EURUSD at 1.04034 done (based on order #20)
+OI	0	15:27:18.074	Core 1	2025.01.23 11:15:00   deal performed [#20 buy 0.09 EURUSD at 1.04034]
+QO	0	15:27:18.074	Core 1	2025.01.23 11:15:00   order performed buy 0.09 at 1.04034 [#20 buy 0.09 EURUSD at 1.04034]
+ES	0	15:27:18.074	Core 1	2025.01.23 11:15:00   CTrade::OrderSend: market buy 0.09 EURUSD sl: 1.03924 tp: 1.04254 [done at 1.04034]
+DR	0	15:27:18.074	Core 1	2025.01.23 11:15:00   VERIFY submit number=10 london_day=20111 budget=12.50000000 order=20 result=10009
+JR	0	15:27:18.074	Core 1	2025.01.23 14:00:00   market sell 0.09 EURUSD, close #20 (1.04031 / 1.04036)
+OR	0	15:27:18.074	Core 1	2025.01.23 14:00:00   deal #21 sell 0.09 EURUSD at 1.04031 done (based on order #21)
+FH	0	15:27:18.074	Core 1	2025.01.23 14:00:00   deal performed [#21 sell 0.09 EURUSD at 1.04031]
+MI	0	15:27:18.074	Core 1	2025.01.23 14:00:00   order performed sell 0.09 at 1.04031 [#21 sell 0.09 EURUSD at 1.04031]
+QG	0	15:27:18.074	Core 1	2025.01.23 14:00:00   CTrade::OrderSend: market sell 0.09 position #20 EURUSD [done at 1.04031]
+IG	0	15:27:18.074	Core 1	2025.01.23 14:00:01   RECOVERY closed position=20 budget=12.50000000 resumed=0
+GN	0	15:27:18.074	Core 1	2025.01.29 11:15:00   market sell 0.08 EURUSD sl: 1.04255 tp: 1.03883 (1.04131 / 1.04137)
+FN	0	15:27:18.074	Core 1	2025.01.29 11:15:00   deal #22 sell 0.08 EURUSD at 1.04131 done (based on order #22)
+JM	0	15:27:18.074	Core 1	2025.01.29 11:15:00   deal performed [#22 sell 0.08 EURUSD at 1.04131]
+IE	0	15:27:18.074	Core 1	2025.01.29 11:15:00   order performed sell 0.08 at 1.04131 [#22 sell 0.08 EURUSD at 1.04131]
+OJ	0	15:27:18.074	Core 1	2025.01.29 11:15:00   CTrade::OrderSend: market sell 0.08 EURUSD sl: 1.04255 tp: 1.03883 [done at 1.04131]
+GH	0	15:27:18.074	Core 1	2025.01.29 11:15:00   VERIFY submit number=11 london_day=20117 budget=12.50000000 order=22 result=10009
+PG	0	15:27:18.074	Core 1	2025.01.29 14:00:00   market buy 0.08 EURUSD, close #22 (1.04015 / 1.04020)
+FG	0	15:27:18.074	Core 1	2025.01.29 14:00:00   deal #23 buy 0.08 EURUSD at 1.04020 done (based on order #23)
+GI	0	15:27:18.074	Core 1	2025.01.29 14:00:00   deal performed [#23 buy 0.08 EURUSD at 1.04020]
+EO	0	15:27:18.074	Core 1	2025.01.29 14:00:00   order performed buy 0.08 at 1.04020 [#23 buy 0.08 EURUSD at 1.04020]
+FQ	0	15:27:18.074	Core 1	2025.01.29 14:00:00   CTrade::OrderSend: market buy 0.08 position #22 EURUSD [done at 1.04020]
+LM	0	15:27:18.074	Core 1	2025.01.29 14:00:00   RECOVERY closed position=22 budget=12.50000000 resumed=0
+CP	0	15:27:18.074	Core 1	2025.01.30 11:15:01   market sell 0.08 EURUSD sl: 1.04233 tp: 1.03825 (1.04097 / 1.04102)
+PE	0	15:27:18.074	Core 1	2025.01.30 11:15:01   deal #24 sell 0.08 EURUSD at 1.04097 done (based on order #24)
+FK	0	15:27:18.074	Core 1	2025.01.30 11:15:01   deal performed [#24 sell 0.08 EURUSD at 1.04097]
+FJ	0	15:27:18.074	Core 1	2025.01.30 11:15:01   order performed sell 0.08 at 1.04097 [#24 sell 0.08 EURUSD at 1.04097]
+EP	0	15:27:18.074	Core 1	2025.01.30 11:15:01   CTrade::OrderSend: market sell 0.08 EURUSD sl: 1.04233 tp: 1.03825 [done at 1.04097]
+PF	0	15:27:18.074	Core 1	2025.01.30 11:15:01   VERIFY submit number=12 london_day=20118 budget=12.50000000 order=24 result=10009
+JI	0	15:27:18.074	Core 1	2025.01.30 11:45:00   market buy 0.08 EURUSD, close #24 (1.04055 / 1.04059)
+NQ	0	15:27:18.074	Core 1	2025.01.30 11:45:00   deal #25 buy 0.08 EURUSD at 1.04059 done (based on order #25)
+MR	0	15:27:18.074	Core 1	2025.01.30 11:45:00   deal performed [#25 buy 0.08 EURUSD at 1.04059]
+ED	0	15:27:18.074	Core 1	2025.01.30 11:45:00   order performed buy 0.08 at 1.04059 [#25 buy 0.08 EURUSD at 1.04059]
+DG	0	15:27:18.074	Core 1	2025.01.30 11:45:00   CTrade::OrderSend: market buy 0.08 position #24 EURUSD [done at 1.04059]
+KJ	0	15:27:18.074	Core 1	2025.01.30 11:45:01   RECOVERY closed position=24 budget=12.50000000 resumed=0
+GF	0	15:27:18.074	Core 1	2025.02.04 11:00:00   market buy 0.08 EURUSD sl: 1.03225 tp: 1.03588 (1.03342 / 1.03346)
+GD	0	15:27:18.074	Core 1	2025.02.04 11:00:00   deal #26 buy 0.08 EURUSD at 1.03346 done (based on order #26)
+IM	0	15:27:18.074	Core 1	2025.02.04 11:00:00   deal performed [#26 buy 0.08 EURUSD at 1.03346]
+GS	0	15:27:18.074	Core 1	2025.02.04 11:00:00   order performed buy 0.08 at 1.03346 [#26 buy 0.08 EURUSD at 1.03346]
+LP	0	15:27:18.074	Core 1	2025.02.04 11:00:00   CTrade::OrderSend: market buy 0.08 EURUSD sl: 1.03225 tp: 1.03588 [done at 1.03346]
+HO	0	15:27:18.074	Core 1	2025.02.04 11:00:00   VERIFY submit number=13 london_day=20123 budget=12.50000000 order=26 result=10009
+JQ	0	15:27:18.074	Core 1	2025.02.04 13:31:10   stop loss triggered #26 buy 0.08 EURUSD 1.03346 sl: 1.03225 tp: 1.03588 [#27 sell 0.08 EURUSD at 1.03225]
+EO	0	15:27:18.074	Core 1	2025.02.04 13:31:10   deal #27 sell 0.08 EURUSD at 1.03224 done (based on order #27)
+FM	0	15:27:18.074	Core 1	2025.02.04 13:31:10   deal performed [#27 sell 0.08 EURUSD at 1.03224]
+FD	0	15:27:18.074	Core 1	2025.02.04 13:31:10   order performed sell 0.08 at 1.03224 [#27 sell 0.08 EURUSD at 1.03225]
+FK	0	15:27:18.074	Core 1	2025.02.04 13:31:10   RECOVERY closed position=26 budget=12.50000000 resumed=0
+CE	0	15:27:18.074	Core 1	2025.02.05 11:15:00   market buy 0.13 EURUSD sl: 1.04022 tp: 1.04238 (1.04087 / 1.04094)
+OD	0	15:27:18.074	Core 1	2025.02.05 11:15:00   deal #28 buy 0.13 EURUSD at 1.04094 done (based on order #28)
+KN	0	15:27:18.074	Core 1	2025.02.05 11:15:00   deal performed [#28 buy 0.13 EURUSD at 1.04094]
+NP	0	15:27:18.074	Core 1	2025.02.05 11:15:00   order performed buy 0.13 at 1.04094 [#28 buy 0.13 EURUSD at 1.04094]
+KQ	0	15:27:18.074	Core 1	2025.02.05 11:15:00   CTrade::OrderSend: market buy 0.13 EURUSD sl: 1.04022 tp: 1.04238 [done at 1.04094]
+EO	0	15:27:18.074	Core 1	2025.02.05 11:15:00   VERIFY submit number=14 london_day=20124 budget=12.50000000 order=28 result=10009
+IR	0	15:27:18.074	Core 1	2025.02.05 11:56:53   stop loss triggered #28 buy 0.13 EURUSD 1.04094 sl: 1.04022 tp: 1.04238 [#29 sell 0.13 EURUSD at 1.04022]
+GN	0	15:27:18.074	Core 1	2025.02.05 11:56:53   deal #29 sell 0.13 EURUSD at 1.04017 done (based on order #29)
+FL	0	15:27:18.074	Core 1	2025.02.05 11:56:53   deal performed [#29 sell 0.13 EURUSD at 1.04017]
+FE	0	15:27:18.074	Core 1	2025.02.05 11:56:53   order performed sell 0.13 at 1.04017 [#29 sell 0.13 EURUSD at 1.04022]
+NH	0	15:27:18.074	Core 1	2025.02.05 11:56:54   RECOVERY closed position=28 budget=12.50000000 resumed=0
+LK	0	15:27:18.074	Core 1	2025.02.06 11:30:00   market sell 0.13 EURUSD sl: 1.03681 tp: 1.03450 (1.03604 / 1.03608)
+MJ	0	15:27:18.074	Core 1	2025.02.06 11:30:00   deal #30 sell 0.13 EURUSD at 1.03604 done (based on order #30)
+HP	0	15:27:18.074	Core 1	2025.02.06 11:30:00   deal performed [#30 sell 0.13 EURUSD at 1.03604]
+CQ	0	15:27:18.074	Core 1	2025.02.06 11:30:00   order performed sell 0.13 at 1.03604 [#30 sell 0.13 EURUSD at 1.03604]
+HM	0	15:27:18.074	Core 1	2025.02.06 11:30:00   CTrade::OrderSend: market sell 0.13 EURUSD sl: 1.03681 tp: 1.03450 [done at 1.03604]
+JM	0	15:27:18.074	Core 1	2025.02.06 11:30:00   VERIFY submit number=15 london_day=20125 budget=12.50000000 order=30 result=10009
+GR	0	15:27:18.074	Core 1	2025.02.06 14:00:00   market buy 0.13 EURUSD, close #30 (1.03619 / 1.03626)
+OL	0	15:27:18.074	Core 1	2025.02.06 14:00:00   deal #31 buy 0.13 EURUSD at 1.03626 done (based on order #31)
+CF	0	15:27:18.074	Core 1	2025.02.06 14:00:00   deal performed [#31 buy 0.13 EURUSD at 1.03626]
+NH	0	15:27:18.074	Core 1	2025.02.06 14:00:00   order performed buy 0.13 at 1.03626 [#31 buy 0.13 EURUSD at 1.03626]
+JJ	0	15:27:18.074	Core 1	2025.02.06 14:00:00   CTrade::OrderSend: market buy 0.13 position #30 EURUSD [done at 1.03626]
+LQ	0	15:27:18.074	Core 1	2025.02.06 14:00:01   RECOVERY closed position=30 budget=12.50000000 resumed=0
+PS	0	15:27:18.074	Core 1	2025.02.07 11:45:00   market buy 0.11 EURUSD sl: 1.03891 tp: 1.04170 (1.03980 / 1.03984)
+OO	0	15:27:18.074	Core 1	2025.02.07 11:45:00   deal #32 buy 0.11 EURUSD at 1.03984 done (based on order #32)
+FQ	0	15:27:18.074	Core 1	2025.02.07 11:45:00   deal performed [#32 buy 0.11 EURUSD at 1.03984]
+PG	0	15:27:18.074	Core 1	2025.02.07 11:45:00   order performed buy 0.11 at 1.03984 [#32 buy 0.11 EURUSD at 1.03984]
+GK	0	15:27:18.074	Core 1	2025.02.07 11:45:00   CTrade::OrderSend: market buy 0.11 EURUSD sl: 1.03891 tp: 1.04170 [done at 1.03984]
+CJ	0	15:27:18.074	Core 1	2025.02.07 11:45:00   VERIFY submit number=16 london_day=20126 budget=12.50000000 order=32 result=10009
+CD	0	15:27:18.074	Core 1	2025.02.07 12:01:36   stop loss triggered #32 buy 0.11 EURUSD 1.03984 sl: 1.03891 tp: 1.04170 [#33 sell 0.11 EURUSD at 1.03891]
+KD	0	15:27:18.074	Core 1	2025.02.07 12:01:36   deal #33 sell 0.11 EURUSD at 1.03890 done (based on order #33)
+CJ	0	15:27:18.074	Core 1	2025.02.07 12:01:36   deal performed [#33 sell 0.11 EURUSD at 1.03890]
+DK	0	15:27:18.074	Core 1	2025.02.07 12:01:36   order performed sell 0.11 at 1.03890 [#33 sell 0.11 EURUSD at 1.03891]
+EF	0	15:27:18.074	Core 1	2025.02.07 12:01:39   RECOVERY closed position=32 budget=12.50000000 resumed=0
+FR	0	15:27:18.074	Core 1	2025.02.10 11:00:00   market buy 0.14 EURUSD sl: 1.03160 tp: 1.03358 (1.03222 / 1.03226)
+LP	0	15:27:18.074	Core 1	2025.02.10 11:00:00   deal #34 buy 0.14 EURUSD at 1.03226 done (based on order #34)
+KQ	0	15:27:18.074	Core 1	2025.02.10 11:00:00   deal performed [#34 buy 0.14 EURUSD at 1.03226]
+CG	0	15:27:18.074	Core 1	2025.02.10 11:00:00   order performed buy 0.14 at 1.03226 [#34 buy 0.14 EURUSD at 1.03226]
+DD	0	15:27:18.074	Core 1	2025.02.10 11:00:00   CTrade::OrderSend: market buy 0.14 EURUSD sl: 1.03160 tp: 1.03358 [done at 1.03226]
+FJ	0	15:27:18.074	Core 1	2025.02.10 11:00:00   VERIFY submit number=17 london_day=20129 budget=12.50000000 order=34 result=10009
+FD	0	15:27:18.074	Core 1	2025.02.10 13:05:31   take profit triggered #34 buy 0.14 EURUSD 1.03226 sl: 1.03160 tp: 1.03358 [#35 sell 0.14 EURUSD at 1.03358]
+JS	0	15:27:18.074	Core 1	2025.02.10 13:05:31   deal #35 sell 0.14 EURUSD at 1.03359 done (based on order #35)
+LI	0	15:27:18.074	Core 1	2025.02.10 13:05:31   deal performed [#35 sell 0.14 EURUSD at 1.03359]
+FH	0	15:27:18.074	Core 1	2025.02.10 13:05:31   order performed sell 0.14 at 1.03359 [#35 sell 0.14 EURUSD at 1.03358]
+OG	0	15:27:18.074	Core 1	2025.02.10 13:05:32   RECOVERY closed position=34 budget=12.50000000 resumed=0
+DQ	0	15:27:18.074	Core 1	2025.02.11 10:45:00   market buy 0.11 EURUSD sl: 1.03056 tp: 1.03317 (1.03139 / 1.03143)
+PQ	0	15:27:18.074	Core 1	2025.02.11 10:45:00   deal #36 buy 0.11 EURUSD at 1.03143 done (based on order #36)
+QR	0	15:27:18.074	Core 1	2025.02.11 10:45:00   deal performed [#36 buy 0.11 EURUSD at 1.03143]
+FD	0	15:27:18.074	Core 1	2025.02.11 10:45:00   order performed buy 0.11 at 1.03143 [#36 buy 0.11 EURUSD at 1.03143]
+ME	0	15:27:18.074	Core 1	2025.02.11 10:45:00   CTrade::OrderSend: market buy 0.11 EURUSD sl: 1.03056 tp: 1.03317 [done at 1.03143]
+JK	0	15:27:18.074	Core 1	2025.02.11 10:45:00   VERIFY submit number=18 london_day=20130 budget=12.50000000 order=36 result=10009
+OH	0	15:27:18.074	Core 1	2025.02.11 14:00:00   market sell 0.11 EURUSD, close #36 (1.03216 / 1.03221)
+FH	0	15:27:18.074	Core 1	2025.02.11 14:00:00   deal #37 sell 0.11 EURUSD at 1.03216 done (based on order #37)
+FG	0	15:27:18.074	Core 1	2025.02.11 14:00:00   deal performed [#37 sell 0.11 EURUSD at 1.03216]
+NO	0	15:27:18.074	Core 1	2025.02.11 14:00:00   order performed sell 0.11 at 1.03216 [#37 sell 0.11 EURUSD at 1.03216]
+QN	0	15:27:18.074	Core 1	2025.02.11 14:00:00   CTrade::OrderSend: market sell 0.11 position #36 EURUSD [done at 1.03216]
+JM	0	15:27:18.074	Core 1	2025.02.11 14:00:01   RECOVERY closed position=36 budget=12.50000000 resumed=0
+NP	0	15:27:18.074	Core 1	2025.02.13 11:30:00   market sell 0.15 EURUSD sl: 1.04199 tp: 1.04013 (1.04137 / 1.04141)
+KE	0	15:27:18.074	Core 1	2025.02.13 11:30:00   deal #38 sell 0.15 EURUSD at 1.04137 done (based on order #38)
+RK	0	15:27:18.074	Core 1	2025.02.13 11:30:00   deal performed [#38 sell 0.15 EURUSD at 1.04137]
+OJ	0	15:27:18.074	Core 1	2025.02.13 11:30:00   order performed sell 0.15 at 1.04137 [#38 sell 0.15 EURUSD at 1.04137]
+MP	0	15:27:18.074	Core 1	2025.02.13 11:30:00   CTrade::OrderSend: market sell 0.15 EURUSD sl: 1.04199 tp: 1.04013 [done at 1.04137]
+DF	0	15:27:18.074	Core 1	2025.02.13 11:30:00   VERIFY submit number=19 london_day=20132 budget=12.50000000 order=38 result=10009
+OH	0	15:27:18.074	Core 1	2025.02.13 11:45:02   stop loss triggered #38 sell 0.15 EURUSD 1.04137 sl: 1.04199 tp: 1.04013 [#39 buy 0.15 EURUSD at 1.04199]
+JG	0	15:27:18.074	Core 1	2025.02.13 11:45:02   deal #39 buy 0.15 EURUSD at 1.04200 done (based on order #39)
+FI	0	15:27:18.074	Core 1	2025.02.13 11:45:02   deal performed [#39 buy 0.15 EURUSD at 1.04200]
+MO	0	15:27:18.074	Core 1	2025.02.13 11:45:02   order performed buy 0.15 at 1.04200 [#39 buy 0.15 EURUSD at 1.04199]
+MR	0	15:27:18.074	Core 1	2025.02.13 11:45:04   RECOVERY closed position=38 budget=12.50000000 resumed=0
+RN	0	15:27:18.074	Core 1	2025.02.14 10:45:00   market buy 0.11 EURUSD sl: 1.04771 tp: 1.05038 (1.04856 / 1.04860)
+PK	0	15:27:18.074	Core 1	2025.02.14 10:45:00   deal #40 buy 0.11 EURUSD at 1.04860 done (based on order #40)
+RE	0	15:27:18.074	Core 1	2025.02.14 10:45:00   deal performed [#40 buy 0.11 EURUSD at 1.04860]
+PK	0	15:27:18.074	Core 1	2025.02.14 10:45:00   order performed buy 0.11 at 1.04860 [#40 buy 0.11 EURUSD at 1.04860]
+NH	0	15:27:18.074	Core 1	2025.02.14 10:45:00   CTrade::OrderSend: market buy 0.11 EURUSD sl: 1.04771 tp: 1.05038 [done at 1.04860]
+PF	0	15:27:18.074	Core 1	2025.02.14 10:45:00   VERIFY submit number=20 london_day=20133 budget=12.50000000 order=40 result=10009
+OH	0	15:27:18.074	Core 1	2025.02.14 10:56:23   stop loss triggered #40 buy 0.11 EURUSD 1.04860 sl: 1.04771 tp: 1.05038 [#41 sell 0.11 EURUSD at 1.04771]
+EG	0	15:27:18.074	Core 1	2025.02.14 10:56:23   deal #41 sell 0.11 EURUSD at 1.04770 done (based on order #41)
+FF	0	15:27:18.074	Core 1	2025.02.14 10:56:23   deal performed [#41 sell 0.11 EURUSD at 1.04770]
+KL	0	15:27:18.074	Core 1	2025.02.14 10:56:23   order performed sell 0.11 at 1.04770 [#41 sell 0.11 EURUSD at 1.04771]
+RR	0	15:27:18.074	Core 1	2025.02.14 10:56:24   RECOVERY closed position=40 budget=12.50000000 resumed=0
+FR	0	15:27:18.074	Core 1	2025.02.20 10:45:00   market sell 0.08 EURUSD sl: 1.04431 tp: 1.04041 (1.04301 / 1.04303)
+GS	0	15:27:18.074	Core 1	2025.02.20 10:45:00   deal #42 sell 0.08 EURUSD at 1.04301 done (based on order #42)
+II	0	15:27:18.074	Core 1	2025.02.20 10:45:00   deal performed [#42 sell 0.08 EURUSD at 1.04301]
+IH	0	15:27:18.074	Core 1	2025.02.20 10:45:00   order performed sell 0.08 at 1.04301 [#42 sell 0.08 EURUSD at 1.04301]
+QF	0	15:27:18.074	Core 1	2025.02.20 10:45:00   CTrade::OrderSend: market sell 0.08 EURUSD sl: 1.04431 tp: 1.04041 [done at 1.04301]
+ND	0	15:27:18.074	Core 1	2025.02.20 10:45:00   VERIFY submit number=21 london_day=20139 budget=12.50000000 order=42 result=10009
+HJ	0	15:27:18.074	Core 1	2025.02.20 12:12:42   stop loss triggered #42 sell 0.08 EURUSD 1.04301 sl: 1.04431 tp: 1.04041 [#43 buy 0.08 EURUSD at 1.04431]
+QI	0	15:27:18.074	Core 1	2025.02.20 12:12:42   deal #43 buy 0.08 EURUSD at 1.04431 done (based on order #43)
+RK	0	15:27:18.074	Core 1	2025.02.20 12:12:42   deal performed [#43 buy 0.08 EURUSD at 1.04431]
+PM	0	15:27:18.074	Core 1	2025.02.20 12:12:42   order performed buy 0.08 at 1.04431 [#43 buy 0.08 EURUSD at 1.04431]
+KS	0	15:27:18.074	Core 1	2025.02.20 12:12:42   RECOVERY closed position=42 budget=12.50000000 resumed=0
+CL	0	15:27:18.074	Core 1	2025.02.27 11:15:00   market buy 0.12 EURUSD sl: 1.04739 tp: 1.04985 (1.04819 / 1.04821)
+FM	0	15:27:18.074	Core 1	2025.02.27 11:15:00   deal #44 buy 0.12 EURUSD at 1.04821 done (based on order #44)
+PG	0	15:27:18.074	Core 1	2025.02.27 11:15:00   deal performed [#44 buy 0.12 EURUSD at 1.04821]
+LI	0	15:27:18.074	Core 1	2025.02.27 11:15:00   order performed buy 0.12 at 1.04821 [#44 buy 0.12 EURUSD at 1.04821]
+JI	0	15:27:18.074	Core 1	2025.02.27 11:15:00   CTrade::OrderSend: market buy 0.12 EURUSD sl: 1.04739 tp: 1.04985 [done at 1.04821]
+DD	0	15:27:18.074	Core 1	2025.02.27 11:15:00   VERIFY submit number=22 london_day=20146 budget=12.50000000 order=44 result=10009
+EJ	0	15:27:18.074	Core 1	2025.02.27 12:38:39   stop loss triggered #44 buy 0.12 EURUSD 1.04821 sl: 1.04739 tp: 1.04985 [#45 sell 0.12 EURUSD at 1.04739]
+DF	0	15:27:18.074	Core 1	2025.02.27 12:38:39   deal #45 sell 0.12 EURUSD at 1.04739 done (based on order #45)
+OD	0	15:27:18.074	Core 1	2025.02.27 12:38:39   deal performed [#45 sell 0.12 EURUSD at 1.04739]
+CM	0	15:27:18.074	Core 1	2025.02.27 12:38:39   order performed sell 0.12 at 1.04739 [#45 sell 0.12 EURUSD at 1.04739]
+LP	0	15:27:18.074	Core 1	2025.02.27 12:38:39   RECOVERY closed position=44 budget=12.50000000 resumed=0
+CL	0	15:27:18.074	Core 1	2025.03.03 11:15:01   market buy 0.07 EURUSD sl: 1.04002 tp: 1.04473 (1.04157 / 1.04159)
+FN	0	15:27:18.074	Core 1	2025.03.03 11:15:01   deal #46 buy 0.07 EURUSD at 1.04159 done (based on order #46)
+JG	0	15:27:18.074	Core 1	2025.03.03 11:15:01   deal performed [#46 buy 0.07 EURUSD at 1.04159]
+DI	0	15:27:18.074	Core 1	2025.03.03 11:15:01   order performed buy 0.07 at 1.04159 [#46 buy 0.07 EURUSD at 1.04159]
+OJ	0	15:27:18.074	Core 1	2025.03.03 11:15:01   CTrade::OrderSend: market buy 0.07 EURUSD sl: 1.04002 tp: 1.04473 [done at 1.04159]
+JE	0	15:27:18.074	Core 1	2025.03.03 11:15:01   VERIFY submit number=23 london_day=20150 budget=12.50000000 order=46 result=10009
+ME	0	15:27:18.074	Core 1	2025.03.03 11:45:00   market sell 0.07 EURUSD, close #46 (1.04161 / 1.04163)
+GK	0	15:27:18.074	Core 1	2025.03.03 11:45:00   deal #47 sell 0.07 EURUSD at 1.04161 done (based on order #47)
+RQ	0	15:27:18.074	Core 1	2025.03.03 11:45:00   deal performed [#47 sell 0.07 EURUSD at 1.04161]
+KP	0	15:27:18.074	Core 1	2025.03.03 11:45:00   order performed sell 0.07 at 1.04161 [#47 sell 0.07 EURUSD at 1.04161]
+EL	0	15:27:18.074	Core 1	2025.03.03 11:45:00   CTrade::OrderSend: market sell 0.07 position #46 EURUSD [done at 1.04161]
+JN	0	15:27:18.074	Core 1	2025.03.03 11:45:06   RECOVERY closed position=46 budget=12.50000000 resumed=0
+RE	0	15:27:18.074	Core 1	2025.03.06 12:30:00   market sell 0.14 EURUSD sl: 1.07960 tp: 1.07759 (1.07893 / 1.07894)
+LH	0	15:27:18.074	Core 1	2025.03.06 12:30:00   deal #48 sell 0.14 EURUSD at 1.07893 done (based on order #48)
+PF	0	15:27:18.074	Core 1	2025.03.06 12:30:00   deal performed [#48 sell 0.14 EURUSD at 1.07893]
+RO	0	15:27:18.074	Core 1	2025.03.06 12:30:00   order performed sell 0.14 at 1.07893 [#48 sell 0.14 EURUSD at 1.07893]
+KS	0	15:27:18.074	Core 1	2025.03.06 12:30:00   CTrade::OrderSend: market sell 0.14 EURUSD sl: 1.07960 tp: 1.07759 [done at 1.07893]
+NS	0	15:27:18.074	Core 1	2025.03.06 12:30:00   VERIFY submit number=24 london_day=20153 budget=12.50000000 order=48 result=10009
+KM	0	15:27:18.074	Core 1	2025.03.06 12:37:18   stop loss triggered #48 sell 0.14 EURUSD 1.07893 sl: 1.07960 tp: 1.07759 [#49 buy 0.14 EURUSD at 1.07960]
+FD	0	15:27:18.074	Core 1	2025.03.06 12:37:18   deal #49 buy 0.14 EURUSD at 1.07961 done (based on order #49)
+CN	0	15:27:18.074	Core 1	2025.03.06 12:37:18   deal performed [#49 buy 0.14 EURUSD at 1.07961]
+HP	0	15:27:18.074	Core 1	2025.03.06 12:37:18   order performed buy 0.14 at 1.07961 [#49 buy 0.14 EURUSD at 1.07960]
+HO	0	15:27:18.074	Core 1	2025.03.06 12:37:18   RECOVERY closed position=48 budget=12.50000000 resumed=0
+KI	0	15:27:18.074	Core 1	2025.03.07 10:45:00   market buy 0.14 EURUSD sl: 1.08453 tp: 1.08657 (1.08519 / 1.08521)
+LH	0	15:27:18.074	Core 1	2025.03.07 10:45:00   deal #50 buy 0.14 EURUSD at 1.08521 done (based on order #50)
+EJ	0	15:27:18.074	Core 1	2025.03.07 10:45:00   deal performed [#50 buy 0.14 EURUSD at 1.08521]
+DL	0	15:27:18.074	Core 1	2025.03.07 10:45:00   order performed buy 0.14 at 1.08521 [#50 buy 0.14 EURUSD at 1.08521]
+IM	0	15:27:18.074	Core 1	2025.03.07 10:45:00   CTrade::OrderSend: market buy 0.14 EURUSD sl: 1.08453 tp: 1.08657 [done at 1.08521]
+LS	0	15:27:18.074	Core 1	2025.03.07 10:45:00   VERIFY submit number=25 london_day=20154 budget=12.50000000 order=50 result=10009
+FM	0	15:27:18.074	Core 1	2025.03.07 10:56:09   stop loss triggered #50 buy 0.14 EURUSD 1.08521 sl: 1.08453 tp: 1.08657 [#51 sell 0.14 EURUSD at 1.08453]
+FJ	0	15:27:18.074	Core 1	2025.03.07 10:56:09   deal #51 sell 0.14 EURUSD at 1.08450 done (based on order #51)
+RP	0	15:27:18.074	Core 1	2025.03.07 10:56:09   deal performed [#51 sell 0.14 EURUSD at 1.08450]
+EQ	0	15:27:18.074	Core 1	2025.03.07 10:56:09   order performed sell 0.14 at 1.08450 [#51 sell 0.14 EURUSD at 1.08453]
+OL	0	15:27:18.074	Core 1	2025.03.07 10:56:09   RECOVERY closed position=50 budget=12.50000000 resumed=0
+CG	0	15:27:18.074	Core 1	2025.03.11 12:15:00   market sell 0.07 EURUSD sl: 1.09096 tp: 1.08649 (1.08947 / 1.08949)
+LF	0	15:27:18.074	Core 1	2025.03.11 12:15:00   deal #52 sell 0.07 EURUSD at 1.08947 done (based on order #52)
+ID	0	15:27:18.074	Core 1	2025.03.11 12:15:00   deal performed [#52 sell 0.07 EURUSD at 1.08947]
+DM	0	15:27:18.074	Core 1	2025.03.11 12:15:00   order performed sell 0.07 at 1.08947 [#52 sell 0.07 EURUSD at 1.08947]
+LQ	0	15:27:18.074	Core 1	2025.03.11 12:15:00   CTrade::OrderSend: market sell 0.07 EURUSD sl: 1.09096 tp: 1.08649 [done at 1.08947]
+OQ	0	15:27:18.074	Core 1	2025.03.11 12:15:00   VERIFY submit number=26 london_day=20158 budget=12.50000000 order=52 result=10009
+IO	0	15:27:18.074	Core 1	2025.03.11 14:04:56   stop loss triggered #52 sell 0.07 EURUSD 1.08947 sl: 1.09096 tp: 1.08649 [#53 buy 0.07 EURUSD at 1.09096]
+QF	0	15:27:18.074	Core 1	2025.03.11 14:04:56   deal #53 buy 0.07 EURUSD at 1.09098 done (based on order #53)
+QH	0	15:27:18.074	Core 1	2025.03.11 14:04:56   deal performed [#53 buy 0.07 EURUSD at 1.09098]
+JN	0	15:27:18.074	Core 1	2025.03.11 14:04:56   order performed buy 0.07 at 1.09098 [#53 buy 0.07 EURUSD at 1.09096]
+DM	0	15:27:18.074	Core 1	2025.03.11 14:04:57   RECOVERY closed position=52 budget=12.50000000 resumed=0
+LO	0	15:27:18.074	Core 1	2025.03.14 11:45:00   market buy 0.11 EURUSD sl: 1.08492 tp: 1.08762 (1.08580 / 1.08582)
+EJ	0	15:27:18.074	Core 1	2025.03.14 11:45:00   deal #54 buy 0.11 EURUSD at 1.08582 done (based on order #54)
+HD	0	15:27:18.074	Core 1	2025.03.14 11:45:00   deal performed [#54 buy 0.11 EURUSD at 1.08582]
+MJ	0	15:27:18.074	Core 1	2025.03.14 11:45:00   order performed buy 0.11 at 1.08582 [#54 buy 0.11 EURUSD at 1.08582]
+RN	0	15:27:18.074	Core 1	2025.03.14 11:45:00   CTrade::OrderSend: market buy 0.11 EURUSD sl: 1.08492 tp: 1.08762 [done at 1.08582]
+IQ	0	15:27:18.074	Core 1	2025.03.14 11:45:00   VERIFY submit number=27 london_day=20161 budget=12.50000000 order=54 result=10009
+EN	0	15:27:18.074	Core 1	2025.03.14 12:39:45   take profit triggered #54 buy 0.11 EURUSD 1.08582 sl: 1.08492 tp: 1.08762 [#55 sell 0.11 EURUSD at 1.08762]
+EH	0	15:27:18.074	Core 1	2025.03.14 12:39:45   deal #55 sell 0.11 EURUSD at 1.08765 done (based on order #55)
+MF	0	15:27:18.074	Core 1	2025.03.14 12:39:45   deal performed [#55 sell 0.11 EURUSD at 1.08765]
+FO	0	15:27:18.074	Core 1	2025.03.14 12:39:45   order performed sell 0.11 at 1.08765 [#55 sell 0.11 EURUSD at 1.08762]
+LR	0	15:27:18.074	Core 1	2025.03.14 12:39:45   RECOVERY closed position=54 budget=12.50000000 resumed=0
+PN	0	15:27:18.074	Core 1	2025.03.17 11:45:01   market buy 0.09 EURUSD sl: 1.08826 tp: 1.09183 (1.08943 / 1.08945)
+QK	0	15:27:18.074	Core 1	2025.03.17 11:45:01   deal #56 buy 0.09 EURUSD at 1.08945 done (based on order #56)
+NE	0	15:27:18.074	Core 1	2025.03.17 11:45:01   deal performed [#56 buy 0.09 EURUSD at 1.08945]
+MK	0	15:27:18.074	Core 1	2025.03.17 11:45:01   order performed buy 0.09 at 1.08945 [#56 buy 0.09 EURUSD at 1.08945]
+KO	0	15:27:18.074	Core 1	2025.03.17 11:45:01   CTrade::OrderSend: market buy 0.09 EURUSD sl: 1.08826 tp: 1.09183 [done at 1.08945]
+OF	0	15:27:18.074	Core 1	2025.03.17 11:45:01   VERIFY submit number=28 london_day=20164 budget=12.50000000 order=56 result=10009
+KF	0	15:27:18.074	Core 1	2025.03.17 15:00:00   market sell 0.09 EURUSD, close #56 (1.09016 / 1.09017)
+ON	0	15:27:18.074	Core 1	2025.03.17 15:00:00   deal #57 sell 0.09 EURUSD at 1.09016 done (based on order #57)
+ML	0	15:27:18.074	Core 1	2025.03.17 15:00:00   deal performed [#57 sell 0.09 EURUSD at 1.09016]
+FE	0	15:27:18.074	Core 1	2025.03.17 15:00:00   order performed sell 0.09 at 1.09016 [#57 sell 0.09 EURUSD at 1.09016]
+JK	0	15:27:18.074	Core 1	2025.03.17 15:00:00   CTrade::OrderSend: market sell 0.09 position #56 EURUSD [done at 1.09016]
+RK	0	15:27:18.074	Core 1	2025.03.17 15:00:01   RECOVERY closed position=56 budget=12.50000000 resumed=0
+DJ	0	15:27:18.074	Core 1	2025.03.18 12:30:00   market sell 0.09 EURUSD sl: 1.09484 tp: 1.09130 (1.09366 / 1.09368)
+RJ	0	15:27:18.074	Core 1	2025.03.18 12:30:00   deal #58 sell 0.09 EURUSD at 1.09366 done (based on order #58)
+QP	0	15:27:18.074	Core 1	2025.03.18 12:30:00   deal performed [#58 sell 0.09 EURUSD at 1.09366]
+NQ	0	15:27:18.074	Core 1	2025.03.18 12:30:00   order performed sell 0.09 at 1.09366 [#58 sell 0.09 EURUSD at 1.09366]
+GM	0	15:27:18.074	Core 1	2025.03.18 12:30:00   CTrade::OrderSend: market sell 0.09 EURUSD sl: 1.09484 tp: 1.09130 [done at 1.09366]
+JL	0	15:27:18.074	Core 1	2025.03.18 12:30:00   VERIFY submit number=29 london_day=20165 budget=12.50000000 order=58 result=10009
+ER	0	15:27:18.074	Core 1	2025.03.18 12:45:00   market buy 0.09 EURUSD, close #58 (1.09347 / 1.09349)
+CK	0	15:27:18.074	Core 1	2025.03.18 12:45:00   deal #59 buy 0.09 EURUSD at 1.09349 done (based on order #59)
+EE	0	15:27:18.074	Core 1	2025.03.18 12:45:00   deal performed [#59 buy 0.09 EURUSD at 1.09349]
+GK	0	15:27:18.074	Core 1	2025.03.18 12:45:00   order performed buy 0.09 at 1.09349 [#59 buy 0.09 EURUSD at 1.09349]
+HJ	0	15:27:18.074	Core 1	2025.03.18 12:45:00   CTrade::OrderSend: market buy 0.09 position #58 EURUSD [done at 1.09349]
+JQ	0	15:27:18.074	Core 1	2025.03.18 12:45:00   RECOVERY closed position=58 budget=12.50000000 resumed=0
+NL	0	15:27:18.074	Core 1	2025.03.19 12:45:00   market sell 0.11 EURUSD sl: 1.09025 tp: 1.08767 (1.08939 / 1.08940)
+QQ	0	15:27:18.074	Core 1	2025.03.19 12:45:00   deal #60 sell 0.11 EURUSD at 1.08939 done (based on order #60)
+CO	0	15:27:18.074	Core 1	2025.03.19 12:45:00   deal performed [#60 sell 0.11 EURUSD at 1.08939]
+LF	0	15:27:18.074	Core 1	2025.03.19 12:45:00   order performed sell 0.11 at 1.08939 [#60 sell 0.11 EURUSD at 1.08939]
+ND	0	15:27:18.074	Core 1	2025.03.19 12:45:00   CTrade::OrderSend: market sell 0.11 EURUSD sl: 1.09025 tp: 1.08767 [done at 1.08939]
+QJ	0	15:27:18.074	Core 1	2025.03.19 12:45:00   VERIFY submit number=30 london_day=20166 budget=12.50000000 order=60 result=10009
+ID	0	15:27:18.074	Core 1	2025.03.19 13:33:55   stop loss triggered #60 sell 0.11 EURUSD 1.08939 sl: 1.09025 tp: 1.08767 [#61 buy 0.11 EURUSD at 1.09025]
+CK	0	15:27:18.074	Core 1	2025.03.19 13:33:55   deal #61 buy 0.11 EURUSD at 1.09026 done (based on order #61)
+LE	0	15:27:18.074	Core 1	2025.03.19 13:33:55   deal performed [#61 buy 0.11 EURUSD at 1.09026]
+RK	0	15:27:18.074	Core 1	2025.03.19 13:33:55   order performed buy 0.11 at 1.09026 [#61 buy 0.11 EURUSD at 1.09025]
+PF	0	15:27:18.074	Core 1	2025.03.19 13:33:55   RECOVERY closed position=60 budget=12.50000000 resumed=0
+QR	0	15:27:18.074	Core 1	2025.03.24 12:30:01   market buy 0.08 EURUSD sl: 1.08403 tp: 1.08784 (1.08518 / 1.08530)
+GO	0	15:27:18.074	Core 1	2025.03.24 12:30:01   deal #62 buy 0.08 EURUSD at 1.08530 done (based on order #62)
+QQ	0	15:27:18.074	Core 1	2025.03.24 12:30:01   deal performed [#62 buy 0.08 EURUSD at 1.08530]
+CG	0	15:27:18.074	Core 1	2025.03.24 12:30:01   order performed buy 0.08 at 1.08530 [#62 buy 0.08 EURUSD at 1.08530]
+DD	0	15:27:18.074	Core 1	2025.03.24 12:30:01   CTrade::OrderSend: market buy 0.08 EURUSD sl: 1.08403 tp: 1.08784 [done at 1.08530]
+MJ	0	15:27:18.074	Core 1	2025.03.24 12:30:01   VERIFY submit number=31 london_day=20171 budget=12.50000000 order=62 result=10009
+HD	0	15:27:18.074	Core 1	2025.03.24 13:34:53   stop loss triggered #62 buy 0.08 EURUSD 1.08530 sl: 1.08403 tp: 1.08784 [#63 sell 0.08 EURUSD at 1.08403]
+FS	0	15:27:18.074	Core 1	2025.03.24 13:34:53   deal #63 sell 0.08 EURUSD at 1.08401 done (based on order #63)
+QI	0	15:27:18.074	Core 1	2025.03.24 13:34:53   deal performed [#63 sell 0.08 EURUSD at 1.08401]
+NH	0	15:27:18.074	Core 1	2025.03.24 13:34:53   order performed sell 0.08 at 1.08401 [#63 sell 0.08 EURUSD at 1.08403]
+RG	0	15:27:18.074	Core 1	2025.03.24 13:34:58   RECOVERY closed position=62 budget=12.50000000 resumed=0
+PQ	0	15:27:18.074	Core 1	2025.03.27 13:00:00   market buy 0.13 EURUSD sl: 1.07750 tp: 1.07972 (1.07812 / 1.07824)
+PP	0	15:27:18.074	Core 1	2025.03.27 13:00:00   deal #64 buy 0.13 EURUSD at 1.07824 done (based on order #64)
+LR	0	15:27:18.074	Core 1	2025.03.27 13:00:00   deal performed [#64 buy 0.13 EURUSD at 1.07824]
+MD	0	15:27:18.074	Core 1	2025.03.27 13:00:00   order performed buy 0.13 at 1.07824 [#64 buy 0.13 EURUSD at 1.07824]
+ED	0	15:27:18.074	Core 1	2025.03.27 13:00:00   CTrade::OrderSend: market buy 0.13 EURUSD sl: 1.07750 tp: 1.07972 [done at 1.07824]
+IK	0	15:27:18.074	Core 1	2025.03.27 13:00:00   VERIFY submit number=32 london_day=20174 budget=12.50000000 order=64 result=10009
+OD	0	15:27:18.074	Core 1	2025.03.27 13:08:44   take profit triggered #64 buy 0.13 EURUSD 1.07824 sl: 1.07750 tp: 1.07972 [#65 sell 0.13 EURUSD at 1.07972]
+ER	0	15:27:18.074	Core 1	2025.03.27 13:08:44   deal #65 sell 0.13 EURUSD at 1.07975 done (based on order #65)
+LH	0	15:27:18.074	Core 1	2025.03.27 13:08:44   deal performed [#65 sell 0.13 EURUSD at 1.07975]
+EI	0	15:27:18.074	Core 1	2025.03.27 13:08:44   order performed sell 0.13 at 1.07975 [#65 sell 0.13 EURUSD at 1.07972]
+LD	0	15:27:18.074	Core 1	2025.03.27 13:08:45   RECOVERY closed position=64 budget=12.50000000 resumed=0
+KO	0	15:27:18.074	Core 1	2025.03.31 10:45:00   market sell 0.09 EURUSD sl: 1.08325 tp: 1.07977 (1.08209 / 1.08221)
+FN	0	15:27:18.074	Core 1	2025.03.31 10:45:00   deal #66 sell 0.09 EURUSD at 1.08209 done (based on order #66)
+NL	0	15:27:18.074	Core 1	2025.03.31 10:45:00   deal performed [#66 sell 0.09 EURUSD at 1.08209]
+FE	0	15:27:18.074	Core 1	2025.03.31 10:45:00   order performed sell 0.09 at 1.08209 [#66 sell 0.09 EURUSD at 1.08209]
+GI	0	15:27:18.074	Core 1	2025.03.31 10:45:00   CTrade::OrderSend: market sell 0.09 EURUSD sl: 1.08325 tp: 1.07977 [done at 1.08209]
+KI	0	15:27:18.074	Core 1	2025.03.31 10:45:00   VERIFY submit number=33 london_day=20178 budget=12.50000000 order=66 result=10009
+IG	0	15:27:18.074	Core 1	2025.03.31 10:52:28   stop loss triggered #66 sell 0.09 EURUSD 1.08209 sl: 1.08325 tp: 1.07977 [#67 buy 0.09 EURUSD at 1.08325]
+HN	0	15:27:18.074	Core 1	2025.03.31 10:52:28   deal #67 buy 0.09 EURUSD at 1.08328 done (based on order #67)
+EP	0	15:27:18.074	Core 1	2025.03.31 10:52:28   deal performed [#67 buy 0.09 EURUSD at 1.08328]
+RF	0	15:27:18.074	Core 1	2025.03.31 10:52:28   order performed buy 0.09 at 1.08328 [#67 buy 0.09 EURUSD at 1.08325]
+NE	0	15:27:18.074	Core 1	2025.03.31 10:52:28   RECOVERY closed position=66 budget=12.50000000 resumed=0
+OJ	0	15:27:18.074	Core 1	2025.03.31 23:59:58   VERIFY summary pass=1 submissions=33 duplicates=0 minimum_skips=0 open=1 closed=1 blocked=0
+MF	0	15:27:18.074	Core 1	final balance 4958.00 USD
+OP	0	15:27:18.074	Core 1	OnTester result 1
+PP	0	15:27:18.074	Core 1	EURUSD,M15: 3936371 ticks, 6029 bars generated. Environment synchronized in 0:00:00.125. Test passed in 0:00:03.925 (including ticks preprocessing 0:00:00.875).
+MD	0	15:27:18.074	Core 1	EURUSD,M15: total time from login to stop testing 0:00:04.050 (including 0:00:00.125 for history data synchronization)
+IE	0	15:27:18.074	Core 1	269 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+QK	0	15:27:18.074	Core 1	log file "C:\Users\joshp\OneDrive\Documents\ChatGPT\bot\.mt5\orb-recovery-restart-4429a7c0\Tester\Agent-127.0.0.1-31043\logs\20261127.log" written
+NS	0	15:27:18.329	Tester	automatic testing finished
+PN	0	15:27:18.332	Core 1	connection closed
+Runner requested_port=31043 timed_out=False summary_seen=True

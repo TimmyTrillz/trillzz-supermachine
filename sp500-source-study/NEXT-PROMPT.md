@@ -1,0 +1,5 @@
+# Next copy-paste prompt
+
+Continue my EUR/USD MT5 research. Read sp500-source-study/RESULTS.md and keep prior studies archived. I’ll supply the Dukascopy USA500.IDX/USD daily bid/ask files or authorize access to the Requester Pays archive. Verify the exact instrument prefix and timestamp format first, then run sp500-source-study/audit.py across the same 961 cash-open dates. Keep November 2026 onward and all EUR/USD forward windows sealed during preflight. Require 90% synchronized coverage overall and 85% in every year. Stop and log the blocker if access or coverage fails.
+
+If coverage passes, freeze one index-only direction rule, threshold, trade timing, execution costs and same-clock controls matched on signed 15-minute EUR/USD moves, including moves near zero. Require at least 50 stressed eligible dates per year and 60% match coverage before reading 30-minute EUR/USD outcomes. If those gates pass, report gross and net returns, paired increment, excursions and quarter-clustered uncertainty. Preserve the $12.50 planned risk and original Stellar Lite gates for any later EA.

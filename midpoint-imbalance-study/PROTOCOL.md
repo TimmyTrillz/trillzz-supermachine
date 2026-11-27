@@ -1,0 +1,25 @@
+# Frozen EUR/USD London morning midpoint-update imbalance study
+
+Test whether the direction with more midpoint changes in the second half of a London morning window predicts the next 30 minutes after matching on the signed move across the full formation. Quote counts are broker-specific observations. They do not identify trades, aggressor side or volume.
+
+The archived London fixing study faded a price move and used a different clock for controls. The nearest archived rules in research20 used M15 close-to-close changes, squared moves, or the median close change. The archived cash-open and cross-market studies used endpoint displacement or an index proxy. The search of the EUR/USD project protocols and rule sources found no prior test of this tick midpoint count imbalance with same-clock controls matched on signed full-window displacement.
+
+## Calendar and signal
+
+- Evaluate the same 961 archived NYSE-session dates, 3 January 2023 through 30 October 2026. The calendar provides a fixed development population independent of prices. All times below are London civil time, using the archived broker DST mapping. Use only MetaQuotes-Demo EUR/USD bid/ask ticks. Keep November 2026 onward sealed.
+- Formation runs from 08:30 to 09:00. Compute signed full-window move as midpoint immediately before 09:00 minus midpoint immediately before 08:30, using the last valid quote within ten seconds strictly before each boundary. Include moves of any size, including zero.
+- In 08:45 inclusive through 09:00 exclusive, compare every valid bid/ask midpoint against the previous valid midpoint, seeded by the last quote strictly before 08:45 within ten seconds. Ignore zero changes. Let U and D count positive and negative changes in tape order. Require at least 30 nonzero changes. Define score as (U − D) / (U + D). Compute with integer price points and retain the counts.
+- Use a rolling threshold formed from the preceding 40 formation-qualified, news-clear dates, ignoring spread and subsequent outcome availability. Treat the first 40 as warm-up. The cutoff is the 26th value of the 40 absolute scores sorted ascending (nearest-rank 65th percentile). On the current date, an absolute score strictly above this cutoff is an event. Go long when the event score is positive and short when negative. Other dates with a threshold are potential controls. The relative cutoff was chosen to leave more prospective control dates than event dates, without reading either entry eligibility or returns. No other window or cutoff is evaluated.
+- Require coverage in the archived EUR/USD high-impact news proxy and exclude any timestamp from 08:15:00 through 09:45:35 inclusive. Formation qualification uses this same screen for both groups.
+
+## Prices and controls
+
+- Use the first valid bid/ask at or after 09:00 and strictly before 09:00:30 within the cost scenario's spread cap. Long enters at ask and short at bid. At the sole 30-minute horizon from actual entry, exit on the first valid liquidation-side quote at or within five seconds after the horizon. No stops, targets, sizing or orders.
+- Baseline cap is 1.2 pips and stress cap is 0.8 pip. Both deduct 1.4 pips ($14 per standard lot round trip) from executable bid/ask return. Stress adds 0.5 pip each side and half the entry spread. Log signed midpoint, gross executable, net and median favorable and adverse executable excursion anchored to zero.
+- For each scenario process events chronologically. Match one same-clock different-date control without replacement within the same calendar quarter. Use signed full-window move within 1.5 pips and exact membership of the small-move group (absolute move strictly below 2 pips). Rank by smallest signed move gap, same weekday, shortest calendar distance, then earliest date. Assign the paired event's forecast direction to each control, regardless of its own score. Unused controls have no scored outcome. The related estimand is descriptive because the matching can select a later date within the quarter.
+
+## Gates
+
+Freeze eligibility, entry quotes and matches before requesting any forward outcomes. Require at least 50 stressed eligible events in each observed year, including January to October 2026, and match at least 60% of eligible events in both cost scenarios. Stop if either gate fails. Estimate yearly pace and time for 100 opportunities. Never rematch based on exit availability.
+
+If preflight passes, report all-event and paired returns, year and direction, match balance for signed moves and for the small-move group, overlap and 95% calendar-quarter bootstrap intervals (2,000 resamples, seed 20261126). Advance only with 50 stressed outcomes per observed year, at least 60% intact matches in both cost scenarios, positive all-event net and paired net increment under both costs, at least eight stressed matched quarters, positive stressed lower 95% bounds for all-event net and paired net increment, and positive stressed net in at least three calendar years. The existing $12.50 planned risk and Stellar Lite research, validation and challenge gates apply to any later EA.

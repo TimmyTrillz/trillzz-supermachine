@@ -1,0 +1,1358 @@
+{
+  "feed": "metaquotes",
+  "label": "november",
+  "rows": 18,
+  "quotes": 1876506,
+  "sources": [
+    {
+      "file": "202611.tkc",
+      "symbol": "USTEC",
+      "sha256": "dd5986b791f0d1d1c90c9b13f447e1139b7e1abd6aef94ea83931027a19b0e24",
+      "blocks": 37,
+      "raw_records": 6166458,
+      "sessions": 18
+    }
+  ],
+  "provenance": {
+    "RECENT-FADE-PROTOCOL.md": "d3d2572382cfe55633e61c57e672b63cea330d60c0ca184aefcb0cb53f424a2c",
+    "recent_fade.py": "c7985645ce2ceb2a037f9f1cb2b510fd6a861068307ef22a0e94cc879295fc8e",
+    "fade.py": "3ae8d71af8224d5fd849bcd83c0e58bcb70343f0d8431058fd7ec117599b5233",
+    "confirmed.py": "2082bbecc8a857c1dc0d09c9b59d5818f01681d858a7ff285c371679cbf57308",
+    "run.py": "0abd4beb3bc3d5e01ff69f14fe358f477763507515b4dc14938879754a4efc2e",
+    "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+    "replay.py": "5882150eecd9f42632ccc867c040ac513a34484e3251650c47ae492b467c804a",
+    "news-2026-11.csv": "a6997ca30b312f026df0f10ef1a633222f998b4a9798d531b9a7e0dfb2cb8994",
+    "stellar-news.csv": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f"
+  },
+  "status_counts": {
+    "covered": 18
+  },
+  "day_log": [
+    {
+      "date": "2026-11-02",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-03",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-04",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-05",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-06",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-09",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-10",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        645,
+        -1,
+        292.75000000000074
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-11",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-12",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-13",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-16",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-17",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-18",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-19",
+      "status": "covered",
+      "original_state": "held_break_or_no_reversal_candle",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-20",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        610,
+        -1,
+        208.14999999999927
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-23",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    },
+    {
+      "date": "2026-11-24",
+      "status": "covered",
+      "original_state": "reversed",
+      "original": [
+        610,
+        -1,
+        184.17249999999777
+      ],
+      "sweep": null,
+      "combined_source": "original",
+      "executions": {
+        "original": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        },
+        "combined": {
+          "news": "clear",
+          "modes": [
+            "base",
+            "stress"
+          ]
+        }
+      }
+    },
+    {
+      "date": "2026-11-25",
+      "status": "covered",
+      "original_state": "no_original_break",
+      "original": null,
+      "sweep": null,
+      "combined_source": null,
+      "executions": {}
+    }
+  ],
+  "fill_ledger": {
+    "original": [
+      {
+        "date": "2026-11-10",
+        "mode": "base",
+        "time": 645,
+        "stop": 292.75000000000074,
+        "pnl": 836.3999999999942,
+        "low": -451.8000000000029,
+        "risk": 3291.4000000000287,
+        "margin_per_lot": 27708.419999999995,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1794332700370,
+        "exit_ms": 1794346200442,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2026-11-10",
+        "mode": "stress",
+        "time": 645,
+        "stop": 292.75000000000074,
+        "pnl": 816.3999999999578,
+        "low": -469.3000000000029,
+        "risk": 3291.4000000000287,
+        "margin_per_lot": 27706.669999999995,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1794332701176,
+        "exit_ms": 1794346201047,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2026-11-20",
+        "mode": "base",
+        "time": 610,
+        "stop": 208.14999999999927,
+        "pnl": 4579.299999999984,
+        "low": -259.79999999999563,
+        "risk": 2343.8799999999615,
+        "margin_per_lot": 26229.72,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1795194600337,
+        "exit_ms": 1795196753259,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2026-11-20",
+        "mode": "stress",
+        "time": 610,
+        "stop": 208.14999999999927,
+        "pnl": 4579.299999999984,
+        "low": -214.29999999996653,
+        "risk": 2343.8799999999615,
+        "margin_per_lot": 26234.270000000008,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1795194601134,
+        "exit_ms": 1795196732610,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2026-11-24",
+        "mode": "base",
+        "time": 610,
+        "stop": 184.17249999999777,
+        "pnl": 76.39999999999418,
+        "low": -703.8000000000102,
+        "risk": 2075.3319999999953,
+        "margin_per_lot": 26251.82,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1795540200348,
+        "exit_ms": 1795555800261,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2026-11-24",
+        "mode": "stress",
+        "time": 610,
+        "stop": 184.17249999999777,
+        "pnl": -12.600000000020373,
+        "low": -823.3000000000175,
+        "risk": 2075.3319999999953,
+        "margin_per_lot": 26239.870000000003,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1795540201168,
+        "exit_ms": 1795555801059,
+        "quick": false,
+        "reason": "time"
+      }
+    ],
+    "combined": [
+      {
+        "date": "2026-11-10",
+        "mode": "base",
+        "time": 645,
+        "stop": 292.75000000000074,
+        "pnl": 836.3999999999942,
+        "low": -451.8000000000029,
+        "risk": 3291.4000000000287,
+        "margin_per_lot": 27708.419999999995,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1794332700370,
+        "exit_ms": 1794346200442,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2026-11-10",
+        "mode": "stress",
+        "time": 645,
+        "stop": 292.75000000000074,
+        "pnl": 816.3999999999578,
+        "low": -469.3000000000029,
+        "risk": 3291.4000000000287,
+        "margin_per_lot": 27706.669999999995,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1794332701176,
+        "exit_ms": 1794346201047,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2026-11-20",
+        "mode": "base",
+        "time": 610,
+        "stop": 208.14999999999927,
+        "pnl": 4579.299999999984,
+        "low": -259.79999999999563,
+        "risk": 2343.8799999999615,
+        "margin_per_lot": 26229.72,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1795194600337,
+        "exit_ms": 1795196753259,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2026-11-20",
+        "mode": "stress",
+        "time": 610,
+        "stop": 208.14999999999927,
+        "pnl": 4579.299999999984,
+        "low": -214.29999999996653,
+        "risk": 2343.8799999999615,
+        "margin_per_lot": 26234.270000000008,
+        "fee": 0.0,
+        "spread": 0.8999999999978172,
+        "side": -1,
+        "entry_ms": 1795194601134,
+        "exit_ms": 1795196732610,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2026-11-24",
+        "mode": "base",
+        "time": 610,
+        "stop": 184.17249999999777,
+        "pnl": 76.39999999999418,
+        "low": -703.8000000000102,
+        "risk": 2075.3319999999953,
+        "margin_per_lot": 26251.82,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1795540200348,
+        "exit_ms": 1795555800261,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2026-11-24",
+        "mode": "stress",
+        "time": 610,
+        "stop": 184.17249999999777,
+        "pnl": -12.600000000020373,
+        "low": -823.3000000000175,
+        "risk": 2075.3319999999953,
+        "margin_per_lot": 26239.870000000003,
+        "fee": 0.0,
+        "spread": 0.9000000000014552,
+        "side": -1,
+        "entry_ms": 1795540201168,
+        "exit_ms": 1795555801059,
+        "quick": false,
+        "reason": "time"
+      }
+    ],
+    "sweep": []
+  },
+  "results": {
+    "original": {
+      "base_0.01_10": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 101.48,
+          "after_top5": 0.0,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 101.48
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5101.48,
+            "net": 101.48,
+            "lowest_equity": 4995.48,
+            "worst_intraday_pnl": -14.08,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.364,
+                "balance": 5008.364,
+                "low": -4.518
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.95,
+                "low": -5.196
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": 1.528,
+                "balance": 5101.478,
+                "low": -14.076
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 101.48
+        }
+      },
+      "base_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.01_25": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 101.48,
+          "after_top5": 0.0,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 101.48
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5101.48,
+            "net": 101.48,
+            "lowest_equity": 4995.48,
+            "worst_intraday_pnl": -14.08,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.364,
+                "balance": 5008.364,
+                "low": -4.518
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.95,
+                "low": -5.196
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": 1.528,
+                "balance": 5101.478,
+                "low": -14.076
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 101.48
+        }
+      },
+      "base_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_10": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 99.5,
+          "after_top5": -0.25,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 99.5
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5099.5,
+            "net": 99.5,
+            "lowest_equity": 4995.31,
+            "worst_intraday_pnl": -16.47,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.164,
+                "balance": 5008.164,
+                "low": -4.693
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.75,
+                "low": -4.286
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": -0.252,
+                "balance": 5099.498,
+                "low": -16.466
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 99.75
+        }
+      },
+      "stress_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_25": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 99.5,
+          "after_top5": -0.25,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 99.5
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5099.5,
+            "net": 99.5,
+            "lowest_equity": 4995.31,
+            "worst_intraday_pnl": -16.47,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.164,
+                "balance": 5008.164,
+                "low": -4.693
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.75,
+                "low": -4.286
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": -0.252,
+                "balance": 5099.498,
+                "low": -16.466
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 99.75
+        }
+      },
+      "stress_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      }
+    },
+    "combined": {
+      "base_0.01_10": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 101.48,
+          "after_top5": 0.0,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 101.48
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5101.48,
+            "net": 101.48,
+            "lowest_equity": 4995.48,
+            "worst_intraday_pnl": -14.08,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.364,
+                "balance": 5008.364,
+                "low": -4.518
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.95,
+                "low": -5.196
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": 1.528,
+                "balance": 5101.478,
+                "low": -14.076
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 101.48
+        }
+      },
+      "base_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.01_25": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 101.48,
+          "after_top5": 0.0,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 101.48
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5101.48,
+            "net": 101.48,
+            "lowest_equity": 4995.48,
+            "worst_intraday_pnl": -14.08,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.364,
+                "balance": 5008.364,
+                "low": -4.518
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.95,
+                "low": -5.196
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": 1.528,
+                "balance": 5101.478,
+                "low": -14.076
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 101.48
+        }
+      },
+      "base_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_10": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 99.5,
+          "after_top5": -0.25,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 99.5
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5099.5,
+            "net": 99.5,
+            "lowest_equity": 4995.31,
+            "worst_intraday_pnl": -16.47,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.164,
+                "balance": 5008.164,
+                "low": -4.693
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.75,
+                "low": -4.286
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": -0.252,
+                "balance": 5099.498,
+                "low": -16.466
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 99.75
+        }
+      },
+      "stress_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_25": {
+        "performance": {
+          "eligible_fills": 3,
+          "net": 99.5,
+          "after_top5": -0.25,
+          "median_gap": 7.0,
+          "max_gap": 10,
+          "gaps_at_least_30": 0,
+          "years": {
+            "2026": {
+              "trades": 3,
+              "net": 99.5
+            }
+          }
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5099.5,
+            "net": 99.5,
+            "lowest_equity": 4995.31,
+            "worst_intraday_pnl": -16.47,
+            "trades": [
+              {
+                "date": "2026-11-10",
+                "lot": 0.01,
+                "pnl": 8.164,
+                "balance": 5008.164,
+                "low": -4.693
+              },
+              {
+                "date": "2026-11-20",
+                "lot": 0.02,
+                "pnl": 91.586,
+                "balance": 5099.75,
+                "low": -4.286
+              },
+              {
+                "date": "2026-11-24",
+                "lot": 0.02,
+                "pnl": -0.252,
+                "balance": 5099.498,
+                "low": -16.466
+              }
+            ]
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 99.75
+        }
+      },
+      "stress_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      }
+    },
+    "sweep": {
+      "base_0.01_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.01_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "base_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.10_10": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.01_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      },
+      "stress_0.10_25": {
+        "performance": {
+          "eligible_fills": 0,
+          "net": 0,
+          "after_top5": 0,
+          "median_gap": null,
+          "max_gap": null,
+          "gaps_at_least_30": 0,
+          "years": {}
+        },
+        "accounts": {
+          "primary": {
+            "status": "sample_ended",
+            "end_balance": 5000.0,
+            "net": 0.0,
+            "lowest_equity": 5000.0,
+            "worst_intraday_pnl": 0.0,
+            "trades": []
+          },
+          "fixed": [],
+          "passes_fixed": 0,
+          "starts_180": 0,
+          "rolling_180_passes": 0,
+          "uncapped_passes": 0,
+          "disjoint_uncapped": [],
+          "peak": 0.0
+        }
+      }
+    }
+  }
+}

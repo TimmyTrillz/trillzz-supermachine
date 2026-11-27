@@ -1,0 +1,254 @@
+{
+  "preflight": {
+    "sealed_from": "2026-11-01",
+    "calendar_dates": 961,
+    "audit_quotes_sha256": "e20761373a67e416e3f46b6b7f061ed1e0f04c17ccbcbbfeb42aae5577798cbc",
+    "scenarios": {
+      "baseline": {
+        "entries_by_year": {
+          "2023": 200,
+          "2024": 198,
+          "2025": 196,
+          "2026": 162
+        },
+        "usable_events_by_year": {
+          "2023": 198,
+          "2024": 191,
+          "2025": 194,
+          "2026": 162
+        },
+        "usable_controls_by_year": {
+          "2023": 242,
+          "2024": 235,
+          "2025": 232,
+          "2026": 198
+        },
+        "paired_by_year": {
+          "2023": 190,
+          "2024": 175,
+          "2025": 179,
+          "2026": 155
+        },
+        "paired_coverage": 0.938255033557047
+      },
+      "stress": {
+        "entries_by_year": {
+          "2023": 200,
+          "2024": 198,
+          "2025": 152,
+          "2026": 162
+        },
+        "usable_events_by_year": {
+          "2023": 198,
+          "2024": 191,
+          "2025": 151,
+          "2026": 162
+        },
+        "usable_controls_by_year": {
+          "2023": 242,
+          "2024": 235,
+          "2025": 150,
+          "2026": 198
+        },
+        "paired_by_year": {
+          "2023": 190,
+          "2024": 175,
+          "2025": 110,
+          "2026": 155
+        },
+        "paired_coverage": 0.8974358974358975
+      }
+    },
+    "frequency_passed": true
+  },
+  "scenarios": {
+    "baseline": {
+      "all_events": {
+        "n": 745,
+        "midpoint_pips": -0.09563758389261745,
+        "gross_pips": -0.3908724832214765,
+        "net_pips": -1.7908724832214766,
+        "positive_net_share": 0.4268456375838926
+      },
+      "all_controls": {
+        "n": 907,
+        "midpoint_pips": 0.07932745314222711,
+        "gross_pips": -0.19966923925027566,
+        "net_pips": -1.5996692392502756,
+        "positive_net_share": 0.40573318632855565
+      },
+      "matched_events": {
+        "n": 699,
+        "midpoint_pips": -0.04792560801144492,
+        "gross_pips": -0.3391988555078684,
+        "net_pips": -1.7391988555078683,
+        "positive_net_share": 0.42775393419170243
+      },
+      "matched_controls": {
+        "n": 699,
+        "midpoint_pips": 0.2685264663805436,
+        "gross_pips": -0.009871244635193156,
+        "net_pips": -1.409871244635193,
+        "positive_net_share": 0.42775393419170243
+      },
+      "paired_coverage": 0.938255033557047,
+      "paired_gross_pips": -0.3293276108726752,
+      "paired_net_pips": -0.3293276108726753,
+      "all_event_quarters": 16,
+      "paired_quarters": 16,
+      "all_event_net_ci95": [
+        -2.6695,
+        -0.934
+      ],
+      "paired_net_ci95": [
+        -1.5863,
+        0.8117
+      ],
+      "by_year": {
+        "2023": {
+          "event": {
+            "n": 198,
+            "midpoint_pips": -0.15858585858585855,
+            "gross_pips": -0.2702020202020201,
+            "net_pips": -1.6702020202020202,
+            "positive_net_share": 0.4494949494949495
+          },
+          "pair_n": 190,
+          "paired_net_pips": -0.2431578947368422
+        },
+        "2024": {
+          "event": {
+            "n": 191,
+            "midpoint_pips": 0.6738219895287958,
+            "gross_pips": 0.3890052356020942,
+            "net_pips": -1.0109947643979058,
+            "positive_net_share": 0.41361256544502617
+          },
+          "pair_n": 175,
+          "paired_net_pips": 0.2817142857142857
+        },
+        "2025": {
+          "event": {
+            "n": 194,
+            "midpoint_pips": -1.2092783505154638,
+            "gross_pips": -1.8252577319587628,
+            "net_pips": -3.225257731958763,
+            "positive_net_share": 0.4175257731958763
+          },
+          "pair_n": 179,
+          "paired_net_pips": -2.322346368715084
+        },
+        "2026": {
+          "event": {
+            "n": 162,
+            "midpoint_pips": 0.407716049382716,
+            "gross_pips": 0.2598765432098766,
+            "net_pips": -1.1401234567901235,
+            "positive_net_share": 0.42592592592592593
+          },
+          "pair_n": 155,
+          "paired_net_pips": 1.176774193548387
+        }
+      }
+    },
+    "stress": {
+      "all_events": {
+        "n": 702,
+        "midpoint_pips": -0.09316239316239318,
+        "gross_pips": -0.32136752136752134,
+        "net_pips": -2.8372507122507122,
+        "positive_net_share": 0.3732193732193732
+      },
+      "all_controls": {
+        "n": 825,
+        "midpoint_pips": 0.03799999999999999,
+        "gross_pips": -0.140969696969697,
+        "net_pips": -2.6272727272727274,
+        "positive_net_share": 0.336969696969697
+      },
+      "matched_events": {
+        "n": 630,
+        "midpoint_pips": 0.23396825396825396,
+        "gross_pips": 0.04603174603174607,
+        "net_pips": -2.455793650793651,
+        "positive_net_share": 0.37777777777777777
+      },
+      "matched_controls": {
+        "n": 630,
+        "midpoint_pips": 0.12063492063492062,
+        "gross_pips": -0.050793650793650814,
+        "net_pips": -2.5342857142857143,
+        "positive_net_share": 0.346031746031746
+      },
+      "paired_coverage": 0.8974358974358975,
+      "paired_gross_pips": 0.0968253968253969,
+      "paired_net_pips": 0.0784920634920635,
+      "all_event_quarters": 16,
+      "paired_quarters": 16,
+      "all_event_net_ci95": [
+        -3.7882,
+        -1.9926
+      ],
+      "paired_net_ci95": [
+        -0.9684,
+        1.0735
+      ],
+      "by_year": {
+        "2023": {
+          "event": {
+            "n": 198,
+            "midpoint_pips": -0.15858585858585855,
+            "gross_pips": -0.2702020202020201,
+            "net_pips": -2.746969696969697,
+            "positive_net_share": 0.4090909090909091
+          },
+          "pair_n": 190,
+          "paired_net_pips": -0.2876315789473684
+        },
+        "2024": {
+          "event": {
+            "n": 191,
+            "midpoint_pips": 0.6921465968586388,
+            "gross_pips": 0.4183246073298429,
+            "net_pips": -2.1253926701570682,
+            "positive_net_share": 0.3769633507853403
+          },
+          "pair_n": 175,
+          "paired_net_pips": 0.28514285714285725
+        },
+        "2025": {
+          "event": {
+            "n": 151,
+            "midpoint_pips": -1.5380794701986755,
+            "gross_pips": -1.947682119205298,
+            "net_pips": -4.523841059602649,
+            "positive_net_share": 0.3509933774834437
+          },
+          "pair_n": 110,
+          "paired_net_pips": -1.144090909090909
+        },
+        "2026": {
+          "event": {
+            "n": 162,
+            "midpoint_pips": 0.407716049382716,
+            "gross_pips": 0.2598765432098766,
+            "net_pips": -2.214814814814815,
+            "positive_net_share": 0.345679012345679
+          },
+          "pair_n": 155,
+          "paired_net_pips": 1.1616129032258065
+        }
+      }
+    }
+  },
+  "gates": {
+    "stress_at_least_50_usable_each_year": true,
+    "at_least_60_percent_paired_both_scenarios": true,
+    "positive_all_event_net_both_scenarios": false,
+    "positive_paired_net_both_scenarios": false,
+    "stress_at_least_eight_paired_quarters": true,
+    "positive_stressed_lower_bounds": false,
+    "positive_stressed_net_in_three_years": false
+  },
+  "advance": false
+}

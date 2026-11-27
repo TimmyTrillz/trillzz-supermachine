@@ -1,0 +1,30 @@
+{
+  "baseline": {
+    "events": 369,
+    "controls": 379,
+    "no_admissible_control": 146,
+    "frozen_pairs": 183,
+    "max_pairs_with_same_constraints": 191,
+    "max_rate": 0.5176151761517616,
+    "median_abs_eur_move_pips": {
+      "event": 6.5,
+      "control": 2.95
+    },
+    "small_event_total": 45,
+    "small_event_frozen_pair_total": 41
+  },
+  "stress": {
+    "events": 346,
+    "controls": 358,
+    "no_admissible_control": 148,
+    "frozen_pairs": 164,
+    "max_pairs_with_same_constraints": 171,
+    "max_rate": 0.49421965317919075,
+    "median_abs_eur_move_pips": {
+      "event": 6.5,
+      "control": 2.775
+    },
+    "small_event_total": 39,
+    "small_event_frozen_pair_total": 38
+  }
+}

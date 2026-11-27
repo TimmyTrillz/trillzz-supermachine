@@ -1,0 +1,11 @@
+# Prospective Nasdaq opening-drive check
+
+Frozen before scoring November 2026 prices. Use only rule N2 from the prior multi-asset study and its existing bar, clock, signal, stop, spread, margin and fill logic. The intended product is FundedNext NDX100 on Stellar Lite, with MetaQuotes-Demo USTEC as the historical quote proxy. Freeze the previously observed $50 planned risk, $75 internal daily stop, $4,700 internal equity floor, $200 firm daily cap, $4,600 hard floor and a 30-calendar-day inactivity cutoff. Use the two original execution-cost models, 0.01 minimum/step assumptions, and a separate 0.10 minimum sensitivity. Two executed trading days with nonzero P&L and Quick Strike share below 30% are required to record a simulated phase pass. Report total and minimum marked equity rather than treating planned risk as what was realized.
+
+Open the prospective quote window from 1 November 2026 through the last fully observed 14:30 New York exit available before 27 November 2026. Thanksgiving 26 November is an exchange holiday. Use 30 October only to initialize the prior cash close. Use the same calendar-proxy definition as the original if it is available. With missing calendar inputs, identify raw eligible signals and compute a news-agnostic upper bound from their positive modeled $50-risk fills. If a dated event list is sourced separately, classify its exclusions and label that replay as a calendar sensitivity.
+
+Start one primary $5,000 account on the first covered cash-market weekday. Simulate all starts and count only date-separated passes if any. Stop after the second qualifying non-overlapping success or the end of the dataset. No weekend or missing quote data may be relabeled a successful or failed completed 180-weekday trial. No parameter tuning, alternate entry clocks, or forced inactivity-avoidance trades.
+
+## Supplemental earlier sample
+
+Use July–December 2022 as a separate period outside the original N2 study. Apply the same cutoff, filters and sizing, with the equivalent TradingView date range and the official U.S. exchange closures. The cache first starts in July, so no June carry-in is invented. Let the first valid prior cash close establish warmup. This older sample provides a separate historical check and does not extend the November prospective period.

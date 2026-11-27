@@ -1,0 +1,19 @@
+; StellarLiteORB v1 safe preset. Orders are enabled by the Strategy Tester itself.
+Mode=1
+Allocation=5000.0
+VerifiedLossFloor=4600.0
+FirmRiskPercent=3.0
+MinimumDays=2
+ApprovedLogin=0
+PhaseStartedServer=0
+EnableAccountOrders=false
+Magic=26011205
+WinterOffsetHours=2
+ServerUsesUsDst=true
+CommissionPerLot=14.0
+TesterChargePerLot=0.0
+ExtraSlippagePips=0.0
+SpreadMultiplier=1.0
+ResearchWithoutCalendar=false
+NewsFile=stellar-news.csv
+AuditFile=stellar-audit.csv

@@ -1,0 +1,1865 @@
+{
+  "year": 2016,
+  "dates": [
+    "2016-10-03",
+    "2016-10-04",
+    "2016-10-05",
+    "2016-10-06",
+    "2016-10-07",
+    "2016-10-10",
+    "2016-10-11",
+    "2016-10-12",
+    "2016-10-13",
+    "2016-10-14",
+    "2016-10-17",
+    "2016-10-18",
+    "2016-10-19",
+    "2016-10-20",
+    "2016-10-21",
+    "2016-10-24",
+    "2016-10-25",
+    "2016-10-26",
+    "2016-10-27",
+    "2016-10-28",
+    "2016-10-31",
+    "2016-11-01",
+    "2016-11-02",
+    "2016-11-03",
+    "2016-11-04",
+    "2016-11-07",
+    "2016-11-08",
+    "2016-11-09",
+    "2016-11-10",
+    "2016-11-11",
+    "2016-11-14",
+    "2016-11-15",
+    "2016-11-16",
+    "2016-11-17",
+    "2016-11-18",
+    "2016-11-21",
+    "2016-11-22",
+    "2016-11-23",
+    "2016-11-28",
+    "2016-11-29",
+    "2016-11-30",
+    "2016-12-01",
+    "2016-12-02",
+    "2016-12-05",
+    "2016-12-06",
+    "2016-12-07",
+    "2016-12-08",
+    "2016-12-09",
+    "2016-12-12",
+    "2016-12-13",
+    "2016-12-14",
+    "2016-12-15",
+    "2016-12-16",
+    "2016-12-19",
+    "2016-12-20",
+    "2016-12-21",
+    "2016-12-22",
+    "2016-12-23",
+    "2016-12-27",
+    "2016-12-28",
+    "2016-12-29",
+    "2016-12-30",
+    "2016-12-31"
+  ],
+  "coverage": {
+    "range_too_wide": 45,
+    "incomplete_range": 1,
+    "signal": 10,
+    "no_breakout": 6
+  },
+  "executions": {
+    "clear": 5,
+    "blocked": 4,
+    "spread_veto": 1
+  },
+  "logs": [
+    {
+      "date": "2016-10-03",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-04",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-05",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-06",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-07",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-10",
+      "state": "incomplete_range"
+    },
+    {
+      "date": "2016-10-11",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-12",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-13",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-14",
+      "state": "signal",
+      "london_minute": 435,
+      "direction": -1,
+      "stop": 1.5,
+      "execution": "clear"
+    },
+    {
+      "date": "2016-10-17",
+      "state": "signal",
+      "london_minute": 435,
+      "direction": 1,
+      "stop": 1.5,
+      "execution": "clear"
+    },
+    {
+      "date": "2016-10-18",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-19",
+      "state": "no_breakout"
+    },
+    {
+      "date": "2016-10-20",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-21",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-10-24",
+      "state": "no_breakout"
+    },
+    {
+      "date": "2016-10-25",
+      "state": "signal",
+      "london_minute": 465,
+      "direction": 1,
+      "stop": 1.5,
+      "execution": "clear"
+    },
+    {
+      "date": "2016-10-26",
+      "state": "no_breakout"
+    },
+    {
+      "date": "2016-10-27",
+      "state": "no_breakout"
+    },
+    {
+      "date": "2016-10-28",
+      "state": "signal",
+      "london_minute": 495,
+      "direction": -1,
+      "stop": 1.5,
+      "execution": "blocked"
+    },
+    {
+      "date": "2016-10-31",
+      "state": "signal",
+      "london_minute": 480,
+      "direction": -1,
+      "stop": 1.5,
+      "execution": "blocked"
+    },
+    {
+      "date": "2016-11-01",
+      "state": "signal",
+      "london_minute": 630,
+      "direction": 1,
+      "stop": 2.031000000000057,
+      "execution": "clear"
+    },
+    {
+      "date": "2016-11-02",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-03",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-04",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-07",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-08",
+      "state": "signal",
+      "london_minute": 435,
+      "direction": 1,
+      "stop": 1.5,
+      "execution": "blocked"
+    },
+    {
+      "date": "2016-11-09",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-10",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-11",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-14",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-15",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-16",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-17",
+      "state": "signal",
+      "london_minute": 540,
+      "direction": 1,
+      "stop": 1.8337500000000602,
+      "execution": "spread_veto"
+    },
+    {
+      "date": "2016-11-18",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-21",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-22",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-23",
+      "state": "no_breakout"
+    },
+    {
+      "date": "2016-11-28",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-29",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-11-30",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-01",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-02",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-05",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-06",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-07",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-08",
+      "state": "signal",
+      "london_minute": 495,
+      "direction": -1,
+      "stop": 1.5,
+      "execution": "clear"
+    },
+    {
+      "date": "2016-12-09",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-12",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-13",
+      "state": "signal",
+      "london_minute": 495,
+      "direction": -1,
+      "stop": 1.7482499999999106,
+      "execution": "blocked"
+    },
+    {
+      "date": "2016-12-14",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-15",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-16",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-19",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-20",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-21",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-22",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-23",
+      "state": "no_breakout"
+    },
+    {
+      "date": "2016-12-27",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-28",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-29",
+      "state": "range_too_wide"
+    },
+    {
+      "date": "2016-12-30",
+      "state": "range_too_wide"
+    }
+  ],
+  "sources": [
+    {
+      "file": "XAUUSD_201610.zip",
+      "member": "DAT_ASCII_XAUUSD_T_201610.csv",
+      "raw_records": 2289114,
+      "sha256": "752822971bcfd654817f2ee9c4d5da77ef0bb3f6672f02d57674231d2ff4a80a"
+    },
+    {
+      "file": "XAUUSD_201611.zip",
+      "member": "DAT_ASCII_XAUUSD_T_201611.csv",
+      "raw_records": 3131965,
+      "sha256": "57be06e73826a3f601a0425d7976f68c1eea8acdeada0e0b70099b46cf79a75e"
+    },
+    {
+      "file": "XAUUSD_201612.zip",
+      "member": "DAT_ASCII_XAUUSD_T_201612.csv",
+      "raw_records": 2470654,
+      "sha256": "a1f9a94c91b3fd858278a7b22690bb376859eabc4503c530f9ddfcbca9fccc7f"
+    }
+  ],
+  "fills": {
+    "stellar_lite_per_side": [
+      {
+        "date": "2016-10-14",
+        "time": 435,
+        "leg": "gold_london_breakout",
+        "pnl": -173.5189270000259,
+        "low": -173.5189270000259,
+        "risk": 221.5163260000191,
+        "margin_per_lot": 12545.349999999999,
+        "fee": 4.518927,
+        "spread": 0.3500000000001364,
+        "side": -1,
+        "entry_ms": 1476436501773,
+        "exit_ms": 1476438067523,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-10-17",
+        "time": 435,
+        "leg": "gold_london_breakout",
+        "pnl": -179.5172169999818,
+        "low": -179.5172169999818,
+        "risk": 221.5199259999873,
+        "margin_per_lot": 12555.349999999999,
+        "fee": 4.517217,
+        "spread": 0.34999999999990905,
+        "side": 1,
+        "entry_ms": 1476695701507,
+        "exit_ms": 1476702302993,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-10-25",
+        "time": 465,
+        "leg": "gold_london_breakout",
+        "pnl": 325.432329,
+        "low": -102.06767100001365,
+        "risk": 221.5617220000191,
+        "margin_per_lot": 12671.45,
+        "fee": 4.567671000000001,
+        "spread": 0.3500000000001364,
+        "side": 1,
+        "entry_ms": 1477388701127,
+        "exit_ms": 1477400661353,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-11-01",
+        "time": 630,
+        "leg": "gold_london_breakout",
+        "pnl": 198.38036300001548,
+        "low": -68.11963699997635,
+        "risk": 281.0875419999937,
+        "margin_per_lot": 12820.949999999999,
+        "fee": 4.619637,
+        "spread": 0.34999999999990905,
+        "side": 1,
+        "entry_ms": 1478007001267,
+        "exit_ms": 1478012401013,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2016-12-08",
+        "time": 495,
+        "leg": "gold_london_breakout",
+        "pnl": -177.22916299998363,
+        "low": -177.22916299998363,
+        "risk": 221.2264899999873,
+        "margin_per_lot": 11740.250000000002,
+        "fee": 4.229163,
+        "spread": 0.34999999999990905,
+        "side": -1,
+        "entry_ms": 1481192101337,
+        "exit_ms": 1481192819833,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "opening_formula": [
+      {
+        "date": "2016-10-14",
+        "time": 435,
+        "leg": "gold_london_breakout",
+        "pnl": -171.00725600002593,
+        "low": -171.00725600002593,
+        "risk": 219.0072560000191,
+        "margin_per_lot": 12545.349999999999,
+        "fee": 2.0072559999999995,
+        "spread": 0.3500000000001364,
+        "side": -1,
+        "entry_ms": 1476436501773,
+        "exit_ms": 1476438067523,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-10-17",
+        "time": 435,
+        "leg": "gold_london_breakout",
+        "pnl": -177.00885599998182,
+        "low": -177.00885599998182,
+        "risk": 219.0088559999873,
+        "margin_per_lot": 12555.349999999999,
+        "fee": 2.0088559999999998,
+        "spread": 0.34999999999990905,
+        "side": 1,
+        "entry_ms": 1476695701507,
+        "exit_ms": 1476702302993,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-10-25",
+        "time": 465,
+        "leg": "gold_london_breakout",
+        "pnl": 327.972568,
+        "low": -99.52743200001365,
+        "risk": 219.0274320000191,
+        "margin_per_lot": 12671.45,
+        "fee": 2.027432,
+        "spread": 0.3500000000001364,
+        "side": 1,
+        "entry_ms": 1477388701127,
+        "exit_ms": 1477400661353,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-11-01",
+        "time": 630,
+        "leg": "gold_london_breakout",
+        "pnl": 200.94864800001548,
+        "low": -65.55135199997635,
+        "risk": 278.5233519999937,
+        "margin_per_lot": 12820.949999999999,
+        "fee": 2.0513519999999996,
+        "spread": 0.34999999999990905,
+        "side": 1,
+        "entry_ms": 1478007001267,
+        "exit_ms": 1478012401013,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2016-12-08",
+        "time": 495,
+        "leg": "gold_london_breakout",
+        "pnl": -174.87843999998364,
+        "low": -174.87843999998364,
+        "risk": 218.8784399999873,
+        "margin_per_lot": 11740.250000000002,
+        "fee": 1.87844,
+        "spread": 0.34999999999990905,
+        "side": -1,
+        "entry_ms": 1481192101337,
+        "exit_ms": 1481192819833,
+        "quick": false,
+        "reason": "stop"
+      }
+    ]
+  },
+  "accounts": {
+    "stellar_lite_per_side": {
+      "0.01": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 144.41,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 274.02,
+          "peak_date": "2016-10-27",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-12",
+            "days": 31
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5274.0174,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5170.4334
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5230.7774,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5230.7774
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5187.9374,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5187.9374
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5144.4134,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5144.4134
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": -11.34,
+          "lowest_equity": 4899.88,
+          "worst_intraday": -39.49,
+          "peak": 27.65,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-01",
+            "end": "2016-12-08",
+            "days": 37
+          },
+          "last_fill": "2016-12-08",
+          "trade_days": 5,
+          "trades": [
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.1742,
+              "balance": 4961.8258,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -38.1742,
+              "equity_low": 4961.8258
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -39.4938,
+              "balance": 4922.332,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -39.4938,
+              "equity_low": 4922.332
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 71.5951,
+              "balance": 4993.9272,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -22.4549,
+              "equity_low": 4899.8772
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 33.7247,
+              "balance": 5027.6518,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.5803,
+              "equity_low": 4982.3468
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9904,
+              "balance": 4988.6614,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.9904,
+              "equity_low": 4988.6614
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 133.07,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 301.67,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-08",
+            "days": 27
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.1742,
+              "balance": 5144.3232,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -38.1742,
+              "equity_low": 5144.3232
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -39.4938,
+              "balance": 5104.8294,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -39.4938,
+              "equity_low": 5104.8294
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 71.5951,
+              "balance": 5176.4245,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -22.4549,
+              "equity_low": 5082.3745
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5267.9445,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5164.3605
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 33.7247,
+              "balance": 5301.6692,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.5803,
+              "equity_low": 5256.3642
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5258.4292,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5258.4292
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9904,
+              "balance": 5219.4388,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.9904,
+              "equity_low": 5219.4388
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5176.5988,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5176.5988
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5133.0748,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5133.0748
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2016-12-08",
+            "leg": "gold_london_breakout",
+            "lot": 0.22,
+            "pnl": -38.9904,
+            "balance": 5219.4388,
+            "entry_ms": 1481192101337,
+            "exit_ms": 1481192819833,
+            "day_low": -38.9904,
+            "equity_low": 5219.4388
+          }
+        ],
+        "gold_commissions": 4.7086
+      },
+      "0.10": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 144.41,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 274.02,
+          "peak_date": "2016-10-27",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-12",
+            "days": 31
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5274.0174,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5170.4334
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5230.7774,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5230.7774
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5187.9374,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5187.9374
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5144.4134,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5144.4134
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": -11.34,
+          "lowest_equity": 4899.88,
+          "worst_intraday": -39.49,
+          "peak": 27.65,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-01",
+            "end": "2016-12-08",
+            "days": 37
+          },
+          "last_fill": "2016-12-08",
+          "trade_days": 5,
+          "trades": [
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.1742,
+              "balance": 4961.8258,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -38.1742,
+              "equity_low": 4961.8258
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -39.4938,
+              "balance": 4922.332,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -39.4938,
+              "equity_low": 4922.332
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 71.5951,
+              "balance": 4993.9272,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -22.4549,
+              "equity_low": 4899.8772
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 33.7247,
+              "balance": 5027.6518,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.5803,
+              "equity_low": 4982.3468
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9904,
+              "balance": 4988.6614,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.9904,
+              "equity_low": 4988.6614
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 133.07,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 301.67,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-08",
+            "days": 27
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.1742,
+              "balance": 5144.3232,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -38.1742,
+              "equity_low": 5144.3232
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -39.4938,
+              "balance": 5104.8294,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -39.4938,
+              "equity_low": 5104.8294
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 71.5951,
+              "balance": 5176.4245,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -22.4549,
+              "equity_low": 5082.3745
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5267.9445,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5164.3605
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 33.7247,
+              "balance": 5301.6692,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.5803,
+              "equity_low": 5256.3642
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5258.4292,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5258.4292
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9904,
+              "balance": 5219.4388,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.9904,
+              "equity_low": 5219.4388
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5176.5988,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5176.5988
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5133.0748,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5133.0748
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2016-12-08",
+            "leg": "gold_london_breakout",
+            "lot": 0.22,
+            "pnl": -38.9904,
+            "balance": 5219.4388,
+            "entry_ms": 1481192101337,
+            "exit_ms": 1481192819833,
+            "day_low": -38.9904,
+            "equity_low": 5219.4388
+          }
+        ],
+        "gold_commissions": 4.7086
+      }
+    },
+    "opening_formula": {
+      "0.01": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 144.41,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 274.02,
+          "peak_date": "2016-10-27",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-12",
+            "days": 31
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5274.0174,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5170.4334
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5230.7774,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5230.7774
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5187.9374,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5187.9374
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5144.4134,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5144.4134
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": -8.72,
+          "lowest_equity": 4901.54,
+          "worst_intraday": -38.94,
+          "peak": 29.75,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-01",
+            "end": "2016-12-08",
+            "days": 37
+          },
+          "last_fill": "2016-12-08",
+          "trade_days": 5,
+          "trades": [
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -37.6216,
+              "balance": 4962.3784,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -37.6216,
+              "equity_low": 4962.3784
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9419,
+              "balance": 4923.4365,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -38.9419,
+              "equity_low": 4923.4365
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 72.154,
+              "balance": 4995.5904,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -21.896,
+              "equity_low": 4901.5404
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 34.1613,
+              "balance": 5029.7517,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.1437,
+              "equity_low": 4984.4467
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.4733,
+              "balance": 4991.2784,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.4733,
+              "equity_low": 4991.2784
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 135.69,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 303.77,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-08",
+            "days": 27
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -37.6216,
+              "balance": 5144.8758,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -37.6216,
+              "equity_low": 5144.8758
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9419,
+              "balance": 5105.9338,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -38.9419,
+              "equity_low": 5105.9338
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 72.154,
+              "balance": 5178.0878,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -21.896,
+              "equity_low": 5084.0378
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5269.6078,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5166.0238
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 34.1613,
+              "balance": 5303.7691,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.1437,
+              "equity_low": 5258.4641
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5260.5291,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5260.5291
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.4733,
+              "balance": 5222.0558,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.4733,
+              "equity_low": 5222.0558
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5179.2158,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5179.2158
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5135.6918,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5135.6918
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2016-12-08",
+            "leg": "gold_london_breakout",
+            "lot": 0.22,
+            "pnl": -38.4733,
+            "balance": 5222.0558,
+            "entry_ms": 1481192101337,
+            "exit_ms": 1481192819833,
+            "day_low": -38.4733,
+            "equity_low": 5222.0558
+          }
+        ],
+        "gold_commissions": 2.0916
+      },
+      "0.10": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 144.41,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 274.02,
+          "peak_date": "2016-10-27",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-12",
+            "days": 31
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 6,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5274.0174,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5170.4334
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5230.7774,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5230.7774
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5187.9374,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5187.9374
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5144.4134,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5144.4134
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": -8.72,
+          "lowest_equity": 4901.54,
+          "worst_intraday": -38.94,
+          "peak": 29.75,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-01",
+            "end": "2016-12-08",
+            "days": 37
+          },
+          "last_fill": "2016-12-08",
+          "trade_days": 5,
+          "trades": [
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -37.6216,
+              "balance": 4962.3784,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -37.6216,
+              "equity_low": 4962.3784
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9419,
+              "balance": 4923.4365,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -38.9419,
+              "equity_low": 4923.4365
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 72.154,
+              "balance": 4995.5904,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -21.896,
+              "equity_low": 4901.5404
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 34.1613,
+              "balance": 5029.7517,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.1437,
+              "equity_low": 4984.4467
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.4733,
+              "balance": 4991.2784,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.4733,
+              "equity_low": 4991.2784
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2016-10-03",
+          "end": "2016-12-31",
+          "outcome_date": "2016-12-31",
+          "stopped_leg": null,
+          "net": 135.69,
+          "lowest_equity": 4990.56,
+          "worst_intraday": -43.52,
+          "peak": 303.77,
+          "peak_date": "2016-11-01",
+          "maximum_gap": {
+            "start": "2016-11-11",
+            "end": "2016-12-08",
+            "days": 27
+          },
+          "last_fill": "2016-12-15",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2016-10-05",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": 90.9774,
+              "balance": 5090.9774,
+              "entry_ms": 1475688601280,
+              "exit_ms": 1475697934280,
+              "day_low": -9.435,
+              "equity_low": 4990.565
+            },
+            {
+              "date": "2016-10-06",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5182.4974,
+              "entry_ms": 1475773501060,
+              "exit_ms": 1475781075307,
+              "day_low": -31.72,
+              "equity_low": 5059.2574
+            },
+            {
+              "date": "2016-10-14",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -37.6216,
+              "balance": 5144.8758,
+              "entry_ms": 1476436501773,
+              "exit_ms": 1476438067523,
+              "day_low": -37.6216,
+              "equity_low": 5144.8758
+            },
+            {
+              "date": "2016-10-17",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.9419,
+              "balance": 5105.9338,
+              "entry_ms": 1476695701507,
+              "exit_ms": 1476702302993,
+              "day_low": -38.9419,
+              "equity_low": 5105.9338
+            },
+            {
+              "date": "2016-10-25",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": 72.154,
+              "balance": 5178.0878,
+              "entry_ms": 1477388701127,
+              "exit_ms": 1477400661353,
+              "day_low": -21.896,
+              "equity_low": 5084.0378
+            },
+            {
+              "date": "2016-10-27",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": 91.52,
+              "balance": 5269.6078,
+              "entry_ms": 1477589701193,
+              "exit_ms": 1477591870693,
+              "day_low": -12.064,
+              "equity_low": 5166.0238
+            },
+            {
+              "date": "2016-11-01",
+              "leg": "gold_london_breakout",
+              "lot": 0.17,
+              "pnl": 34.1613,
+              "balance": 5303.7691,
+              "entry_ms": 1478007001267,
+              "exit_ms": 1478012401013,
+              "day_low": -11.1437,
+              "equity_low": 5258.4641
+            },
+            {
+              "date": "2016-11-11",
+              "leg": "fade",
+              "lot": 0.2,
+              "pnl": -43.24,
+              "balance": 5260.5291,
+              "entry_ms": 1478884801553,
+              "exit_ms": 1478893077520,
+              "day_low": -43.24,
+              "equity_low": 5260.5291
+            },
+            {
+              "date": "2016-12-08",
+              "leg": "gold_london_breakout",
+              "lot": 0.22,
+              "pnl": -38.4733,
+              "balance": 5222.0558,
+              "entry_ms": 1481192101337,
+              "exit_ms": 1481192819833,
+              "day_low": -38.4733,
+              "equity_low": 5222.0558
+            },
+            {
+              "date": "2016-12-12",
+              "leg": "fade",
+              "lot": 0.51,
+              "pnl": -42.84,
+              "balance": 5179.2158,
+              "entry_ms": 1481564401107,
+              "exit_ms": 1481569259607,
+              "day_low": -42.84,
+              "equity_low": 5179.2158
+            },
+            {
+              "date": "2016-12-15",
+              "leg": "fade",
+              "lot": 0.52,
+              "pnl": -43.524,
+              "balance": 5135.6918,
+              "entry_ms": 1481821501033,
+              "exit_ms": 1481821564797,
+              "day_low": -43.524,
+              "equity_low": 5135.6918
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [
+          {
+            "date": "2016-12-08",
+            "leg": "gold_london_breakout",
+            "lot": 0.22,
+            "pnl": -38.4733,
+            "balance": 5222.0558,
+            "entry_ms": 1481192101337,
+            "exit_ms": 1481192819833,
+            "day_low": -38.4733,
+            "equity_low": 5222.0558
+          }
+        ],
+        "gold_commissions": 2.0916
+      }
+    }
+  },
+  "qualifies": false,
+  "provenance": {
+    "Q4-2016.json": "ff71f7781f5cb27c45f12b746e70eadff475834208ba16f72a1d574e4763b9da",
+    "NEWS-2016Q4.csv": "c4beb08931d96039c7624cc801648f87c5fe64571126cab05efaffe8d083a281",
+    "replay_london.py": "079230650fbb0f0120909659d7da48076084c2a78f74c188c2bca58cf40d95a8",
+    "PROTOCOL.md": "97417de37eb12c7558786ae3b6056aaf05b4d1723bb7f5aaf2a147b9d4d79429",
+    "collect.py": "d7cabd0320440ac4deb3c7e5d62f8c2dc9b8519f488d5675782f02fbf1522ae1"
+  }
+}

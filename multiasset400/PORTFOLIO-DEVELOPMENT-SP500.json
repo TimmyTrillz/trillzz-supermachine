@@ -1,0 +1,1171 @@
+{
+  "cohort": "development",
+  "leg": "sp500",
+  "ticks": 7410870,
+  "sources": [
+    {
+      "file": "202601.tkc",
+      "symbol": "US500",
+      "sha256": "f73c8a3e2de971c0a28e8f6cdb7f135e7741e1edb474cd5c2ab4903f1eec799a",
+      "blocks": 21,
+      "raw_records": 1717417,
+      "sessions": 20
+    },
+    {
+      "file": "202602.tkc",
+      "symbol": "US500",
+      "sha256": "235f6fb61fff98c5e3dc903946e18200e36bc8d32f54f2494f209adbf5509fad",
+      "blocks": 20,
+      "raw_records": 2762207,
+      "sessions": 19
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "US500",
+      "sha256": "9f608a03a3754cd0ff8fd50871f726cdb5f57ba5bd6f09595c5253e735c8b184",
+      "blocks": 22,
+      "raw_records": 3267536,
+      "sessions": 22
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "US500",
+      "sha256": "e6c552b249af4bc7ddc172d5485766b8dcb0dfadc0d748eff68da936560982ec",
+      "blocks": 22,
+      "raw_records": 1754013,
+      "sessions": 21
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "US500",
+      "sha256": "46a9dfd7dd3d8e2e0b4db753053657bc857f40e275251e72e42f6ac5ecd68814",
+      "blocks": 21,
+      "raw_records": 1632600,
+      "sessions": 20
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "US500",
+      "sha256": "4fa9d298093043c7f38da74ad0c4f02516febd025b68faace4adf73cef38c2fc",
+      "blocks": 22,
+      "raw_records": 2581124,
+      "sessions": 21
+    },
+    {
+      "file": "202607.tkc",
+      "symbol": "US500",
+      "sha256": "a56f1fab5bbaf69f5e5683da9da048bd64217481d0cdb7eb61cb6177c9202cbb",
+      "blocks": 23,
+      "raw_records": 2337184,
+      "sessions": 22
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "US500",
+      "sha256": "ad50f2fcb95cbc3b9588395db5f643c11b00c21b9c5b1e91d4476ed9d405bbbb",
+      "blocks": 21,
+      "raw_records": 1268907,
+      "sessions": 21
+    },
+    {
+      "file": "202609.tkc",
+      "symbol": "US500",
+      "sha256": "4eefb902e3333266c8c0f8070115a93899adf0f5f1cb682f46f3609d2618b63d",
+      "blocks": 22,
+      "raw_records": 1422585,
+      "sessions": 21
+    }
+  ],
+  "calendar": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f",
+  "protocol": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+  "days": [
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-19",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-16",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-03",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-19",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-03",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30"
+  ],
+  "status": {
+    "market_closed": 7,
+    "no_setup": 173,
+    "missing_signal_bars": 8,
+    "executable": 6
+  },
+  "day_log": [
+    {
+      "date": "2026-01-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-19",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-01-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-01-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-05",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-02-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-16",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-02-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-19",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-02-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-02-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-03-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-03",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-03-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-09",
+      "status": "executable",
+      "minute": 870
+    },
+    {
+      "date": "2026-03-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-19",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-26",
+      "status": "executable",
+      "minute": 855
+    },
+    {
+      "date": "2026-03-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-03-31",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-04-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-04-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-11",
+      "status": "executable",
+      "minute": 825
+    },
+    {
+      "date": "2026-05-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-19",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-25",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-05-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-05-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-05-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-19",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-06-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-06-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-06-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-07-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-07-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-07-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-07-31",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-03",
+      "status": "executable",
+      "minute": 810
+    },
+    {
+      "date": "2026-08-04",
+      "status": "executable",
+      "minute": 825
+    },
+    {
+      "date": "2026-08-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-19",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-08-31",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-07",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-09-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-21",
+      "status": "executable",
+      "minute": 855
+    },
+    {
+      "date": "2026-09-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2026-09-30",
+      "status": "no_setup"
+    }
+  ],
+  "stressed_fills": [
+    {
+      "date": "2026-03-09",
+      "leg": "sp500",
+      "minute": 870,
+      "stop": 73.72000000000003,
+      "pnl": -26.600000000014006,
+      "low": -154.80000000001382,
+      "risk": 831.264000000008,
+      "margin_per_lot": 6788.380000000002,
+      "fee": 0.0,
+      "spread": 0.4000000000005457,
+      "side": 1,
+      "entry_ms": 1773091801258,
+      "exit_ms": 1773096301420,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-03-26",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 14.635000000000014,
+      "pnl": -278.5999999999967,
+      "low": -278.5999999999967,
+      "risk": 169.51199999999506,
+      "margin_per_lot": 6487.52,
+      "fee": 0.0,
+      "spread": 0.3999999999996362,
+      "side": -1,
+      "entry_ms": 1774559701716,
+      "exit_ms": 1774563106739,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-11",
+      "leg": "sp500",
+      "minute": 825,
+      "stop": 14.754999999999882,
+      "pnl": -149.59999999999127,
+      "low": -149.59999999999127,
+      "risk": 170.8559999999936,
+      "margin_per_lot": 7435.1799999999985,
+      "fee": 0.0,
+      "spread": 0.3999999999996362,
+      "side": 1,
+      "entry_ms": 1778532302930,
+      "exit_ms": 1778536459110,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-08-03",
+      "leg": "sp500",
+      "minute": 810,
+      "stop": 12.09000000000142,
+      "pnl": 90.79999999999836,
+      "low": -7.100000000000364,
+      "risk": 139.60800000001842,
+      "margin_per_lot": 7595.410000000001,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1785789004070,
+      "exit_ms": 1785797101376,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-08-04",
+      "leg": "sp500",
+      "minute": 825,
+      "stop": 18.85,
+      "pnl": 71.800000000002,
+      "low": -131.09999999999673,
+      "risk": 215.32000000000255,
+      "margin_per_lot": 7748.910000000001,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1785876301473,
+      "exit_ms": 1785883501377,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-09-21",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 9.555000000000474,
+      "pnl": 93.80000000000018,
+      "low": -15.100000000002183,
+      "risk": 111.21600000000784,
+      "margin_per_lot": 7763.710000000001,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1790025304240,
+      "exit_ms": 1790030701209,
+      "quick": false,
+      "reason": "time"
+    }
+  ]
+}

@@ -1,0 +1,1083 @@
+{
+  "cohort": "2014",
+  "leg": "sp500",
+  "ticks": 472632,
+  "sources": [
+    {
+      "file": "SPXUSD_201401.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201401.csv",
+      "raw_records": 94500,
+      "sha256": "ba002f552b5cc1cffe48840b91cbb12102202e8b57de549adc844506bcad53e5"
+    },
+    {
+      "file": "SPXUSD_201402.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201402.csv",
+      "raw_records": 100466,
+      "sha256": "8bd7dd813f2359ef923d9b976d3633735d2fa18aaf61350ab7d029d79cf3c265"
+    },
+    {
+      "file": "SPXUSD_201403.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201403.csv",
+      "raw_records": 131782,
+      "sha256": "2e6b4d2cdafd485b34204915a3d16cac7a5687a15bcecae477fd848c9ca2216f"
+    },
+    {
+      "file": "SPXUSD_201404.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201404.csv",
+      "raw_records": 118040,
+      "sha256": "c58f2e0c1d74bd2f6d4c0030e125261701b6dfd7e38f8fbb3fa5e813d191b7f7"
+    },
+    {
+      "file": "SPXUSD_201405.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201405.csv",
+      "raw_records": 88645,
+      "sha256": "659976ab54e8240c3af8333653d18a21fd929ee5f1443947547012f936193dc0"
+    },
+    {
+      "file": "SPXUSD_201406.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201406.csv",
+      "raw_records": 70124,
+      "sha256": "43a031bf87e413dfce9d8f20770d42bba26593cd965673822a594f6ddcccafc8"
+    },
+    {
+      "file": "SPXUSD_201407.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201407.csv",
+      "raw_records": 86849,
+      "sha256": "dbc0d1108580e92a8a7d5bf86b195603654da786b859c24506c07adcce2324d2"
+    },
+    {
+      "file": "SPXUSD_201408.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201408.csv",
+      "raw_records": 100970,
+      "sha256": "e63669352085339a82e734965b2c5796b6d0970c8fc7f2f62a01b788123ee239"
+    },
+    {
+      "file": "SPXUSD_201409.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201409.csv",
+      "raw_records": 122849,
+      "sha256": "8ba0ea6bd38c76d9d7c193573f8d4a621bda897bd30c28be287a27c4028d44e7"
+    }
+  ],
+  "calendar": "8738e7187429220938dcf01caa2ea34df2d39848e9945794792ac77d9d6a02dd",
+  "protocol": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+  "days": [
+    "2014-01-02",
+    "2014-01-03",
+    "2014-01-06",
+    "2014-01-07",
+    "2014-01-08",
+    "2014-01-09",
+    "2014-01-10",
+    "2014-01-13",
+    "2014-01-14",
+    "2014-01-15",
+    "2014-01-16",
+    "2014-01-17",
+    "2014-01-20",
+    "2014-01-21",
+    "2014-01-22",
+    "2014-01-23",
+    "2014-01-24",
+    "2014-01-27",
+    "2014-01-28",
+    "2014-01-29",
+    "2014-01-30",
+    "2014-01-31",
+    "2014-02-03",
+    "2014-02-04",
+    "2014-02-05",
+    "2014-02-06",
+    "2014-02-07",
+    "2014-02-10",
+    "2014-02-11",
+    "2014-02-12",
+    "2014-02-13",
+    "2014-02-14",
+    "2014-02-17",
+    "2014-02-18",
+    "2014-02-19",
+    "2014-02-20",
+    "2014-02-21",
+    "2014-02-24",
+    "2014-02-25",
+    "2014-02-26",
+    "2014-02-27",
+    "2014-02-28",
+    "2014-03-03",
+    "2014-03-04",
+    "2014-03-05",
+    "2014-03-06",
+    "2014-03-07",
+    "2014-03-10",
+    "2014-03-11",
+    "2014-03-12",
+    "2014-03-13",
+    "2014-03-14",
+    "2014-03-17",
+    "2014-03-18",
+    "2014-03-19",
+    "2014-03-20",
+    "2014-03-21",
+    "2014-03-24",
+    "2014-03-25",
+    "2014-03-26",
+    "2014-03-27",
+    "2014-03-28",
+    "2014-03-31",
+    "2014-04-01",
+    "2014-04-02",
+    "2014-04-03",
+    "2014-04-04",
+    "2014-04-07",
+    "2014-04-08",
+    "2014-04-09",
+    "2014-04-10",
+    "2014-04-11",
+    "2014-04-14",
+    "2014-04-15",
+    "2014-04-16",
+    "2014-04-17",
+    "2014-04-18",
+    "2014-04-21",
+    "2014-04-22",
+    "2014-04-23",
+    "2014-04-24",
+    "2014-04-25",
+    "2014-04-28",
+    "2014-04-29",
+    "2014-04-30",
+    "2014-05-01",
+    "2014-05-02",
+    "2014-05-05",
+    "2014-05-06",
+    "2014-05-07",
+    "2014-05-08",
+    "2014-05-09",
+    "2014-05-12",
+    "2014-05-13",
+    "2014-05-14",
+    "2014-05-15",
+    "2014-05-16",
+    "2014-05-19",
+    "2014-05-20",
+    "2014-05-21",
+    "2014-05-22",
+    "2014-05-23",
+    "2014-05-26",
+    "2014-05-27",
+    "2014-05-28",
+    "2014-05-29",
+    "2014-05-30",
+    "2014-06-02",
+    "2014-06-03",
+    "2014-06-04",
+    "2014-06-05",
+    "2014-06-06",
+    "2014-06-09",
+    "2014-06-10",
+    "2014-06-11",
+    "2014-06-12",
+    "2014-06-13",
+    "2014-06-16",
+    "2014-06-17",
+    "2014-06-18",
+    "2014-06-19",
+    "2014-06-20",
+    "2014-06-23",
+    "2014-06-24",
+    "2014-06-25",
+    "2014-06-26",
+    "2014-06-27",
+    "2014-06-30",
+    "2014-07-01",
+    "2014-07-02",
+    "2014-07-03",
+    "2014-07-04",
+    "2014-07-07",
+    "2014-07-08",
+    "2014-07-09",
+    "2014-07-10",
+    "2014-07-11",
+    "2014-07-14",
+    "2014-07-15",
+    "2014-07-16",
+    "2014-07-17",
+    "2014-07-18",
+    "2014-07-21",
+    "2014-07-22",
+    "2014-07-23",
+    "2014-07-24",
+    "2014-07-25",
+    "2014-07-28",
+    "2014-07-29",
+    "2014-07-30",
+    "2014-07-31",
+    "2014-08-01",
+    "2014-08-04",
+    "2014-08-05",
+    "2014-08-06",
+    "2014-08-07",
+    "2014-08-08",
+    "2014-08-11",
+    "2014-08-12",
+    "2014-08-13",
+    "2014-08-14",
+    "2014-08-15",
+    "2014-08-18",
+    "2014-08-19",
+    "2014-08-20",
+    "2014-08-21",
+    "2014-08-22",
+    "2014-08-25",
+    "2014-08-26",
+    "2014-08-27",
+    "2014-08-28",
+    "2014-08-29",
+    "2014-09-01",
+    "2014-09-02",
+    "2014-09-03",
+    "2014-09-04",
+    "2014-09-05",
+    "2014-09-08",
+    "2014-09-09",
+    "2014-09-10",
+    "2014-09-11",
+    "2014-09-12",
+    "2014-09-15",
+    "2014-09-16",
+    "2014-09-17",
+    "2014-09-18",
+    "2014-09-19"
+  ],
+  "status": {
+    "market_closed": 7,
+    "missing_signal_bars": 130,
+    "no_setup": 32,
+    "missing_exit_quotes": 14,
+    "executable": 4
+  },
+  "day_log": [
+    {
+      "date": "2014-01-02",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-03",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-01-07",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-08",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-15",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-16",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-01-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-20",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-01-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-24",
+      "status": "executable",
+      "minute": 855
+    },
+    {
+      "date": "2014-01-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-01-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-01-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-01-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-01-31",
+      "status": "executable",
+      "minute": 840
+    },
+    {
+      "date": "2014-02-03",
+      "status": "executable",
+      "minute": 810
+    },
+    {
+      "date": "2014-02-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-02-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-02-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-02-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-02-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-02-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-17",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-02-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-02-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-02-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-03-04",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-05",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-07",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-11",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-03-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-03-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-03-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-20",
+      "status": "executable",
+      "minute": 810
+    },
+    {
+      "date": "2014-03-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-03-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-03-31",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-01",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-02",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-03",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-04",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-07",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-08",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-04-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-04-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-04-17",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-04-18",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-04-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-04-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-04-30",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-01",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-02",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-05",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-07",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-05-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-12",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-15",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-05-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-23",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-05-26",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-05-27",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-05-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-05-30",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-02",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-06-03",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-04",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-06-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-06-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-11",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-12",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-16",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-06-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-06-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-06-30",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-01",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-02",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-07-04",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-07-07",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-08",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-07-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-07-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-07-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-15",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-16",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-18",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-07-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-30",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-07-31",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-08-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-08-04",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-05",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-08-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-08-11",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-12",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-15",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-19",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-08-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-08-26",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-08-27",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-08-28",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-08-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-01",
+      "status": "market_closed"
+    },
+    {
+      "date": "2014-09-02",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2014-09-03",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-09-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-09-08",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2014-09-12",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-15",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-16",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2014-09-19",
+      "status": "missing_signal_bars"
+    }
+  ],
+  "stressed_fills": [
+    {
+      "date": "2014-01-24",
+      "leg": "sp500",
+      "minute": 855,
+      "stop": 6.2125,
+      "pnl": 29.000000000000455,
+      "low": -29.249999999999545,
+      "risk": 73.08,
+      "margin_per_lot": 1791.575,
+      "fee": 0.0,
+      "spread": 0.25,
+      "side": -1,
+      "entry_ms": 1390598101250,
+      "exit_ms": 1390603502587,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2014-01-31",
+      "leg": "sp500",
+      "minute": 840,
+      "stop": 6.5,
+      "pnl": -70.99999999999955,
+      "low": -70.99999999999955,
+      "risk": 76.3,
+      "margin_per_lot": 1786.175,
+      "fee": 0.0,
+      "spread": 0.25,
+      "side": 1,
+      "entry_ms": 1391202002823,
+      "exit_ms": 1391206791933,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2014-02-03",
+      "leg": "sp500",
+      "minute": 810,
+      "stop": 6.5,
+      "pnl": 39.000000000000455,
+      "low": -29.249999999999545,
+      "risk": 76.3,
+      "margin_per_lot": 1741.075,
+      "fee": 0.0,
+      "spread": 0.25,
+      "side": -1,
+      "entry_ms": 1391459403667,
+      "exit_ms": 1391467513760,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2014-03-20",
+      "leg": "sp500",
+      "minute": 810,
+      "stop": 5.2,
+      "pnl": -9.49999999999909,
+      "low": -18.49999999999909,
+      "risk": 65.24,
+      "margin_per_lot": 1872.1,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": 1,
+      "entry_ms": 1395347408147,
+      "exit_ms": 1395355503210,
+      "quick": false,
+      "reason": "time"
+    }
+  ]
+}

@@ -1,0 +1,2364 @@
+{
+  "year": 2018,
+  "dates": [
+    "2018-10-01",
+    "2018-10-02",
+    "2018-10-03",
+    "2018-10-04",
+    "2018-10-05",
+    "2018-10-08",
+    "2018-10-09",
+    "2018-10-10",
+    "2018-10-11",
+    "2018-10-12",
+    "2018-10-15",
+    "2018-10-16",
+    "2018-10-17",
+    "2018-10-18",
+    "2018-10-19",
+    "2018-10-22",
+    "2018-10-23",
+    "2018-10-24",
+    "2018-10-25",
+    "2018-10-26",
+    "2018-10-29",
+    "2018-10-30",
+    "2018-10-31",
+    "2018-11-01",
+    "2018-11-02",
+    "2018-11-05",
+    "2018-11-06",
+    "2018-11-07",
+    "2018-11-08",
+    "2018-11-09",
+    "2018-11-12",
+    "2018-11-13",
+    "2018-11-14",
+    "2018-11-15",
+    "2018-11-16",
+    "2018-11-19",
+    "2018-11-20",
+    "2018-11-21",
+    "2018-11-26",
+    "2018-11-27",
+    "2018-11-28",
+    "2018-11-29",
+    "2018-11-30",
+    "2018-12-03",
+    "2018-12-04",
+    "2018-12-06",
+    "2018-12-07",
+    "2018-12-10",
+    "2018-12-11",
+    "2018-12-12",
+    "2018-12-13",
+    "2018-12-14",
+    "2018-12-17",
+    "2018-12-18",
+    "2018-12-19",
+    "2018-12-20",
+    "2018-12-21",
+    "2018-12-26",
+    "2018-12-27",
+    "2018-12-28",
+    "2018-12-31"
+  ],
+  "logs": [
+    {
+      "date": "2018-10-01",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007236892765535427,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-02",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007298773168875539,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-03",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007294971305463848,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-04",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00659914192642536,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-10-05",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007812482024460191,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-08",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008117792171259557,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-09",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008299995336513896,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-10-10",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008190384990978917,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-11",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.010440566781032877,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-12",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.011822098374657586,
+      "outcomes": {
+        "drive": "blocked"
+      }
+    },
+    {
+      "date": "2018-10-15",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.013195934037231313,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-10-16",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.013157568897309709,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-17",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.013639050775691008,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-18",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.013714690166182522,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-10-19",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.0140141905465047,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-22",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.014007322121411953,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-10-23",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.014171226334954587,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-24",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.014119116871300023,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-25",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01506386363792579,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-10-26",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.015775087830311372,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-10-29",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.017018097109979664,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-10-30",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01693220202368878,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-10-31",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01710024638504682,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-01",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019485879857774002,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-02",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01918087504738026,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-11-05",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01927079379229688,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-06",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01923978065982371,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-07",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019310305427616838,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-11-08",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01956925659570079,
+      "outcomes": {
+        "drive": "blocked",
+        "fade": "blocked"
+      }
+    },
+    {
+      "date": "2018-11-09",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01814113203354008,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-12",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.017906114633306217,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-13",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019028303218758057,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-11-14",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.018587524241611086,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-11-15",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.018511292680548307,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-16",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.018578798561430052,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-11-19",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.0185825583910149,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-20",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.0197568367450822,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-11-21",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.020002360934655707,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-26",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019257047050181806,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-27",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019163103665464507,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-28",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.017833043202275963,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-11-29",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01894558788626488,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-11-30",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.018947511809823788,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-03",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.017182103214234877,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-04",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.017550348866048768,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-06",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019321075918775257,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-07",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019378945007330662,
+      "outcomes": {
+        "drive": "blocked"
+      }
+    },
+    {
+      "date": "2018-12-10",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.020614980160081064,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-11",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01938865005316577,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-12",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01944077324686674,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2018-12-13",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019343901328960487,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-14",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.018195356566754764,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-17",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019053935924424784,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-18",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.0195424364018545,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-19",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019068130109796466,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-20",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.019597482449498653,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-21",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.018549302512443223,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-26",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.01942117341490554,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-27",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.0211648741297422,
+      "outcomes": {}
+    },
+    {
+      "date": "2018-12-28",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.020820060998399927,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2018-12-31",
+      "state": "observed",
+      "route": "drive",
+      "prior_vol": 0.020774120949258706,
+      "outcomes": {
+        "drive": "clear"
+      }
+    }
+  ],
+  "source_files": [
+    {
+      "file": "NSXUSD_201808.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201808.csv",
+      "raw_records": 1288360,
+      "sha256": "2f27a2901ca945a7e6c340f501ab8c6c3df1ed13ce39e6f5305d940aa43be1d9"
+    },
+    {
+      "file": "NSXUSD_201809.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201809.csv",
+      "raw_records": 1171629,
+      "sha256": "7c7c1f5a92e5c93bd3f768fda5dfa60a8128582ebf0dc3a07571481a5b11cf7b"
+    },
+    {
+      "file": "NSXUSD_201810.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201810.csv",
+      "raw_records": 2414732,
+      "sha256": "a741a147071d48a082527f27a31da8a05f3fa1af848c8a3c48ea34f402eeb167"
+    },
+    {
+      "file": "NSXUSD_201811.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201811.csv",
+      "raw_records": 2152243,
+      "sha256": "77640c126572813ea0f4a231ec7aa6c3d4ca1d84e32df743bcabd39d61d1e962"
+    },
+    {
+      "file": "NSXUSD_201812.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201812.csv",
+      "raw_records": 3413610,
+      "sha256": "c25ace6081a58354b83bdc0307956797cf3332c816f14ce034e568847429df42"
+    }
+  ],
+  "ledger": {
+    "drive": [
+      {
+        "date": "2018-10-04",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.00659914192642536,
+        "pnl": -179.50000000000364,
+        "low": -181.200000000008,
+        "risk": 208.6,
+        "margin_per_lot": 7626.35,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1538672401340,
+        "exit_ms": 1538674362837,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-09",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.008299995336513896,
+        "pnl": 396.0,
+        "low": -163.50000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 7378.33,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1539104401453,
+        "exit_ms": 1539109236457,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-10-15",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.013195934037231313,
+        "pnl": 423.225,
+        "low": -153.8000000000011,
+        "risk": 222.45999999999998,
+        "margin_per_lot": 7145.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1539623701050,
+        "exit_ms": 1539626136797,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-10-18",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.013714690166182522,
+        "pnl": 396.0,
+        "low": -63.80000000000109,
+        "risk": 208.6,
+        "margin_per_lot": 7268.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1539882901170,
+        "exit_ms": 1539884136667,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-10-22",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.014007322121411953,
+        "pnl": -182.70000000000255,
+        "low": -188.50000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 7151.1799999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1540228501913,
+        "exit_ms": 1540229493410,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-25",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.01506386363792579,
+        "pnl": -288.7000000000062,
+        "low": -288.7000000000062,
+        "risk": 298.00500000000005,
+        "margin_per_lot": 6886.9299999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1540487701050,
+        "exit_ms": 1540488624797,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-29",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.017018097109979664,
+        "pnl": -202.00000000000364,
+        "low": -202.00000000000364,
+        "risk": 224.35,
+        "margin_per_lot": 6951.65,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1540834201143,
+        "exit_ms": 1540836213620,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-30",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.01693220202368878,
+        "pnl": 547.6679999999883,
+        "low": -8.500000000003638,
+        "risk": 285.81279999999396,
+        "margin_per_lot": 6723.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1540918801183,
+        "exit_ms": 1540919729667,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-02",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.01918087504738026,
+        "pnl": -249.8000000000011,
+        "low": -249.8000000000011,
+        "risk": 278.17720000000605,
+        "margin_per_lot": 7034.15,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1541178901300,
+        "exit_ms": 1541180075797,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-07",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.019310305427616838,
+        "pnl": 634.8375000000001,
+        "low": -118.50000000000364,
+        "risk": 329.19000000000005,
+        "margin_per_lot": 7116.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1541610901147,
+        "exit_ms": 1541617146380,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-13",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.019028303218758057,
+        "pnl": -448.7000000000062,
+        "low": -450.7000000000062,
+        "risk": 480.3144000000122,
+        "margin_per_lot": 6841.4299999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1542130201197,
+        "exit_ms": 1542130975447,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-14",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.018587524241611086,
+        "pnl": 831.7484999999763,
+        "low": -111.99999999999818,
+        "risk": 429.4355999999879,
+        "margin_per_lot": 6858.3,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": -1,
+        "entry_ms": 1542215701240,
+        "exit_ms": 1542228225960,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-16",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.018578798561430052,
+        "pnl": -277.200000000008,
+        "low": -278.700000000008,
+        "risk": 297.0772000000061,
+        "margin_per_lot": 6866.85,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1542387601080,
+        "exit_ms": 1542393672803,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-20",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.0197568367450822,
+        "pnl": -416.2000000000062,
+        "low": -440.7000000000062,
+        "risk": 498.345,
+        "margin_per_lot": 6452.679999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1542734101200,
+        "exit_ms": 1542734408437,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-29",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.01894558788626488,
+        "pnl": -233.70000000000618,
+        "low": -233.70000000000618,
+        "risk": 259.26,
+        "margin_per_lot": 6864.4299999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1543512601067,
+        "exit_ms": 1543512634567,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-12",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.01944077324686674,
+        "pnl": -235.20000000000255,
+        "low": -242.20000000000255,
+        "risk": 275.36279999999397,
+        "margin_per_lot": 6833.45,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": 1,
+        "entry_ms": 1544634901067,
+        "exit_ms": 1544636428067,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-28",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.020820060998399927,
+        "pnl": -435.2879999999923,
+        "low": -435.2879999999923,
+        "risk": 487.18557999999354,
+        "margin_per_lot": 6252.5856,
+        "fee": 0.0,
+        "spread": 1.2619999999997162,
+        "side": -1,
+        "entry_ms": 1546018201064,
+        "exit_ms": 1546020983268,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-31",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.020774120949258706,
+        "pnl": 396.0,
+        "low": -155.4439999999977,
+        "risk": 215.06799999999348,
+        "margin_per_lot": 6310.595600000001,
+        "fee": 0.0,
+        "spread": 0.9619999999995343,
+        "side": -1,
+        "entry_ms": 1546276501160,
+        "exit_ms": 1546281311973,
+        "quick": false,
+        "reason": "target"
+      }
+    ],
+    "fade": [
+      {
+        "date": "2018-10-22",
+        "leg": "fade",
+        "time": 625,
+        "prior_vol": 0.014007322121411953,
+        "pnl": -135.20000000000255,
+        "low": -139.70000000000255,
+        "risk": 154.17599999999103,
+        "margin_per_lot": 7160.7,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": 1,
+        "entry_ms": 1540229102910,
+        "exit_ms": 1540229951427,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-25",
+        "leg": "fade",
+        "time": 625,
+        "prior_vol": 0.01506386363792579,
+        "pnl": -257.200000000008,
+        "low": -261.00000000000364,
+        "risk": 295.589000000009,
+        "margin_per_lot": 6903.1,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1540488301047,
+        "exit_ms": 1540489260297,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-29",
+        "leg": "fade",
+        "time": 665,
+        "prior_vol": 0.017018097109979664,
+        "pnl": -623.9999999999945,
+        "low": -623.9999999999945,
+        "risk": 656.005999999991,
+        "margin_per_lot": 6978.45,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": 1,
+        "entry_ms": 1540836301137,
+        "exit_ms": 1540838885380,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-02",
+        "leg": "fade",
+        "time": 640,
+        "prior_vol": 0.01918087504738026,
+        "pnl": -413.7999999999993,
+        "low": -433.2999999999993,
+        "risk": 491.13080000000076,
+        "margin_per_lot": 7066.08,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1541180401047,
+        "exit_ms": 1541181833530,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-13",
+        "leg": "fade",
+        "time": 635,
+        "prior_vol": 0.019028303218758057,
+        "pnl": 821.3809999999852,
+        "low": -91.00000000000364,
+        "risk": 425.1575999999924,
+        "margin_per_lot": 6869.35,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1542130501430,
+        "exit_ms": 1542133129690,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-20",
+        "leg": "fade",
+        "time": 620,
+        "prior_vol": 0.0197568367450822,
+        "pnl": 1064.4562500000002,
+        "low": -12.749999999996362,
+        "risk": 552.405,
+        "margin_per_lot": 6493.775,
+        "fee": 0.0,
+        "spread": 0.75,
+        "side": 1,
+        "entry_ms": 1542734401200,
+        "exit_ms": 1542736511447,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-29",
+        "leg": "fade",
+        "time": 635,
+        "prior_vol": 0.01894558788626488,
+        "pnl": -244.00000000000364,
+        "low": -244.00000000000364,
+        "risk": 269.34000000000003,
+        "margin_per_lot": 6882.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1543512901050,
+        "exit_ms": 1543513753550,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-28",
+        "leg": "fade",
+        "time": 650,
+        "prior_vol": 0.020820060998399927,
+        "pnl": 603.6499999999978,
+        "low": -313.0200000000059,
+        "risk": 571.2438199999998,
+        "margin_per_lot": 6278.462,
+        "fee": 0.0,
+        "spread": 0.7600000000002183,
+        "side": 1,
+        "entry_ms": 1546019401208,
+        "exit_ms": 1546032601253,
+        "quick": false,
+        "reason": "time"
+      }
+    ],
+    "routed": [
+      {
+        "date": "2018-10-15",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.013195934037231313,
+        "pnl": 423.225,
+        "low": -153.8000000000011,
+        "risk": 222.45999999999998,
+        "margin_per_lot": 7145.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1539623701050,
+        "exit_ms": 1539626136797,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-10-18",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.013714690166182522,
+        "pnl": 396.0,
+        "low": -63.80000000000109,
+        "risk": 208.6,
+        "margin_per_lot": 7268.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1539882901170,
+        "exit_ms": 1539884136667,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-10-22",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.014007322121411953,
+        "pnl": -182.70000000000255,
+        "low": -188.50000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 7151.1799999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1540228501913,
+        "exit_ms": 1540229493410,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-25",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.01506386363792579,
+        "pnl": -288.7000000000062,
+        "low": -288.7000000000062,
+        "risk": 298.00500000000005,
+        "margin_per_lot": 6886.9299999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1540487701050,
+        "exit_ms": 1540488624797,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-29",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.017018097109979664,
+        "pnl": -202.00000000000364,
+        "low": -202.00000000000364,
+        "risk": 224.35,
+        "margin_per_lot": 6951.65,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1540834201143,
+        "exit_ms": 1540836213620,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-10-30",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.01693220202368878,
+        "pnl": 547.6679999999883,
+        "low": -8.500000000003638,
+        "risk": 285.81279999999396,
+        "margin_per_lot": 6723.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1540918801183,
+        "exit_ms": 1540919729667,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-02",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.01918087504738026,
+        "pnl": -249.8000000000011,
+        "low": -249.8000000000011,
+        "risk": 278.17720000000605,
+        "margin_per_lot": 7034.15,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1541178901300,
+        "exit_ms": 1541180075797,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-07",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.019310305427616838,
+        "pnl": 634.8375000000001,
+        "low": -118.50000000000364,
+        "risk": 329.19000000000005,
+        "margin_per_lot": 7116.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1541610901147,
+        "exit_ms": 1541617146380,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-13",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.019028303218758057,
+        "pnl": -448.7000000000062,
+        "low": -450.7000000000062,
+        "risk": 480.3144000000122,
+        "margin_per_lot": 6841.4299999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1542130201197,
+        "exit_ms": 1542130975447,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-14",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.018587524241611086,
+        "pnl": 831.7484999999763,
+        "low": -111.99999999999818,
+        "risk": 429.4355999999879,
+        "margin_per_lot": 6858.3,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": -1,
+        "entry_ms": 1542215701240,
+        "exit_ms": 1542228225960,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2018-11-16",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.018578798561430052,
+        "pnl": -277.200000000008,
+        "low": -278.700000000008,
+        "risk": 297.0772000000061,
+        "margin_per_lot": 6866.85,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1542387601080,
+        "exit_ms": 1542393672803,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-20",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.0197568367450822,
+        "pnl": -416.2000000000062,
+        "low": -440.7000000000062,
+        "risk": 498.345,
+        "margin_per_lot": 6452.679999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1542734101200,
+        "exit_ms": 1542734408437,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-11-29",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.01894558788626488,
+        "pnl": -233.70000000000618,
+        "low": -233.70000000000618,
+        "risk": 259.26,
+        "margin_per_lot": 6864.4299999999985,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1543512601067,
+        "exit_ms": 1543512634567,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-12",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.01944077324686674,
+        "pnl": -235.20000000000255,
+        "low": -242.20000000000255,
+        "risk": 275.36279999999397,
+        "margin_per_lot": 6833.45,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": 1,
+        "entry_ms": 1544634901067,
+        "exit_ms": 1544636428067,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-28",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.020820060998399927,
+        "pnl": -435.2879999999923,
+        "low": -435.2879999999923,
+        "risk": 487.18557999999354,
+        "margin_per_lot": 6252.5856,
+        "fee": 0.0,
+        "spread": 1.2619999999997162,
+        "side": -1,
+        "entry_ms": 1546018201064,
+        "exit_ms": 1546020983268,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2018-12-31",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.020774120949258706,
+        "pnl": 396.0,
+        "low": -155.4439999999977,
+        "risk": 215.06799999999348,
+        "margin_per_lot": 6310.595600000001,
+        "fee": 0.0,
+        "spread": 0.9619999999995343,
+        "side": -1,
+        "entry_ms": 1546276501160,
+        "exit_ms": 1546281311973,
+        "quick": false,
+        "reason": "target"
+      }
+    ]
+  },
+  "accounts": {
+    "drive": {
+      "0.01": {
+        "status": "sample_ended",
+        "start": "2018-10-01",
+        "end": "2018-12-31",
+        "outcome_date": "2018-12-31",
+        "stopped_leg": null,
+        "net": 170.79,
+        "lowest_equity": 4919.47,
+        "worst_intraday": -46.19,
+        "peak": 295.95,
+        "peak_date": "2018-11-14",
+        "maximum_gap": {
+          "start": "2018-12-12",
+          "end": "2018-12-28",
+          "days": 16
+        },
+        "last_fill": "2018-12-31",
+        "trade_days": 18,
+        "trades": [
+          {
+            "date": "2018-10-04",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -41.285,
+            "balance": 4958.715,
+            "entry_ms": 1538672401340,
+            "exit_ms": 1538674362837,
+            "day_low": -41.676,
+            "equity_low": 4958.324
+          },
+          {
+            "date": "2018-10-09",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": 95.04,
+            "balance": 5053.755,
+            "entry_ms": 1539104401453,
+            "exit_ms": 1539109236457,
+            "day_low": -39.24,
+            "equity_low": 4919.475
+          },
+          {
+            "date": "2018-10-15",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": 93.1095,
+            "balance": 5146.8645,
+            "entry_ms": 1539623701050,
+            "exit_ms": 1539626136797,
+            "day_low": -33.836,
+            "equity_low": 5019.919
+          },
+          {
+            "date": "2018-10-18",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5237.9445,
+            "entry_ms": 1539882901170,
+            "exit_ms": 1539884136667,
+            "day_low": -14.674,
+            "equity_low": 5132.1905
+          },
+          {
+            "date": "2018-10-22",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -43.848,
+            "balance": 5194.0965,
+            "entry_ms": 1540228501913,
+            "exit_ms": 1540229493410,
+            "day_low": -45.24,
+            "equity_low": 5192.7045
+          },
+          {
+            "date": "2018-10-25",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -46.192,
+            "balance": 5147.9045,
+            "entry_ms": 1540487701050,
+            "exit_ms": 1540488624797,
+            "day_low": -46.192,
+            "equity_low": 5147.9045
+          },
+          {
+            "date": "2018-10-29",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": -44.44,
+            "balance": 5103.4645,
+            "entry_ms": 1540834201143,
+            "exit_ms": 1540836213620,
+            "day_low": -44.44,
+            "equity_low": 5103.4645
+          },
+          {
+            "date": "2018-10-30",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": 93.1036,
+            "balance": 5196.5681,
+            "entry_ms": 1540918801183,
+            "exit_ms": 1540919729667,
+            "day_low": -1.445,
+            "equity_low": 5102.0195
+          },
+          {
+            "date": "2018-11-02",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": -42.466,
+            "balance": 5154.1021,
+            "entry_ms": 1541178901300,
+            "exit_ms": 1541180075797,
+            "day_low": -42.466,
+            "equity_low": 5154.1021
+          },
+          {
+            "date": "2018-11-07",
+            "leg": "drive",
+            "lot": 0.15,
+            "pnl": 95.2256,
+            "balance": 5249.3277,
+            "entry_ms": 1541610901147,
+            "exit_ms": 1541617146380,
+            "day_low": -17.775,
+            "equity_low": 5136.3271
+          },
+          {
+            "date": "2018-11-13",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -44.87,
+            "balance": 5204.4577,
+            "entry_ms": 1542130201197,
+            "exit_ms": 1542130975447,
+            "day_low": -45.07,
+            "equity_low": 5204.2577
+          },
+          {
+            "date": "2018-11-14",
+            "leg": "drive",
+            "lot": 0.11,
+            "pnl": 91.4923,
+            "balance": 5295.95,
+            "entry_ms": 1542215701240,
+            "exit_ms": 1542228225960,
+            "day_low": -12.32,
+            "equity_low": 5192.1377
+          },
+          {
+            "date": "2018-11-16",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -44.352,
+            "balance": 5251.598,
+            "entry_ms": 1542387601080,
+            "exit_ms": 1542393672803,
+            "day_low": -44.592,
+            "equity_low": 5251.358
+          },
+          {
+            "date": "2018-11-20",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -41.62,
+            "balance": 5209.978,
+            "entry_ms": 1542734101200,
+            "exit_ms": 1542734408437,
+            "day_low": -44.07,
+            "equity_low": 5207.528
+          },
+          {
+            "date": "2018-11-29",
+            "leg": "drive",
+            "lot": 0.19,
+            "pnl": -44.403,
+            "balance": 5165.575,
+            "entry_ms": 1543512601067,
+            "exit_ms": 1543512634567,
+            "day_low": -44.403,
+            "equity_low": 5165.575
+          },
+          {
+            "date": "2018-12-12",
+            "leg": "drive",
+            "lot": 0.18,
+            "pnl": -42.336,
+            "balance": 5123.239,
+            "entry_ms": 1544634901067,
+            "exit_ms": 1544636428067,
+            "day_low": -43.596,
+            "equity_low": 5121.979
+          },
+          {
+            "date": "2018-12-28",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -43.5288,
+            "balance": 5079.7102,
+            "entry_ms": 1546018201064,
+            "exit_ms": 1546020983268,
+            "day_low": -43.5288,
+            "equity_low": 5079.7102
+          },
+          {
+            "date": "2018-12-31",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5170.7902,
+            "entry_ms": 1546276501160,
+            "exit_ms": 1546281311973,
+            "day_low": -35.7521,
+            "equity_low": 5043.9581
+          }
+        ],
+        "skipped": []
+      },
+      "0.10": {
+        "status": "sample_ended",
+        "start": "2018-10-01",
+        "end": "2018-12-31",
+        "outcome_date": "2018-12-31",
+        "stopped_leg": null,
+        "net": 170.79,
+        "lowest_equity": 4919.47,
+        "worst_intraday": -46.19,
+        "peak": 295.95,
+        "peak_date": "2018-11-14",
+        "maximum_gap": {
+          "start": "2018-12-12",
+          "end": "2018-12-28",
+          "days": 16
+        },
+        "last_fill": "2018-12-31",
+        "trade_days": 18,
+        "trades": [
+          {
+            "date": "2018-10-04",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -41.285,
+            "balance": 4958.715,
+            "entry_ms": 1538672401340,
+            "exit_ms": 1538674362837,
+            "day_low": -41.676,
+            "equity_low": 4958.324
+          },
+          {
+            "date": "2018-10-09",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": 95.04,
+            "balance": 5053.755,
+            "entry_ms": 1539104401453,
+            "exit_ms": 1539109236457,
+            "day_low": -39.24,
+            "equity_low": 4919.475
+          },
+          {
+            "date": "2018-10-15",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": 93.1095,
+            "balance": 5146.8645,
+            "entry_ms": 1539623701050,
+            "exit_ms": 1539626136797,
+            "day_low": -33.836,
+            "equity_low": 5019.919
+          },
+          {
+            "date": "2018-10-18",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5237.9445,
+            "entry_ms": 1539882901170,
+            "exit_ms": 1539884136667,
+            "day_low": -14.674,
+            "equity_low": 5132.1905
+          },
+          {
+            "date": "2018-10-22",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -43.848,
+            "balance": 5194.0965,
+            "entry_ms": 1540228501913,
+            "exit_ms": 1540229493410,
+            "day_low": -45.24,
+            "equity_low": 5192.7045
+          },
+          {
+            "date": "2018-10-25",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -46.192,
+            "balance": 5147.9045,
+            "entry_ms": 1540487701050,
+            "exit_ms": 1540488624797,
+            "day_low": -46.192,
+            "equity_low": 5147.9045
+          },
+          {
+            "date": "2018-10-29",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": -44.44,
+            "balance": 5103.4645,
+            "entry_ms": 1540834201143,
+            "exit_ms": 1540836213620,
+            "day_low": -44.44,
+            "equity_low": 5103.4645
+          },
+          {
+            "date": "2018-10-30",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": 93.1036,
+            "balance": 5196.5681,
+            "entry_ms": 1540918801183,
+            "exit_ms": 1540919729667,
+            "day_low": -1.445,
+            "equity_low": 5102.0195
+          },
+          {
+            "date": "2018-11-02",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": -42.466,
+            "balance": 5154.1021,
+            "entry_ms": 1541178901300,
+            "exit_ms": 1541180075797,
+            "day_low": -42.466,
+            "equity_low": 5154.1021
+          },
+          {
+            "date": "2018-11-07",
+            "leg": "drive",
+            "lot": 0.15,
+            "pnl": 95.2256,
+            "balance": 5249.3277,
+            "entry_ms": 1541610901147,
+            "exit_ms": 1541617146380,
+            "day_low": -17.775,
+            "equity_low": 5136.3271
+          },
+          {
+            "date": "2018-11-13",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -44.87,
+            "balance": 5204.4577,
+            "entry_ms": 1542130201197,
+            "exit_ms": 1542130975447,
+            "day_low": -45.07,
+            "equity_low": 5204.2577
+          },
+          {
+            "date": "2018-11-14",
+            "leg": "drive",
+            "lot": 0.11,
+            "pnl": 91.4923,
+            "balance": 5295.95,
+            "entry_ms": 1542215701240,
+            "exit_ms": 1542228225960,
+            "day_low": -12.32,
+            "equity_low": 5192.1377
+          },
+          {
+            "date": "2018-11-16",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -44.352,
+            "balance": 5251.598,
+            "entry_ms": 1542387601080,
+            "exit_ms": 1542393672803,
+            "day_low": -44.592,
+            "equity_low": 5251.358
+          },
+          {
+            "date": "2018-11-20",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -41.62,
+            "balance": 5209.978,
+            "entry_ms": 1542734101200,
+            "exit_ms": 1542734408437,
+            "day_low": -44.07,
+            "equity_low": 5207.528
+          },
+          {
+            "date": "2018-11-29",
+            "leg": "drive",
+            "lot": 0.19,
+            "pnl": -44.403,
+            "balance": 5165.575,
+            "entry_ms": 1543512601067,
+            "exit_ms": 1543512634567,
+            "day_low": -44.403,
+            "equity_low": 5165.575
+          },
+          {
+            "date": "2018-12-12",
+            "leg": "drive",
+            "lot": 0.18,
+            "pnl": -42.336,
+            "balance": 5123.239,
+            "entry_ms": 1544634901067,
+            "exit_ms": 1544636428067,
+            "day_low": -43.596,
+            "equity_low": 5121.979
+          },
+          {
+            "date": "2018-12-28",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -43.5288,
+            "balance": 5079.7102,
+            "entry_ms": 1546018201064,
+            "exit_ms": 1546020983268,
+            "day_low": -43.5288,
+            "equity_low": 5079.7102
+          },
+          {
+            "date": "2018-12-31",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5170.7902,
+            "entry_ms": 1546276501160,
+            "exit_ms": 1546281311973,
+            "day_low": -35.7521,
+            "equity_low": 5043.9581
+          }
+        ],
+        "skipped": []
+      }
+    },
+    "fade": {
+      "0.01": {
+        "status": "sample_ended",
+        "start": "2018-10-01",
+        "end": "2018-12-31",
+        "outcome_date": "2018-12-31",
+        "stopped_leg": null,
+        "net": 21.05,
+        "lowest_equity": 4820.51,
+        "worst_intraday": -44.7,
+        "peak": 21.05,
+        "peak_date": "2018-12-28",
+        "maximum_gap": {
+          "start": "2018-11-29",
+          "end": "2018-12-28",
+          "days": 29
+        },
+        "last_fill": "2018-12-28",
+        "trade_days": 8,
+        "trades": [
+          {
+            "date": "2018-10-22",
+            "leg": "fade",
+            "lot": 0.32,
+            "pnl": -43.264,
+            "balance": 4956.736,
+            "entry_ms": 1540229102910,
+            "exit_ms": 1540229951427,
+            "day_low": -44.704,
+            "equity_low": 4955.296
+          },
+          {
+            "date": "2018-10-25",
+            "leg": "fade",
+            "lot": 0.16,
+            "pnl": -41.152,
+            "balance": 4915.584,
+            "entry_ms": 1540488301047,
+            "exit_ms": 1540489260297,
+            "day_low": -41.76,
+            "equity_low": 4914.976
+          },
+          {
+            "date": "2018-10-29",
+            "leg": "fade",
+            "lot": 0.07,
+            "pnl": -43.68,
+            "balance": 4871.904,
+            "entry_ms": 1540836301137,
+            "exit_ms": 1540838885380,
+            "day_low": -43.68,
+            "equity_low": 4871.904
+          },
+          {
+            "date": "2018-11-02",
+            "leg": "fade",
+            "lot": 0.1,
+            "pnl": -41.38,
+            "balance": 4830.524,
+            "entry_ms": 1541180401047,
+            "exit_ms": 1541181833530,
+            "day_low": -43.33,
+            "equity_low": 4828.574
+          },
+          {
+            "date": "2018-11-13",
+            "leg": "fade",
+            "lot": 0.11,
+            "pnl": 90.3519,
+            "balance": 4920.8759,
+            "entry_ms": 1542130501430,
+            "exit_ms": 1542133129690,
+            "day_low": -10.01,
+            "equity_low": 4820.514
+          },
+          {
+            "date": "2018-11-20",
+            "leg": "fade",
+            "lot": 0.09,
+            "pnl": 95.8011,
+            "balance": 5016.677,
+            "entry_ms": 1542734401200,
+            "exit_ms": 1542736511447,
+            "day_low": -1.1475,
+            "equity_low": 4919.7284
+          },
+          {
+            "date": "2018-11-29",
+            "leg": "fade",
+            "lot": 0.18,
+            "pnl": -43.92,
+            "balance": 4972.757,
+            "entry_ms": 1543512901050,
+            "exit_ms": 1543513753550,
+            "day_low": -43.92,
+            "equity_low": 4972.757
+          },
+          {
+            "date": "2018-12-28",
+            "leg": "fade",
+            "lot": 0.08,
+            "pnl": 48.292,
+            "balance": 5021.049,
+            "entry_ms": 1546019401208,
+            "exit_ms": 1546032601253,
+            "day_low": -25.0416,
+            "equity_low": 4947.7154
+          }
+        ],
+        "skipped": []
+      },
+      "0.10": {
+        "status": "sample_ended",
+        "start": "2018-10-01",
+        "end": "2018-12-31",
+        "outcome_date": "2018-12-31",
+        "stopped_leg": null,
+        "net": -79.36,
+        "lowest_equity": 4864.19,
+        "worst_intraday": -44.7,
+        "peak": 0.0,
+        "peak_date": "2018-10-01",
+        "maximum_gap": {
+          "start": "2018-11-29",
+          "end": "2018-12-31",
+          "days": 32
+        },
+        "last_fill": "2018-11-29",
+        "trade_days": 5,
+        "trades": [
+          {
+            "date": "2018-10-22",
+            "leg": "fade",
+            "lot": 0.32,
+            "pnl": -43.264,
+            "balance": 4956.736,
+            "entry_ms": 1540229102910,
+            "exit_ms": 1540229951427,
+            "day_low": -44.704,
+            "equity_low": 4955.296
+          },
+          {
+            "date": "2018-10-25",
+            "leg": "fade",
+            "lot": 0.16,
+            "pnl": -41.152,
+            "balance": 4915.584,
+            "entry_ms": 1540488301047,
+            "exit_ms": 1540489260297,
+            "day_low": -41.76,
+            "equity_low": 4914.976
+          },
+          {
+            "date": "2018-11-02",
+            "leg": "fade",
+            "lot": 0.1,
+            "pnl": -41.38,
+            "balance": 4874.204,
+            "entry_ms": 1541180401047,
+            "exit_ms": 1541181833530,
+            "day_low": -43.33,
+            "equity_low": 4872.254
+          },
+          {
+            "date": "2018-11-13",
+            "leg": "fade",
+            "lot": 0.11,
+            "pnl": 90.3519,
+            "balance": 4964.5559,
+            "entry_ms": 1542130501430,
+            "exit_ms": 1542133129690,
+            "day_low": -10.01,
+            "equity_low": 4864.194
+          },
+          {
+            "date": "2018-11-29",
+            "leg": "fade",
+            "lot": 0.18,
+            "pnl": -43.92,
+            "balance": 4920.6359,
+            "entry_ms": 1543512901050,
+            "exit_ms": 1543513753550,
+            "day_low": -43.92,
+            "equity_low": 4920.6359
+          }
+        ],
+        "skipped": [
+          {
+            "date": "2018-10-29",
+            "leg": "fade",
+            "reason": "below_minimum_volume",
+            "budget": 50.0,
+            "minimum_risk": 65.6006
+          },
+          {
+            "date": "2018-11-20",
+            "leg": "fade",
+            "reason": "below_minimum_volume",
+            "budget": 50.0,
+            "minimum_risk": 55.2405
+          },
+          {
+            "date": "2018-12-28",
+            "leg": "fade",
+            "reason": "below_minimum_volume",
+            "budget": 50.0,
+            "minimum_risk": 57.1244
+          }
+        ]
+      }
+    },
+    "routed": {
+      "0.01": {
+        "status": "sample_ended",
+        "start": "2018-10-01",
+        "end": "2018-12-31",
+        "outcome_date": "2018-12-31",
+        "stopped_leg": null,
+        "net": 117.04,
+        "lowest_equity": 4966.16,
+        "worst_intraday": -46.19,
+        "peak": 242.19,
+        "peak_date": "2018-11-14",
+        "maximum_gap": {
+          "start": "2018-12-12",
+          "end": "2018-12-28",
+          "days": 16
+        },
+        "last_fill": "2018-12-31",
+        "trade_days": 16,
+        "trades": [
+          {
+            "date": "2018-10-15",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": 93.1095,
+            "balance": 5093.1095,
+            "entry_ms": 1539623701050,
+            "exit_ms": 1539626136797,
+            "day_low": -33.836,
+            "equity_low": 4966.164
+          },
+          {
+            "date": "2018-10-18",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5184.1895,
+            "entry_ms": 1539882901170,
+            "exit_ms": 1539884136667,
+            "day_low": -14.674,
+            "equity_low": 5078.4355
+          },
+          {
+            "date": "2018-10-22",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -43.848,
+            "balance": 5140.3415,
+            "entry_ms": 1540228501913,
+            "exit_ms": 1540229493410,
+            "day_low": -45.24,
+            "equity_low": 5138.9495
+          },
+          {
+            "date": "2018-10-25",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -46.192,
+            "balance": 5094.1495,
+            "entry_ms": 1540487701050,
+            "exit_ms": 1540488624797,
+            "day_low": -46.192,
+            "equity_low": 5094.1495
+          },
+          {
+            "date": "2018-10-29",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": -44.44,
+            "balance": 5049.7095,
+            "entry_ms": 1540834201143,
+            "exit_ms": 1540836213620,
+            "day_low": -44.44,
+            "equity_low": 5049.7095
+          },
+          {
+            "date": "2018-10-30",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": 93.1036,
+            "balance": 5142.8131,
+            "entry_ms": 1540918801183,
+            "exit_ms": 1540919729667,
+            "day_low": -1.445,
+            "equity_low": 5048.2645
+          },
+          {
+            "date": "2018-11-02",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": -42.466,
+            "balance": 5100.3471,
+            "entry_ms": 1541178901300,
+            "exit_ms": 1541180075797,
+            "day_low": -42.466,
+            "equity_low": 5100.3471
+          },
+          {
+            "date": "2018-11-07",
+            "leg": "drive",
+            "lot": 0.15,
+            "pnl": 95.2256,
+            "balance": 5195.5727,
+            "entry_ms": 1541610901147,
+            "exit_ms": 1541617146380,
+            "day_low": -17.775,
+            "equity_low": 5082.5721
+          },
+          {
+            "date": "2018-11-13",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -44.87,
+            "balance": 5150.7027,
+            "entry_ms": 1542130201197,
+            "exit_ms": 1542130975447,
+            "day_low": -45.07,
+            "equity_low": 5150.5027
+          },
+          {
+            "date": "2018-11-14",
+            "leg": "drive",
+            "lot": 0.11,
+            "pnl": 91.4923,
+            "balance": 5242.195,
+            "entry_ms": 1542215701240,
+            "exit_ms": 1542228225960,
+            "day_low": -12.32,
+            "equity_low": 5138.3827
+          },
+          {
+            "date": "2018-11-16",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -44.352,
+            "balance": 5197.843,
+            "entry_ms": 1542387601080,
+            "exit_ms": 1542393672803,
+            "day_low": -44.592,
+            "equity_low": 5197.603
+          },
+          {
+            "date": "2018-11-20",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -41.62,
+            "balance": 5156.223,
+            "entry_ms": 1542734101200,
+            "exit_ms": 1542734408437,
+            "day_low": -44.07,
+            "equity_low": 5153.773
+          },
+          {
+            "date": "2018-11-29",
+            "leg": "drive",
+            "lot": 0.19,
+            "pnl": -44.403,
+            "balance": 5111.82,
+            "entry_ms": 1543512601067,
+            "exit_ms": 1543512634567,
+            "day_low": -44.403,
+            "equity_low": 5111.82
+          },
+          {
+            "date": "2018-12-12",
+            "leg": "drive",
+            "lot": 0.18,
+            "pnl": -42.336,
+            "balance": 5069.484,
+            "entry_ms": 1544634901067,
+            "exit_ms": 1544636428067,
+            "day_low": -43.596,
+            "equity_low": 5068.224
+          },
+          {
+            "date": "2018-12-28",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -43.5288,
+            "balance": 5025.9552,
+            "entry_ms": 1546018201064,
+            "exit_ms": 1546020983268,
+            "day_low": -43.5288,
+            "equity_low": 5025.9552
+          },
+          {
+            "date": "2018-12-31",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5117.0352,
+            "entry_ms": 1546276501160,
+            "exit_ms": 1546281311973,
+            "day_low": -35.7521,
+            "equity_low": 4990.2031
+          }
+        ],
+        "skipped": []
+      },
+      "0.10": {
+        "status": "sample_ended",
+        "start": "2018-10-01",
+        "end": "2018-12-31",
+        "outcome_date": "2018-12-31",
+        "stopped_leg": null,
+        "net": 117.04,
+        "lowest_equity": 4966.16,
+        "worst_intraday": -46.19,
+        "peak": 242.19,
+        "peak_date": "2018-11-14",
+        "maximum_gap": {
+          "start": "2018-12-12",
+          "end": "2018-12-28",
+          "days": 16
+        },
+        "last_fill": "2018-12-31",
+        "trade_days": 16,
+        "trades": [
+          {
+            "date": "2018-10-15",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": 93.1095,
+            "balance": 5093.1095,
+            "entry_ms": 1539623701050,
+            "exit_ms": 1539626136797,
+            "day_low": -33.836,
+            "equity_low": 4966.164
+          },
+          {
+            "date": "2018-10-18",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5184.1895,
+            "entry_ms": 1539882901170,
+            "exit_ms": 1539884136667,
+            "day_low": -14.674,
+            "equity_low": 5078.4355
+          },
+          {
+            "date": "2018-10-22",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -43.848,
+            "balance": 5140.3415,
+            "entry_ms": 1540228501913,
+            "exit_ms": 1540229493410,
+            "day_low": -45.24,
+            "equity_low": 5138.9495
+          },
+          {
+            "date": "2018-10-25",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -46.192,
+            "balance": 5094.1495,
+            "entry_ms": 1540487701050,
+            "exit_ms": 1540488624797,
+            "day_low": -46.192,
+            "equity_low": 5094.1495
+          },
+          {
+            "date": "2018-10-29",
+            "leg": "drive",
+            "lot": 0.22,
+            "pnl": -44.44,
+            "balance": 5049.7095,
+            "entry_ms": 1540834201143,
+            "exit_ms": 1540836213620,
+            "day_low": -44.44,
+            "equity_low": 5049.7095
+          },
+          {
+            "date": "2018-10-30",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": 93.1036,
+            "balance": 5142.8131,
+            "entry_ms": 1540918801183,
+            "exit_ms": 1540919729667,
+            "day_low": -1.445,
+            "equity_low": 5048.2645
+          },
+          {
+            "date": "2018-11-02",
+            "leg": "drive",
+            "lot": 0.17,
+            "pnl": -42.466,
+            "balance": 5100.3471,
+            "entry_ms": 1541178901300,
+            "exit_ms": 1541180075797,
+            "day_low": -42.466,
+            "equity_low": 5100.3471
+          },
+          {
+            "date": "2018-11-07",
+            "leg": "drive",
+            "lot": 0.15,
+            "pnl": 95.2256,
+            "balance": 5195.5727,
+            "entry_ms": 1541610901147,
+            "exit_ms": 1541617146380,
+            "day_low": -17.775,
+            "equity_low": 5082.5721
+          },
+          {
+            "date": "2018-11-13",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -44.87,
+            "balance": 5150.7027,
+            "entry_ms": 1542130201197,
+            "exit_ms": 1542130975447,
+            "day_low": -45.07,
+            "equity_low": 5150.5027
+          },
+          {
+            "date": "2018-11-14",
+            "leg": "drive",
+            "lot": 0.11,
+            "pnl": 91.4923,
+            "balance": 5242.195,
+            "entry_ms": 1542215701240,
+            "exit_ms": 1542228225960,
+            "day_low": -12.32,
+            "equity_low": 5138.3827
+          },
+          {
+            "date": "2018-11-16",
+            "leg": "drive",
+            "lot": 0.16,
+            "pnl": -44.352,
+            "balance": 5197.843,
+            "entry_ms": 1542387601080,
+            "exit_ms": 1542393672803,
+            "day_low": -44.592,
+            "equity_low": 5197.603
+          },
+          {
+            "date": "2018-11-20",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -41.62,
+            "balance": 5156.223,
+            "entry_ms": 1542734101200,
+            "exit_ms": 1542734408437,
+            "day_low": -44.07,
+            "equity_low": 5153.773
+          },
+          {
+            "date": "2018-11-29",
+            "leg": "drive",
+            "lot": 0.19,
+            "pnl": -44.403,
+            "balance": 5111.82,
+            "entry_ms": 1543512601067,
+            "exit_ms": 1543512634567,
+            "day_low": -44.403,
+            "equity_low": 5111.82
+          },
+          {
+            "date": "2018-12-12",
+            "leg": "drive",
+            "lot": 0.18,
+            "pnl": -42.336,
+            "balance": 5069.484,
+            "entry_ms": 1544634901067,
+            "exit_ms": 1544636428067,
+            "day_low": -43.596,
+            "equity_low": 5068.224
+          },
+          {
+            "date": "2018-12-28",
+            "leg": "drive",
+            "lot": 0.1,
+            "pnl": -43.5288,
+            "balance": 5025.9552,
+            "entry_ms": 1546018201064,
+            "exit_ms": 1546020983268,
+            "day_low": -43.5288,
+            "equity_low": 5025.9552
+          },
+          {
+            "date": "2018-12-31",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 5117.0352,
+            "entry_ms": 1546276501160,
+            "exit_ms": 1546281311973,
+            "day_low": -35.7521,
+            "equity_low": 4990.2031
+          }
+        ],
+        "skipped": []
+      }
+    }
+  },
+  "routes": {
+    "fade": 8,
+    "drive": 53
+  },
+  "qualifies": true,
+  "provenance": {
+    "PROTOCOL.md": "655cfc148cd70dcea038072e8f8688acf0b4445a5d5ea2d35680e9b9469d38c2",
+    "replay_regime.py": "2837fc882517f08bd452b2329a7c7936e5f2bdc344bb0a449101a8853aba37c3",
+    "NEWS-2018Q4.csv": "4ff2cb9cca2b4ccb0590a5840d0914098a790ca8c0d7899450f358dfb89ea775",
+    "collect.py": "58a036f0119d07bc631a636b6a7ebe4f5010272485dfffd01ccc5a6f0439bc19"
+  }
+}

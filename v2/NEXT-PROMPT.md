@@ -1,0 +1,7 @@
+# Copy-paste prompt for the next experiment
+
+Continue the EUR/USD MT5 research project. Read v2/RESULTS.md and v2/PROTOCOL.md. Keep v1 and both v2 candidates archived. The pullback earned just $9.31 before commission across 80 development trades and lost $93.87 after commission. Its short-only result changed sign between native MT5 and raw-tick replay. The failed-breakout reversal lost money before fees.
+
+Run one preregistered experiment on a different signal. Define an H1 trend filter using completed bars, then test an M15 pullback that resumes that trend. State the market rationale and exact symmetric long/short rules, holding window, stops and exits before running it. Use the same $12.50 risk budget, calendar buffer, bid/ask data, and baseline and stressed costs. Test the registered rules once. Tag direction and exit reason for diagnosis. Compare gross edge, net expectancy, profit factor, drawdown and the contribution of the five largest trades against v2. Check whether trade frequency makes 100 independent validation fills feasible.
+
+Use development data for diagnostics. Keep November 2026 onward sealed until the new rules are frozen and there is enough data for the original final gates. Reconcile representative fills against native MT5. Only run the sequential Stellar Lite and funded payout simulations if the strategy clears the frozen edge screen. Deliver the logs and a decision, then include the next copy-paste prompt based on the results.

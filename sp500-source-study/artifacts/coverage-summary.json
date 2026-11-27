@@ -1,0 +1,72 @@
+{
+  "symbol": "USA500IDXUSD",
+  "sealed_from": "2026-11-01",
+  "overall": {
+    "scheduled": 961,
+    "fx_endpoints": 955,
+    "index_file_status": {
+      "file_unavailable": 961
+    },
+    "verified_synchronized": 0,
+    "unknown_synchronization": 955,
+    "synchronized_rate_lower_bound": 0.0,
+    "synchronized_rate_upper_bound": 0.9937565036420395,
+    "floor": 0.9,
+    "gate": "unverified"
+  },
+  "years": {
+    "2023": {
+      "scheduled": 250,
+      "fx_endpoints": 249,
+      "index_file_status": {
+        "file_unavailable": 250
+      },
+      "verified_synchronized": 0,
+      "unknown_synchronization": 249,
+      "synchronized_rate_lower_bound": 0.0,
+      "synchronized_rate_upper_bound": 0.996,
+      "floor": 0.85,
+      "gate": "unverified"
+    },
+    "2024": {
+      "scheduled": 252,
+      "fx_endpoints": 249,
+      "index_file_status": {
+        "file_unavailable": 252
+      },
+      "verified_synchronized": 0,
+      "unknown_synchronization": 249,
+      "synchronized_rate_lower_bound": 0.0,
+      "synchronized_rate_upper_bound": 0.9880952380952381,
+      "floor": 0.85,
+      "gate": "unverified"
+    },
+    "2025": {
+      "scheduled": 250,
+      "fx_endpoints": 249,
+      "index_file_status": {
+        "file_unavailable": 250
+      },
+      "verified_synchronized": 0,
+      "unknown_synchronization": 249,
+      "synchronized_rate_lower_bound": 0.0,
+      "synchronized_rate_upper_bound": 0.996,
+      "floor": 0.85,
+      "gate": "unverified"
+    },
+    "2026": {
+      "scheduled": 209,
+      "fx_endpoints": 208,
+      "index_file_status": {
+        "file_unavailable": 209
+      },
+      "verified_synchronized": 0,
+      "unknown_synchronization": 208,
+      "synchronized_rate_lower_bound": 0.0,
+      "synchronized_rate_upper_bound": 0.9952153110047847,
+      "floor": 0.85,
+      "gate": "unverified"
+    }
+  },
+  "coverage_gate_passed": false
+}

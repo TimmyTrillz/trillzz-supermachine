@@ -1,0 +1,1042 @@
+{
+  "cohort": "2015",
+  "leg": "sp500",
+  "ticks": 972308,
+  "sources": [
+    {
+      "file": "SPXUSD_201501.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201501.csv",
+      "raw_records": 281754,
+      "sha256": "9a827ce375643a68fb192ffb8d280f767c19081fd2116ea33bcc105c745184a1"
+    },
+    {
+      "file": "SPXUSD_201502.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201502.csv",
+      "raw_records": 167642,
+      "sha256": "f635e5163cee6e24cfade8f00798111b7ddc995fe0ffd8ebf5a6df2af9ee7087"
+    },
+    {
+      "file": "SPXUSD_201503.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201503.csv",
+      "raw_records": 169572,
+      "sha256": "cbd220ccae22f8042eae0f7a583f735e8faecc11255278714bcdacb8f98f00f2"
+    },
+    {
+      "file": "SPXUSD_201504.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201504.csv",
+      "raw_records": 151408,
+      "sha256": "265fa192b50ca0fe641a58548fe9f9ea89984208bf4115a26f509f159dcb4dd3"
+    },
+    {
+      "file": "SPXUSD_201505.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201505.csv",
+      "raw_records": 132160,
+      "sha256": "4aaa7b8b2c5aacae4cf17720410608930ec0e036c69a5dcd26cd93f89432f834"
+    },
+    {
+      "file": "SPXUSD_201506.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201506.csv",
+      "raw_records": 194481,
+      "sha256": "a9b7024c628c03eed09463c625c89b6e34c4a34d13b89d79413a3cd7bc66c862"
+    },
+    {
+      "file": "SPXUSD_201507.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201507.csv",
+      "raw_records": 154503,
+      "sha256": "79a018427321b30f783c90975a2d7ef5181a929216d6aa6104fd9756a91a4b6b"
+    },
+    {
+      "file": "SPXUSD_201508.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201508.csv",
+      "raw_records": 368695,
+      "sha256": "a4993488e58782a0faef891db8cb6b45eed6c31be332f8982e1061fcdc1c7158"
+    },
+    {
+      "file": "SPXUSD_201509.zip",
+      "member": "DAT_ASCII_SPXUSD_T_201509.csv",
+      "raw_records": 452702,
+      "sha256": "e30f4e55fd157d454c72f4439936c13d70ae3baf7d0d64ecfb7fa21b086fda42"
+    }
+  ],
+  "calendar": "73f97a35127df585b4a1ded09abd76a24473cdc527a2b428d8ce5819d5f1b1a8",
+  "protocol": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+  "days": [
+    "2015-01-02",
+    "2015-01-05",
+    "2015-01-06",
+    "2015-01-07",
+    "2015-01-08",
+    "2015-01-09",
+    "2015-01-12",
+    "2015-01-13",
+    "2015-01-14",
+    "2015-01-15",
+    "2015-01-16",
+    "2015-01-19",
+    "2015-01-20",
+    "2015-01-21",
+    "2015-01-22",
+    "2015-01-23",
+    "2015-01-26",
+    "2015-01-27",
+    "2015-01-28",
+    "2015-01-29",
+    "2015-01-30",
+    "2015-02-02",
+    "2015-02-03",
+    "2015-02-04",
+    "2015-02-05",
+    "2015-02-06",
+    "2015-02-09",
+    "2015-02-10",
+    "2015-02-11",
+    "2015-02-12",
+    "2015-02-13",
+    "2015-02-16",
+    "2015-02-17",
+    "2015-02-18",
+    "2015-02-19",
+    "2015-02-20",
+    "2015-02-23",
+    "2015-02-24",
+    "2015-02-25",
+    "2015-02-26",
+    "2015-02-27",
+    "2015-03-02",
+    "2015-03-03",
+    "2015-03-04",
+    "2015-03-05",
+    "2015-03-06",
+    "2015-03-09",
+    "2015-03-10",
+    "2015-03-11",
+    "2015-03-12",
+    "2015-03-13",
+    "2015-03-16",
+    "2015-03-17",
+    "2015-03-18",
+    "2015-03-19",
+    "2015-03-20",
+    "2015-03-23",
+    "2015-03-24",
+    "2015-03-25",
+    "2015-03-26",
+    "2015-03-27",
+    "2015-03-30",
+    "2015-03-31",
+    "2015-04-01",
+    "2015-04-02",
+    "2015-04-03",
+    "2015-04-06",
+    "2015-04-07",
+    "2015-04-08",
+    "2015-04-09",
+    "2015-04-10",
+    "2015-04-13",
+    "2015-04-14",
+    "2015-04-15",
+    "2015-04-16",
+    "2015-04-17",
+    "2015-04-20",
+    "2015-04-21",
+    "2015-04-22",
+    "2015-04-23",
+    "2015-04-24",
+    "2015-04-27",
+    "2015-04-28",
+    "2015-04-29",
+    "2015-04-30",
+    "2015-05-01",
+    "2015-05-04",
+    "2015-05-05",
+    "2015-05-06",
+    "2015-05-07",
+    "2015-05-08",
+    "2015-05-11",
+    "2015-05-12",
+    "2015-05-13",
+    "2015-05-14",
+    "2015-05-15",
+    "2015-05-18",
+    "2015-05-19",
+    "2015-05-20",
+    "2015-05-21",
+    "2015-05-22",
+    "2015-05-25",
+    "2015-05-26",
+    "2015-05-27",
+    "2015-05-28",
+    "2015-05-29",
+    "2015-06-01",
+    "2015-06-02",
+    "2015-06-03",
+    "2015-06-04",
+    "2015-06-05",
+    "2015-06-08",
+    "2015-06-09",
+    "2015-06-10",
+    "2015-06-11",
+    "2015-06-12",
+    "2015-06-15",
+    "2015-06-16",
+    "2015-06-17",
+    "2015-06-18",
+    "2015-06-19",
+    "2015-06-22",
+    "2015-06-23",
+    "2015-06-24",
+    "2015-06-25",
+    "2015-06-26",
+    "2015-06-29",
+    "2015-06-30",
+    "2015-07-01",
+    "2015-07-02",
+    "2015-07-03",
+    "2015-07-06",
+    "2015-07-07",
+    "2015-07-08",
+    "2015-07-09",
+    "2015-07-10",
+    "2015-07-13",
+    "2015-07-14",
+    "2015-07-15",
+    "2015-07-16",
+    "2015-07-17",
+    "2015-07-20",
+    "2015-07-21",
+    "2015-07-22",
+    "2015-07-23",
+    "2015-07-24",
+    "2015-07-27",
+    "2015-07-28",
+    "2015-07-29",
+    "2015-07-30",
+    "2015-07-31",
+    "2015-08-03",
+    "2015-08-04",
+    "2015-08-05",
+    "2015-08-06",
+    "2015-08-07",
+    "2015-08-10",
+    "2015-08-11",
+    "2015-08-12",
+    "2015-08-13",
+    "2015-08-14",
+    "2015-08-17",
+    "2015-08-18",
+    "2015-08-19",
+    "2015-08-20",
+    "2015-08-21",
+    "2015-08-24",
+    "2015-08-25",
+    "2015-08-26",
+    "2015-08-27",
+    "2015-08-28",
+    "2015-08-31",
+    "2015-09-01",
+    "2015-09-02",
+    "2015-09-03",
+    "2015-09-04",
+    "2015-09-07",
+    "2015-09-08",
+    "2015-09-09",
+    "2015-09-10",
+    "2015-09-11",
+    "2015-09-14",
+    "2015-09-15",
+    "2015-09-16",
+    "2015-09-17",
+    "2015-09-18"
+  ],
+  "status": {
+    "market_closed": 6,
+    "no_setup": 96,
+    "executable": 2,
+    "missing_signal_bars": 76,
+    "missing_exit_quotes": 6
+  },
+  "day_log": [
+    {
+      "date": "2015-01-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-05",
+      "status": "executable",
+      "minute": 885
+    },
+    {
+      "date": "2015-01-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-08",
+      "status": "executable",
+      "minute": 885
+    },
+    {
+      "date": "2015-01-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-19",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-01-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-01-23",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-01-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-16",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-02-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-19",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-02-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-02-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-02-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-02-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-02",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-04",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-06",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-16",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-18",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-19",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-03-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-03-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-30",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-31",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-02",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-04-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-08",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-16",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-22",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-04-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-04-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-01",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-04",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-11",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-12",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-22",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-05-25",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-05-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-01",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-06-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-05",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-16",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-18",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-06-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-22",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-06-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-24",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-25",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-06-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-29",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-06-30",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-07-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-07-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-07-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-07-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-07-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-07-09",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-13",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-07-16",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-21",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-23",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-27",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-28",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-30",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-31",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-03",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-05",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-07",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-10",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-11",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-12",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-13",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-14",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-18",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-20",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-21",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-25",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-26",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-27",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-28",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-08-31",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-09-01",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-02",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-03",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-04",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-07",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-09-08",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-09",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-10",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-11",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-14",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-15",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-16",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-09-17",
+      "status": "no_setup"
+    },
+    {
+      "date": "2015-09-18",
+      "status": "missing_signal_bars"
+    }
+  ],
+  "stressed_fills": [
+    {
+      "date": "2015-01-05",
+      "leg": "sp500",
+      "minute": 885,
+      "stop": 7.4750000000000005,
+      "pnl": -60.999999999999545,
+      "low": -74.24999999999955,
+      "risk": 87.22,
+      "margin_per_lot": 2010.075,
+      "fee": 0.0,
+      "spread": 0.25,
+      "side": -1,
+      "entry_ms": 1420494302653,
+      "exit_ms": 1420497907400,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-01-08",
+      "leg": "sp500",
+      "minute": 885,
+      "stop": 3.9000000000000004,
+      "pnl": -38.50000000000182,
+      "low": -39.25000000000182,
+      "risk": 47.18,
+      "margin_per_lot": 2057.925,
+      "fee": 0.0,
+      "spread": 0.25,
+      "side": 1,
+      "entry_ms": 1420753518900,
+      "exit_ms": 1420756966143,
+      "quick": false,
+      "reason": "stop"
+    }
+  ]
+}

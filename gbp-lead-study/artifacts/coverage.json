@@ -1,0 +1,41 @@
+{
+  "archive_sha256": "1f868b6c7bc92add31072fb587b503ad07d7f269ad4a56a4c7045220e5b182e5",
+  "pooled": {
+    "scheduled": 961,
+    "joint": 952,
+    "rate": 0.9906347554630593
+  },
+  "annual": {
+    "2023": {
+      "scheduled": 250,
+      "joint": 248,
+      "rate": 0.992
+    },
+    "2024": {
+      "scheduled": 252,
+      "joint": 247,
+      "rate": 0.9801587301587301
+    },
+    "2025": {
+      "scheduled": 250,
+      "joint": 249,
+      "rate": 0.996
+    },
+    "2026": {
+      "scheduled": 209,
+      "joint": 208,
+      "rate": 0.9952153110047847
+    }
+  },
+  "coverage_passed": true,
+  "skew_ms": {
+    "start_ms": {
+      "median": 269.5,
+      "max": 7919
+    },
+    "end_ms": {
+      "median": 304.0,
+      "max": 6580
+    }
+  }
+}

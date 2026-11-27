@@ -1,0 +1,1596 @@
+{
+  "year": 2016,
+  "dates": [
+    "2016-10-03",
+    "2016-10-04",
+    "2016-10-05",
+    "2016-10-06",
+    "2016-10-07",
+    "2016-10-10",
+    "2016-10-11",
+    "2016-10-12",
+    "2016-10-13",
+    "2016-10-14",
+    "2016-10-17",
+    "2016-10-18",
+    "2016-10-19",
+    "2016-10-20",
+    "2016-10-21",
+    "2016-10-24",
+    "2016-10-25",
+    "2016-10-26",
+    "2016-10-27",
+    "2016-10-28",
+    "2016-10-31",
+    "2016-11-01",
+    "2016-11-02",
+    "2016-11-03",
+    "2016-11-04",
+    "2016-11-07",
+    "2016-11-08",
+    "2016-11-09",
+    "2016-11-10",
+    "2016-11-11",
+    "2016-11-14",
+    "2016-11-15",
+    "2016-11-16",
+    "2016-11-17",
+    "2016-11-18",
+    "2016-11-21",
+    "2016-11-22",
+    "2016-11-23",
+    "2016-11-28",
+    "2016-11-29",
+    "2016-11-30",
+    "2016-12-01",
+    "2016-12-02",
+    "2016-12-05",
+    "2016-12-06",
+    "2016-12-07",
+    "2016-12-08",
+    "2016-12-09",
+    "2016-12-12",
+    "2016-12-13",
+    "2016-12-14",
+    "2016-12-15",
+    "2016-12-16",
+    "2016-12-19",
+    "2016-12-20",
+    "2016-12-21",
+    "2016-12-22",
+    "2016-12-23",
+    "2016-12-27",
+    "2016-12-28",
+    "2016-12-29",
+    "2016-12-30"
+  ],
+  "logs": [
+    {
+      "date": "2016-10-03",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008766732284761889,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-04",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008886026684282657,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2016-10-05",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008832701409574886,
+      "outcomes": {
+        "drive": "blocked",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2016-10-06",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009067397314058435,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2016-10-07",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009040221868527473,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-10",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00759418460939843,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-11",
+      "state": "incomplete_signal_bars",
+      "route": "fade",
+      "prior_vol": 0.007380266176487511,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-12",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008224937098146383,
+      "outcomes": {
+        "drive": "blocked"
+      }
+    },
+    {
+      "date": "2016-10-13",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008024097337771995,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-14",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007298271437771049,
+      "outcomes": {
+        "drive": "blocked"
+      }
+    },
+    {
+      "date": "2016-10-17",
+      "state": "incomplete_signal_bars",
+      "route": "fade",
+      "prior_vol": 0.0072461867139707445,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-18",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.0072454739116607275,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-19",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.0076849118897168575,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-20",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.0076606700649232504,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-21",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00723013634350091,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-24",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007183892064391587,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2016-10-25",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007209149249448356,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-26",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.006981266634554499,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-27",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.0070840405046122155,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2016-10-28",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00702296633864212,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-10-31",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.006852066608903037,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-01",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.006760469860130161,
+      "outcomes": {
+        "drive": "blocked"
+      }
+    },
+    {
+      "date": "2016-11-02",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007271124653572082,
+      "outcomes": {
+        "drive": "blocked",
+        "fade": "blocked"
+      }
+    },
+    {
+      "date": "2016-11-03",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.006854753726660544,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-04",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007018267406169496,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2016-11-07",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007022211268775425,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-08",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008449203135418894,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-09",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007553766174838294,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-10",
+      "state": "incomplete_signal_bars",
+      "route": "fade",
+      "prior_vol": 0.007594918170458032,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-11",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00839561885837272,
+      "outcomes": {
+        "drive": "blocked",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2016-11-14",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008399440845313414,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-15",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008650048768264347,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2016-11-16",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008842841058728738,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-17",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008934052060985888,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-18",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009102650123059665,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2016-11-21",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009109948648841973,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-22",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009092484008706976,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-23",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009101036628850983,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-28",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009068552751221908,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-29",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00903075192712677,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-11-30",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008928392372058544,
+      "outcomes": {
+        "drive": "clear"
+      }
+    },
+    {
+      "date": "2016-12-01",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009367494933673084,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-02",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009719961406018796,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-05",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009702780288555316,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-06",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00964378982943281,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-07",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.009598604177878924,
+      "outcomes": {
+        "drive": "blocked",
+        "fade": "blocked"
+      }
+    },
+    {
+      "date": "2016-12-08",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008913567103735474,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-09",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00882278774501745,
+      "outcomes": {
+        "drive": "blocked",
+        "fade": "blocked"
+      }
+    },
+    {
+      "date": "2016-12-12",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.00893399447413056,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2016-12-13",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008132411060229489,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-14",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008525526560147347,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-15",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.008148809133670538,
+      "outcomes": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2016-12-16",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007696921144745473,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-19",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007729909914296404,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-20",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.0076321050331016275,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-21",
+      "state": "incomplete_signal_bars",
+      "route": "fade",
+      "prior_vol": 0.007563724061838493,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-22",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007277979653205117,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-23",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007314517553832237,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-27",
+      "state": "incomplete_signal_bars",
+      "route": "fade",
+      "prior_vol": 0.007223139019661123,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-28",
+      "state": "incomplete_signal_bars",
+      "route": "fade",
+      "prior_vol": 0.007286951707319056,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-29",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007589203863489246,
+      "outcomes": {}
+    },
+    {
+      "date": "2016-12-30",
+      "state": "observed",
+      "route": "fade",
+      "prior_vol": 0.007003626082018612,
+      "outcomes": {}
+    }
+  ],
+  "source_files": [
+    {
+      "file": "NSXUSD_201608.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201608.csv",
+      "raw_records": 572906,
+      "sha256": "fc49b7f7031b0437010987d04783e71bc968da8306fb5209716c5c9db6a6a372"
+    },
+    {
+      "file": "NSXUSD_201609.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201609.csv",
+      "raw_records": 735159,
+      "sha256": "016fb211aee168bba43dd1a9899f6e8dfb7c8759cb74125ffa9f3355d4d05aa8"
+    },
+    {
+      "file": "NSXUSD_201610.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201610.csv",
+      "raw_records": 640682,
+      "sha256": "ba66d083dd7ebb81840ac797d60dc86f1cd82a419215e356be96d94933bc8c58"
+    },
+    {
+      "file": "NSXUSD_201611.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201611.csv",
+      "raw_records": 863889,
+      "sha256": "9958ed6efac9fc0b2cc29cefb4c7c9e411f1e359266b0f1d74e25cd4deb9ef0d"
+    },
+    {
+      "file": "NSXUSD_201612.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201612.csv",
+      "raw_records": 605374,
+      "sha256": "44743ceac412efea36dd64935cab34cadfe21f8b5a4803969385f8fca4f84694"
+    }
+  ],
+  "ledger": {
+    "drive": [
+      {
+        "date": "2016-10-04",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.008886026684282657,
+        "pnl": -189.00000000000364,
+        "low": -189.00000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 4874.08,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1475601302027,
+        "exit_ms": 1475615261230,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-10-06",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.009067397314058435,
+        "pnl": -187.200000000008,
+        "low": -187.200000000008,
+        "risk": 208.6,
+        "margin_per_lot": 4869.1,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1475773202810,
+        "exit_ms": 1475780931557,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-10-24",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.007183892064391587,
+        "pnl": 187.99999999999636,
+        "low": -26.200000000008004,
+        "risk": 208.6,
+        "margin_per_lot": 4877.35,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1477328404280,
+        "exit_ms": 1477344607507,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2016-10-27",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.0070840405046122155,
+        "pnl": -179.00000000000364,
+        "low": -180.79999999999927,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 4879.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1477587601193,
+        "exit_ms": 1477591744460,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-11-04",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.007018267406169496,
+        "pnl": -182.3000000000011,
+        "low": -182.3000000000011,
+        "risk": 208.6,
+        "margin_per_lot": 4660.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1478280601017,
+        "exit_ms": 1478281041253,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-11-15",
+        "leg": "drive",
+        "time": 615,
+        "prior_vol": 0.008650048768264347,
+        "pnl": -187.00000000000364,
+        "low": -187.00000000000364,
+        "risk": 212.02720000000602,
+        "margin_per_lot": 4770.85,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1479230101027,
+        "exit_ms": 1479232336277,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-11-18",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.009102650123059665,
+        "pnl": 112.69999999999891,
+        "low": -70.0,
+        "risk": 208.6,
+        "margin_per_lot": 4822.4,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1479488401330,
+        "exit_ms": 1479504601290,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2016-11-30",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.008928392372058544,
+        "pnl": 396.0,
+        "low": -27.749999999996362,
+        "risk": 212.10000000000002,
+        "margin_per_lot": 4864.475,
+        "fee": 0.0,
+        "spread": 0.75,
+        "side": -1,
+        "entry_ms": 1480525201383,
+        "exit_ms": 1480532816370,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-12-12",
+        "leg": "drive",
+        "time": 630,
+        "prior_vol": 0.00893399447413056,
+        "pnl": -29.000000000003638,
+        "low": -123.50000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 4860.179999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1481563801857,
+        "exit_ms": 1481578201333,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2016-12-15",
+        "leg": "drive",
+        "time": 600,
+        "prior_vol": 0.008148809133670538,
+        "pnl": -182.00000000000364,
+        "low": -182.00000000000364,
+        "risk": 208.6,
+        "margin_per_lot": 4946.35,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1481821201050,
+        "exit_ms": 1481835234000,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "fade": [
+      {
+        "date": "2016-10-05",
+        "leg": "fade",
+        "time": 630,
+        "prior_vol": 0.008832701409574886,
+        "pnl": 178.3869999999811,
+        "low": -18.500000000003638,
+        "risk": 96.81519999999037,
+        "margin_per_lot": 4868.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1475688601280,
+        "exit_ms": 1475697934280,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-10-06",
+        "leg": "fade",
+        "time": 605,
+        "prior_vol": 0.009067397314058435,
+        "pnl": 176.0,
+        "low": -61.00000000000364,
+        "risk": 95.6,
+        "margin_per_lot": 4864.929999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1475773501060,
+        "exit_ms": 1475781075307,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-10-27",
+        "leg": "fade",
+        "time": 635,
+        "prior_vol": 0.0070840405046122155,
+        "pnl": 176.0,
+        "low": -23.200000000006185,
+        "risk": 95.6,
+        "margin_per_lot": 4874.679999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1477589701193,
+        "exit_ms": 1477591870693,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-11-11",
+        "leg": "fade",
+        "time": 620,
+        "prior_vol": 0.00839561885837272,
+        "pnl": -216.20000000000618,
+        "low": -216.20000000000618,
+        "risk": 242.25,
+        "margin_per_lot": 4730.429999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1478884801553,
+        "exit_ms": 1478893077520,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-12-12",
+        "leg": "fade",
+        "time": 640,
+        "prior_vol": 0.00893399447413056,
+        "pnl": -84.00000000000364,
+        "low": -84.00000000000364,
+        "risk": 96.33919999999932,
+        "margin_per_lot": 4867.33,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1481564401107,
+        "exit_ms": 1481569259607,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-12-15",
+        "leg": "fade",
+        "time": 605,
+        "prior_vol": 0.008148809133670538,
+        "pnl": -83.70000000000618,
+        "low": -83.70000000000618,
+        "risk": 95.6,
+        "margin_per_lot": 4941.179999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1481821501033,
+        "exit_ms": 1481821564797,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "routed": [
+      {
+        "date": "2016-10-05",
+        "leg": "fade",
+        "time": 630,
+        "prior_vol": 0.008832701409574886,
+        "pnl": 178.3869999999811,
+        "low": -18.500000000003638,
+        "risk": 96.81519999999037,
+        "margin_per_lot": 4868.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1475688601280,
+        "exit_ms": 1475697934280,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-10-06",
+        "leg": "fade",
+        "time": 605,
+        "prior_vol": 0.009067397314058435,
+        "pnl": 176.0,
+        "low": -61.00000000000364,
+        "risk": 95.6,
+        "margin_per_lot": 4864.929999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1475773501060,
+        "exit_ms": 1475781075307,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-10-27",
+        "leg": "fade",
+        "time": 635,
+        "prior_vol": 0.0070840405046122155,
+        "pnl": 176.0,
+        "low": -23.200000000006185,
+        "risk": 95.6,
+        "margin_per_lot": 4874.679999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1477589701193,
+        "exit_ms": 1477591870693,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2016-11-11",
+        "leg": "fade",
+        "time": 620,
+        "prior_vol": 0.00839561885837272,
+        "pnl": -216.20000000000618,
+        "low": -216.20000000000618,
+        "risk": 242.25,
+        "margin_per_lot": 4730.429999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1478884801553,
+        "exit_ms": 1478893077520,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-12-12",
+        "leg": "fade",
+        "time": 640,
+        "prior_vol": 0.00893399447413056,
+        "pnl": -84.00000000000364,
+        "low": -84.00000000000364,
+        "risk": 96.33919999999932,
+        "margin_per_lot": 4867.33,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1481564401107,
+        "exit_ms": 1481569259607,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2016-12-15",
+        "leg": "fade",
+        "time": 605,
+        "prior_vol": 0.008148809133670538,
+        "pnl": -83.70000000000618,
+        "low": -83.70000000000618,
+        "risk": 95.6,
+        "margin_per_lot": 4941.179999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1481821501033,
+        "exit_ms": 1481821564797,
+        "quick": false,
+        "reason": "stop"
+      }
+    ]
+  },
+  "accounts": {
+    "drive": {
+      "0.01": {
+        "status": "sample_ended",
+        "start": "2016-10-03",
+        "end": "2016-12-30",
+        "outcome_date": "2016-12-30",
+        "stopped_leg": null,
+        "net": -104.89,
+        "lowest_equity": 4810.82,
+        "worst_intraday": -45.36,
+        "peak": 0.0,
+        "peak_date": "2016-10-03",
+        "maximum_gap": {
+          "start": "2016-10-06",
+          "end": "2016-10-24",
+          "days": 18
+        },
+        "last_fill": "2016-12-15",
+        "trade_days": 10,
+        "trades": [
+          {
+            "date": "2016-10-04",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -45.36,
+            "balance": 4954.64,
+            "entry_ms": 1475601302027,
+            "exit_ms": 1475615261230,
+            "day_low": -45.36,
+            "equity_low": 4954.64
+          },
+          {
+            "date": "2016-10-06",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -43.056,
+            "balance": 4911.584,
+            "entry_ms": 1475773202810,
+            "exit_ms": 1475780931557,
+            "day_low": -43.056,
+            "equity_low": 4911.584
+          },
+          {
+            "date": "2016-10-24",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 43.24,
+            "balance": 4954.824,
+            "entry_ms": 1477328404280,
+            "exit_ms": 1477344607507,
+            "day_low": -6.026,
+            "equity_low": 4905.558
+          },
+          {
+            "date": "2016-10-27",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -42.96,
+            "balance": 4911.864,
+            "entry_ms": 1477587601193,
+            "exit_ms": 1477591744460,
+            "day_low": -43.392,
+            "equity_low": 4911.432
+          },
+          {
+            "date": "2016-11-04",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -41.929,
+            "balance": 4869.935,
+            "entry_ms": 1478280601017,
+            "exit_ms": 1478281041253,
+            "day_low": -41.929,
+            "equity_low": 4869.935
+          },
+          {
+            "date": "2016-11-15",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -43.01,
+            "balance": 4826.925,
+            "entry_ms": 1479230101027,
+            "exit_ms": 1479232336277,
+            "day_low": -43.01,
+            "equity_low": 4826.925
+          },
+          {
+            "date": "2016-11-18",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 25.921,
+            "balance": 4852.846,
+            "entry_ms": 1479488401330,
+            "exit_ms": 1479504601290,
+            "day_low": -16.1,
+            "equity_low": 4810.825
+          },
+          {
+            "date": "2016-11-30",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 4943.926,
+            "entry_ms": 1480525201383,
+            "exit_ms": 1480532816370,
+            "day_low": -6.3825,
+            "equity_low": 4846.4635
+          },
+          {
+            "date": "2016-12-12",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -6.96,
+            "balance": 4936.966,
+            "entry_ms": 1481563801857,
+            "exit_ms": 1481578201333,
+            "day_low": -29.64,
+            "equity_low": 4914.286
+          },
+          {
+            "date": "2016-12-15",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -41.86,
+            "balance": 4895.106,
+            "entry_ms": 1481821201050,
+            "exit_ms": 1481835234000,
+            "day_low": -41.86,
+            "equity_low": 4895.106
+          }
+        ],
+        "skipped": []
+      },
+      "0.10": {
+        "status": "sample_ended",
+        "start": "2016-10-03",
+        "end": "2016-12-30",
+        "outcome_date": "2016-12-30",
+        "stopped_leg": null,
+        "net": -104.89,
+        "lowest_equity": 4810.82,
+        "worst_intraday": -45.36,
+        "peak": 0.0,
+        "peak_date": "2016-10-03",
+        "maximum_gap": {
+          "start": "2016-10-06",
+          "end": "2016-10-24",
+          "days": 18
+        },
+        "last_fill": "2016-12-15",
+        "trade_days": 10,
+        "trades": [
+          {
+            "date": "2016-10-04",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -45.36,
+            "balance": 4954.64,
+            "entry_ms": 1475601302027,
+            "exit_ms": 1475615261230,
+            "day_low": -45.36,
+            "equity_low": 4954.64
+          },
+          {
+            "date": "2016-10-06",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -43.056,
+            "balance": 4911.584,
+            "entry_ms": 1475773202810,
+            "exit_ms": 1475780931557,
+            "day_low": -43.056,
+            "equity_low": 4911.584
+          },
+          {
+            "date": "2016-10-24",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 43.24,
+            "balance": 4954.824,
+            "entry_ms": 1477328404280,
+            "exit_ms": 1477344607507,
+            "day_low": -6.026,
+            "equity_low": 4905.558
+          },
+          {
+            "date": "2016-10-27",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -42.96,
+            "balance": 4911.864,
+            "entry_ms": 1477587601193,
+            "exit_ms": 1477591744460,
+            "day_low": -43.392,
+            "equity_low": 4911.432
+          },
+          {
+            "date": "2016-11-04",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -41.929,
+            "balance": 4869.935,
+            "entry_ms": 1478280601017,
+            "exit_ms": 1478281041253,
+            "day_low": -41.929,
+            "equity_low": 4869.935
+          },
+          {
+            "date": "2016-11-15",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -43.01,
+            "balance": 4826.925,
+            "entry_ms": 1479230101027,
+            "exit_ms": 1479232336277,
+            "day_low": -43.01,
+            "equity_low": 4826.925
+          },
+          {
+            "date": "2016-11-18",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 25.921,
+            "balance": 4852.846,
+            "entry_ms": 1479488401330,
+            "exit_ms": 1479504601290,
+            "day_low": -16.1,
+            "equity_low": 4810.825
+          },
+          {
+            "date": "2016-11-30",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": 91.08,
+            "balance": 4943.926,
+            "entry_ms": 1480525201383,
+            "exit_ms": 1480532816370,
+            "day_low": -6.3825,
+            "equity_low": 4846.4635
+          },
+          {
+            "date": "2016-12-12",
+            "leg": "drive",
+            "lot": 0.24,
+            "pnl": -6.96,
+            "balance": 4936.966,
+            "entry_ms": 1481563801857,
+            "exit_ms": 1481578201333,
+            "day_low": -29.64,
+            "equity_low": 4914.286
+          },
+          {
+            "date": "2016-12-15",
+            "leg": "drive",
+            "lot": 0.23,
+            "pnl": -41.86,
+            "balance": 4895.106,
+            "entry_ms": 1481821201050,
+            "exit_ms": 1481835234000,
+            "day_low": -41.86,
+            "equity_low": 4895.106
+          }
+        ],
+        "skipped": []
+      }
+    },
+    "fade": {
+      "0.01": {
+        "status": "sample_ended",
+        "start": "2016-10-03",
+        "end": "2016-12-30",
+        "outcome_date": "2016-12-30",
+        "stopped_leg": null,
+        "net": 144.41,
+        "lowest_equity": 4990.56,
+        "worst_intraday": -43.52,
+        "peak": 274.02,
+        "peak_date": "2016-10-27",
+        "maximum_gap": {
+          "start": "2016-11-11",
+          "end": "2016-12-12",
+          "days": 31
+        },
+        "last_fill": "2016-12-15",
+        "trade_days": 6,
+        "trades": [
+          {
+            "date": "2016-10-05",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": 90.9774,
+            "balance": 5090.9774,
+            "entry_ms": 1475688601280,
+            "exit_ms": 1475697934280,
+            "day_low": -9.435,
+            "equity_low": 4990.565
+          },
+          {
+            "date": "2016-10-06",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5182.4974,
+            "entry_ms": 1475773501060,
+            "exit_ms": 1475781075307,
+            "day_low": -31.72,
+            "equity_low": 5059.2574
+          },
+          {
+            "date": "2016-10-27",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5274.0174,
+            "entry_ms": 1477589701193,
+            "exit_ms": 1477591870693,
+            "day_low": -12.064,
+            "equity_low": 5170.4334
+          },
+          {
+            "date": "2016-11-11",
+            "leg": "fade",
+            "lot": 0.2,
+            "pnl": -43.24,
+            "balance": 5230.7774,
+            "entry_ms": 1478884801553,
+            "exit_ms": 1478893077520,
+            "day_low": -43.24,
+            "equity_low": 5230.7774
+          },
+          {
+            "date": "2016-12-12",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -42.84,
+            "balance": 5187.9374,
+            "entry_ms": 1481564401107,
+            "exit_ms": 1481569259607,
+            "day_low": -42.84,
+            "equity_low": 5187.9374
+          },
+          {
+            "date": "2016-12-15",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -43.524,
+            "balance": 5144.4134,
+            "entry_ms": 1481821501033,
+            "exit_ms": 1481821564797,
+            "day_low": -43.524,
+            "equity_low": 5144.4134
+          }
+        ],
+        "skipped": []
+      },
+      "0.10": {
+        "status": "sample_ended",
+        "start": "2016-10-03",
+        "end": "2016-12-30",
+        "outcome_date": "2016-12-30",
+        "stopped_leg": null,
+        "net": 144.41,
+        "lowest_equity": 4990.56,
+        "worst_intraday": -43.52,
+        "peak": 274.02,
+        "peak_date": "2016-10-27",
+        "maximum_gap": {
+          "start": "2016-11-11",
+          "end": "2016-12-12",
+          "days": 31
+        },
+        "last_fill": "2016-12-15",
+        "trade_days": 6,
+        "trades": [
+          {
+            "date": "2016-10-05",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": 90.9774,
+            "balance": 5090.9774,
+            "entry_ms": 1475688601280,
+            "exit_ms": 1475697934280,
+            "day_low": -9.435,
+            "equity_low": 4990.565
+          },
+          {
+            "date": "2016-10-06",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5182.4974,
+            "entry_ms": 1475773501060,
+            "exit_ms": 1475781075307,
+            "day_low": -31.72,
+            "equity_low": 5059.2574
+          },
+          {
+            "date": "2016-10-27",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5274.0174,
+            "entry_ms": 1477589701193,
+            "exit_ms": 1477591870693,
+            "day_low": -12.064,
+            "equity_low": 5170.4334
+          },
+          {
+            "date": "2016-11-11",
+            "leg": "fade",
+            "lot": 0.2,
+            "pnl": -43.24,
+            "balance": 5230.7774,
+            "entry_ms": 1478884801553,
+            "exit_ms": 1478893077520,
+            "day_low": -43.24,
+            "equity_low": 5230.7774
+          },
+          {
+            "date": "2016-12-12",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -42.84,
+            "balance": 5187.9374,
+            "entry_ms": 1481564401107,
+            "exit_ms": 1481569259607,
+            "day_low": -42.84,
+            "equity_low": 5187.9374
+          },
+          {
+            "date": "2016-12-15",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -43.524,
+            "balance": 5144.4134,
+            "entry_ms": 1481821501033,
+            "exit_ms": 1481821564797,
+            "day_low": -43.524,
+            "equity_low": 5144.4134
+          }
+        ],
+        "skipped": []
+      }
+    },
+    "routed": {
+      "0.01": {
+        "status": "sample_ended",
+        "start": "2016-10-03",
+        "end": "2016-12-30",
+        "outcome_date": "2016-12-30",
+        "stopped_leg": null,
+        "net": 144.41,
+        "lowest_equity": 4990.56,
+        "worst_intraday": -43.52,
+        "peak": 274.02,
+        "peak_date": "2016-10-27",
+        "maximum_gap": {
+          "start": "2016-11-11",
+          "end": "2016-12-12",
+          "days": 31
+        },
+        "last_fill": "2016-12-15",
+        "trade_days": 6,
+        "trades": [
+          {
+            "date": "2016-10-05",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": 90.9774,
+            "balance": 5090.9774,
+            "entry_ms": 1475688601280,
+            "exit_ms": 1475697934280,
+            "day_low": -9.435,
+            "equity_low": 4990.565
+          },
+          {
+            "date": "2016-10-06",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5182.4974,
+            "entry_ms": 1475773501060,
+            "exit_ms": 1475781075307,
+            "day_low": -31.72,
+            "equity_low": 5059.2574
+          },
+          {
+            "date": "2016-10-27",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5274.0174,
+            "entry_ms": 1477589701193,
+            "exit_ms": 1477591870693,
+            "day_low": -12.064,
+            "equity_low": 5170.4334
+          },
+          {
+            "date": "2016-11-11",
+            "leg": "fade",
+            "lot": 0.2,
+            "pnl": -43.24,
+            "balance": 5230.7774,
+            "entry_ms": 1478884801553,
+            "exit_ms": 1478893077520,
+            "day_low": -43.24,
+            "equity_low": 5230.7774
+          },
+          {
+            "date": "2016-12-12",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -42.84,
+            "balance": 5187.9374,
+            "entry_ms": 1481564401107,
+            "exit_ms": 1481569259607,
+            "day_low": -42.84,
+            "equity_low": 5187.9374
+          },
+          {
+            "date": "2016-12-15",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -43.524,
+            "balance": 5144.4134,
+            "entry_ms": 1481821501033,
+            "exit_ms": 1481821564797,
+            "day_low": -43.524,
+            "equity_low": 5144.4134
+          }
+        ],
+        "skipped": []
+      },
+      "0.10": {
+        "status": "sample_ended",
+        "start": "2016-10-03",
+        "end": "2016-12-30",
+        "outcome_date": "2016-12-30",
+        "stopped_leg": null,
+        "net": 144.41,
+        "lowest_equity": 4990.56,
+        "worst_intraday": -43.52,
+        "peak": 274.02,
+        "peak_date": "2016-10-27",
+        "maximum_gap": {
+          "start": "2016-11-11",
+          "end": "2016-12-12",
+          "days": 31
+        },
+        "last_fill": "2016-12-15",
+        "trade_days": 6,
+        "trades": [
+          {
+            "date": "2016-10-05",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": 90.9774,
+            "balance": 5090.9774,
+            "entry_ms": 1475688601280,
+            "exit_ms": 1475697934280,
+            "day_low": -9.435,
+            "equity_low": 4990.565
+          },
+          {
+            "date": "2016-10-06",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5182.4974,
+            "entry_ms": 1475773501060,
+            "exit_ms": 1475781075307,
+            "day_low": -31.72,
+            "equity_low": 5059.2574
+          },
+          {
+            "date": "2016-10-27",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": 91.52,
+            "balance": 5274.0174,
+            "entry_ms": 1477589701193,
+            "exit_ms": 1477591870693,
+            "day_low": -12.064,
+            "equity_low": 5170.4334
+          },
+          {
+            "date": "2016-11-11",
+            "leg": "fade",
+            "lot": 0.2,
+            "pnl": -43.24,
+            "balance": 5230.7774,
+            "entry_ms": 1478884801553,
+            "exit_ms": 1478893077520,
+            "day_low": -43.24,
+            "equity_low": 5230.7774
+          },
+          {
+            "date": "2016-12-12",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -42.84,
+            "balance": 5187.9374,
+            "entry_ms": 1481564401107,
+            "exit_ms": 1481569259607,
+            "day_low": -42.84,
+            "equity_low": 5187.9374
+          },
+          {
+            "date": "2016-12-15",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -43.524,
+            "balance": 5144.4134,
+            "entry_ms": 1481821501033,
+            "exit_ms": 1481821564797,
+            "day_low": -43.524,
+            "equity_low": 5144.4134
+          }
+        ],
+        "skipped": []
+      }
+    }
+  },
+  "routes": {
+    "fade": 62
+  },
+  "qualifies": false,
+  "provenance": {
+    "PROTOCOL.md": "655cfc148cd70dcea038072e8f8688acf0b4445a5d5ea2d35680e9b9469d38c2",
+    "replay_regime.py": "2837fc882517f08bd452b2329a7c7936e5f2bdc344bb0a449101a8853aba37c3",
+    "NEWS-2016Q4.csv": "c4beb08931d96039c7624cc801648f87c5fe64571126cab05efaffe8d083a281",
+    "collect.py": "58a036f0119d07bc631a636b6a7ebe4f5010272485dfffd01ccc5a6f0439bc19"
+  }
+}

@@ -1,0 +1,3213 @@
+{
+  "slower_block": "Feb–Oct 2026",
+  "opportunities_in_180_weekdays": 106,
+  "hurdle_usd_per_opportunity": "3.773584905660377358490566038",
+  "both_blocks_payoff_pass": true,
+  "blocks": {
+    "May 2025–Jan 2026": {
+      "weekdays": 197,
+      "executable": 124,
+      "positive_dates_with_foresight": 121,
+      "best_net_per_opportunity_usd": "14.80535538419354838709677419",
+      "best_net_in_block_usd": "1835.864067640000000",
+      "lots": [
+        "0.0100"
+      ],
+      "counts": {
+        "news_excluded": 49,
+        "missing_tape": 15,
+        "executable": 124,
+        "endpoint_missing_250ms": 2,
+        "quote_gap_over_120s": 1,
+        "entry_spread_over_0_75": 1,
+        "submission_minimum_lot_exceeds_headroom": 5
+      },
+      "best_net_at_slower_pace_usd": "1569.367670724516129032258064",
+      "payoff_pass": true
+    },
+    "Feb–Oct 2026": {
+      "weekdays": 195,
+      "executable": 115,
+      "positive_dates_with_foresight": 108,
+      "best_net_per_opportunity_usd": "19.49004273843478260869565217",
+      "best_net_in_block_usd": "2241.354914920000000",
+      "lots": [
+        "0.0100"
+      ],
+      "counts": {
+        "news_excluded": 48,
+        "submission_minimum_lot_exceeds_headroom": 22,
+        "executable": 115,
+        "missing_tape": 1,
+        "endpoint_missing_250ms": 2,
+        "entry_spread_over_0_75": 7
+      },
+      "best_net_at_slower_pace_usd": "2065.944530274086956521739130",
+      "payoff_pass": true
+    }
+  },
+  "rows": {
+    "May 2025–Jan 2026": [
+      {
+        "date": "2025-05-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-05-02",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-05-06",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-07",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-05-08",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-09",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-12",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-13",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-14",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-15",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-16",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-05-19",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-20",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-21",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-22",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-05-23",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-26",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-05-27",
+        "status": "executable",
+        "best_direction_net_usd": "6.453277940000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3294.549000000",
+        "max_marked_notional_usd": "3304.435000000",
+        "entry_utc": "2025-05-27T14:00:01.080+00:00",
+        "exit_utc": "2025-05-27T18:00:01.442+00:00"
+      },
+      {
+        "date": "2025-05-28",
+        "status": "executable",
+        "best_direction_net_usd": "7.609154640000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3305.124000000",
+        "max_marked_notional_usd": "3309.12000000",
+        "entry_utc": "2025-05-28T14:00:01.436+00:00",
+        "exit_utc": "2025-05-28T18:00:01.571+00:00"
+      },
+      {
+        "date": "2025-05-29",
+        "status": "executable",
+        "best_direction_net_usd": "9.716514380000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3314.127000000",
+        "max_marked_notional_usd": "3331.315000000",
+        "entry_utc": "2025-05-29T14:00:01.451+00:00",
+        "exit_utc": "2025-05-29T18:00:01.255+00:00"
+      },
+      {
+        "date": "2025-05-30",
+        "status": "executable",
+        "best_direction_net_usd": "14.443763760000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3277.059000000",
+        "max_marked_notional_usd": "3295.745000000",
+        "entry_utc": "2025-05-30T14:00:01.202+00:00",
+        "exit_utc": "2025-05-30T18:00:01.010+00:00"
+      },
+      {
+        "date": "2025-06-02",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-06-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-06-04",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-06-05",
+        "status": "executable",
+        "best_direction_net_usd": "22.930829580000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3377.371000000",
+        "max_marked_notional_usd": "3383.255000000",
+        "entry_utc": "2025-06-05T14:00:01.082+00:00",
+        "exit_utc": "2025-06-05T18:00:01.656+00:00"
+      },
+      {
+        "date": "2025-06-06",
+        "status": "executable",
+        "best_direction_net_usd": "17.722005520000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3342.101000000",
+        "max_marked_notional_usd": "3344.935000000",
+        "entry_utc": "2025-06-06T14:00:01.421+00:00",
+        "exit_utc": "2025-06-06T18:00:01.458+00:00"
+      },
+      {
+        "date": "2025-06-09",
+        "status": "executable",
+        "best_direction_net_usd": "13.352238980000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3319.959000000",
+        "max_marked_notional_usd": "3338.245000000",
+        "entry_utc": "2025-06-09T14:00:01.095+00:00",
+        "exit_utc": "2025-06-09T18:00:01.218+00:00"
+      },
+      {
+        "date": "2025-06-10",
+        "status": "executable",
+        "best_direction_net_usd": "18.401965560000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3343.551000000",
+        "max_marked_notional_usd": "3343.755000000",
+        "entry_utc": "2025-06-10T14:00:01.253+00:00",
+        "exit_utc": "2025-06-10T18:00:03.580+00:00"
+      },
+      {
+        "date": "2025-06-11",
+        "status": "executable",
+        "best_direction_net_usd": "4.402231960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3329.151000000",
+        "max_marked_notional_usd": "3342.835000000",
+        "entry_utc": "2025-06-11T14:00:01.312+00:00",
+        "exit_utc": "2025-06-11T18:00:01.552+00:00"
+      },
+      {
+        "date": "2025-06-12",
+        "status": "executable",
+        "best_direction_net_usd": "9.220049640000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3392.181000000",
+        "max_marked_notional_usd": "3393.185000000",
+        "entry_utc": "2025-06-12T14:00:01.050+00:00",
+        "exit_utc": "2025-06-12T18:00:01.148+00:00"
+      },
+      {
+        "date": "2025-06-13",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-06-16",
+        "status": "executable",
+        "best_direction_net_usd": "4.319948840000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3388.089000000",
+        "max_marked_notional_usd": "3405.565000000",
+        "entry_utc": "2025-06-16T14:00:01.200+00:00",
+        "exit_utc": "2025-06-16T18:00:01.423+00:00"
+      },
+      {
+        "date": "2025-06-17",
+        "status": "executable",
+        "best_direction_net_usd": "-0.390062140000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3390.749000000",
+        "max_marked_notional_usd": "3392.045000000",
+        "entry_utc": "2025-06-17T14:00:01.422+00:00",
+        "exit_utc": "2025-06-17T18:00:01.346+00:00"
+      },
+      {
+        "date": "2025-06-18",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-06-19",
+        "status": "executable",
+        "best_direction_net_usd": "0.770720500000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3369.321000000",
+        "max_marked_notional_usd": "3375.54000000",
+        "entry_utc": "2025-06-19T14:00:01.257+00:00",
+        "exit_utc": "2025-06-19T18:00:01.042+00:00"
+      },
+      {
+        "date": "2025-06-20",
+        "status": "executable",
+        "best_direction_net_usd": "2.440703040000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3370.641000000",
+        "max_marked_notional_usd": "3374.595000000",
+        "entry_utc": "2025-06-20T14:00:01.604+00:00",
+        "exit_utc": "2025-06-20T18:00:01.260+00:00"
+      },
+      {
+        "date": "2025-06-23",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-06-24",
+        "status": "executable",
+        "best_direction_net_usd": "15.728839280000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3302.096000000",
+        "max_marked_notional_usd": "3321.315000000",
+        "entry_utc": "2025-06-24T14:00:01.079+00:00",
+        "exit_utc": "2025-06-24T18:00:01.058+00:00"
+      },
+      {
+        "date": "2025-06-25",
+        "status": "executable",
+        "best_direction_net_usd": "12.768429960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3314.946000000",
+        "max_marked_notional_usd": "3335.42000000",
+        "entry_utc": "2025-06-25T14:00:01.545+00:00",
+        "exit_utc": "2025-06-25T18:00:01.556+00:00"
+      },
+      {
+        "date": "2025-06-26",
+        "status": "executable",
+        "best_direction_net_usd": "11.902253920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3320.269000000",
+        "max_marked_notional_usd": "3336.475000000",
+        "entry_utc": "2025-06-26T14:00:01.303+00:00",
+        "exit_utc": "2025-06-26T18:00:01.459+00:00"
+      },
+      {
+        "date": "2025-06-27",
+        "status": "executable",
+        "best_direction_net_usd": "3.484053200000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3274.499000000",
+        "max_marked_notional_usd": "3282.855000000",
+        "entry_utc": "2025-06-27T14:00:01.473+00:00",
+        "exit_utc": "2025-06-27T18:00:01.137+00:00"
+      },
+      {
+        "date": "2025-06-30",
+        "status": "executable",
+        "best_direction_net_usd": "8.353568460000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3285.529000000",
+        "max_marked_notional_usd": "3298.625000000",
+        "entry_utc": "2025-06-30T14:00:01.015+00:00",
+        "exit_utc": "2025-06-30T18:00:02.072+00:00"
+      },
+      {
+        "date": "2025-07-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-07-02",
+        "status": "executable",
+        "best_direction_net_usd": "11.295626800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3337.992000000",
+        "max_marked_notional_usd": "3350.545000000",
+        "entry_utc": "2025-07-02T14:00:01.019+00:00",
+        "exit_utc": "2025-07-02T18:00:01.242+00:00"
+      },
+      {
+        "date": "2025-07-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-07-04",
+        "status": "endpoint_missing_250ms"
+      },
+      {
+        "date": "2025-07-07",
+        "status": "executable",
+        "best_direction_net_usd": "14.712316380000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3317.129000000",
+        "max_marked_notional_usd": "3335.905000000",
+        "entry_utc": "2025-07-07T14:00:01.249+00:00",
+        "exit_utc": "2025-07-07T18:00:01.216+00:00"
+      },
+      {
+        "date": "2025-07-08",
+        "status": "executable",
+        "best_direction_net_usd": "8.234813720000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3314.907000000",
+        "max_marked_notional_usd": "3315.88000000",
+        "entry_utc": "2025-07-08T14:00:01.149+00:00",
+        "exit_utc": "2025-07-08T18:00:01.080+00:00"
+      },
+      {
+        "date": "2025-07-09",
+        "status": "executable",
+        "best_direction_net_usd": "8.423026120000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3300.559000000",
+        "max_marked_notional_usd": "3314.675000000",
+        "entry_utc": "2025-07-09T14:00:02.385+00:00",
+        "exit_utc": "2025-07-09T18:00:01.079+00:00"
+      },
+      {
+        "date": "2025-07-10",
+        "status": "executable",
+        "best_direction_net_usd": "4.148656760000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3312.956000000",
+        "max_marked_notional_usd": "3321.62000000",
+        "entry_utc": "2025-07-10T14:00:01.254+00:00",
+        "exit_utc": "2025-07-10T18:00:01.761+00:00"
+      },
+      {
+        "date": "2025-07-11",
+        "status": "executable",
+        "best_direction_net_usd": "0.671290380000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3352.649000000",
+        "max_marked_notional_usd": "3368.85000000",
+        "entry_utc": "2025-07-11T14:00:01.191+00:00",
+        "exit_utc": "2025-07-11T18:00:01.475+00:00"
+      },
+      {
+        "date": "2025-07-14",
+        "status": "executable",
+        "best_direction_net_usd": "3.675283360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3355.138000000",
+        "max_marked_notional_usd": "3356.385000000",
+        "entry_utc": "2025-07-14T14:00:01.404+00:00",
+        "exit_utc": "2025-07-14T18:00:01.326+00:00"
+      },
+      {
+        "date": "2025-07-15",
+        "status": "executable",
+        "best_direction_net_usd": "19.019837580000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3347.415000000",
+        "max_marked_notional_usd": "3352.125000000",
+        "entry_utc": "2025-07-15T14:00:01.826+00:00",
+        "exit_utc": "2025-07-15T18:00:01.298+00:00"
+      },
+      {
+        "date": "2025-07-16",
+        "status": "executable",
+        "best_direction_net_usd": "28.125730660000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3326.692000000",
+        "max_marked_notional_usd": "3377.555000000",
+        "entry_utc": "2025-07-16T14:00:01.315+00:00",
+        "exit_utc": "2025-07-16T18:00:01.095+00:00"
+      },
+      {
+        "date": "2025-07-17",
+        "status": "executable",
+        "best_direction_net_usd": "17.740178140000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3319.455000000",
+        "max_marked_notional_usd": "3341.07000000",
+        "entry_utc": "2025-07-17T14:00:01.623+00:00",
+        "exit_utc": "2025-07-17T18:00:01.145+00:00"
+      },
+      {
+        "date": "2025-07-18",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-07-21",
+        "status": "executable",
+        "best_direction_net_usd": "4.527921480000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3388.745000000",
+        "max_marked_notional_usd": "3401.665000000",
+        "entry_utc": "2025-07-21T14:00:01.769+00:00",
+        "exit_utc": "2025-07-21T18:00:01.148+00:00"
+      },
+      {
+        "date": "2025-07-22",
+        "status": "executable",
+        "best_direction_net_usd": "16.538847240000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3412.579000000",
+        "max_marked_notional_usd": "3433.615000000",
+        "entry_utc": "2025-07-22T14:00:01.325+00:00",
+        "exit_utc": "2025-07-22T18:00:01.060+00:00"
+      },
+      {
+        "date": "2025-07-23",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-07-24",
+        "status": "executable",
+        "best_direction_net_usd": "2.764734180000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3367.052000000",
+        "max_marked_notional_usd": "3377.465000000",
+        "entry_utc": "2025-07-24T14:00:01.730+00:00",
+        "exit_utc": "2025-07-24T18:00:01.715+00:00"
+      },
+      {
+        "date": "2025-07-25",
+        "status": "executable",
+        "best_direction_net_usd": "7.619751540000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3344.105000000",
+        "max_marked_notional_usd": "3344.995000000",
+        "entry_utc": "2025-07-25T14:00:01.116+00:00",
+        "exit_utc": "2025-07-25T18:00:04.435+00:00"
+      },
+      {
+        "date": "2025-07-28",
+        "status": "executable",
+        "best_direction_net_usd": "8.376971760000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3302.092000000",
+        "max_marked_notional_usd": "3317.26000000",
+        "entry_utc": "2025-07-28T14:00:01.226+00:00",
+        "exit_utc": "2025-07-28T18:00:02.061+00:00"
+      },
+      {
+        "date": "2025-07-29",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-07-30",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-07-31",
+        "status": "executable",
+        "best_direction_net_usd": "5.867262460000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3301.258000000",
+        "max_marked_notional_usd": "3303.115000000",
+        "entry_utc": "2025-07-31T14:00:01.164+00:00",
+        "exit_utc": "2025-07-31T18:00:01.409+00:00"
+      },
+      {
+        "date": "2025-08-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-08-04",
+        "status": "executable",
+        "best_direction_net_usd": "9.134357440000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3383.588000000",
+        "max_marked_notional_usd": "3384.7000000",
+        "entry_utc": "2025-08-04T14:00:01.304+00:00",
+        "exit_utc": "2025-08-04T18:00:01.788+00:00"
+      },
+      {
+        "date": "2025-08-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-08-06",
+        "status": "executable",
+        "best_direction_net_usd": "2.840573800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3371.469000000",
+        "max_marked_notional_usd": "3380.065000000",
+        "entry_utc": "2025-08-06T14:00:01.347+00:00",
+        "exit_utc": "2025-08-06T18:00:02.457+00:00"
+      },
+      {
+        "date": "2025-08-07",
+        "status": "executable",
+        "best_direction_net_usd": "7.050013100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3384.939000000",
+        "max_marked_notional_usd": "3393.04000000",
+        "entry_utc": "2025-08-07T14:00:01.215+00:00",
+        "exit_utc": "2025-08-07T18:00:01.212+00:00"
+      },
+      {
+        "date": "2025-08-08",
+        "status": "executable",
+        "best_direction_net_usd": "17.959921480000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3400.111000000",
+        "max_marked_notional_usd": "3401.195000000",
+        "entry_utc": "2025-08-08T14:00:01.099+00:00",
+        "exit_utc": "2025-08-08T18:00:01.412+00:00"
+      },
+      {
+        "date": "2025-08-11",
+        "status": "executable",
+        "best_direction_net_usd": "0.921089320000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3359.151000000",
+        "max_marked_notional_usd": "3359.355000000",
+        "entry_utc": "2025-08-11T14:00:01.608+00:00",
+        "exit_utc": "2025-08-11T18:00:01.329+00:00"
+      },
+      {
+        "date": "2025-08-12",
+        "status": "executable",
+        "best_direction_net_usd": "2.427490000000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3346.226000000",
+        "max_marked_notional_usd": "3359.115000000",
+        "entry_utc": "2025-08-12T14:00:01.082+00:00",
+        "exit_utc": "2025-08-12T18:00:01.403+00:00"
+      },
+      {
+        "date": "2025-08-13",
+        "status": "executable",
+        "best_direction_net_usd": "11.301052960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3365.351000000",
+        "max_marked_notional_usd": "3370.845000000",
+        "entry_utc": "2025-08-13T14:00:01.545+00:00",
+        "exit_utc": "2025-08-13T18:00:01.455+00:00"
+      },
+      {
+        "date": "2025-08-14",
+        "status": "executable",
+        "best_direction_net_usd": "5.801716080000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3344.181000000",
+        "max_marked_notional_usd": "3346.605000000",
+        "entry_utc": "2025-08-14T14:00:01.005+00:00",
+        "exit_utc": "2025-08-14T18:00:01.017+00:00"
+      },
+      {
+        "date": "2025-08-15",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-08-18",
+        "status": "executable",
+        "best_direction_net_usd": "2.617930100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3336.644000000",
+        "max_marked_notional_usd": "3338.725000000",
+        "entry_utc": "2025-08-18T14:00:01.032+00:00",
+        "exit_utc": "2025-08-18T18:00:01.431+00:00"
+      },
+      {
+        "date": "2025-08-19",
+        "status": "executable",
+        "best_direction_net_usd": "16.382262200000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3334.301000000",
+        "max_marked_notional_usd": "3337.045000000",
+        "entry_utc": "2025-08-19T14:00:01.014+00:00",
+        "exit_utc": "2025-08-19T18:00:02.117+00:00"
+      },
+      {
+        "date": "2025-08-20",
+        "status": "executable",
+        "best_direction_net_usd": "1.957544900000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3344.936000000",
+        "max_marked_notional_usd": "3350.28000000",
+        "entry_utc": "2025-08-20T14:00:01.238+00:00",
+        "exit_utc": "2025-08-20T18:00:01.837+00:00"
+      },
+      {
+        "date": "2025-08-21",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-08-22",
+        "status": "executable",
+        "best_direction_net_usd": "37.351200020000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3336.819000000",
+        "max_marked_notional_usd": "3378.875000000",
+        "entry_utc": "2025-08-22T14:00:01.187+00:00",
+        "exit_utc": "2025-08-22T18:00:01.535+00:00"
+      },
+      {
+        "date": "2025-08-25",
+        "status": "executable",
+        "best_direction_net_usd": "-0.339359600000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3371.209000000",
+        "max_marked_notional_usd": "3376.31000000",
+        "entry_utc": "2025-08-25T14:00:01.386+00:00",
+        "exit_utc": "2025-08-25T18:00:01.298+00:00"
+      },
+      {
+        "date": "2025-08-26",
+        "status": "executable",
+        "best_direction_net_usd": "5.730368780000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3375.719000000",
+        "max_marked_notional_usd": "3389.475000000",
+        "entry_utc": "2025-08-26T14:00:01.437+00:00",
+        "exit_utc": "2025-08-26T18:00:01.012+00:00"
+      },
+      {
+        "date": "2025-08-27",
+        "status": "executable",
+        "best_direction_net_usd": "16.694083120000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3378.172000000",
+        "max_marked_notional_usd": "3398.89000000",
+        "entry_utc": "2025-08-27T14:00:01.113+00:00",
+        "exit_utc": "2025-08-27T18:00:01.436+00:00"
+      },
+      {
+        "date": "2025-08-28",
+        "status": "executable",
+        "best_direction_net_usd": "10.217142620000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3407.535000000",
+        "max_marked_notional_usd": "3418.78000000",
+        "entry_utc": "2025-08-28T14:00:01.104+00:00",
+        "exit_utc": "2025-08-28T18:00:01.250+00:00"
+      },
+      {
+        "date": "2025-08-29",
+        "status": "executable",
+        "best_direction_net_usd": "14.052283120000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3429.492000000",
+        "max_marked_notional_usd": "3450.195000000",
+        "entry_utc": "2025-08-29T14:00:01.355+00:00",
+        "exit_utc": "2025-08-29T18:00:01.159+00:00"
+      },
+      {
+        "date": "2025-09-01",
+        "status": "executable",
+        "best_direction_net_usd": "2.124838440000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3475.585000000",
+        "max_marked_notional_usd": "3481.305000000",
+        "entry_utc": "2025-09-01T14:00:01.298+00:00",
+        "exit_utc": "2025-09-01T18:00:01.077+00:00"
+      },
+      {
+        "date": "2025-09-02",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-09-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-09-04",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-09-05",
+        "status": "executable",
+        "best_direction_net_usd": "1.740555520000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3594.745000000",
+        "max_marked_notional_usd": "3600.08000000",
+        "entry_utc": "2025-09-05T14:00:01.080+00:00",
+        "exit_utc": "2025-09-05T18:00:01.167+00:00"
+      },
+      {
+        "date": "2025-09-08",
+        "status": "executable",
+        "best_direction_net_usd": "-0.274808880000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3633.508000000",
+        "max_marked_notional_usd": "3646.44000000",
+        "entry_utc": "2025-09-08T14:00:01.218+00:00",
+        "exit_utc": "2025-09-08T18:00:01.072+00:00"
+      },
+      {
+        "date": "2025-09-09",
+        "status": "executable",
+        "best_direction_net_usd": "24.062417300000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3667.172000000",
+        "max_marked_notional_usd": "3674.22000000",
+        "entry_utc": "2025-09-09T14:00:01.217+00:00",
+        "exit_utc": "2025-09-09T18:00:01.289+00:00"
+      },
+      {
+        "date": "2025-09-10",
+        "status": "executable",
+        "best_direction_net_usd": "3.208622500000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3651.045000000",
+        "max_marked_notional_usd": "3655.335000000",
+        "entry_utc": "2025-09-10T14:00:01.578+00:00",
+        "exit_utc": "2025-09-10T18:00:01.867+00:00"
+      },
+      {
+        "date": "2025-09-11",
+        "status": "executable",
+        "best_direction_net_usd": "4.085217040000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3630.752000000",
+        "max_marked_notional_usd": "3641.905000000",
+        "entry_utc": "2025-09-11T14:00:01.223+00:00",
+        "exit_utc": "2025-09-11T18:00:02.177+00:00"
+      },
+      {
+        "date": "2025-09-12",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-09-15",
+        "status": "executable",
+        "best_direction_net_usd": "23.365890800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3657.951000000",
+        "max_marked_notional_usd": "3685.585000000",
+        "entry_utc": "2025-09-15T14:00:01.284+00:00",
+        "exit_utc": "2025-09-15T18:00:01.633+00:00"
+      },
+      {
+        "date": "2025-09-16",
+        "status": "executable",
+        "best_direction_net_usd": "7.357099160000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3695.435000000",
+        "max_marked_notional_usd": "3703.19000000",
+        "entry_utc": "2025-09-16T14:00:01.382+00:00",
+        "exit_utc": "2025-09-16T18:00:01.184+00:00"
+      },
+      {
+        "date": "2025-09-17",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-09-18",
+        "status": "executable",
+        "best_direction_net_usd": "1.170859200000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3642.149000000",
+        "max_marked_notional_usd": "3647.295000000",
+        "entry_utc": "2025-09-18T14:00:01.175+00:00",
+        "exit_utc": "2025-09-18T18:00:01.108+00:00"
+      },
+      {
+        "date": "2025-09-19",
+        "status": "executable",
+        "best_direction_net_usd": "14.677830680000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3663.965000000",
+        "max_marked_notional_usd": "3679.5000000",
+        "entry_utc": "2025-09-19T14:00:01.649+00:00",
+        "exit_utc": "2025-09-19T18:00:01.554+00:00"
+      },
+      {
+        "date": "2025-09-22",
+        "status": "quote_gap_over_120s"
+      },
+      {
+        "date": "2025-09-23",
+        "status": "executable",
+        "best_direction_net_usd": "5.085911360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3782.851000000",
+        "max_marked_notional_usd": "3785.69000000",
+        "entry_utc": "2025-09-23T14:00:01.497+00:00",
+        "exit_utc": "2025-09-23T18:00:02.423+00:00"
+      },
+      {
+        "date": "2025-09-24",
+        "status": "executable",
+        "best_direction_net_usd": "26.907115920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3760.301000000",
+        "max_marked_notional_usd": "3764.925000000",
+        "entry_utc": "2025-09-24T14:00:01.499+00:00",
+        "exit_utc": "2025-09-24T18:00:01.376+00:00"
+      },
+      {
+        "date": "2025-09-25",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-09-26",
+        "status": "executable",
+        "best_direction_net_usd": "20.416182980000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3762.419000000",
+        "max_marked_notional_usd": "3783.88000000",
+        "entry_utc": "2025-09-26T14:00:01.197+00:00",
+        "exit_utc": "2025-09-26T18:00:01.458+00:00"
+      },
+      {
+        "date": "2025-09-29",
+        "status": "executable",
+        "best_direction_net_usd": "7.392291360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3821.475000000",
+        "max_marked_notional_usd": "3833.565000000",
+        "entry_utc": "2025-09-29T14:00:01.052+00:00",
+        "exit_utc": "2025-09-29T18:00:01.584+00:00"
+      },
+      {
+        "date": "2025-09-30",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-10-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-10-02",
+        "status": "executable",
+        "best_direction_net_usd": "30.299039100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3875.244000000",
+        "max_marked_notional_usd": "3876.725000000",
+        "entry_utc": "2025-10-02T14:00:01.100+00:00",
+        "exit_utc": "2025-10-02T18:00:01.068+00:00"
+      },
+      {
+        "date": "2025-10-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-10-06",
+        "status": "executable",
+        "best_direction_net_usd": "13.777754100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3944.315000000",
+        "max_marked_notional_usd": "3969.895000000",
+        "entry_utc": "2025-10-06T14:00:01.007+00:00",
+        "exit_utc": "2025-10-06T18:00:01.528+00:00"
+      },
+      {
+        "date": "2025-10-07",
+        "status": "executable",
+        "best_direction_net_usd": "1.696730260000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3978.795000000",
+        "max_marked_notional_usd": "3991.065000000",
+        "entry_utc": "2025-10-07T14:00:01.031+00:00",
+        "exit_utc": "2025-10-07T18:00:01.569+00:00"
+      },
+      {
+        "date": "2025-10-08",
+        "status": "executable",
+        "best_direction_net_usd": "12.344383240000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4038.665000000",
+        "max_marked_notional_usd": "4059.33000000",
+        "entry_utc": "2025-10-08T14:00:01.474+00:00",
+        "exit_utc": "2025-10-08T18:00:01.177+00:00"
+      },
+      {
+        "date": "2025-10-09",
+        "status": "executable",
+        "best_direction_net_usd": "66.856597420000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4016.905000000",
+        "max_marked_notional_usd": "4029.055000000",
+        "entry_utc": "2025-10-09T14:00:01.010+00:00",
+        "exit_utc": "2025-10-09T18:00:01.031+00:00"
+      },
+      {
+        "date": "2025-10-10",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-10-13",
+        "status": "executable",
+        "best_direction_net_usd": "9.618439060000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4094.032000000",
+        "max_marked_notional_usd": "4117.09000000",
+        "entry_utc": "2025-10-13T14:00:01.265+00:00",
+        "exit_utc": "2025-10-13T18:00:01.468+00:00"
+      },
+      {
+        "date": "2025-10-14",
+        "status": "executable",
+        "best_direction_net_usd": "23.923098780000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4124.109000000",
+        "max_marked_notional_usd": "4155.47000000",
+        "entry_utc": "2025-10-14T14:00:01.317+00:00",
+        "exit_utc": "2025-10-14T18:00:01.567+00:00"
+      },
+      {
+        "date": "2025-10-15",
+        "status": "executable",
+        "best_direction_net_usd": "4.710968480000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4192.889000000",
+        "max_marked_notional_usd": "4212.46000000",
+        "entry_utc": "2025-10-15T14:00:01.546+00:00",
+        "exit_utc": "2025-10-15T18:00:01.137+00:00"
+      },
+      {
+        "date": "2025-10-16",
+        "status": "executable",
+        "best_direction_net_usd": "47.758293140000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4245.679000000",
+        "max_marked_notional_usd": "4298.735000000",
+        "entry_utc": "2025-10-16T14:00:01.149+00:00",
+        "exit_utc": "2025-10-16T18:00:01.430+00:00"
+      },
+      {
+        "date": "2025-10-17",
+        "status": "executable",
+        "best_direction_net_usd": "51.737097920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4273.225000000",
+        "max_marked_notional_usd": "4274.67000000",
+        "entry_utc": "2025-10-17T14:00:01.251+00:00",
+        "exit_utc": "2025-10-17T18:00:01.194+00:00"
+      },
+      {
+        "date": "2025-10-20",
+        "status": "executable",
+        "best_direction_net_usd": "47.026326280000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4300.679000000",
+        "max_marked_notional_usd": "4355.91000000",
+        "entry_utc": "2025-10-20T14:00:01.430+00:00",
+        "exit_utc": "2025-10-20T18:00:01.287+00:00"
+      },
+      {
+        "date": "2025-10-21",
+        "status": "executable",
+        "best_direction_net_usd": "62.722859740000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4174.221000000",
+        "max_marked_notional_usd": "4187.945000000",
+        "entry_utc": "2025-10-21T14:00:01.492+00:00",
+        "exit_utc": "2025-10-21T18:00:01.250+00:00"
+      },
+      {
+        "date": "2025-10-22",
+        "status": "executable",
+        "best_direction_net_usd": "6.289367320000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4076.348000000",
+        "max_marked_notional_usd": "4078.38000000",
+        "entry_utc": "2025-10-22T14:00:01.207+00:00",
+        "exit_utc": "2025-10-22T18:00:01.377+00:00"
+      },
+      {
+        "date": "2025-10-23",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-10-24",
+        "status": "executable",
+        "best_direction_net_usd": "0.084138820000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4107.139000000",
+        "max_marked_notional_usd": "4138.475000000",
+        "entry_utc": "2025-10-24T14:00:01.258+00:00",
+        "exit_utc": "2025-10-24T18:00:01.253+00:00"
+      },
+      {
+        "date": "2025-10-27",
+        "status": "executable",
+        "best_direction_net_usd": "10.978239400000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3987.789000000",
+        "max_marked_notional_usd": "4010.245000000",
+        "entry_utc": "2025-10-27T14:00:01.560+00:00",
+        "exit_utc": "2025-10-27T18:00:01.240+00:00"
+      },
+      {
+        "date": "2025-10-28",
+        "status": "executable",
+        "best_direction_net_usd": "6.349691820000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3949.759000000",
+        "max_marked_notional_usd": "3970.345000000",
+        "entry_utc": "2025-10-28T14:00:01.085+00:00",
+        "exit_utc": "2025-10-28T18:00:01.333+00:00"
+      },
+      {
+        "date": "2025-10-29",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-10-30",
+        "status": "executable",
+        "best_direction_net_usd": "18.637747640000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3997.619000000",
+        "max_marked_notional_usd": "4017.905000000",
+        "entry_utc": "2025-10-30T14:00:01.040+00:00",
+        "exit_utc": "2025-10-30T18:00:01.459+00:00"
+      },
+      {
+        "date": "2025-10-31",
+        "status": "executable",
+        "best_direction_net_usd": "19.557622000000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4020.351000000",
+        "max_marked_notional_usd": "4022.525000000",
+        "entry_utc": "2025-10-31T14:00:01.367+00:00",
+        "exit_utc": "2025-10-31T18:00:01.515+00:00"
+      },
+      {
+        "date": "2025-11-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-11-04",
+        "status": "executable",
+        "best_direction_net_usd": "19.047876860000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3957.460000000",
+        "max_marked_notional_usd": "3976.105000000",
+        "entry_utc": "2025-11-04T15:00:01.371+00:00",
+        "exit_utc": "2025-11-04T19:00:01.164+00:00"
+      },
+      {
+        "date": "2025-11-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-11-06",
+        "status": "executable",
+        "best_direction_net_usd": "4.000344880000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3992.492000000",
+        "max_marked_notional_usd": "3993.765000000",
+        "entry_utc": "2025-11-06T15:00:01.494+00:00",
+        "exit_utc": "2025-11-06T19:00:01.320+00:00"
+      },
+      {
+        "date": "2025-11-07",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-11-10",
+        "status": "executable",
+        "best_direction_net_usd": "25.864500620000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4084.199000000",
+        "max_marked_notional_usd": "4115.925000000",
+        "entry_utc": "2025-11-10T15:00:01.453+00:00",
+        "exit_utc": "2025-11-10T19:00:01.463+00:00"
+      },
+      {
+        "date": "2025-11-11",
+        "status": "executable",
+        "best_direction_net_usd": "8.733730580000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4123.036000000",
+        "max_marked_notional_usd": "4126.465000000",
+        "entry_utc": "2025-11-11T15:00:01.626+00:00",
+        "exit_utc": "2025-11-11T19:00:01.194+00:00"
+      },
+      {
+        "date": "2025-11-12",
+        "status": "executable",
+        "best_direction_net_usd": "70.427826540000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4136.196000000",
+        "max_marked_notional_usd": "4211.955000000",
+        "entry_utc": "2025-11-12T15:00:01.247+00:00",
+        "exit_utc": "2025-11-12T19:00:01.062+00:00"
+      },
+      {
+        "date": "2025-11-13",
+        "status": "executable",
+        "best_direction_net_usd": "36.977662200000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4194.614000000",
+        "max_marked_notional_usd": "4210.92000000",
+        "entry_utc": "2025-11-13T15:00:01.154+00:00",
+        "exit_utc": "2025-11-13T19:00:01.151+00:00"
+      },
+      {
+        "date": "2025-11-14",
+        "status": "executable",
+        "best_direction_net_usd": "15.740749560000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4082.346000000",
+        "max_marked_notional_usd": "4111.445000000",
+        "entry_utc": "2025-11-14T15:00:01.195+00:00",
+        "exit_utc": "2025-11-14T19:00:01.170+00:00"
+      },
+      {
+        "date": "2025-11-17",
+        "status": "executable",
+        "best_direction_net_usd": "13.055508800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4075.801000000",
+        "max_marked_notional_usd": "4081.145000000",
+        "entry_utc": "2025-11-17T15:00:01.233+00:00",
+        "exit_utc": "2025-11-17T19:00:01.165+00:00"
+      },
+      {
+        "date": "2025-11-18",
+        "status": "executable",
+        "best_direction_net_usd": "6.385502140000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4066.119000000",
+        "max_marked_notional_usd": "4075.71000000",
+        "entry_utc": "2025-11-18T15:00:01.332+00:00",
+        "exit_utc": "2025-11-18T19:00:01.082+00:00"
+      },
+      {
+        "date": "2025-11-19",
+        "status": "executable",
+        "best_direction_net_usd": "39.586126400000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4127.467000000",
+        "max_marked_notional_usd": "4132.555000000",
+        "entry_utc": "2025-11-19T15:00:01.359+00:00",
+        "exit_utc": "2025-11-19T19:00:01.532+00:00"
+      },
+      {
+        "date": "2025-11-20",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-11-21",
+        "status": "executable",
+        "best_direction_net_usd": "10.235183360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4073.049000000",
+        "max_marked_notional_usd": "4101.34000000",
+        "entry_utc": "2025-11-21T15:00:01.533+00:00",
+        "exit_utc": "2025-11-21T19:00:01.113+00:00"
+      },
+      {
+        "date": "2025-11-24",
+        "status": "executable",
+        "best_direction_net_usd": "38.114361480000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4081.939000000",
+        "max_marked_notional_usd": "4125.5000000",
+        "entry_utc": "2025-11-24T15:00:01.232+00:00",
+        "exit_utc": "2025-11-24T19:00:01.467+00:00"
+      },
+      {
+        "date": "2025-11-25",
+        "status": "executable",
+        "best_direction_net_usd": "7.453330440000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4125.909000000",
+        "max_marked_notional_usd": "4159.37000000",
+        "entry_utc": "2025-11-25T15:00:01.242+00:00",
+        "exit_utc": "2025-11-25T19:00:01.242+00:00"
+      },
+      {
+        "date": "2025-11-26",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2025-11-27",
+        "status": "executable",
+        "best_direction_net_usd": "5.358373920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4153.526000000",
+        "max_marked_notional_usd": "4161.9000000",
+        "entry_utc": "2025-11-27T15:00:01.116+00:00",
+        "exit_utc": "2025-11-27T19:00:01.338+00:00"
+      },
+      {
+        "date": "2025-11-28",
+        "status": "executable",
+        "best_direction_net_usd": "21.424460520000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4198.642000000",
+        "max_marked_notional_usd": "4226.705000000",
+        "entry_utc": "2025-11-28T15:00:01.272+00:00",
+        "exit_utc": "2025-11-28T19:00:02.166+00:00"
+      },
+      {
+        "date": "2025-12-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-12-02",
+        "status": "executable",
+        "best_direction_net_usd": "27.470610640000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4219.071000000",
+        "max_marked_notional_usd": "4219.675000000",
+        "entry_utc": "2025-12-02T15:00:01.276+00:00",
+        "exit_utc": "2025-12-02T19:00:01.535+00:00"
+      },
+      {
+        "date": "2025-12-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-12-04",
+        "status": "executable",
+        "best_direction_net_usd": "4.960631700000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4202.119000000",
+        "max_marked_notional_usd": "4219.465000000",
+        "entry_utc": "2025-12-04T15:00:01.578+00:00",
+        "exit_utc": "2025-12-04T19:00:01.539+00:00"
+      },
+      {
+        "date": "2025-12-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "executable",
+        "best_direction_net_usd": "9.107093940000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4196.464000000",
+        "max_marked_notional_usd": "4197.97000000",
+        "entry_utc": "2025-12-08T15:00:01.223+00:00",
+        "exit_utc": "2025-12-08T19:00:01.145+00:00"
+      },
+      {
+        "date": "2025-12-09",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-12-10",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-12-11",
+        "status": "executable",
+        "best_direction_net_usd": "36.655020340000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4231.031000000",
+        "max_marked_notional_usd": "4285.93000000",
+        "entry_utc": "2025-12-11T15:00:01.027+00:00",
+        "exit_utc": "2025-12-11T19:00:01.048+00:00"
+      },
+      {
+        "date": "2025-12-12",
+        "status": "executable",
+        "best_direction_net_usd": "50.42445552000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4345.97000000",
+        "max_marked_notional_usd": "4351.645000000",
+        "entry_utc": "2025-12-12T15:00:01.030+00:00",
+        "exit_utc": "2025-12-12T19:00:01.004+00:00"
+      },
+      {
+        "date": "2025-12-15",
+        "status": "executable",
+        "best_direction_net_usd": "10.118533100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4323.662000000",
+        "max_marked_notional_usd": "4327.865000000",
+        "entry_utc": "2025-12-15T15:00:01.008+00:00",
+        "exit_utc": "2025-12-15T19:00:01.054+00:00"
+      },
+      {
+        "date": "2025-12-16",
+        "status": "executable",
+        "best_direction_net_usd": "11.658563880000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4323.577000000",
+        "max_marked_notional_usd": "4335.135000000",
+        "entry_utc": "2025-12-16T15:00:01.011+00:00",
+        "exit_utc": "2025-12-16T19:00:01.123+00:00"
+      },
+      {
+        "date": "2025-12-17",
+        "status": "executable",
+        "best_direction_net_usd": "2.66386692000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4338.44000000",
+        "max_marked_notional_usd": "4349.105000000",
+        "entry_utc": "2025-12-17T15:00:01.020+00:00",
+        "exit_utc": "2025-12-17T19:00:01.038+00:00"
+      },
+      {
+        "date": "2025-12-18",
+        "status": "executable",
+        "best_direction_net_usd": "1.726112440000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4329.269000000",
+        "max_marked_notional_usd": "4374.675000000",
+        "entry_utc": "2025-12-18T15:00:01.019+00:00",
+        "exit_utc": "2025-12-18T19:00:01.015+00:00"
+      },
+      {
+        "date": "2025-12-19",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2025-12-22",
+        "status": "executable",
+        "best_direction_net_usd": "15.668618460000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4419.351000000",
+        "max_marked_notional_usd": "4442.275000000",
+        "entry_utc": "2025-12-22T15:00:01.072+00:00",
+        "exit_utc": "2025-12-22T19:00:01.428+00:00"
+      },
+      {
+        "date": "2025-12-23",
+        "status": "executable",
+        "best_direction_net_usd": "39.623257300000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4445.183000000",
+        "max_marked_notional_usd": "4485.12000000",
+        "entry_utc": "2025-12-23T15:00:01.030+00:00",
+        "exit_utc": "2025-12-23T19:00:01.004+00:00"
+      },
+      {
+        "date": "2025-12-24",
+        "status": "endpoint_missing_250ms"
+      },
+      {
+        "date": "2025-12-25",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2025-12-26",
+        "status": "executable",
+        "best_direction_net_usd": "9.033032320000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4522.282000000",
+        "max_marked_notional_usd": "4550.01000000",
+        "entry_utc": "2025-12-26T15:00:01.007+00:00",
+        "exit_utc": "2025-12-26T19:00:01.165+00:00"
+      },
+      {
+        "date": "2025-12-29",
+        "status": "executable",
+        "best_direction_net_usd": "27.29351574000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4360.51000000",
+        "max_marked_notional_usd": "4360.595000000",
+        "entry_utc": "2025-12-29T15:00:01.005+00:00",
+        "exit_utc": "2025-12-29T19:00:01.003+00:00"
+      },
+      {
+        "date": "2025-12-30",
+        "status": "executable",
+        "best_direction_net_usd": "0.460842360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4365.799000000",
+        "max_marked_notional_usd": "4381.89000000",
+        "entry_utc": "2025-12-30T15:00:01.023+00:00",
+        "exit_utc": "2025-12-30T19:00:01.095+00:00"
+      },
+      {
+        "date": "2025-12-31",
+        "status": "executable",
+        "best_direction_net_usd": "25.250011100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4345.728000000",
+        "max_marked_notional_usd": "4346.04000000",
+        "entry_utc": "2025-12-31T15:00:01.009+00:00",
+        "exit_utc": "2025-12-31T19:00:01.176+00:00"
+      },
+      {
+        "date": "2026-01-01",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2026-01-02",
+        "status": "executable",
+        "best_direction_net_usd": "34.517960340000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4351.772000000",
+        "max_marked_notional_usd": "4357.195000000",
+        "entry_utc": "2026-01-02T15:00:01.022+00:00",
+        "exit_utc": "2026-01-02T19:00:01.000+00:00"
+      },
+      {
+        "date": "2026-01-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-01-06",
+        "status": "executable",
+        "best_direction_net_usd": "1.29844316000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4486.96000000",
+        "max_marked_notional_usd": "4494.19000000",
+        "entry_utc": "2026-01-06T15:00:01.042+00:00",
+        "exit_utc": "2026-01-06T19:00:01.138+00:00"
+      },
+      {
+        "date": "2026-01-07",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-01-08",
+        "status": "executable",
+        "best_direction_net_usd": "17.464135880000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4431.858000000",
+        "max_marked_notional_usd": "4465.465000000",
+        "entry_utc": "2026-01-08T15:00:01.010+00:00",
+        "exit_utc": "2026-01-08T19:00:01.025+00:00"
+      },
+      {
+        "date": "2026-01-09",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-01-12",
+        "status": "executable",
+        "best_direction_net_usd": "7.622141520000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4603.286000000",
+        "max_marked_notional_usd": "4630.225000000",
+        "entry_utc": "2026-01-12T15:00:01.113+00:00",
+        "exit_utc": "2026-01-12T19:00:01.002+00:00"
+      },
+      {
+        "date": "2026-01-13",
+        "status": "executable",
+        "best_direction_net_usd": "35.489963320000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4629.958000000",
+        "max_marked_notional_usd": "4630.41000000",
+        "entry_utc": "2026-01-13T15:00:01.165+00:00",
+        "exit_utc": "2026-01-13T19:00:01.063+00:00"
+      },
+      {
+        "date": "2026-01-14",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-01-15",
+        "status": "executable",
+        "best_direction_net_usd": "7.953915620000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4609.395000000",
+        "max_marked_notional_usd": "4624.84000000",
+        "entry_utc": "2026-01-15T15:00:01.073+00:00",
+        "exit_utc": "2026-01-15T19:00:01.001+00:00"
+      },
+      {
+        "date": "2026-01-16",
+        "status": "executable",
+        "best_direction_net_usd": "25.788583240000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4607.887000000",
+        "max_marked_notional_usd": "4620.415000000",
+        "entry_utc": "2026-01-16T15:00:01.004+00:00",
+        "exit_utc": "2026-01-16T19:00:01.015+00:00"
+      },
+      {
+        "date": "2026-01-19",
+        "status": "executable",
+        "best_direction_net_usd": "8.975817180000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4667.173000000",
+        "max_marked_notional_usd": "4680.44000000",
+        "entry_utc": "2026-01-19T15:00:01.038+00:00",
+        "exit_utc": "2026-01-19T19:00:01.868+00:00"
+      },
+      {
+        "date": "2026-01-20",
+        "status": "executable",
+        "best_direction_net_usd": "17.662987940000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4741.418000000",
+        "max_marked_notional_usd": "4766.3000000",
+        "entry_utc": "2026-01-20T15:00:01.013+00:00",
+        "exit_utc": "2026-01-20T19:00:01.096+00:00"
+      },
+      {
+        "date": "2026-01-21",
+        "status": "executable",
+        "best_direction_net_usd": "0.405361840000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4851.350000000",
+        "max_marked_notional_usd": "4868.81000000",
+        "entry_utc": "2026-01-21T15:00:01.042+00:00",
+        "exit_utc": "2026-01-21T19:00:01.033+00:00"
+      },
+      {
+        "date": "2026-01-22",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-01-23",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-01-26",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-01-27",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-01-28",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-01-29",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-01-30",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      }
+    ],
+    "Feb–Oct 2026": [
+      {
+        "date": "2026-02-02",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-02-03",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-04",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-02-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-02-06",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-02-09",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-10",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-11",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-12",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-02-13",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-16",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-17",
+        "status": "executable",
+        "best_direction_net_usd": "38.07431550000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4861.00000000",
+        "max_marked_notional_usd": "4910.525000000",
+        "entry_utc": "2026-02-17T15:00:01.002+00:00",
+        "exit_utc": "2026-02-17T19:00:01.012+00:00"
+      },
+      {
+        "date": "2026-02-18",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-19",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-20",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-23",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-24",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-25",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-26",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-02-27",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-02",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-03-03",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-04",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-03-05",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-06",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-09",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-10",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-03-11",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-12",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-13",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-03-16",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-17",
+        "status": "submission_minimum_lot_exceeds_headroom"
+      },
+      {
+        "date": "2026-03-18",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-03-19",
+        "status": "executable",
+        "best_direction_net_usd": "21.79394640000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4601.62000000",
+        "max_marked_notional_usd": "4639.12000000",
+        "entry_utc": "2026-03-19T14:00:01.004+00:00",
+        "exit_utc": "2026-03-19T18:00:01.041+00:00"
+      },
+      {
+        "date": "2026-03-20",
+        "status": "executable",
+        "best_direction_net_usd": "64.248814340000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4565.141000000",
+        "max_marked_notional_usd": "4613.67000000",
+        "entry_utc": "2026-03-20T14:00:01.029+00:00",
+        "exit_utc": "2026-03-20T18:00:01.074+00:00"
+      },
+      {
+        "date": "2026-03-23",
+        "status": "executable",
+        "best_direction_net_usd": "13.28956186000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4463.34000000",
+        "max_marked_notional_usd": "4486.98000000",
+        "entry_utc": "2026-03-23T14:00:01.008+00:00",
+        "exit_utc": "2026-03-23T18:00:01.010+00:00"
+      },
+      {
+        "date": "2026-03-24",
+        "status": "executable",
+        "best_direction_net_usd": "24.489513960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4414.714000000",
+        "max_marked_notional_usd": "4431.01000000",
+        "entry_utc": "2026-03-24T14:00:01.030+00:00",
+        "exit_utc": "2026-03-24T18:00:01.090+00:00"
+      },
+      {
+        "date": "2026-03-25",
+        "status": "executable",
+        "best_direction_net_usd": "28.02611882000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4566.35000000",
+        "max_marked_notional_usd": "4569.045000000",
+        "entry_utc": "2026-03-25T14:00:01.043+00:00",
+        "exit_utc": "2026-03-25T18:00:01.172+00:00"
+      },
+      {
+        "date": "2026-03-26",
+        "status": "executable",
+        "best_direction_net_usd": "68.922491020000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4465.346000000",
+        "max_marked_notional_usd": "4469.205000000",
+        "entry_utc": "2026-03-26T14:00:01.003+00:00",
+        "exit_utc": "2026-03-26T18:00:01.008+00:00"
+      },
+      {
+        "date": "2026-03-27",
+        "status": "executable",
+        "best_direction_net_usd": "6.03748052000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4511.33000000",
+        "max_marked_notional_usd": "4555.46000000",
+        "entry_utc": "2026-03-27T14:00:01.100+00:00",
+        "exit_utc": "2026-03-27T18:00:01.142+00:00"
+      },
+      {
+        "date": "2026-03-30",
+        "status": "executable",
+        "best_direction_net_usd": "8.367303220000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4523.620000000",
+        "max_marked_notional_usd": "4556.95000000",
+        "entry_utc": "2026-03-30T14:00:01.035+00:00",
+        "exit_utc": "2026-03-30T18:00:01.097+00:00"
+      },
+      {
+        "date": "2026-03-31",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-04-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-04-02",
+        "status": "executable",
+        "best_direction_net_usd": "2.724672540000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4646.539000000",
+        "max_marked_notional_usd": "4699.895000000",
+        "entry_utc": "2026-04-02T14:00:01.028+00:00",
+        "exit_utc": "2026-04-02T18:00:01.106+00:00"
+      },
+      {
+        "date": "2026-04-03",
+        "status": "missing_tape"
+      },
+      {
+        "date": "2026-04-06",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-04-07",
+        "status": "executable",
+        "best_direction_net_usd": "32.674258360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4643.069000000",
+        "max_marked_notional_usd": "4686.705000000",
+        "entry_utc": "2026-04-07T14:00:01.035+00:00",
+        "exit_utc": "2026-04-07T18:00:01.134+00:00"
+      },
+      {
+        "date": "2026-04-08",
+        "status": "executable",
+        "best_direction_net_usd": "42.052786340000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4777.047000000",
+        "max_marked_notional_usd": "4792.035000000",
+        "entry_utc": "2026-04-08T14:00:01.069+00:00",
+        "exit_utc": "2026-04-08T18:00:01.074+00:00"
+      },
+      {
+        "date": "2026-04-09",
+        "status": "executable",
+        "best_direction_net_usd": "31.699856460000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4765.829000000",
+        "max_marked_notional_usd": "4801.355000000",
+        "entry_utc": "2026-04-09T14:00:01.023+00:00",
+        "exit_utc": "2026-04-09T18:00:01.060+00:00"
+      },
+      {
+        "date": "2026-04-10",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-04-13",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-04-14",
+        "status": "executable",
+        "best_direction_net_usd": "38.892633720000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4796.197000000",
+        "max_marked_notional_usd": "4841.49000000",
+        "entry_utc": "2026-04-14T14:00:01.001+00:00",
+        "exit_utc": "2026-04-14T18:00:01.107+00:00"
+      },
+      {
+        "date": "2026-04-15",
+        "status": "executable",
+        "best_direction_net_usd": "35.81680022000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4829.10000000",
+        "max_marked_notional_usd": "4830.695000000",
+        "entry_utc": "2026-04-15T14:00:01.066+00:00",
+        "exit_utc": "2026-04-15T18:00:01.241+00:00"
+      },
+      {
+        "date": "2026-04-16",
+        "status": "executable",
+        "best_direction_net_usd": "4.12750996000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4793.54000000",
+        "max_marked_notional_usd": "4813.075000000",
+        "entry_utc": "2026-04-16T14:00:01.033+00:00",
+        "exit_utc": "2026-04-16T18:00:01.049+00:00"
+      },
+      {
+        "date": "2026-04-17",
+        "status": "executable",
+        "best_direction_net_usd": "17.646597560000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4881.201000000",
+        "max_marked_notional_usd": "4885.565000000",
+        "entry_utc": "2026-04-17T14:00:01.009+00:00",
+        "exit_utc": "2026-04-17T18:00:01.103+00:00"
+      },
+      {
+        "date": "2026-04-20",
+        "status": "executable",
+        "best_direction_net_usd": "10.450731280000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4818.332000000",
+        "max_marked_notional_usd": "4827.705000000",
+        "entry_utc": "2026-04-20T14:00:01.038+00:00",
+        "exit_utc": "2026-04-20T18:00:01.140+00:00"
+      },
+      {
+        "date": "2026-04-21",
+        "status": "executable",
+        "best_direction_net_usd": "66.84916488000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4778.93000000",
+        "max_marked_notional_usd": "4782.625000000",
+        "entry_utc": "2026-04-21T14:00:01.029+00:00",
+        "exit_utc": "2026-04-21T18:00:01.057+00:00"
+      },
+      {
+        "date": "2026-04-22",
+        "status": "executable",
+        "best_direction_net_usd": "15.871165960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4753.411000000",
+        "max_marked_notional_usd": "4757.56000000",
+        "entry_utc": "2026-04-22T14:00:01.074+00:00",
+        "exit_utc": "2026-04-22T18:00:01.185+00:00"
+      },
+      {
+        "date": "2026-04-23",
+        "status": "executable",
+        "best_direction_net_usd": "13.712162440000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4724.651000000",
+        "max_marked_notional_usd": "4740.935000000",
+        "entry_utc": "2026-04-23T14:00:01.058+00:00",
+        "exit_utc": "2026-04-23T18:00:01.000+00:00"
+      },
+      {
+        "date": "2026-04-24",
+        "status": "executable",
+        "best_direction_net_usd": "11.876159560000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4711.767000000",
+        "max_marked_notional_usd": "4740.375000000",
+        "entry_utc": "2026-04-24T14:00:01.021+00:00",
+        "exit_utc": "2026-04-24T18:00:01.020+00:00"
+      },
+      {
+        "date": "2026-04-27",
+        "status": "executable",
+        "best_direction_net_usd": "12.613202120000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4695.221000000",
+        "max_marked_notional_usd": "4696.825000000",
+        "entry_utc": "2026-04-27T14:00:01.013+00:00",
+        "exit_utc": "2026-04-27T18:00:01.029+00:00"
+      },
+      {
+        "date": "2026-04-28",
+        "status": "executable",
+        "best_direction_net_usd": "15.04485450000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4579.77000000",
+        "max_marked_notional_usd": "4601.605000000",
+        "entry_utc": "2026-04-28T14:00:01.030+00:00",
+        "exit_utc": "2026-04-28T18:00:01.128+00:00"
+      },
+      {
+        "date": "2026-04-29",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-04-30",
+        "status": "executable",
+        "best_direction_net_usd": "5.605901400000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4610.964000000",
+        "max_marked_notional_usd": "4626.105000000",
+        "entry_utc": "2026-04-30T14:00:01.018+00:00",
+        "exit_utc": "2026-04-30T18:00:01.133+00:00"
+      },
+      {
+        "date": "2026-05-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-05-04",
+        "status": "executable",
+        "best_direction_net_usd": "40.982437960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4563.963000000",
+        "max_marked_notional_usd": "4583.355000000",
+        "entry_utc": "2026-05-04T14:00:01.136+00:00",
+        "exit_utc": "2026-05-04T18:00:01.036+00:00"
+      },
+      {
+        "date": "2026-05-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-05-06",
+        "status": "executable",
+        "best_direction_net_usd": "15.703053800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4700.886000000",
+        "max_marked_notional_usd": "4717.655000000",
+        "entry_utc": "2026-05-06T14:00:01.044+00:00",
+        "exit_utc": "2026-05-06T18:00:01.075+00:00"
+      },
+      {
+        "date": "2026-05-07",
+        "status": "executable",
+        "best_direction_net_usd": "34.031722520000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4747.031000000",
+        "max_marked_notional_usd": "4764.905000000",
+        "entry_utc": "2026-05-07T14:00:01.018+00:00",
+        "exit_utc": "2026-05-07T18:00:01.008+00:00"
+      },
+      {
+        "date": "2026-05-08",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-05-11",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-05-12",
+        "status": "executable",
+        "best_direction_net_usd": "1.573544840000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4680.181000000",
+        "max_marked_notional_usd": "4695.165000000",
+        "entry_utc": "2026-05-12T14:00:01.053+00:00",
+        "exit_utc": "2026-05-12T18:00:01.025+00:00"
+      },
+      {
+        "date": "2026-05-13",
+        "status": "executable",
+        "best_direction_net_usd": "4.993455920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4679.199000000",
+        "max_marked_notional_usd": "4709.965000000",
+        "entry_utc": "2026-05-13T14:00:01.017+00:00",
+        "exit_utc": "2026-05-13T18:00:01.108+00:00"
+      },
+      {
+        "date": "2026-05-14",
+        "status": "executable",
+        "best_direction_net_usd": "-0.336411780000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4678.021000000",
+        "max_marked_notional_usd": "4701.085000000",
+        "entry_utc": "2026-05-14T14:00:01.079+00:00",
+        "exit_utc": "2026-05-14T18:00:01.055+00:00"
+      },
+      {
+        "date": "2026-05-15",
+        "status": "executable",
+        "best_direction_net_usd": "25.038286760000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4534.989000000",
+        "max_marked_notional_usd": "4566.525000000",
+        "entry_utc": "2026-05-15T14:00:01.021+00:00",
+        "exit_utc": "2026-05-15T18:00:01.011+00:00"
+      },
+      {
+        "date": "2026-05-18",
+        "status": "executable",
+        "best_direction_net_usd": "27.79580292000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4575.01000000",
+        "max_marked_notional_usd": "4575.685000000",
+        "entry_utc": "2026-05-18T14:00:01.021+00:00",
+        "exit_utc": "2026-05-18T18:00:01.029+00:00"
+      },
+      {
+        "date": "2026-05-19",
+        "status": "executable",
+        "best_direction_net_usd": "1.549909820000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4503.361000000",
+        "max_marked_notional_usd": "4514.44000000",
+        "entry_utc": "2026-05-19T14:00:01.069+00:00",
+        "exit_utc": "2026-05-19T18:00:01.419+00:00"
+      },
+      {
+        "date": "2026-05-20",
+        "status": "executable",
+        "best_direction_net_usd": "46.349710020000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4484.799000000",
+        "max_marked_notional_usd": "4553.125000000",
+        "entry_utc": "2026-05-20T14:00:01.040+00:00",
+        "exit_utc": "2026-05-20T18:00:01.084+00:00"
+      },
+      {
+        "date": "2026-05-21",
+        "status": "executable",
+        "best_direction_net_usd": "37.422847820000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4513.212000000",
+        "max_marked_notional_usd": "4559.355000000",
+        "entry_utc": "2026-05-21T14:00:01.007+00:00",
+        "exit_utc": "2026-05-21T18:00:01.027+00:00"
+      },
+      {
+        "date": "2026-05-22",
+        "status": "executable",
+        "best_direction_net_usd": "5.129415540000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4513.589000000",
+        "max_marked_notional_usd": "4527.985000000",
+        "entry_utc": "2026-05-22T14:00:01.069+00:00",
+        "exit_utc": "2026-05-22T18:00:01.007+00:00"
+      },
+      {
+        "date": "2026-05-25",
+        "status": "executable",
+        "best_direction_net_usd": "1.731686100000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4563.327000000",
+        "max_marked_notional_usd": "4578.065000000",
+        "entry_utc": "2026-05-25T14:00:01.012+00:00",
+        "exit_utc": "2026-05-25T18:00:01.326+00:00"
+      },
+      {
+        "date": "2026-05-26",
+        "status": "executable",
+        "best_direction_net_usd": "23.859889840000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4515.071000000",
+        "max_marked_notional_usd": "4525.065000000",
+        "entry_utc": "2026-05-26T14:00:01.053+00:00",
+        "exit_utc": "2026-05-26T18:00:01.035+00:00"
+      },
+      {
+        "date": "2026-05-27",
+        "status": "executable",
+        "best_direction_net_usd": "20.962179800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4428.889000000",
+        "max_marked_notional_usd": "4455.595000000",
+        "entry_utc": "2026-05-27T14:00:01.067+00:00",
+        "exit_utc": "2026-05-27T18:00:01.009+00:00"
+      },
+      {
+        "date": "2026-05-28",
+        "status": "executable",
+        "best_direction_net_usd": "77.353079820000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4431.248000000",
+        "max_marked_notional_usd": "4514.625000000",
+        "entry_utc": "2026-05-28T14:00:01.011+00:00",
+        "exit_utc": "2026-05-28T18:00:01.180+00:00"
+      },
+      {
+        "date": "2026-05-29",
+        "status": "executable",
+        "best_direction_net_usd": "15.368366860000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4537.599000000",
+        "max_marked_notional_usd": "4595.265000000",
+        "entry_utc": "2026-05-29T14:00:01.057+00:00",
+        "exit_utc": "2026-05-29T18:00:01.055+00:00"
+      },
+      {
+        "date": "2026-06-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-06-02",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-06-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-06-04",
+        "status": "executable",
+        "best_direction_net_usd": "17.470454500000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4496.191000000",
+        "max_marked_notional_usd": "4500.015000000",
+        "entry_utc": "2026-06-04T14:00:01.032+00:00",
+        "exit_utc": "2026-06-04T18:00:01.037+00:00"
+      },
+      {
+        "date": "2026-06-05",
+        "status": "executable",
+        "best_direction_net_usd": "23.633252760000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4365.985000000",
+        "max_marked_notional_usd": "4379.305000000",
+        "entry_utc": "2026-06-05T14:00:01.023+00:00",
+        "exit_utc": "2026-06-05T18:00:01.075+00:00"
+      },
+      {
+        "date": "2026-06-08",
+        "status": "executable",
+        "best_direction_net_usd": "11.156009300000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4327.419000000",
+        "max_marked_notional_usd": "4346.535000000",
+        "entry_utc": "2026-06-08T14:00:01.067+00:00",
+        "exit_utc": "2026-06-08T18:00:01.016+00:00"
+      },
+      {
+        "date": "2026-06-09",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-06-10",
+        "status": "executable",
+        "best_direction_net_usd": "67.794717900000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4180.697000000",
+        "max_marked_notional_usd": "4181.115000000",
+        "entry_utc": "2026-06-10T14:00:01.003+00:00",
+        "exit_utc": "2026-06-10T18:00:01.051+00:00"
+      },
+      {
+        "date": "2026-06-11",
+        "status": "executable",
+        "best_direction_net_usd": "68.731759920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4083.340000000",
+        "max_marked_notional_usd": "4170.08000000",
+        "entry_utc": "2026-06-11T14:00:01.022+00:00",
+        "exit_utc": "2026-06-11T18:00:01.041+00:00"
+      },
+      {
+        "date": "2026-06-12",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-06-15",
+        "status": "executable",
+        "best_direction_net_usd": "29.851770620000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4354.709000000",
+        "max_marked_notional_usd": "4369.455000000",
+        "entry_utc": "2026-06-15T14:00:01.040+00:00",
+        "exit_utc": "2026-06-15T18:00:01.019+00:00"
+      },
+      {
+        "date": "2026-06-16",
+        "status": "executable",
+        "best_direction_net_usd": "7.705881860000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4332.684000000",
+        "max_marked_notional_usd": "4347.095000000",
+        "entry_utc": "2026-06-16T14:00:01.005+00:00",
+        "exit_utc": "2026-06-16T18:00:01.037+00:00"
+      },
+      {
+        "date": "2026-06-17",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-06-18",
+        "status": "executable",
+        "best_direction_net_usd": "25.249230760000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4256.291000000",
+        "max_marked_notional_usd": "4258.005000000",
+        "entry_utc": "2026-06-18T14:00:01.037+00:00",
+        "exit_utc": "2026-06-18T18:00:01.035+00:00"
+      },
+      {
+        "date": "2026-06-19",
+        "status": "endpoint_missing_250ms"
+      },
+      {
+        "date": "2026-06-22",
+        "status": "executable",
+        "best_direction_net_usd": "16.61908818000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4200.38000000",
+        "max_marked_notional_usd": "4210.805000000",
+        "entry_utc": "2026-06-22T14:00:01.026+00:00",
+        "exit_utc": "2026-06-22T18:00:01.069+00:00"
+      },
+      {
+        "date": "2026-06-23",
+        "status": "executable",
+        "best_direction_net_usd": "7.719226220000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4136.539000000",
+        "max_marked_notional_usd": "4144.91000000",
+        "entry_utc": "2026-06-23T14:00:01.074+00:00",
+        "exit_utc": "2026-06-23T18:00:01.016+00:00"
+      },
+      {
+        "date": "2026-06-24",
+        "status": "executable",
+        "best_direction_net_usd": "64.617785980000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4038.326000000",
+        "max_marked_notional_usd": "4041.185000000",
+        "entry_utc": "2026-06-24T14:00:01.084+00:00",
+        "exit_utc": "2026-06-24T18:00:01.029+00:00"
+      },
+      {
+        "date": "2026-06-25",
+        "status": "executable",
+        "best_direction_net_usd": "31.07529548000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4003.96000000",
+        "max_marked_notional_usd": "4044.145000000",
+        "entry_utc": "2026-06-25T14:00:01.039+00:00",
+        "exit_utc": "2026-06-25T18:00:01.034+00:00"
+      },
+      {
+        "date": "2026-06-26",
+        "status": "executable",
+        "best_direction_net_usd": "0.341308460000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4074.521000000",
+        "max_marked_notional_usd": "4096.105000000",
+        "entry_utc": "2026-06-26T14:00:01.022+00:00",
+        "exit_utc": "2026-06-26T18:00:01.168+00:00"
+      },
+      {
+        "date": "2026-06-29",
+        "status": "executable",
+        "best_direction_net_usd": "11.819022420000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4033.137000000",
+        "max_marked_notional_usd": "4035.505000000",
+        "entry_utc": "2026-06-29T14:00:01.019+00:00",
+        "exit_utc": "2026-06-29T18:00:01.278+00:00"
+      },
+      {
+        "date": "2026-06-30",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-07-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-07-02",
+        "status": "executable",
+        "best_direction_net_usd": "31.109593960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4138.019000000",
+        "max_marked_notional_usd": "4138.355000000",
+        "entry_utc": "2026-07-02T14:00:01.023+00:00",
+        "exit_utc": "2026-07-02T18:00:01.214+00:00"
+      },
+      {
+        "date": "2026-07-03",
+        "status": "endpoint_missing_250ms"
+      },
+      {
+        "date": "2026-07-06",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-07-07",
+        "status": "executable",
+        "best_direction_net_usd": "13.862530880000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4158.926000000",
+        "max_marked_notional_usd": "4163.765000000",
+        "entry_utc": "2026-07-07T14:00:01.087+00:00",
+        "exit_utc": "2026-07-07T18:00:01.054+00:00"
+      },
+      {
+        "date": "2026-07-08",
+        "status": "executable",
+        "best_direction_net_usd": "2.715552000000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4069.431000000",
+        "max_marked_notional_usd": "4076.52000000",
+        "entry_utc": "2026-07-08T14:00:01.004+00:00",
+        "exit_utc": "2026-07-08T18:00:01.060+00:00"
+      },
+      {
+        "date": "2026-07-09",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-07-10",
+        "status": "executable",
+        "best_direction_net_usd": "-0.431624660000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4100.827000000",
+        "max_marked_notional_usd": "4115.525000000",
+        "entry_utc": "2026-07-10T14:00:01.045+00:00",
+        "exit_utc": "2026-07-10T18:00:01.088+00:00"
+      },
+      {
+        "date": "2026-07-13",
+        "status": "executable",
+        "best_direction_net_usd": "49.499333460000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4043.337000000",
+        "max_marked_notional_usd": "4047.125000000",
+        "entry_utc": "2026-07-13T14:00:01.036+00:00",
+        "exit_utc": "2026-07-13T18:00:01.026+00:00"
+      },
+      {
+        "date": "2026-07-14",
+        "status": "executable",
+        "best_direction_net_usd": "13.499493680000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4076.443000000",
+        "max_marked_notional_usd": "4100.775000000",
+        "entry_utc": "2026-07-14T14:00:01.058+00:00",
+        "exit_utc": "2026-07-14T18:00:01.044+00:00"
+      },
+      {
+        "date": "2026-07-15",
+        "status": "executable",
+        "best_direction_net_usd": "-0.674242980000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4062.041000000",
+        "max_marked_notional_usd": "4066.15000000",
+        "entry_utc": "2026-07-15T14:00:01.003+00:00",
+        "exit_utc": "2026-07-15T18:00:01.041+00:00"
+      },
+      {
+        "date": "2026-07-16",
+        "status": "executable",
+        "best_direction_net_usd": "3.392461880000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3988.938000000",
+        "max_marked_notional_usd": "4016.965000000",
+        "entry_utc": "2026-07-16T14:00:01.035+00:00",
+        "exit_utc": "2026-07-16T18:00:01.035+00:00"
+      },
+      {
+        "date": "2026-07-17",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-07-20",
+        "status": "executable",
+        "best_direction_net_usd": "-0.140216360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4006.012000000",
+        "max_marked_notional_usd": "4019.495000000",
+        "entry_utc": "2026-07-20T14:00:01.003+00:00",
+        "exit_utc": "2026-07-20T18:00:01.046+00:00"
+      },
+      {
+        "date": "2026-07-21",
+        "status": "executable",
+        "best_direction_net_usd": "14.543796800000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4053.855000000",
+        "max_marked_notional_usd": "4083.585000000",
+        "entry_utc": "2026-07-21T14:00:01.003+00:00",
+        "exit_utc": "2026-07-21T18:00:01.030+00:00"
+      },
+      {
+        "date": "2026-07-22",
+        "status": "executable",
+        "best_direction_net_usd": "11.560645720000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4154.585000000",
+        "max_marked_notional_usd": "4166.115000000",
+        "entry_utc": "2026-07-22T14:00:01.008+00:00",
+        "exit_utc": "2026-07-22T18:00:01.028+00:00"
+      },
+      {
+        "date": "2026-07-23",
+        "status": "executable",
+        "best_direction_net_usd": "1.006461360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4043.316000000",
+        "max_marked_notional_usd": "4061.795000000",
+        "entry_utc": "2026-07-23T14:00:01.022+00:00",
+        "exit_utc": "2026-07-23T18:00:01.100+00:00"
+      },
+      {
+        "date": "2026-07-24",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-07-27",
+        "status": "executable",
+        "best_direction_net_usd": "1.315277140000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4074.904000000",
+        "max_marked_notional_usd": "4094.045000000",
+        "entry_utc": "2026-07-27T14:00:01.017+00:00",
+        "exit_utc": "2026-07-27T18:00:01.199+00:00"
+      },
+      {
+        "date": "2026-07-28",
+        "status": "executable",
+        "best_direction_net_usd": "4.589096400000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4022.733000000",
+        "max_marked_notional_usd": "4047.165000000",
+        "entry_utc": "2026-07-28T14:00:01.119+00:00",
+        "exit_utc": "2026-07-28T18:00:01.019+00:00"
+      },
+      {
+        "date": "2026-07-29",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-07-30",
+        "status": "executable",
+        "best_direction_net_usd": "8.372129820000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4111.765000000",
+        "max_marked_notional_usd": "4120.36000000",
+        "entry_utc": "2026-07-30T14:00:01.031+00:00",
+        "exit_utc": "2026-07-30T18:00:01.051+00:00"
+      },
+      {
+        "date": "2026-07-31",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-08-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-08-04",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-08-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-08-06",
+        "status": "executable",
+        "best_direction_net_usd": "18.886735580000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4266.865000000",
+        "max_marked_notional_usd": "4275.385000000",
+        "entry_utc": "2026-08-06T14:00:01.000+00:00",
+        "exit_utc": "2026-08-06T18:00:01.003+00:00"
+      },
+      {
+        "date": "2026-08-07",
+        "status": "executable",
+        "best_direction_net_usd": "7.145599980000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4348.096000000",
+        "max_marked_notional_usd": "4358.54000000",
+        "entry_utc": "2026-08-07T14:00:01.006+00:00",
+        "exit_utc": "2026-08-07T18:00:01.026+00:00"
+      },
+      {
+        "date": "2026-08-10",
+        "status": "executable",
+        "best_direction_net_usd": "40.501781240000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4319.081000000",
+        "max_marked_notional_usd": "4365.48000000",
+        "entry_utc": "2026-08-10T14:00:01.091+00:00",
+        "exit_utc": "2026-08-10T18:00:01.088+00:00"
+      },
+      {
+        "date": "2026-08-11",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-08-12",
+        "status": "executable",
+        "best_direction_net_usd": "26.355117240000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4426.667000000",
+        "max_marked_notional_usd": "4439.84000000",
+        "entry_utc": "2026-08-12T14:00:01.020+00:00",
+        "exit_utc": "2026-08-12T18:00:01.001+00:00"
+      },
+      {
+        "date": "2026-08-13",
+        "status": "executable",
+        "best_direction_net_usd": "15.748879260000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4372.418000000",
+        "max_marked_notional_usd": "4387.16000000",
+        "entry_utc": "2026-08-13T14:00:01.008+00:00",
+        "exit_utc": "2026-08-13T18:00:01.038+00:00"
+      },
+      {
+        "date": "2026-08-14",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-08-17",
+        "status": "executable",
+        "best_direction_net_usd": "3.109182220000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4409.971000000",
+        "max_marked_notional_usd": "4428.94000000",
+        "entry_utc": "2026-08-17T14:00:01.034+00:00",
+        "exit_utc": "2026-08-17T18:00:01.081+00:00"
+      },
+      {
+        "date": "2026-08-18",
+        "status": "executable",
+        "best_direction_net_usd": "36.216451040000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4394.547000000",
+        "max_marked_notional_usd": "4406.665000000",
+        "entry_utc": "2026-08-18T14:00:01.016+00:00",
+        "exit_utc": "2026-08-18T18:00:01.096+00:00"
+      },
+      {
+        "date": "2026-08-19",
+        "status": "executable",
+        "best_direction_net_usd": "27.136953640000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4459.861000000",
+        "max_marked_notional_usd": "4499.475000000",
+        "entry_utc": "2026-08-19T14:00:01.016+00:00",
+        "exit_utc": "2026-08-19T18:00:01.143+00:00"
+      },
+      {
+        "date": "2026-08-20",
+        "status": "executable",
+        "best_direction_net_usd": "37.169971560000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4482.124000000",
+        "max_marked_notional_usd": "4541.035000000",
+        "entry_utc": "2026-08-20T14:00:01.074+00:00",
+        "exit_utc": "2026-08-20T18:00:01.010+00:00"
+      },
+      {
+        "date": "2026-08-21",
+        "status": "executable",
+        "best_direction_net_usd": "38.718364900000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4581.533000000",
+        "max_marked_notional_usd": "4632.26000000",
+        "entry_utc": "2026-08-21T14:00:01.033+00:00",
+        "exit_utc": "2026-08-21T18:00:01.062+00:00"
+      },
+      {
+        "date": "2026-08-24",
+        "status": "executable",
+        "best_direction_net_usd": "26.24257678000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4663.85000000",
+        "max_marked_notional_usd": "4679.67000000",
+        "entry_utc": "2026-08-24T14:00:01.038+00:00",
+        "exit_utc": "2026-08-24T18:00:01.014+00:00"
+      },
+      {
+        "date": "2026-08-25",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-08-26",
+        "status": "executable",
+        "best_direction_net_usd": "33.157869360000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4631.402000000",
+        "max_marked_notional_usd": "4633.57000000",
+        "entry_utc": "2026-08-26T14:00:01.011+00:00",
+        "exit_utc": "2026-08-26T18:00:01.048+00:00"
+      },
+      {
+        "date": "2026-08-27",
+        "status": "executable",
+        "best_direction_net_usd": "33.332775840000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4572.811000000",
+        "max_marked_notional_usd": "4616.775000000",
+        "entry_utc": "2026-08-27T14:00:01.020+00:00",
+        "exit_utc": "2026-08-27T18:00:01.045+00:00"
+      },
+      {
+        "date": "2026-08-28",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-08-31",
+        "status": "executable",
+        "best_direction_net_usd": "16.578592900000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4419.606000000",
+        "max_marked_notional_usd": "4440.4000000",
+        "entry_utc": "2026-08-31T14:00:01.019+00:00",
+        "exit_utc": "2026-08-31T18:00:01.219+00:00"
+      },
+      {
+        "date": "2026-09-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-09-02",
+        "status": "executable",
+        "best_direction_net_usd": "6.650273920000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4384.684000000",
+        "max_marked_notional_usd": "4397.745000000",
+        "entry_utc": "2026-09-02T14:00:01.020+00:00",
+        "exit_utc": "2026-09-02T18:00:01.278+00:00"
+      },
+      {
+        "date": "2026-09-03",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-09-04",
+        "status": "executable",
+        "best_direction_net_usd": "2.995042720000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4413.903000000",
+        "max_marked_notional_usd": "4448.99000000",
+        "entry_utc": "2026-09-04T14:00:01.009+00:00",
+        "exit_utc": "2026-09-04T18:00:01.009+00:00"
+      },
+      {
+        "date": "2026-09-07",
+        "status": "executable",
+        "best_direction_net_usd": "4.355426120000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4402.573000000",
+        "max_marked_notional_usd": "4419.73000000",
+        "entry_utc": "2026-09-07T14:00:01.027+00:00",
+        "exit_utc": "2026-09-07T18:00:01.289+00:00"
+      },
+      {
+        "date": "2026-09-08",
+        "status": "executable",
+        "best_direction_net_usd": "3.483873060000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4394.236000000",
+        "max_marked_notional_usd": "4409.405000000",
+        "entry_utc": "2026-09-08T14:00:01.017+00:00",
+        "exit_utc": "2026-09-08T18:00:01.678+00:00"
+      },
+      {
+        "date": "2026-09-09",
+        "status": "executable",
+        "best_direction_net_usd": "-0.202971680000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4415.902000000",
+        "max_marked_notional_usd": "4432.285000000",
+        "entry_utc": "2026-09-09T14:00:01.030+00:00",
+        "exit_utc": "2026-09-09T18:00:01.240+00:00"
+      },
+      {
+        "date": "2026-09-10",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-09-11",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-09-14",
+        "status": "executable",
+        "best_direction_net_usd": "38.171480080000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4273.057000000",
+        "max_marked_notional_usd": "4317.975000000",
+        "entry_utc": "2026-09-14T14:00:01.082+00:00",
+        "exit_utc": "2026-09-14T18:00:01.045+00:00"
+      },
+      {
+        "date": "2026-09-15",
+        "status": "executable",
+        "best_direction_net_usd": "-0.386618560000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4295.076000000",
+        "max_marked_notional_usd": "4300.615000000",
+        "entry_utc": "2026-09-15T14:00:01.028+00:00",
+        "exit_utc": "2026-09-15T18:00:01.017+00:00"
+      },
+      {
+        "date": "2026-09-16",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-09-17",
+        "status": "executable",
+        "best_direction_net_usd": "5.088877280000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4367.143000000",
+        "max_marked_notional_usd": "4380.095000000",
+        "entry_utc": "2026-09-17T14:00:01.091+00:00",
+        "exit_utc": "2026-09-17T18:00:01.027+00:00"
+      },
+      {
+        "date": "2026-09-18",
+        "status": "executable",
+        "best_direction_net_usd": "43.004635900000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4349.644000000",
+        "max_marked_notional_usd": "4397.105000000",
+        "entry_utc": "2026-09-18T14:00:01.087+00:00",
+        "exit_utc": "2026-09-18T18:00:01.083+00:00"
+      },
+      {
+        "date": "2026-09-21",
+        "status": "executable",
+        "best_direction_net_usd": "0.597565780000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4345.772000000",
+        "max_marked_notional_usd": "4357.105000000",
+        "entry_utc": "2026-09-21T14:00:01.013+00:00",
+        "exit_utc": "2026-09-21T18:00:01.129+00:00"
+      },
+      {
+        "date": "2026-09-22",
+        "status": "executable",
+        "best_direction_net_usd": "15.407668740000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4334.753000000",
+        "max_marked_notional_usd": "4353.03000000",
+        "entry_utc": "2026-09-22T14:00:01.021+00:00",
+        "exit_utc": "2026-09-22T18:00:01.000+00:00"
+      },
+      {
+        "date": "2026-09-23",
+        "status": "executable",
+        "best_direction_net_usd": "8.025614180000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4284.405000000",
+        "max_marked_notional_usd": "4298.82000000",
+        "entry_utc": "2026-09-23T14:00:01.001+00:00",
+        "exit_utc": "2026-09-23T18:00:01.036+00:00"
+      },
+      {
+        "date": "2026-09-24",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-09-25",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-09-28",
+        "status": "executable",
+        "best_direction_net_usd": "20.836762900000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4155.968000000",
+        "max_marked_notional_usd": "4157.2000000",
+        "entry_utc": "2026-09-28T14:00:01.042+00:00",
+        "exit_utc": "2026-09-28T18:00:01.111+00:00"
+      },
+      {
+        "date": "2026-09-29",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-09-30",
+        "status": "executable",
+        "best_direction_net_usd": "24.626087720000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4176.618000000",
+        "max_marked_notional_usd": "4183.83000000",
+        "entry_utc": "2026-09-30T14:00:01.041+00:00",
+        "exit_utc": "2026-09-30T18:00:01.006+00:00"
+      },
+      {
+        "date": "2026-10-01",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-10-02",
+        "status": "entry_spread_over_0_75"
+      },
+      {
+        "date": "2026-10-05",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-10-06",
+        "status": "executable",
+        "best_direction_net_usd": "11.798289860000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4152.641000000",
+        "max_marked_notional_usd": "4170.595000000",
+        "entry_utc": "2026-10-06T14:00:01.039+00:00",
+        "exit_utc": "2026-10-06T18:00:01.082+00:00"
+      },
+      {
+        "date": "2026-10-07",
+        "status": "executable",
+        "best_direction_net_usd": "10.072247720000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4099.120000000",
+        "max_marked_notional_usd": "4126.99000000",
+        "entry_utc": "2026-10-07T14:00:01.033+00:00",
+        "exit_utc": "2026-10-07T18:00:01.022+00:00"
+      },
+      {
+        "date": "2026-10-08",
+        "status": "executable",
+        "best_direction_net_usd": "1.975258260000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4130.653000000",
+        "max_marked_notional_usd": "4146.17000000",
+        "entry_utc": "2026-10-08T14:00:01.131+00:00",
+        "exit_utc": "2026-10-08T18:00:01.037+00:00"
+      },
+      {
+        "date": "2026-10-09",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-10-12",
+        "status": "executable",
+        "best_direction_net_usd": "-0.306179580000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4171.577000000",
+        "max_marked_notional_usd": "4175.265000000",
+        "entry_utc": "2026-10-12T14:00:01.030+00:00",
+        "exit_utc": "2026-10-12T18:00:01.032+00:00"
+      },
+      {
+        "date": "2026-10-13",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "executable",
+        "best_direction_net_usd": "2.956898420000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4087.707000000",
+        "max_marked_notional_usd": "4106.09000000",
+        "entry_utc": "2026-10-14T14:00:01.008+00:00",
+        "exit_utc": "2026-10-14T18:00:01.000+00:00"
+      },
+      {
+        "date": "2026-10-15",
+        "status": "executable",
+        "best_direction_net_usd": "0.406443040000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4154.638000000",
+        "max_marked_notional_usd": "4165.045000000",
+        "entry_utc": "2026-10-15T14:00:01.037+00:00",
+        "exit_utc": "2026-10-15T18:00:01.006+00:00"
+      },
+      {
+        "date": "2026-10-16",
+        "status": "executable",
+        "best_direction_net_usd": "20.523721600000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4184.737000000",
+        "max_marked_notional_usd": "4199.15000000",
+        "entry_utc": "2026-10-16T14:00:01.017+00:00",
+        "exit_utc": "2026-10-16T18:00:01.083+00:00"
+      },
+      {
+        "date": "2026-10-19",
+        "status": "executable",
+        "best_direction_net_usd": "6.988592620000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4153.774000000",
+        "max_marked_notional_usd": "4155.375000000",
+        "entry_utc": "2026-10-19T14:00:01.008+00:00",
+        "exit_utc": "2026-10-19T18:00:01.284+00:00"
+      },
+      {
+        "date": "2026-10-20",
+        "status": "executable",
+        "best_direction_net_usd": "2.027453020000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4127.393000000",
+        "max_marked_notional_usd": "4155.51000000",
+        "entry_utc": "2026-10-20T14:00:01.016+00:00",
+        "exit_utc": "2026-10-20T18:00:01.030+00:00"
+      },
+      {
+        "date": "2026-10-21",
+        "status": "executable",
+        "best_direction_net_usd": "6.731219200000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4129.360000000",
+        "max_marked_notional_usd": "4141.365000000",
+        "entry_utc": "2026-10-21T14:00:01.048+00:00",
+        "exit_utc": "2026-10-21T18:00:01.126+00:00"
+      },
+      {
+        "date": "2026-10-22",
+        "status": "executable",
+        "best_direction_net_usd": "9.592133940000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4056.704000000",
+        "max_marked_notional_usd": "4065.0000000",
+        "entry_utc": "2026-10-22T14:00:01.043+00:00",
+        "exit_utc": "2026-10-22T18:00:01.013+00:00"
+      },
+      {
+        "date": "2026-10-23",
+        "status": "executable",
+        "best_direction_net_usd": "21.447591580000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4022.141000000",
+        "max_marked_notional_usd": "4022.845000000",
+        "entry_utc": "2026-10-23T14:00:01.034+00:00",
+        "exit_utc": "2026-10-23T18:00:01.050+00:00"
+      },
+      {
+        "date": "2026-10-26",
+        "status": "executable",
+        "best_direction_net_usd": "9.959362620000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4022.757000000",
+        "max_marked_notional_usd": "4029.84000000",
+        "entry_utc": "2026-10-26T14:00:01.130+00:00",
+        "exit_utc": "2026-10-26T18:00:01.036+00:00"
+      },
+      {
+        "date": "2026-10-27",
+        "status": "executable",
+        "best_direction_net_usd": "2.952021440000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4053.411000000",
+        "max_marked_notional_usd": "4065.785000000",
+        "entry_utc": "2026-10-27T14:00:01.011+00:00",
+        "exit_utc": "2026-10-27T18:00:01.001+00:00"
+      },
+      {
+        "date": "2026-10-28",
+        "status": "news_excluded"
+      },
+      {
+        "date": "2026-10-29",
+        "status": "executable",
+        "best_direction_net_usd": "13.517301960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "4026.221000000",
+        "max_marked_notional_usd": "4027.92000000",
+        "entry_utc": "2026-10-29T14:00:01.012+00:00",
+        "exit_utc": "2026-10-29T18:00:01.003+00:00"
+      },
+      {
+        "date": "2026-10-30",
+        "status": "executable",
+        "best_direction_net_usd": "36.857648960000000",
+        "lots": "0.0100",
+        "gross_entry_usd": "3917.139000000",
+        "max_marked_notional_usd": "3923.97000000",
+        "entry_utc": "2026-10-30T14:00:01.065+00:00",
+        "exit_utc": "2026-10-30T18:00:01.021+00:00"
+      }
+    ]
+  },
+  "quote_sources": [
+    {
+      "file": "202505.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "b270776d004fdb7267963cb275575b848eca9174cfa08a076e18e05da6c0454e",
+      "blocks": 4,
+      "raw_records": 352726,
+      "sessions": 4
+    },
+    {
+      "file": "202506.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "0a18743db82a4d8e94a0006dd6248a64aa08703afeee60c6817af5a7c2f249e6",
+      "blocks": 21,
+      "raw_records": 1840991,
+      "sessions": 21
+    },
+    {
+      "file": "202507.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "f96d0b6516230880e686fd751da8003d1cb38975e83af47f8630e8b35b9aaaed",
+      "blocks": 23,
+      "raw_records": 1731535,
+      "sessions": 23
+    },
+    {
+      "file": "202508.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "86bd032c488d6d606ccba1d4332baa5666601f0e28fe9702a44a88de12437130",
+      "blocks": 21,
+      "raw_records": 1613347,
+      "sessions": 21
+    },
+    {
+      "file": "202509.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "d83a72427049c43180fec838fe88dd3fed12343a899a49c29d039f3c4ff1641b",
+      "blocks": 22,
+      "raw_records": 2149043,
+      "sessions": 22
+    },
+    {
+      "file": "202510.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "13916c25abf1f3a63b17abf7fe584231dc778fb2fbc1f498b12503f11dacef7a",
+      "blocks": 23,
+      "raw_records": 2622575,
+      "sessions": 23
+    },
+    {
+      "file": "202511.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "ac8c25c4c22584d47e8c6f8f93923afee2419230273b0e28bf028bcd58449f8d",
+      "blocks": 20,
+      "raw_records": 2188701,
+      "sessions": 20
+    },
+    {
+      "file": "202512.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "cd1c5403cdb5243acba24898d41833f27eedb793830f20778382cffb4d608e4f",
+      "blocks": 22,
+      "raw_records": 12439607,
+      "sessions": 22
+    },
+    {
+      "file": "202601.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "e4554e272d7fd8890d5f777a85119bcdf3aa1c386848a74bad12571dd0141ed5",
+      "blocks": 21,
+      "raw_records": 18446803,
+      "sessions": 21
+    },
+    {
+      "file": "202602.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "8c07f4fbe751a232814e119f700b9f519d8feaea2206a963915fcbbd20580002",
+      "blocks": 20,
+      "raw_records": 17121862,
+      "sessions": 20
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "bc82d5b14e10e327217d3d817523014acca0cc87448e47c9cfd672a3ae21d89e",
+      "blocks": 22,
+      "raw_records": 15769883,
+      "sessions": 22
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "c32629895c084b8c9e63c820ed9a22db7ebe3785aedb077ea077f6119ed83aaf",
+      "blocks": 21,
+      "raw_records": 10945070,
+      "sessions": 21
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "f3cd41b47f23052794eb02e1ec120c913ac339c55aa886476086c435f29cd729",
+      "blocks": 21,
+      "raw_records": 10279114,
+      "sessions": 21
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "38af906af9572b9892b6d91e3be2e6e64c991a8ba8b7ab70649fc89de1b16c29",
+      "blocks": 22,
+      "raw_records": 13047453,
+      "sessions": 22
+    },
+    {
+      "file": "202607.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "d3ffd8973bf1ca6d3adb487a8b175e0db8a8ea09f6c7420cc99431484bf89936",
+      "blocks": 23,
+      "raw_records": 13131847,
+      "sessions": 23
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "bdede521f61f49a81e51f34845d899e83de41c06173b25366513de302844ee82",
+      "blocks": 21,
+      "raw_records": 10992856,
+      "sessions": 21
+    },
+    {
+      "file": "202609.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "778a53f65d384fd6d6e5253767d3cd32664c97adb79ebbc886b657aa075d73a0",
+      "blocks": 22,
+      "raw_records": 10667469,
+      "sessions": 22
+    },
+    {
+      "file": "202610.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "9140881478f08daf0bac2d81900e97d123e7820d86a87fda29f8af5b16bc5736",
+      "blocks": 22,
+      "raw_records": 9581549,
+      "sessions": 22
+    }
+  ],
+  "inputs_sha256": {
+    "SOURCES.json": "62481f7fff52bedb8b44865eac9b9e8da0a3dd0f4d78afa5e21ea119d6bd0dd6",
+    "stellar-news.csv": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f",
+    "generic-risk-profile.json": "e391dacc681d4f96e230b3b0a8d6ab64cb8abeff795c2349f82fba85d69c1e07",
+    "multi5_TRILLZZ_spec_export_MetaQuotes-Demo_1795728802.csv": "7850e5470a5d4aa8ba0bf866fac953564a9807d509e65feb3565ac15ac2d3929"
+  },
+  "spec_sha256": "f3c69b429a71000a44835ebabec2cc7d0a5072269de8b4f7ab91c185f8b6823b",
+  "directional_replay_run": false,
+  "holdout_opened": false,
+  "live_trading": false
+}

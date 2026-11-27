@@ -1,0 +1,2434 @@
+{
+  "matching_windows_scored": 207,
+  "split": "2026-06-22",
+  "metrics": {
+    "base": {
+      "first": {
+        "trades": 5,
+        "net": -21.24,
+        "expectancy": -4.248,
+        "pf": 0.0829,
+        "drawdown": 24.24,
+        "without_top5": -23.16,
+        "control_uplift": -7.52
+      },
+      "second": {
+        "trades": 5,
+        "net": -33.36,
+        "expectancy": -6.672,
+        "pf": 0.03806,
+        "drawdown": 35.92,
+        "without_top5": -34.68,
+        "control_uplift": -54.32
+      },
+      "all": {
+        "trades": 10,
+        "net": -54.6,
+        "expectancy": -5.46,
+        "pf": 0.05602,
+        "drawdown": 55.84,
+        "without_top5": -57.84,
+        "control_uplift": -61.84
+      }
+    },
+    "stress": {
+      "first": {
+        "trades": 5,
+        "net": -23.6,
+        "expectancy": -4.72,
+        "pf": 0.05901,
+        "drawdown": 26.0,
+        "without_top5": -25.08,
+        "control_uplift": -7.96
+      },
+      "second": {
+        "trades": 5,
+        "net": -35.16,
+        "expectancy": -7.032,
+        "pf": 0.02333,
+        "drawdown": 37.24,
+        "without_top5": -36.0,
+        "control_uplift": -53.72
+      },
+      "all": {
+        "trades": 10,
+        "net": -58.76,
+        "expectancy": -5.876,
+        "pf": 0.03798,
+        "drawdown": 59.4,
+        "without_top5": -61.08,
+        "control_uplift": -61.68
+      }
+    }
+  },
+  "controls": {
+    "base": {
+      "continuation": {
+        "trades": 207,
+        "net": -317.96,
+        "expectancy": -1.53604,
+        "pf": 0.48832,
+        "drawdown": 321.6,
+        "without_top5": -379.08,
+        "control_uplift": -155.96
+      },
+      "reversal": {
+        "trades": 207,
+        "net": -162.0,
+        "expectancy": -0.78261,
+        "pf": 0.71649,
+        "drawdown": 211.32,
+        "without_top5": -244.84,
+        "control_uplift": 155.96
+      }
+    },
+    "stress": {
+      "continuation": {
+        "trades": 207,
+        "net": -414.28,
+        "expectancy": -2.00135,
+        "pf": 0.39341,
+        "drawdown": 417.56,
+        "without_top5": -473.12,
+        "control_uplift": -157.16
+      },
+      "reversal": {
+        "trades": 207,
+        "net": -257.12,
+        "expectancy": -1.24213,
+        "pf": 0.59029,
+        "drawdown": 280.12,
+        "without_top5": -338.96,
+        "control_uplift": 157.16
+      }
+    }
+  },
+  "gates": {
+    "sample": false,
+    "positive": false,
+    "profit_factor": false
+  },
+  "advances": false,
+  "challenge": {
+    "base": {
+      "30": {
+        "starts": 81,
+        "outcomes": {
+          "inactivity": 81
+        },
+        "max_booked_pnl": 0.0,
+        "median_booked_pnl": 0.0
+      },
+      "60": {
+        "starts": 81,
+        "outcomes": {
+          "inactivity": 81
+        },
+        "max_booked_pnl": 0.0,
+        "median_booked_pnl": 0.0
+      }
+    },
+    "stress": {
+      "30": {
+        "starts": 81,
+        "outcomes": {
+          "inactivity": 81
+        },
+        "max_booked_pnl": 0.0,
+        "median_booked_pnl": 0.0
+      },
+      "60": {
+        "starts": 81,
+        "outcomes": {
+          "inactivity": 81
+        },
+        "max_booked_pnl": 0.0,
+        "median_booked_pnl": 0.0
+      }
+    }
+  },
+  "hashes": {
+    "TRADE-LEDGER.json": "9251b9ed381807fd5a5cb7254460dbed734f13bc90f5c92046faef58daa9741a",
+    "ADAPTIVE-PROTOCOL.md": "7e38bf379d083ac632b3c219fbb5b5fb4f835ee385cf001133b94f3b1dc62db7",
+    "adaptive.py": "55795f65e299c518ddb0d4cc47d4fc61f8530af68b5e85934798e1f6181f5580"
+  },
+  "decisions": [
+    {
+      "date": "2026-02-11",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 60,
+      "score": {
+        "continuation": -1.5453979477214377,
+        "reversal": -1.7808242539734267
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-12",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 61,
+      "score": {
+        "continuation": -1.4548847055509295,
+        "reversal": -1.6696448691379895
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-13",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 62,
+      "score": {
+        "continuation": 0.48646895822095026,
+        "reversal": -3.1718585716224608
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-16",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 63,
+      "score": {
+        "continuation": -0.4099053304280215,
+        "reversal": -2.74491816618422
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-17",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 64,
+      "score": {
+        "continuation": -3.6254043426332947,
+        "reversal": 0.3711170477115009
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-19",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 65,
+      "score": {
+        "continuation": -3.6653908765597234,
+        "reversal": 0.34857015248095613
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-19",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 65,
+      "score": {
+        "continuation": -3.205646312055267,
+        "reversal": 0.008783514762728095
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-20",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 67,
+      "score": {
+        "continuation": -3.2012491393563263,
+        "reversal": -0.07385707188002488
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-24",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 68,
+      "score": {
+        "continuation": -0.1619860742856406,
+        "reversal": -2.685438344308742
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-24",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 68,
+      "score": {
+        "continuation": -1.7613362473371152,
+        "reversal": -1.4451982379674497
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-26",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 70,
+      "score": {
+        "continuation": -2.392908396127088,
+        "reversal": -0.831264567368209
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-26",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 70,
+      "score": {
+        "continuation": -3.9700197857325144,
+        "reversal": 0.3806021751469394
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-02-27",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 72,
+      "score": {
+        "continuation": -2.032463388016987,
+        "reversal": -1.4696323892361307
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-02",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 73,
+      "score": {
+        "continuation": -2.3942676793578017,
+        "reversal": -0.7883961528213814
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-03",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 74,
+      "score": {
+        "continuation": -4.8948702959304775,
+        "reversal": 1.1809498884768606
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-03-04",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 75,
+      "score": {
+        "continuation": -2.259681522870713,
+        "reversal": -1.0034340573011704
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-05",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 76,
+      "score": {
+        "continuation": -3.5072759036410233,
+        "reversal": -0.17812249884896936
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-05",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 76,
+      "score": {
+        "continuation": 0.0014427425777220337,
+        "reversal": -2.7097878334235146
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-06",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 78,
+      "score": {
+        "continuation": -5.566550090689233,
+        "reversal": 0.9865667930882893
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-03-06",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 78,
+      "score": {
+        "continuation": -1.0819028304028901,
+        "reversal": -2.52395193070132
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-09",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 80,
+      "score": {
+        "continuation": -3.849138280743251,
+        "reversal": -0.1823705200694252
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-09",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 80,
+      "score": {
+        "continuation": 0.9675731259936546,
+        "reversal": -3.0417972954510613
+      },
+      "selected": "continuation"
+    },
+    {
+      "date": "2026-03-10",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 82,
+      "score": {
+        "continuation": -3.5619367449420256,
+        "reversal": -0.2354936287956519
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-10",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 82,
+      "score": {
+        "continuation": -3.9970055698727673,
+        "reversal": -0.6752377369622106
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-11",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 84,
+      "score": {
+        "continuation": -2.7002418174302996,
+        "reversal": -0.7405987550896034
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-12",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 85,
+      "score": {
+        "continuation": 0.27190294636698376,
+        "reversal": -3.214384779880416
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-13",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 86,
+      "score": {
+        "continuation": -4.343506269742319,
+        "reversal": -0.13326260197869894
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-16",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 87,
+      "score": {
+        "continuation": -2.0171544235528693,
+        "reversal": -0.7705849485563872
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-17",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 88,
+      "score": {
+        "continuation": -2.1861645075824976,
+        "reversal": -1.7002065284449175
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-19",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 89,
+      "score": {
+        "continuation": -1.6601103349029591,
+        "reversal": -1.441850864454424
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-20",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 90,
+      "score": {
+        "continuation": -1.6096596848547753,
+        "reversal": -1.4149759590392312
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-20",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 90,
+      "score": {
+        "continuation": -2.6862208845503384,
+        "reversal": -0.38386302013051055
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-23",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 92,
+      "score": {
+        "continuation": -1.4989887492172926,
+        "reversal": -2.6440422035225213
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-24",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 93,
+      "score": {
+        "continuation": 0.33708812713833197,
+        "reversal": -2.927645269093873
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-25",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 94,
+      "score": {
+        "continuation": -3.0984073098265696,
+        "reversal": -0.07422915327319224
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-25",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 94,
+      "score": {
+        "continuation": -2.120115432665071,
+        "reversal": -2.2267481206393502
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-26",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 96,
+      "score": {
+        "continuation": -4.349525581001727,
+        "reversal": 0.19864692883647686
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-27",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 97,
+      "score": {
+        "continuation": -2.145474205799896,
+        "reversal": -0.05912841567970195
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-27",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 97,
+      "score": {
+        "continuation": -0.6134431070773414,
+        "reversal": -2.0635547360817657
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-03-30",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 99,
+      "score": {
+        "continuation": -1.441446523559074,
+        "reversal": -2.47318694055581
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-01",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 100,
+      "score": {
+        "continuation": -3.1089325778781896,
+        "reversal": -0.29410987295593927
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-02",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 101,
+      "score": {
+        "continuation": -2.0529072409159035,
+        "reversal": -1.4714345076465645
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-03",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 102,
+      "score": {
+        "continuation": -2.210459933527102,
+        "reversal": -0.8071884472212079
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-07",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 103,
+      "score": {
+        "continuation": -1.5673411621838298,
+        "reversal": -1.4748744687721476
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-07",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 103,
+      "score": {
+        "continuation": -2.538125094058553,
+        "reversal": -1.2843707931980126
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-08",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 105,
+      "score": {
+        "continuation": -4.007779351700164,
+        "reversal": 0.4007712989702604
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-08",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 105,
+      "score": {
+        "continuation": -3.632218311013286,
+        "reversal": -1.0494960788999417
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-09",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 107,
+      "score": {
+        "continuation": -2.6397276278403004,
+        "reversal": -0.5723158876592314
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-09",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 107,
+      "score": {
+        "continuation": -1.5908973819126797,
+        "reversal": -0.11871174369471676
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-10",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 109,
+      "score": {
+        "continuation": -2.390205856898238,
+        "reversal": -0.7409635622823285
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-14",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 110,
+      "score": {
+        "continuation": -1.661614301297239,
+        "reversal": -1.0726834289524456
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-14",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 110,
+      "score": {
+        "continuation": -1.8011139913124703,
+        "reversal": -0.6673959275362754
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-15",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 112,
+      "score": {
+        "continuation": -1.8597671345156688,
+        "reversal": -1.641072356697528
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-15",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 112,
+      "score": {
+        "continuation": -2.7738587883009767,
+        "reversal": -0.9657492750204264
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-16",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 114,
+      "score": {
+        "continuation": -3.035724079959801,
+        "reversal": -0.7169285308211133
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-17",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 115,
+      "score": {
+        "continuation": -1.7384494936933659,
+        "reversal": -0.9590933745352642
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-17",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 115,
+      "score": {
+        "continuation": -3.478859852320296,
+        "reversal": -1.0502746706280286
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-20",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 117,
+      "score": {
+        "continuation": -2.61867256464984,
+        "reversal": -0.4934120681826003
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-20",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 117,
+      "score": {
+        "continuation": -3.0024452008232596,
+        "reversal": -0.6823162649145136
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-21",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 119,
+      "score": {
+        "continuation": -3.1083074302868305,
+        "reversal": -0.5191294654479305
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-22",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.9155065723884626,
+        "reversal": -0.6519883321612697
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-23",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.3562791522435775,
+        "reversal": -1.2503351944751446
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-23",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.785611180570915,
+        "reversal": -1.3246064307541219
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-24",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.7287136443781315,
+        "reversal": -0.5608465432258012
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-27",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.045134467154451,
+        "reversal": -1.377159622080671
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-27",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.493670817873485,
+        "reversal": 0.5644013339416314
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-28",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.051560249197895,
+        "reversal": -1.3839434045538517
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-29",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.3608194884968956,
+        "reversal": -0.29392333657382996
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-04-30",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.8048734122273484,
+        "reversal": -0.762766160572623
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-04",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.2132806846545137,
+        "reversal": 0.10829585602959046
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-06",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.3232889180030463,
+        "reversal": -0.7817630619582714
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-07",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.2778744203402557,
+        "reversal": -1.3909624477465137
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-07",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.158138440463455,
+        "reversal": -0.5806031082239591
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-11",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.606580121258163,
+        "reversal": -0.4792488474852899
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-13",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.331420836612434,
+        "reversal": -1.1843041097138194
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-14",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.7555494940661975,
+        "reversal": -1.3414475149912688
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-14",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.0142403851876414,
+        "reversal": -0.3071200543528898
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-15",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.137986366067693,
+        "reversal": -0.7181331262766888
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-15",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.985133774957288,
+        "reversal": -2.2484287710134647
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-18",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.63289114649828,
+        "reversal": -1.9881892466104447
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-19",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.8145700535827216,
+        "reversal": -0.490319124307076
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-19",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.6078194145140183,
+        "reversal": -0.9950664637323205
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-20",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.40923838139902,
+        "reversal": -1.3887402046653177
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-21",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.402439482787329,
+        "reversal": -1.5334725644495553
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-25",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.148047316823393,
+        "reversal": -0.9234222310023078
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-26",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.229004887864739,
+        "reversal": -0.9296708057344663
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-27",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.1258767165607035,
+        "reversal": -1.5715536088213882
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-28",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.084627451993927,
+        "reversal": -1.439457283049304
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-05-29",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.638224818937608,
+        "reversal": -1.706345660344599
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-05",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.619945861487509,
+        "reversal": -1.3528937517736876
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-08",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.9907957671504946,
+        "reversal": 1.026151174689831
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-06-09",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.4597442800711917,
+        "reversal": -0.9654715837448167
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-10",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.2801656414700386,
+        "reversal": -1.9957879150147384
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-11",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.6655803927441768,
+        "reversal": -1.7766434849347026
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-12",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.7149768110315926,
+        "reversal": -1.233633410564856
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-15",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.870199312873341,
+        "reversal": -0.6520960588928342
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-16",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.9873633429988216,
+        "reversal": -2.22435496609777
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-17",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.441006913128262,
+        "reversal": -0.20405414934563004
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-18",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.9751758149153766,
+        "reversal": -0.08375823440773456
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-19",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.3790166418772043,
+        "reversal": -0.8422328189779797
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-19",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.085980951382078,
+        "reversal": 1.4801036268456351
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-06-22",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.3053380160709542,
+        "reversal": 0.5927869377444406
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-23",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.446180489994926,
+        "reversal": -1.9382428683637014
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-24",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.8835137336220686,
+        "reversal": -0.285279202208639
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-26",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.2344334078099855,
+        "reversal": -0.9409101816356094
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-26",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.32860483584243,
+        "reversal": -0.06984966602748188
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-06-29",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.7148219645128115,
+        "reversal": 0.992457159911942
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-07-02",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.7730974713537657,
+        "reversal": -0.5230433590106802
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-02",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.0822586465814075,
+        "reversal": -2.3601561455416933
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-06",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.6006680115061958,
+        "reversal": 0.0026404781956985146
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-07",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.21637606194419,
+        "reversal": -0.8579446131532646
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-07",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.2209267669949457,
+        "reversal": 1.4124575909635233
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-07-08",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.245892574858594,
+        "reversal": 0.21355551589293664
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-09",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.960632100490405,
+        "reversal": -1.090972545348445
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-13",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -4.257630238145178,
+        "reversal": 0.9231781830190815
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-07-13",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.5107598703497938,
+        "reversal": -2.7496765116945365
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-14",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.8352557141234684,
+        "reversal": -1.1674535575241554
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-14",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.301620443406377,
+        "reversal": 1.0822217961280052
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-07-15",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.986763331469698,
+        "reversal": -1.0334609038022902
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-15",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.1046314138375317,
+        "reversal": -2.0975344353427037
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-16",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.166022102681311,
+        "reversal": 0.29694305514369973
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-17",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.317692086171397,
+        "reversal": 0.16636275442044896
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-20",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.845763483064644,
+        "reversal": -0.7557446694853404
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-21",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.109955398576648,
+        "reversal": 0.12427264811862293
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-22",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.540310313847324,
+        "reversal": -0.2364931347400997
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-22",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.995157761454383,
+        "reversal": 0.11344183690065857
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-23",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.903811298497654,
+        "reversal": -2.5088042434368267
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-24",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.4299549804595484,
+        "reversal": -1.1328252542651964
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-24",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.790502340448374,
+        "reversal": -0.024105538584030306
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-28",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.6884112097251975,
+        "reversal": -1.0913413085557424
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-28",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.8428751539548207,
+        "reversal": 1.00663555568635
+      },
+      "selected": "reversal"
+    },
+    {
+      "date": "2026-07-29",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.4578809406270044,
+        "reversal": -1.5872844775749213
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-30",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.3323398951950116,
+        "reversal": -0.5427862329783846
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-07-31",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.106565189568266,
+        "reversal": -2.2560241146749815
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-03",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.7266439226649366,
+        "reversal": -1.3686589521497299
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-05",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.5259531645262037,
+        "reversal": -0.5598713727913713
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-06",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -3.1896817590289412,
+        "reversal": 0.33354306379255017
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-07",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.665458256454637,
+        "reversal": -1.4074667550630533
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-07",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.2689211980855144,
+        "reversal": -1.5015601486010337
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-10",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.6369923624298797,
+        "reversal": -1.4170566769638981
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-10",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.1566415966335035,
+        "reversal": -1.7360624494968735
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-12",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.5178914167780606,
+        "reversal": -1.5451051177855017
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-12",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.3253829045406094,
+        "reversal": -1.2555921489827404
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-13",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.1486730495689454,
+        "reversal": -1.0052868891674893
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-13",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.639409883476932,
+        "reversal": -0.9866532364400071
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-14",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.827745572176455,
+        "reversal": -1.003577642513602
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-17",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.9484323663038814,
+        "reversal": -1.298598452285018
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-18",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.5869866481725863,
+        "reversal": -1.0130649078909921
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-19",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.413324401883159,
+        "reversal": -1.7276422518722379
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-19",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.874149056062872,
+        "reversal": -0.643752661273651
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-20",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.372127738742439,
+        "reversal": -1.0612185842288788
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-21",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.559428556769164,
+        "reversal": -0.8273672350661236
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-25",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.430809787427645,
+        "reversal": -1.7978116026455129
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-26",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.010292385237019,
+        "reversal": -0.4686684522421451
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-26",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.6977391232469874,
+        "reversal": -0.7359477574774466
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-27",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.5845113797105017,
+        "reversal": -1.6542980055051513
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-08-28",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.341989326085301,
+        "reversal": -0.8715996873324497
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-02",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.9472077243120673,
+        "reversal": -1.441384040006576
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-02",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.6787115947177358,
+        "reversal": -0.6787253270332488
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-03",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.1279306731947998,
+        "reversal": -2.0133242730481893
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-04",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.8359458468118057,
+        "reversal": -1.628041818982139
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-08",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.5158297796130755,
+        "reversal": -1.9387131396371136
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-08",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.1342957309364206,
+        "reversal": -1.0840550747502116
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-09",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.6696137152692558,
+        "reversal": -1.5318022569412404
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-09",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.4093370687009719,
+        "reversal": -1.607784209359601
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-14",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.518868436028772,
+        "reversal": -0.40319198233863274
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-15",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.3814307149092755,
+        "reversal": -1.105060473045463
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-16",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.3270560646939233,
+        "reversal": -0.7858924045121923
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-16",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.078309448490333,
+        "reversal": -1.787668593108584
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-18",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.3716267992057785,
+        "reversal": -2.0067391830136625
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-18",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.4992149868770326,
+        "reversal": -0.9470982653136388
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-21",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.902356583585699,
+        "reversal": -1.939451327890243
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-22",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.109495439126598,
+        "reversal": -2.386503177542949
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-22",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.783375782225621,
+        "reversal": -2.133091249546761
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-23",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.515111820174588,
+        "reversal": -0.5599825099514925
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-24",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.9918606976234159,
+        "reversal": -1.7687548569783322
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-25",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.3691973325941779,
+        "reversal": -2.546605288053575
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-28",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -3.1665933730957376,
+        "reversal": -0.8847783597323076
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-28",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.016526899459656,
+        "reversal": -1.1257068352046522
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-29",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -0.4461444329060361,
+        "reversal": -2.575181166389338
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-09-30",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.24132070680389162,
+        "reversal": -2.895538255805215
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-01",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -1.1581857321303428,
+        "reversal": -2.650003515291114
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-02",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": 0.31582257303818595,
+        "reversal": -3.495987904450568
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-05",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -0.5907241772352567,
+        "reversal": -2.926339054809824
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-06",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.494471596077389,
+        "reversal": -0.42035488956792205
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-06",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": 0.20950622706105498,
+        "reversal": -2.7721080968323255
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-07",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -0.5180511769377782,
+        "reversal": -2.59116580129695
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-07",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": 0.12626900267196337,
+        "reversal": -3.2166304771809795
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-09",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -0.722179085300216,
+        "reversal": -2.754889708311612
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-12",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.07251487619232963,
+        "reversal": -3.022142376723159
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-14",
+      "pair": "EURUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": 0.46317990473448056,
+        "reversal": -3.186493244394036
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-16",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.9416821097075014,
+        "reversal": -0.05124454556762467
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-16",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.1838593804923683,
+        "reversal": -1.4911427677714841
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-19",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -0.36613083364349525,
+        "reversal": -2.7363746745302304
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-19",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.143993843857817,
+        "reversal": -0.7183828226875333
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-20",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.8908231728968943,
+        "reversal": -2.296949204847837
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-21",
+      "pair": "NZDUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.607603698010231,
+        "reversal": -0.5757748488823573
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-21",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.0425195457532554,
+        "reversal": -0.8881303486898768
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-22",
+      "pair": "GBPUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.1977728674536614,
+        "reversal": -1.134866486497822
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-22",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.5652513531170802,
+        "reversal": -2.5771305230508927
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-23",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -0.7118538636794229,
+        "reversal": -2.132077574346304
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-23",
+      "pair": "GBPUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": 0.3259480606594173,
+        "reversal": -4.979749025297796
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-26",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.8836113636649543,
+        "reversal": -0.8862146241104512
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-27",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -1.4991639610361833,
+        "reversal": -1.3298496563898046
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-28",
+      "pair": "EURUSD",
+      "hour": 10,
+      "sample": 120,
+      "score": {
+        "continuation": -2.212635100375956,
+        "reversal": -0.35001858826592186
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-29",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -0.3683135959162087,
+        "reversal": -2.6392649509895865
+      },
+      "selected": null
+    },
+    {
+      "date": "2026-10-30",
+      "pair": "NZDUSD",
+      "hour": 15,
+      "sample": 120,
+      "score": {
+        "continuation": -2.095705462834697,
+        "reversal": -0.6417364719172579
+      },
+      "selected": null
+    }
+  ]
+}
