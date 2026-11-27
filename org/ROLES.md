@@ -15,6 +15,12 @@
 > | 3 | **BOT-3 FX-MACRO**: forex driven by economic forces (rates, value, carry, momentum, macro) | (1) CVM-OOS on new currencies; (2) CVM breadth, only if (1) confirms; (3) a stand-alone value sleeve (M38), tested only on currencies never used for CVM |
 > | 4 | **BOT-4 EVENTS**: scheduled events (central banks, data, auctions, rebalances, expiries), any market | (1) pre-central-bank index drift; (2) pre-FOMC short-USD in FX (M12, open); (3) next from the idea screen |
 >
+> **Update (owner, 2026-11-27 night):** BOT-4's events direction is nearly empty under the limits (pre-FOMC drift gone after 2015; announcement-day, month-end and index-rebalance effects killed on paper). **Chat 4 now supports BOT-3** on the top FX candidate, EMOM:
+> - **Chat 3** writes the EMOM rules and preregistration.
+> - **Chat 4** builds the point-in-time macro data pack (only numbers known at each date, no later revisions) into `C:\Users\joshp\trillzz-emom-data\`, and the CVM + EMOM combination/correlation code.
+> - Chat 4 does not design EMOM's signal and does not run the counted test.
+> Owner priority: a winning FX strategy first, crypto only after.
+>
 > **Bot rules:**
 > - A bot's MQL5 EA is built only after its first sleeve gets a reviewer PASS.
 > - All sleeves in one bot share the `risk/RISK_POLICY.md` budget ($50 aggregate on $5k).
