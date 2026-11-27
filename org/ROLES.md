@@ -17,7 +17,7 @@
 >
 > **Update (owner, 2026-11-27 night):** BOT-4's events direction is nearly empty under the limits (pre-FOMC drift gone after 2015; announcement-day, month-end and index-rebalance effects killed on paper). **Chat 4 now supports BOT-3** on the top FX candidate, EMOM:
 > - **Chat 3** writes the EMOM rules and preregistration.
-> - **Chat 4** builds the point-in-time macro data pack (only numbers known at each date, no later revisions) into `C:\Users\joshp\Documents\Codex\2026-11-25\new-chat\emom-data\` (inside Chat 4's workspace; Chat 3 reads it there), and the CVM + EMOM combination/correlation code.
+> - **Chat 4** builds the point-in-time macro data pack (only numbers known at each date, no later revisions) into `C:\Users\joshp\trillzz-shared\data\emom (git: data/emom on claude/vibrant-keller-u7v0e5)\` (inside Chat 4's workspace; Chat 3 reads it there), and the CVM + EMOM combination/correlation code.
 > - Chat 4 does not design EMOM's signal and does not run the counted test.
 > Owner priority: a winning FX strategy first, crypto only after.
 >
