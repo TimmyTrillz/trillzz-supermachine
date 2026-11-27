@@ -1,0 +1,70 @@
+{
+ "H1_weekend_reopen": {
+  "AUDUSD": {
+   "weekends": 105,
+   "abs_gap_median_pips": 4.900000000001015,
+   "abs_gap_p90_pips": 12.300000000000644,
+   "share_gaps_ge_10pips": 0.2,
+   "monday_first_4h_return_sd_pips": 13.609419924435077,
+   "MDE_pips_all_weekends_t2.5": 4.4359989216125
+  },
+  "EURUSD": {
+   "weekends": 105,
+   "abs_gap_median_pips": 4.100000000000215,
+   "abs_gap_p90_pips": 15.399999999998748,
+   "share_gaps_ge_10pips": 0.2,
+   "monday_first_4h_return_sd_pips": 11.91738959492722,
+   "MDE_pips_all_weekends_t2.5": 3.8844805792652184
+  },
+  "GBPUSD": {
+   "weekends": 105,
+   "abs_gap_median_pips": 7.200000000000539,
+   "abs_gap_p90_pips": 22.499999999998632,
+   "share_gaps_ge_10pips": 0.34285714285714286,
+   "monday_first_4h_return_sd_pips": 17.601941640471292,
+   "MDE_pips_all_weekends_t2.5": 5.737363867744567
+  },
+  "NZDUSD": {
+   "weekends": 105,
+   "abs_gap_median_pips": 5.600000000000049,
+   "abs_gap_p90_pips": 19.599999999999618,
+   "share_gaps_ge_10pips": 0.3238095238095238,
+   "monday_first_4h_return_sd_pips": 15.092723122821036,
+   "MDE_pips_all_weekends_t2.5": 4.919482525248723
+  }
+ },
+ "H2_announcements_2023_24_counts": {
+  "RBA decisions (incl. holds), verified list": 19,
+  "ECB decisions 2023-24 (dates not verified; holds missing)": "~16",
+  "BoE decisions (times not verified)": "~16"
+ },
+ "H2_unconditional_1h_sd_pips": {
+  "AUDUSD": 8.328206103033848,
+  "EURUSD": 9.363350664510405
+ },
+ "H2_MDE_pips_RBA_19_events_using_3x_event_vol": 19.144427579827067,
+ "H3_volatility_managed_months_pretest": 273,
+ "H3_note": "MDE for Sharpe improvement ~ needs >20 years; only H.10 daily pre-test is informative",
+ "observed_spread_context": {
+  "AUDUSD|2023-24|Asia (22-07 UTC)": "1.00",
+  "AUDUSD|2023-24|London (07-12 UTC)": "1.00",
+  "AUDUSD|2023-24|London-NY overlap (12-16 UTC)": "1.00",
+  "AUDUSD|2023-24|New York (16-21 UTC)": "1.00",
+  "AUDUSD|2023-24|Rollover (21-22 UTC)": "1.80",
+  "EURUSD|2023-24|Asia (22-07 UTC)": "0.30",
+  "EURUSD|2023-24|London (07-12 UTC)": "0.30",
+  "EURUSD|2023-24|London-NY overlap (12-16 UTC)": "0.20",
+  "EURUSD|2023-24|New York (16-21 UTC)": "0.20",
+  "EURUSD|2023-24|Rollover (21-22 UTC)": "0.70",
+  "GBPUSD|2023-24|Asia (22-07 UTC)": "1.00",
+  "GBPUSD|2023-24|London (07-12 UTC)": "0.80",
+  "GBPUSD|2023-24|London-NY overlap (12-16 UTC)": "0.80",
+  "GBPUSD|2023-24|New York (16-21 UTC)": "0.90",
+  "GBPUSD|2023-24|Rollover (21-22 UTC)": "1.40",
+  "NZDUSD|2023-24|Asia (22-07 UTC)": "1.10",
+  "NZDUSD|2023-24|London (07-12 UTC)": "1.10",
+  "NZDUSD|2023-24|London-NY overlap (12-16 UTC)": "1.10",
+  "NZDUSD|2023-24|New York (16-21 UTC)": "1.10",
+  "NZDUSD|2023-24|Rollover (21-22 UTC)": "1.80"
+ }
+}

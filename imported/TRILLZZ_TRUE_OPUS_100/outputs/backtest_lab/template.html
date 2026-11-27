@@ -1,0 +1,228 @@
+<title>TRILLZZ Backtest Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Manrope:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">
+<style>
+/* Layout: one reading column; each backtest is a "run sheet" with a verdict strip, then its chart, then the numbers. */
+:root {
+  --bg: #f5f6f8; --panel: #ffffff; --ink: #1b2130; --muted: #5d6679; --line: #dde1e8;
+  --hype: #c77700; --honest: #0f7a6c; --gain: #1f8a4c; --loss: #c2372f; --grid: #e7eaf0;
+  --display: "Space Grotesk", "Segoe UI", system-ui, sans-serif;
+  --body: "Manrope", "Segoe UI", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11151d; --panel: #181d27; --ink: #e6e9ef; --muted: #9aa3b5; --line: #2a3140;
+  --hype: #f0a43a; --honest: #3cc2ad; --gain: #4fc27e; --loss: #f06a60; --grid: #232a37; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11151d; --panel: #181d27; --ink: #e6e9ef; --muted: #9aa3b5; --line: #2a3140;
+  --hype: #f0a43a; --honest: #3cc2ad; --gain: #4fc27e; --loss: #f06a60; --grid: #232a37; color-scheme: dark }
+body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.55;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 28px 56px; }
+main { max-width: 880px; margin: 0 auto; display: grid; gap: 28px; }
+h1, h2, h3 { font-family: var(--display); text-wrap: balance; margin: 0; line-height: 1.15; }
+h1 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+h2 { font-size: 1.35rem; }
+p { margin: 0; max-width: 66ch; }
+.lede { color: var(--muted); font-size: 1.02rem; }
+.eyebrow { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+header { display: grid; gap: 10px; }
+.sheet { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: grid; gap: 16px; min-width: 0; }
+.sheet.hype { border-top: 4px solid var(--hype); }
+.sheet.honest { border-top: 4px solid var(--honest); }
+.verdict { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pill { font-family: var(--mono); font-size: .75rem; padding: 3px 9px; border-radius: 999px; border: 1px solid currentColor; }
+.pill.loss { color: var(--loss); } .pill.gain { color: var(--gain); } .pill.hype { color: var(--hype); } .pill.honest { color: var(--honest); }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.stat { border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; display: grid; gap: 2px; }
+.stat b { font-family: var(--mono); font-size: 1.15rem; font-variant-numeric: tabular-nums; }
+.stat span { font-size: .78rem; color: var(--muted); }
+.neg { color: var(--loss); } .pos { color: var(--gain); }
+.chart { width: 100%; overflow-x: auto; }
+.chart svg { display: block; width: 100%; height: auto; min-width: 320px; }
+.legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: .8rem; color: var(--muted); }
+.legend i { display: inline-block; width: 14px; height: 3px; vertical-align: middle; margin-right: 6px; border-radius: 2px; }
+.rules { display: grid; gap: 6px; padding-left: 1.1rem; margin: 0; }
+.note { font-size: .85rem; color: var(--muted); }
+.pending { border: 1px dashed var(--line); border-radius: 8px; padding: 16px; color: var(--muted); }
+table { border-collapse: collapse; width: 100%; font-size: .85rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 5px 8px; border-bottom: 1px solid var(--line); font-family: var(--mono); }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--muted); font-weight: 600; font-family: var(--body); }
+.tablewrap { overflow-x: auto; }
+</style>
+
+<main>
+  <header>
+    <div class="eyebrow">TRILLZZ · MetaQuotes-Demo history 2011–2024 · 0.01 lot · fees included unless stated</div>
+    <h1>Backtest Lab</h1>
+    <p class="lede">Two kinds of backtest side by side. The first is built the way most YouTube videos build theirs. The second is built with rules locked before the test. Both use the same real price history and show every result, good or bad.</p>
+  </header>
+
+  <section class="sheet hype" id="youtube">
+    <div class="verdict">
+      <span class="pill hype">YouTube-style demo</span>
+      <span class="pill loss" id="yt-verdict">Fails on new data</span>
+    </div>
+    <h2>Pick the best of 744 versions, then look again</h2>
+    <p>A simple moving-average crossover: buy when the fast average is above the slow one, sell when it is below. I tried every combination of 4 currency pairs, 2 timeframes and 10 × 10 average lengths on 2011–2018, then kept the one with the highest profit before fees. That is the strategy a video would show you.</p>
+    <div class="chart" id="yt-chart"></div>
+    <div class="legend">
+      <span><i style="background:var(--hype)"></i>2011–2018, no fees (what the video shows)</span>
+      <span><i style="background:var(--muted)"></i>2011–2018, real fees</span>
+      <span><i style="background:var(--loss)"></i>2019–2024, real fees, data it never saw</span>
+    </div>
+    <div class="stats" id="yt-stats"></div>
+    <h3>The 20 best-looking versions, on data they never saw</h3>
+    <div class="chart" id="yt-top20"></div>
+    <p class="note" id="yt-top20-note"></p>
+    <p class="note">Educational demo only. It is not a strategy and is not counted as one of the project's tests.</p>
+  </section>
+
+  <section class="sheet honest" id="honest">
+    <div class="verdict">
+      <span class="pill honest">Locked-rules backtest</span>
+      <span class="pill" id="h-verdict">Waiting for data</span>
+    </div>
+    <h2 id="h-title">Trend-following across metals, indices and currencies</h2>
+    <div id="h-body"><div class="pending">The gold, silver, platinum, copper and stock-index history is still downloading from the MT5 demo. This section fills in once the rules are sealed and the test has run once.</div></div>
+  </section>
+
+  <section class="sheet honest" id="final" hidden>
+    <div class="verdict">
+      <span class="pill honest">Final test · $25k account</span>
+      <span class="pill" id="f-verdict"></span>
+    </div>
+    <h2>Same trend rules, FundedNext-sized account, real overnight fees</h2>
+    <div id="f-body"></div>
+  </section>
+
+  <section class="sheet honest" id="mt3" hidden>
+    <div class="verdict">
+      <span class="pill honest">S-MT3 · cost-aware redesign</span>
+      <span class="pill" id="m-verdict"></span>
+    </div>
+    <h2>Hold trends longer, skip expensive trades</h2>
+    <div id="m-body"></div>
+  </section>
+
+  <section class="sheet honest" id="m30l" hidden>
+    <div class="verdict">
+      <span class="pill honest">M30-LONG · fade the crowd, 1992–2024</span>
+      <span class="pill" id="l-verdict"></span>
+    </div>
+    <h2>Bet against crowded speculators, weekly, 32 years</h2>
+    <div id="l-body"></div>
+  </section>
+
+  <section class="sheet honest" id="fxf" hidden>
+    <div class="verdict">
+      <span class="pill honest">Forex strategy factory · 177 settings</span>
+      <span class="pill" id="x-verdict"></span>
+    </div>
+    <h2>Trained on 1985–2009, tested once on 2010–2024</h2>
+    <div id="x-body"></div>
+  </section>
+  <section class="sheet honest" id="m22" hidden>
+    <div class="verdict">
+      <span class="pill honest">M22 · oil moves the Canadian dollar, weekly, 1986–2024</span>
+      <span class="pill" id="o-verdict"></span>
+    </div>
+    <h2>Oil rose last week? Buy the Canadian dollar for a week</h2>
+    <div id="o-body"></div>
+  </section>
+  <section class="sheet honest" id="m66" hidden>
+    <div class="verdict">
+      <span class="pill honest">M66 · your video pick: gold breakout, ATR stop and target</span>
+      <span class="pill" id="g-verdict"></span>
+    </div>
+    <h2>Gold 10-day breakout, 1-4 day holds, flat on Fridays, 0.5% risk on $25k</h2>
+    <div id="g-body"></div>
+  </section>
+  <section class="sheet honest" id="m63r" hidden>
+    <div class="verdict">
+      <span class="pill honest">M63-RA1 · gold London fix reversal, real FundedNext-level costs</span>
+      <span class="pill" id="f-verdict"></span>
+    </div>
+    <h2>Fade gold's morning-to-fix move, 17:15 to 22:45 server, every day 2015-2024</h2>
+    <div id="f-body"></div>
+  </section>
+</main>
+
+<script>
+const DATA = /*DATA*/null;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const usd = v => (v < 0 ? "−$" : "+$") + Math.abs(v).toFixed(0);
+function stat(label, val, cls) { return `<div class="stat"><b class="${cls||""}">${val}</b><span>${label}</span></div>`; }
+
+function lineChart(el, series, opts = {}) {
+  const W = 860, H = 300, L = 58, R = 16, T = 14, B = 34;
+  const pts = series.flatMap(s => s.data);
+  const t0 = Math.min(...pts.map(p => p[0])), t1 = Math.max(...pts.map(p => p[0]));
+  let y0 = Math.min(0, ...pts.map(p => p[1])), y1 = Math.max(0, ...pts.map(p => p[1]));
+  const pad = (y1 - y0) * 0.08 || 10; y0 -= pad; y1 += pad;
+  const X = t => L + (t - t0) / (t1 - t0) * (W - L - R), Y = v => T + (y1 - v) / (y1 - y0) * (H - T - B);
+  const step = niceStep((y1 - y0) / 5); let g = "";
+  for (let v = Math.ceil(y0 / step) * step; v <= y1; v += step) {
+    g += `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css(v===0?'--muted':'--grid')}" stroke-width="${v===0?1:1}" ${v===0?'stroke-dasharray="4 3"':''}/>`;
+    g += `<text x="${L-8}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="${css('--muted')}" font-family="${css('--mono')}">${usd(v)}</text>`;
+  }
+  const y0d = new Date(t0).getFullYear(), y1d = new Date(t1).getFullYear();
+  for (let y = y0d + 1; y <= y1d; y++) {
+    const x = X(Date.UTC(y, 0, 1)); if (x < L || x > W - R) continue;
+    g += `<line x1="${x}" x2="${x}" y1="${T}" y2="${H-B}" stroke="${css('--grid')}"/>`;
+    if ((y1d - y0d) < 9 || y % 2 === 0) g += `<text x="${x}" y="${H-B+18}" text-anchor="middle" font-size="11" fill="${css('--muted')}" font-family="${css('--mono')}">${y}</text>`;
+  }
+  let lines = "";
+  for (const s of series) {
+    const d = s.data.map((p, i) => (i ? "L" : "M") + X(p[0]).toFixed(1) + " " + Y(p[1]).toFixed(1)).join(" ");
+    lines += `<path d="${d}" fill="none" stroke="${css(s.color)}" stroke-width="${s.width||2}" stroke-linejoin="round"/>`;
+    const last = s.data[s.data.length - 1];
+    lines += `<circle cx="${X(last[0])}" cy="${Y(last[1])}" r="3.5" fill="${css(s.color)}"/>`;
+  }
+  if (opts.split) { const x = X(opts.split); lines += `<line x1="${x}" x2="${x}" y1="${T}" y2="${H-B}" stroke="${css('--ink')}" stroke-dasharray="2 3"/><text x="${x+6}" y="${T+12}" font-size="11" fill="${css('--ink')}" font-family="${css('--mono')}">new data →</text>`; }
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${opts.label||'equity curve'}">${g}${lines}</svg>`;
+}
+function niceStep(raw) { const p = Math.pow(10, Math.floor(Math.log10(raw))); const f = raw / p; return (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p; }
+
+function barChart(el, vals, label) {
+  const W = 860, H = 200, L = 58, R = 16, T = 12, B = 22, n = vals.length;
+  let y0 = Math.min(0, ...vals), y1 = Math.max(0, ...vals); const pad = (y1 - y0) * .08; y0 -= pad; y1 += pad;
+  const Y = v => T + (y1 - v) / (y1 - y0) * (H - T - B), bw = (W - L - R) / n;
+  let s = ""; const step = niceStep((y1 - y0) / 4);
+  for (let v = Math.ceil(y0 / step) * step; v <= y1; v += step) s += `<line x1="${L}" x2="${W-R}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css('--grid')}"/><text x="${L-8}" y="${Y(v)+4}" text-anchor="end" font-size="11" fill="${css('--muted')}" font-family="${css('--mono')}">${usd(v)}</text>`;
+  vals.forEach((v, i) => { const y = Math.min(Y(v), Y(0)), h = Math.abs(Y(v) - Y(0)); s += `<rect x="${L + i*bw + bw*.15}" y="${y}" width="${bw*.7}" height="${Math.max(h,1)}" fill="${css(v>=0?'--gain':'--loss')}"/>`;
+    s += `<text x="${L + i*bw + bw/2}" y="${H-6}" text-anchor="middle" font-size="10" fill="${css('--muted')}" font-family="${css('--mono')}">#${i+1}</text>`; });
+  s += `<line x1="${L}" x2="${W-R}" y1="${Y(0)}" y2="${Y(0)}" stroke="${css('--muted')}"/>`;
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}">${s}</svg>`;
+}
+
+function render() {
+  const d = DATA.youtube, b = d.best, P = a => a.map(([t, v]) => [Date.parse(t), v]);
+  lineChart(document.getElementById("yt-chart"), [
+    { data: P(d.curve_is_gross), color: "--hype", width: 2.5 },
+    { data: P(d.curve_is_net), color: "--muted" },
+    { data: P(d.curve_oos_net).map(([t, v]) => [t, v + d.best_is_net_usd]), color: "--loss", width: 2.5 },
+  ], { split: Date.UTC(2019, 0, 1), label: "moving-average demo equity" });
+  document.getElementById("yt-stats").innerHTML =
+    stat(`Best of ${d.combos_tried}: ${b.pair} ${b.tf}, ${b.fast}/${b.slow} averages`, "picked", "") +
+    stat("2011–2018 before fees", usd(b.is_gross_usd), b.is_gross_usd >= 0 ? "pos" : "neg") +
+    stat("2011–2018 after fees", usd(d.best_is_net_usd), d.best_is_net_usd >= 0 ? "pos" : "neg") +
+    stat(`2019–2024 after fees (${d.best_oos_trades} trades)`, usd(d.best_oos_net_usd), d.best_oos_net_usd >= 0 ? "pos" : "neg") +
+    stat("Share of all 744 versions profitable before fees", Math.round(d.share_of_combos_positive_is_gross * 100) + "%", "");
+  barChart(document.getElementById("yt-top20"), d.top20_oos_net_usd, "top 20 versions on new data");
+  document.getElementById("yt-top20-note").textContent = `${20 - d.top20_oos_positive} of the 20 best-looking versions lost money on 2019–2024 after fees. Picking the best past result mostly picks luck.`;
+  if (DATA.honest) renderHonest(DATA.honest);
+  if (DATA.final && window.renderFinal) renderFinal(DATA.final);
+  if (DATA.mt3 && window.renderMT3) renderMT3(DATA.mt3);
+  if (DATA.m30long && window.renderM30L) renderM30L(DATA.m30long);
+  if (DATA.factory && window.renderFactory) renderFactory(DATA.factory);
+  if (DATA.m22 && window.renderM22) renderM22(DATA.m22);
+  if (DATA.m66 && window.renderM66) renderM66(DATA.m66);
+  if (DATA.m63r && window.renderM63R) renderM63R(DATA.m63r);
+}
+window.renderHonest = window.renderHonest || function () {};
+render();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", render);
+new MutationObserver(render).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+</script>

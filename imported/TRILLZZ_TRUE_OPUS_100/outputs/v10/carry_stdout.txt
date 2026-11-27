@@ -1,0 +1,88 @@
+{
+ "months": 273,
+ "crash_episodes_cum_pct": {
+  "GFC carry crash 2008-08..2009-02": {
+   "TR_theoretical": -15.278580177523205,
+   "E_S1_markup": -15.933719615743092,
+   "EW_long_foreign_TR": -15.278580177523205,
+   "AUD_long_TR": -16.95676746108916
+  },
+  "Covid 2020-02..2020-03": {
+   "TR_theoretical": 5.508359171478006,
+   "E_S1_markup": 5.2801616194538825,
+   "EW_long_foreign_TR": -0.774100803033495,
+   "AUD_long_TR": 0.35929305296669156
+  },
+  "Aug 2011 risk-off": {
+   "TR_theoretical": -2.0999334448086993,
+   "E_S1_markup": -2.302943198783425,
+   "EW_long_foreign_TR": -2.0999334448086993,
+   "AUD_long_TR": -0.08659184596473413
+  }
+ },
+ "alpha_vs_AUD_NZD_EW": {
+  "alpha_pct_month": 0.2003769511196229,
+  "alpha_ann_pct": 2.4045234134354745,
+  "betas": [
+   0.20050596312548333,
+   0.0932774652204138,
+   0.18179271937734448
+  ],
+  "block_boot_p_one_sided": 0.0451954804519548
+ },
+ "alpha_vs_EW_only": {
+  "alpha_pct_month": 0.23481907456666712,
+  "alpha_ann_pct": 2.8178288948000056,
+  "betas": [
+   0.5352227733772875
+  ],
+  "block_boot_p_one_sided": 0.026997300269973004
+ },
+ "gates": {
+  "C1_theoretical_total_return_positive_Holm": true,
+  "C2_beyond_USD_exposure_Holm": false,
+  "C3_positive_in_ge_2_of_3_eras": true,
+  "C4_min_240_independent_months": true,
+  "C5_executable_S1_after_costs_positive_p_le_0.05": false,
+  "F_historical_broker_swaps_reconstructable": false
+ },
+ "project_wide_bonferroni_alpha": 0.002631578947368421,
+ "C1_passes_project_wide": false,
+ "decision": "RESEARCH_ONLY",
+ "stop_feasibility_pretest": {
+  "single_leg_12.50": {
+   "stop_pips": 113,
+   "leg_months": 1059,
+   "stopped_share_daily_closes": 0.5552407932011332
+  },
+  "basket_share_6.25": {
+   "stop_pips": 55,
+   "leg_months": 1059,
+   "stopped_share_daily_closes": 0.7016052880075543
+  }
+ },
+ "account_scaling_P1_4x0.01": {
+  "notional_usd": 3463.16,
+  "TR_ann_usd": 119.07931577923856,
+  "E_S1_ann_usd": 76.0831257973193,
+  "E_S3_ann_usd": -12.66189295888963,
+  "worst_month_TR_usd": -413.80066327081227,
+  "max_drawdown_TR_usd": 929.4589370744671,
+  "gfc_crash_TR_usd": -529.1216772759126,
+  "swap_S3_minus_S0_usd_per_month": -10.19597453255929,
+  "P0_note": "4-leg basket needs ~$3,600 notional > $1,000: not executable under P0 without selecting currencies (forbidden)"
+ }
+}
+TR_theoretical               ann    3.44% sd   7.71% SR  0.45 p 0.0247 mdd 26.8%
+A_spot                       ann    1.84% sd   7.73% SR  0.24 p 0.1456 mdd 30.6%
+B_gross_diff                 ann    1.60% sd   0.23% SR  6.81 p 0.0001 mdd 0.0%
+E_S1_markup                  ann    2.20% sd   7.71% SR  0.29 p 0.1063 mdd 28.0%
+E_S3_conservative            ann   -0.37% sd   7.71% SR -0.05 p 0.5904 mdd 41.9%
+carry_minus_control          ann    0.20% sd   2.10% SR  0.10 p 0.3116 mdd 7.2%
+EW_long_foreign_TR           ann    1.16% sd   9.38% SR  0.12 p 0.3172 mdd 32.3%
+AUD_long_TR                  ann    2.55% sd  12.15% SR  0.21 p 0.1879 mdd 36.8%
+NZD_long_TR                  ann    3.34% sd  12.90% SR  0.26 p 0.1354 mdd 33.6%
+2000-2007 pre-crisis {'TR_theoretical': 6.75, 'carry_minus_control': 0.65, 'E_S1_markup': 5.54}
+2008-2014 crisis and unwind {'TR_theoretical': 0.29, 'carry_minus_control': -0.2, 'E_S1_markup': -0.95}
+2015-2022Q3 {'TR_theoretical': 2.52, 'carry_minus_control': 0.0, 'E_S1_markup': 1.24}
+dev {'TR_theoretical': -0.53, 'A_spot': -1.32, 'B_gross_diff': 0.78, 'E_S1_markup': -1.85, 'E_S3_conservative': -3.85}

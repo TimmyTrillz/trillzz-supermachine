@@ -1,0 +1,109 @@
+strategy_id,status,cost_or_policy_variant,closed_trades,realised_usd,delta_vs_BASE_usd,open_at_data_end,not_filled_delayed_entry,profit_factor
+S001,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),359,-282.14,+0.00,4,0,0.817
+S001,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),359,-307.27,-25.13,4,0,0.802
+S001,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",359,-292.39,-10.25,4,0,0.811
+S001,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",359,-297.68,-15.54,4,0,0.808
+S001,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",359,-286.08,-3.94,4,0,0.815
+S001,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",359,-311.67,-29.53,4,0,0.800
+S001,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),359,-333.39,-51.25,4,0,0.788
+S001,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),359,-196.74,+85.40,4,0,0.868
+S001,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",359,-282.14,+0.00,4,0,0.817
+S002,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),598,-177.06,+0.00,0,0,0.259
+S002,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),598,-218.92,-41.86,0,0,0.188
+S002,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",598,-188.19,-11.13,0,0,0.239
+S002,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",598,-201.39,-24.33,0,0,0.216
+S002,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",598,-182.11,-5.05,0,0,0.250
+S002,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",598,-212.51,-35.45,0,0,0.199
+S002,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),598,-253.91,-76.85,0,0,0.145
+S002,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),598,-52.96,+124.10,0,0,0.670
+S002,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",598,-177.06,+0.00,0,0,0.259
+S003,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),2072,-263.37,+0.00,0,0,0.771
+S003,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),2072,-408.41,-145.04,0,0,0.668
+S003,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",2072,-292.58,-29.21,0,0,0.749
+S003,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",2072,-341.26,-77.89,0,0,0.714
+S003,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",2072,-269.77,-6.40,0,0,0.766
+S003,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",2072,-380.73,-117.36,0,0,0.687
+S003,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),2072,-532.78,-269.41,0,0,0.592
+S003,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),2072,173.87,+437.24,0,0,1.188
+S003,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",2072,-263.37,+0.00,0,0,0.771
+S005,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),913,-124.46,+0.00,0,0,0.900
+S005,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),913,-188.37,-63.91,0,0,0.852
+S005,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",913,-133.35,-8.89,0,0,0.893
+S005,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",913,-155.47,-31.01,0,0,0.876
+S005,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",913,-118.84,+5.62,0,0,0.903
+S005,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",913,-225.75,-101.29,0,0,0.829
+S005,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),913,-268.29,-143.83,0,0,0.798
+S005,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),913,87.70,+212.16,0,0,1.078
+S005,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",913,-124.46,+0.00,0,0,0.900
+S006,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),2504,-532.02,+0.00,0,0,0.634
+S006,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),2504,-707.30,-175.28,0,0,0.544
+S006,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",2504,-591.52,-59.50,0,0,0.599
+S006,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",2504,-640.58,-108.56,0,0,0.575
+S006,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",2504,-551.14,-19.12,0,0,0.618
+S006,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",2504,-756.18,-224.16,0,0,0.528
+S006,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),2504,-901.82,-369.80,0,0,0.467
+S006,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),2504,13.36,+545.38,0,0,1.012
+S006,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",2504,-532.02,+0.00,0,0,0.634
+S007,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),192,-62.10,+0.00,0,0,0.848
+S007,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),192,-75.54,-13.44,0,0,0.819
+S007,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",192,-67.88,-5.78,0,0,0.835
+S007,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",192,-71.24,-9.14,0,0,0.827
+S007,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",192,-65.55,-3.45,0,0,0.840
+S007,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",192,-77.20,-15.10,0,0,0.816
+S007,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),192,-89.54,-27.44,0,0,0.791
+S007,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),192,-6.62,+55.48,0,0,0.982
+S007,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",192,-62.10,+0.00,0,0,0.848
+S008,INVALID_FOR_REGISTERED_STRATEGY,BASE (frozen assumption),121,53.08,+0.00,1,0,1.136
+S008,INVALID_FOR_REGISTERED_STRATEGY,BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),121,44.61,-8.47,1,0,1.113
+S008,INVALID_FOR_REGISTERED_STRATEGY,"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",121,51.06,-2.02,1,0,1.131
+S008,INVALID_FOR_REGISTERED_STRATEGY,"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",121,48.90,-4.18,1,0,1.125
+S008,INVALID_FOR_REGISTERED_STRATEGY,"OBS_MEDIAN, zero slippage, comm $0.14",121,52.39,-0.69,1,0,1.134
+S008,INVALID_FOR_REGISTERED_STRATEGY,"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",121,45.74,-7.34,1,0,1.116
+S008,INVALID_FOR_REGISTERED_STRATEGY,STRESS (frozen),121,37.57,-15.51,1,0,1.095
+S008,INVALID_FOR_REGISTERED_STRATEGY,ZERO cost (gross diagnostic),121,78.77,+25.69,1,0,1.208
+S008,INVALID_FOR_REGISTERED_STRATEGY,"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",121,53.08,+0.00,1,0,1.136
+S009,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),2074,-601.10,+0.00,0,0,0.725
+S009,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),2074,-746.28,-145.18,0,0,0.671
+S009,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",2074,-642.90,-41.80,0,0,0.709
+S009,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",2074,-684.45,-83.35,0,0,0.693
+S009,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",2074,-620.75,-19.65,0,0,0.717
+S009,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",2074,-732.60,-131.50,0,0,0.677
+S009,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),2074,-872.91,-271.81,0,0,0.628
+S009,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),2074,-168.35,+432.75,0,0,0.913
+S009,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",2074,-601.10,+0.00,0,0,0.725
+S010,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),423,-93.50,+0.00,0,0,0.645
+S010,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),423,-123.11,-29.61,0,0,0.563
+S010,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",423,-110.17,-16.67,0,0,0.601
+S010,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",423,-142.80,-49.30,0,0,0.519
+S010,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",423,-101.45,-7.95,0,0,0.623
+S010,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",423,-151.20,-57.70,0,0,0.513
+S010,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),423,-184.75,-91.25,0,0,0.434
+S010,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),423,-2.34,+91.16,0,0,0.989
+S010,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",423,-93.50,+0.00,0,0,0.645
+S011,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),64,122.60,+0.00,0,0,3.845
+S011,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),64,118.12,-4.48,0,0,3.648
+S011,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",64,120.26,-2.34,0,0,3.744
+S011,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",64,117.08,-5.52,0,0,3.602
+S011,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",64,120.89,-1.71,0,0,3.773
+S011,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",64,117.74,-4.86,0,0,3.628
+S011,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),64,114.79,-7.81,0,0,3.502
+S011,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),64,135.71,+13.11,0,0,4.474
+S011,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",64,122.60,+0.00,0,0,3.845
+S012,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),135,2.22,+0.00,0,0,1.014
+S012,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),135,-7.23,-9.45,0,0,0.955
+S012,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",135,-2.28,-4.50,0,0,0.986
+S012,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",135,-3.94,-6.16,0,0,0.976
+S012,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",135,-0.42,-2.64,0,0,0.997
+S012,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",135,-9.72,-11.94,0,0,0.941
+S012,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),135,-14.32,-16.54,0,0,0.914
+S012,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),135,26.33,+24.11,0,0,1.181
+S012,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",135,2.22,+0.00,0,0,1.014
+S013,frozen (REJECTED/RESEARCH ONLY),BASE (frozen assumption),92,-19.62,+0.00,0,0,0.551
+S013,frozen (REJECTED/RESEARCH ONLY),BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01),92,-26.06,-6.44,0,0,0.451
+S013,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14",92,-21.00,-1.38,0,0,0.529
+S013,frozen (REJECTED/RESEARCH ONLY),"OBS_P90 spreads, slip 0.1/0.3, comm $0.14",92,-23.07,-3.45,0,0,0.496
+S013,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, zero slippage, comm $0.14",92,-20.08,-0.46,0,0,0.544
+S013,frozen (REJECTED/RESEARCH ONLY),"OBS_MEDIAN, slippage 0.5/1.5, comm $0.14",92,-24.68,-5.06,0,0,0.472
+S013,frozen (REJECTED/RESEARCH ONLY),STRESS (frozen),92,-31.58,-11.96,0,0,0.379
+S013,frozen (REJECTED/RESEARCH ONLY),ZERO cost (gross diagnostic),92,-0.30,+19.32,0,0,0.991
+S013,frozen (REJECTED/RESEARCH ONLY),"BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)",92,-19.62,+0.00,0,0,0.551

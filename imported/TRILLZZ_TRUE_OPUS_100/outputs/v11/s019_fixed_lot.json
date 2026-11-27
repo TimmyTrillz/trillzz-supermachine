@@ -1,0 +1,70 @@
+{
+ "portfolio": "FIXED_LOT_0.01",
+ "note": "UNSTOPPED fixed-lot positions; broker swaps UNKNOWN; not risk-compliant profits",
+ "pretest_2000_2022_comm_0.07": {
+  "months": 273,
+  "years": 22.748802190280628,
+  "TR_usd_per_year": 75.04178717572711,
+  "S1_usd_per_year": 24.578448732349095,
+  "S3_usd_per_year": -66.08611686123481,
+  "spot_usd_per_year": 14.537029125045096,
+  "fin_usd_per_year": 60.504758050681886,
+  "cost_usd_per_year": 9.779855578288633,
+  "worst_TR_month": {
+   "opened": "2008-09-30",
+   "closed": "2008-10-31",
+   "usd": -511.78718972602724
+  },
+  "months_notional_above_P1_5000": 13,
+  "max_notional_usd": 5282.5,
+  "max_notional_month": "2008-06-30",
+  "months_notional_above_P0_1000": 273
+ },
+ "pretest_2000_2022_comm_0.14": {
+  "months": 273,
+  "years": 22.748802190280628,
+  "TR_usd_per_year": 75.04178717572711,
+  "S1_usd_per_year": 21.31981562367182,
+  "S3_usd_per_year": -69.3447499699122,
+  "spot_usd_per_year": 14.537029125045096,
+  "fin_usd_per_year": 60.504758050681886,
+  "cost_usd_per_year": 13.03848868696598,
+  "worst_TR_month": {
+   "opened": "2008-09-30",
+   "closed": "2008-10-31",
+   "usd": -511.78718972602724
+  },
+  "months_notional_above_P1_5000": 13,
+  "max_notional_usd": 5282.5,
+  "max_notional_month": "2008-06-30",
+  "months_notional_above_P0_1000": 273
+ },
+ "dev_2023_24_comm_0.07": {
+  "months": 24,
+  "years": 2.004106776180698,
+  "TR_usd_per_year": -46.82835423908719,
+  "S1_usd_per_year": -93.07416391823611,
+  "S3_usd_per_year": -159.02845286885227,
+  "spot_usd_per_year": -75.91910860655717,
+  "fin_usd_per_year": 29.090754367469966,
+  "cost_usd_per_year": 10.059344262295083,
+  "worst_TR_month": {
+   "opened": "2023-10-31",
+   "closed": "2023-11-30",
+   "usd": -68.3364749999999
+  },
+  "months_notional_above_P1_5000": 0,
+  "max_notional_usd": 3776.55,
+  "max_notional_month": "2024-09-30",
+  "months_notional_above_P0_1000": 24
+ },
+ "equal_dollar_research_scaled_by_3463_usd_per_year (WRONG for an account, kept for comparison)": 119.08676023731259,
+ "referee_reported": {
+  "TR_usd_per_year": 75.04,
+  "S1_usd_per_year": 24.58,
+  "S3_usd_per_year": -66.08,
+  "worst_TR_month_usd": -511.79,
+  "months_above_5000": 13,
+  "max_notional": 5282.5
+ }
+}

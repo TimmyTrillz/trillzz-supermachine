@@ -1,0 +1,64 @@
+{
+ "built_utc": "2026-11-26T14:00:21Z",
+ "projects_included": [
+  "SONNET_100",
+  "TRUE_OPUS_100",
+  "ARENA (workspace-01a1fae7, incl. v13-v18, D1/D2, X1, X3)"
+ ],
+ "projects_excluded": [
+  "First Opus duel workspace OPUS_100 (owner instruction)"
+ ],
+ "registry_rows": 122,
+ "executed_tests_all_projects": 68,
+ "executed_by_project": {
+  "SONNET": 27,
+  "TRUE_OPUS": 16,
+  "ARENA": 25,
+  "UNKNOWN_SOURCE": 0
+ },
+ "gates_screens_not_executed": 54,
+ "distinct_master_mechanisms_examined": 56,
+ "distinct_master_mechanisms_executed": 41,
+ "families_examined": 25,
+ "families_executed": 19,
+ "mechanisms_tested_in_more_than_one_project": [
+  "M01 Multi-week own-return time-series momentum",
+  "M02 Intraday session momentum (open half-hour -> late session)",
+  "M03 Rank 4 currencies on past return; long winner / short loser",
+  "M04 Unconditional daily post-London-fix USD reversal (dealer inventory)",
+  "M06 Month-end equity-hedge rebalancing flow",
+  "M07 Narrow Asian range -> London breakout continuation",
+  "M08 Asian-session band fade (liquidity provision)",
+  "M09 AUD/NZD log-spread mean reversion",
+  "M10 Home currency weak in home hours",
+  "M11 Take-profit rejection at big figures",
+  "M14 Move in one USD pair catches up in a correlated pair",
+  "M15 Post-08:30 ET US data-shock continuation",
+  "M19 Carry: hold high-rate vs low-rate currency",
+  "M22 Commodity price change -> commodity-currency move",
+  "M23 Risk-off shock -> USD up vs AUD",
+  "M26 Previous-day large move partially reverses next London morning",
+  "M27 Weekend reopen gap partially reverses",
+  "M29 Dealer COT inventory change",
+  "M36 Consensus-based macro surprise",
+  "M37 Dealer signed order-flow imbalance",
+  "M38 5-year depreciation predicts next-month appreciation (value)",
+  "M41 Gotobi / Tokyo-fix importer USD demand"
+ ],
+ "mechanisms_closed_do_not_retest": 37,
+ "mechanisms_open": [
+  "M01 Multi-week own-return time-series momentum [OPEN: needs more data]",
+  "M12 FOMC-day pre-announcement short-USD premium [OPEN: research only (no validated edge)]",
+  "M19 Carry: hold high-rate vs low-rate currency [OPEN: research only (no validated edge)]",
+  "M23 Risk-off shock -> USD up vs AUD [OPEN: inconclusive (small samples)]",
+  "M30 Leveraged-fund crowding in hot market reverses [OPEN: inconclusive (small samples)]",
+  "M38 5-year depreciation predicts next-month appreciation (value) [OPEN: research only (no validated edge)]"
+ ],
+ "mechanisms_blocked_by_data": 11,
+ "independently_validated_candidates": 0,
+ "id_collisions_resolved_by_prefix": [
+  "S001-S020 exist in SONNET and TRUE_OPUS with different meanings",
+  "X1 and X3 exist in ARENA and TRUE_OPUS with different meanings",
+  "Sonnet screen M01-M30 are NOT master mechanism IDs (prefixed SON-SCR-)"
+ ]
+}

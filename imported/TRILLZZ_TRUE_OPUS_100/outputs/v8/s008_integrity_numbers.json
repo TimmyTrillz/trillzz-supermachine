@@ -1,0 +1,37 @@
+{
+ "raw_weeks": 96,
+ "raw_signals": 192,
+ "v1_accepted_signals": 122,
+ "frozen_file_reproduced_exactly_from_raw_plus_v1_filter": true,
+ "frozen_groups": 82,
+ "frozen_complete_two_leg": 40,
+ "frozen_incomplete_one_leg": 42,
+ "raw_weeks_with_both_legs_dropped": 14,
+ "dropped_legs": 70,
+ "dropped_by_blocking_exit_reason": {
+  "TIME": 70
+ },
+ "blocking_exit_vs_new_bar": {
+  "same bar": 62,
+  "later": 8
+ },
+ "dropped_by_side_relation": {
+  "blocked by same symbol, same side": 69,
+  "blocked by same symbol, opposite side": 1
+ },
+ "recon_R1_primary": {
+  "baskets": 96,
+  "signals": 192,
+  "weeks_skipped_whole": 0,
+  "weeks_cancelled_unfillable": 0,
+  "skipped_weeks": [],
+  "sha256": "0a4e828582259d5316272e29031cff4fbe3bc220c3f8cb5017292af49d39c03b"
+ },
+ "recon_R1_V1CMP_sensitivity": {
+  "baskets": 53,
+  "signals": 106,
+  "weeks_skipped_whole": 43,
+  "weeks_cancelled_unfillable": 0,
+  "sha256": "e5e5797d8ff8b3cd8c1550c649b55cfd0bf3a143f2ea1c6bc016171fe330a516"
+ }
+}

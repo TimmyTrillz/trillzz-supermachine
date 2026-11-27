@@ -1,0 +1,98 @@
+{
+ "preregistration_sha256": "66637ea97d7c506020f9b1fa96912dc23e904de823477733cc6b0cba3e3a9217",
+ "pairs": {
+  "EURUSD": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.011728932413363551,
+   "rms_weekly_pips": 139.5869862125653,
+   "cost_over_rms": 0.02598351478752671,
+   "swap_pips_week": 0.595,
+   "stop_pips": 497.0,
+   "P_stop_week": 0.00037014390229361815
+  },
+  "GBPUSD": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.01249013255480725,
+   "rms_weekly_pips": 176.09992046514617,
+   "cost_over_rms": 0.024352595964770168,
+   "swap_pips_week": 0.8400000000000002,
+   "stop_pips": 496.59999999999997,
+   "P_stop_week": 0.004802515858308154
+  },
+  "AUDUSD": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.014261275673103754,
+   "rms_weekly_pips": 114.31886300688349,
+   "cost_over_rms": 0.07513963125794135,
+   "swap_pips_week": 5.180000000000001,
+   "stop_pips": 496.79999999999995,
+   "P_stop_week": 1.388072168262422e-05
+  },
+  "NZDUSD": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.014914123753298978,
+   "rms_weekly_pips": 105.83728648258214,
+   "cost_over_rms": 0.05680889083196575,
+   "swap_pips_week": 2.3449999999999998,
+   "stop_pips": 496.4,
+   "P_stop_week": 2.72913444310241e-06
+  },
+  "USDJPY": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.012456977243179542,
+   "rms_weekly_pips": 137.24532714040643,
+   "cost_over_rms": 0.025135811308108567,
+   "swap_pips_week": 0.24499999999999997,
+   "stop_pips": 547.7348729498066,
+   "P_stop_week": 6.581798235960612e-05
+  },
+  "USDCHF": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.012981002349919571,
+   "rms_weekly_pips": 122.8963566835385,
+   "cost_over_rms": 0.030781215701151183,
+   "swap_pips_week": 0.35,
+   "stop_pips": 469.9446217528954,
+   "P_stop_week": 0.0001313518158159166
+  },
+  "USDCAD": {
+   "weeks": 777,
+   "rms_weekly_ret": 0.01011561733457129,
+   "rms_weekly_pips": 123.35783523429842,
+   "cost_over_rms": 0.0345676118266415,
+   "swap_pips_week": 0.4200000000000001,
+   "stop_pips": 605.9322595598452,
+   "P_stop_week": 9.015737373330168e-07
+  }
+ },
+ "mean_abs_corr_weekly": 0.45824962346752995,
+ "weeks_counted": 782,
+ "trades_per_week_histogram": {
+  "0": 48,
+  "1": 128,
+  "2": 235,
+  "3": 371
+ },
+ "pair_trades_total": 1711,
+ "N_eff": 1031.0505949227338,
+ "K_binding_31": 3.7869797464933734,
+ "K_sensitivity_70": 4.03043649221139,
+ "MDE_sharpe": 0.11793779229262966,
+ "mean_cost_over_rms": 0.03896703881115789,
+ "S_req": 0.15690483110378756,
+ "S_req_if_70_tests": 0.16448679695277793,
+ "median_P_stop_week": 6.581798235960612e-05,
+ "first_z_date": {
+  "EUR": "2009-06-02",
+  "GBP": "2009-06-02",
+  "JPY": "2009-06-02",
+  "CHF": "2009-06-02",
+  "CAD": "2009-06-02",
+  "AUD": "2009-06-02",
+  "NZD": "2009-06-23"
+ },
+ "P1_power": false,
+ "P2_sample": true,
+ "P3_account": true,
+ "PASS": false
+}

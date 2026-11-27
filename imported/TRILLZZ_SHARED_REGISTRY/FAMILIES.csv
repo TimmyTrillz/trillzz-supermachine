@@ -1,0 +1,28 @@
+family_id,family,mechanisms,executed_tests,projects,any_open
+F00,"Overlay / method, not a market mechanism",2,1,SONNET,NO
+F01,Trend / time-series momentum,6,10,SONNET;TRUE_OPUS,YES
+F02,Cross-sectional currency momentum,1,4,ARENA;SONNET;TRUE_OPUS,NO
+F03,Benchmark-fix and month-end flow pressure,4,6,ARENA;SONNET;TRUE_OPUS,NO
+F04,Session compression / breakout,2,5,SONNET;TRUE_OPUS,NO
+F05,Close-substitute relative value,1,1,SONNET;TRUE_OPUS,NO
+F06,Time-of-day market segmentation,3,3,ARENA;SONNET;TRUE_OPUS,NO
+F07,Order clustering at price levels,3,3,SONNET;TRUE_OPUS,NO
+F08,Monetary-policy announcement premium,1,1,TRUE_OPUS,YES
+F09,Scheduled macro-news transmission,3,3,ARENA;SONNET;TRUE_OPUS,NO
+F10,Interest-rate level / differential / shock,3,6,ARENA;SONNET;TRUE_OPUS,YES
+F11,Commodity terms of trade,1,2,ARENA;SONNET;TRUE_OPUS,NO
+F12,Risk sentiment / safe-haven USD,3,4,ARENA;TRUE_OPUS,YES
+F13,Liquidity provision / short-horizon reversal,9,9,ARENA;SONNET;TRUE_OPUS,NO
+F14,Futures positioning (CFTC COT),2,2,ARENA;SONNET,YES
+F15,Dollar funding stress,1,0,ARENA,NO
+F18,Cross-market delayed information diffusion (lead-lag),2,3,ARENA;SONNET,NO
+F19,Option positioning,2,0,ARENA;SONNET,NO
+F20,Treasury auction flow,2,2,ARENA,NO
+F21,Signed customer order flow,1,0,ARENA;SONNET,NO
+F22,Long-horizon currency value,1,1,ARENA;TRUE_OPUS,YES
+F24,Japanese settlement-day USD demand,1,0,ARENA;SONNET;TRUE_OPUS,NO
+F25,Volatility-shock reaction,1,1,SONNET,NO
+F26,Regime gating (statistical),1,1,SONNET,NO
+F27,Tick-level microstructure,1,0,SONNET,NO
+F28,News / text sentiment,1,0,SONNET,NO
+F99,Unknown (source missing),1,0,UNKNOWN_SOURCE,NO

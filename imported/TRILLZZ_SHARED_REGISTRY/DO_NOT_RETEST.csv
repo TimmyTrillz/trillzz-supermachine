@@ -1,0 +1,41 @@
+master_mechanism_id,mechanism,family,overall_verdict,projects,ids
+M02,Intraday session momentum (open half-hour -> late session),Trend / time-series momentum,CLOSED: rejected,SONNET;TRUE_OPUS,TOP-S002;SON-SCR-M23
+M03,Rank 4 currencies on past return; long winner / short loser,Cross-sectional currency momentum,CLOSED: rejected,ARENA;SONNET;TRUE_OPUS,TOP-S008;TOP-S008R;ARN-D2-20;SON-S014
+M04,Unconditional daily post-London-fix USD reversal (dealer inventory),Benchmark-fix and month-end flow pressure,CLOSED: rejected,ARENA;SONNET;TRUE_OPUS,TOP-S003;ARN-D2-06;SON-S003;SON-SCR-M26
+M05,Month-end pre-fix move reversal,Benchmark-fix and month-end flow pressure,CLOSED: rejected,TRUE_OPUS,TOP-S013
+M07,Narrow Asian range -> London breakout continuation,Session compression / breakout,CLOSED: rejected,SONNET;TRUE_OPUS,TOP-S005;SON-S005
+M08,Asian-session band fade (liquidity provision),Liquidity provision / short-horizon reversal,CLOSED: rejected,SONNET;TRUE_OPUS,TOP-S006;SON-S002;SON-SCR-M22
+M09,AUD/NZD log-spread mean reversion,Close-substitute relative value,CLOSED: rejected,SONNET;TRUE_OPUS,TOP-S007;SON-SCR-M05
+M10,Home currency weak in home hours,Time-of-day market segmentation,CLOSED: rejected,ARENA;TRUE_OPUS,TOP-S009;ARN-X3
+M11,Take-profit rejection at big figures,Order clustering at price levels,CLOSED: rejected,SONNET;TRUE_OPUS,TOP-S010;SON-M03;SON-SCR-M03
+M15,Post-08:30 ET US data-shock continuation,Scheduled macro-news transmission,CLOSED: rejected,ARENA;TRUE_OPUS,TOP-S012;ARN-D2-11
+M16,Treasury auction concession before macro release,Treasury auction flow,CLOSED: rejected,ARENA,ARN-D2-14
+M17,Treasury auction demand surprise,Treasury auction flow,CLOSED: rejected,ARENA,ARN-D2-15
+M18,Delayed weekly US labour-data change,Scheduled macro-news transmission,CLOSED: rejected,ARENA,ARN-D2-08
+M20,Policy-rate-differential change drift,Interest-rate level / differential / shock,CLOSED: rejected,TRUE_OPUS,TOP-S018
+M22,Commodity price change -> commodity-currency move,Commodity terms of trade,CLOSED: tested variant rejected; other variants blocked by data,ARENA;SONNET;TRUE_OPUS,TOP-S015;ARN-D2-07;ARN-D2-16;ARN-D2-SLOT-COM;SON-SCR-M14
+M24,Equity variance-risk-premium -> risk-currency premium,Risk sentiment / safe-haven USD,CLOSED: rejected,ARENA,ARN-D2-13
+M25,Multi-day reversal after market-wide stress (proxy),Liquidity provision / short-horizon reversal,CLOSED: rejected,TRUE_OPUS,TOP-S017
+M26,Previous-day large move partially reverses next London morning,Liquidity provision / short-horizon reversal,CLOSED: rejected,ARENA;SONNET,ARN-A1;SON-SCR-M04
+M28,Mon-Thu weekly move reverses Friday afternoon,Liquidity provision / short-horizon reversal,CLOSED: rejected,ARENA,ARN-D1-F
+M29,Dealer COT inventory change,Futures positioning (CFTC COT),CLOSED: tested variant rejected; other variants blocked by data,ARENA;SONNET,ARN-D2-12;SON-SCR-M09
+M41,Gotobi / Tokyo-fix importer USD demand,Japanese settlement-day USD demand,CLOSED: failed gate / below cost / unsupported,ARENA;SONNET;TRUE_OPUS,ARN-X1;TOP-G2;TOP-X1E;SON-SCR-M02
+M42,Generic range-compression / prior-extreme breakout (any session),Session compression / breakout,CLOSED: rejected,SONNET,SON-S004;SON-S019;SON-S020;SON-SCR-M21;SON-SCR-M28
+M43,Large-range shock-bar continuation or fade,Volatility-shock reaction,CLOSED: rejected,SONNET,SON-S007;SON-SCR-M27
+M44,Same-time-of-day return persistence,Time-of-day market segmentation,CLOSED: rejected,SONNET,SON-S008
+M45,Daily-range (ADR) exhaustion fade,Liquidity provision / short-horizon reversal,CLOSED: rejected,SONNET,SON-S009
+M47,"Intraday trend persistence (efficiency ratio, H4 EMA slope, hourly runs)",Trend / time-series momentum,CLOSED: rejected,SONNET,SON-S012;SON-S015;SON-S017
+M48,USD-factor (basket) time-series momentum,Trend / time-series momentum,CLOSED: rejected,SONNET,SON-S013
+M49,Weekly-open early-session momentum,Trend / time-series momentum,CLOSED: rejected,SONNET,SON-S016
+M50,Trend pullback to moving average,Trend / time-series momentum,CLOSED: rejected,SONNET,SON-S018
+M51,Variance-ratio regime switching (momentum vs reversal),Regime gating (statistical),CLOSED: rejected,SONNET,SON-H3;SON-SCR-M17
+M52,Activity (tick-volume) spike reversal,Liquidity provision / short-horizon reversal,CLOSED: rejected,SONNET,SON-H4;SON-SCR-M18
+M53,Failed break of prior-day extreme reverses,Order clustering at price levels,CLOSED: rejected,SONNET,SON-H5;SON-SCR-M19
+M58,Weekly USD-factor reversal after extreme week,Liquidity provision / short-horizon reversal,CLOSED: failed gate / below cost / unsupported,TRUE_OPUS,TOP-G3
+M95,Machine-learning / meta-labelling / sizing wrapper,"Overlay / method, not a market mechanism",CLOSED: failed gate / below cost / unsupported,SONNET,SON-SCR-M30
+M96,"Calendar seasonality (day-of-week, Friday squaring)",Time-of-day market segmentation,CLOSED: failed gate / below cost / unsupported,SONNET,SON-SCR-M24
+M97,"Generic OHLC microstructure proxies (wick asymmetry, close location, Amihud-style)",Liquidity provision / short-horizon reversal,CLOSED: failed gate / below cost / unsupported,SONNET,SON-SCR-M29
+M98,Overlay / execution timing (not a directional mechanism),"Overlay / method, not a market mechanism",CLOSED: rejected,SONNET,SON-H2;SON-SCR-M16
+M01,"Multi-week own-return time-series momentum (20-day channel breakout, 2xATR20 stop, 10d/60d exits)",Trend / time-series momentum,"CLOSED: rejected by OPUS_100 T15A on 2010-2024 MT5, 8 pairs, 1,026 trades: -$3,210 at C14+swap -0.5pip/night, -$1,690 before commission/swap, 3/15 positive years, worse than random direction (z=-2.1). Evidence: TRILLZZ_CLAUDE_DUEL_PRO_STARTER_20261119/.../OPUS_100/outputs/RESULTS_15Y.md (register REGISTER_15Y.md sha256 f74375f2...dc1)",OPUS_100,OPUS-T15A
+M59,"European fix-window leg: SELL EURUSD London 07:00 -> NY 08:00 (OPUS S034 V1c, EU-DST clock)",Benchmark-fix and month-end flow pressure,"CLOSED: rejected out-of-time by OPUS_100 T15B1 on 2015-2022: +$48.57 at C14 base (+0.2 pip/trade), 4/8 positive years, positive 2015-18 then negative 2019-22, stress -$159, p_RC 0.034 (M=97). Evidence: TRILLZZ_CLAUDE_DUEL_PRO_STARTER_20261119/.../OPUS_100/outputs/RESULTS_15Y.md (register REGISTER_15Y.md sha256 f74375f2...dc1)",OPUS_100,OPUS-S034;OPUS-T15B1
+M59,"European fix-window leg: BUY GBPUSD London 16:00 fix -> NY 16:00 (OPUS S040 V1c, EU-DST clock)",Benchmark-fix and month-end flow pressure,"CLOSED: rejected out-of-time by OPUS_100 T15B2 on 2015-2022: -$367.70 at C14 base, 2/8 positive years, not different from random direction (p_RC 1.0); GBPUSD 0.01 lot exceeds the P0 notional cap. Evidence: TRILLZZ_CLAUDE_DUEL_PRO_STARTER_20261119/.../OPUS_100/outputs/RESULTS_15Y.md (register REGISTER_15Y.md sha256 f74375f2...dc1)",OPUS_100,OPUS-S040;OPUS-T15B2

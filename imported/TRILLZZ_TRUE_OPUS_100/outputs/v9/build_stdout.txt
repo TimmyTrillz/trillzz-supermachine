@@ -1,0 +1,126 @@
+{
+ "rate_USD": {
+  "first": "1999-01-01",
+  "last": "2024-12-31",
+  "n": 9497
+ },
+ "rate_GBP": {
+  "first": "1999-01-04",
+  "last": "2024-12-31",
+  "n": 6568
+ },
+ "rate_EUR": {
+  "first": "1999-01-01",
+  "last": "2024-12-31",
+  "n": 9497
+ },
+ "rate_AUD": {
+  "first": "1999-01-04",
+  "last": "2024-12-31",
+  "n": 6583
+ },
+ "rate_NZD": {
+  "first": "1999-03-17",
+  "last": "2024-12-31",
+  "n": 8365
+ },
+ "bis_USD": {
+  "first": "1999-01-01",
+  "last": "2024-12-31",
+  "n": 9496
+ },
+ "bis_GBP": {
+  "first": "1999-01-04",
+  "last": "2024-12-31",
+  "n": 6574
+ },
+ "bis_EUR": {
+  "first": "1999-01-01",
+  "last": "2024-12-31",
+  "n": 9467
+ },
+ "fx_AUDUSD": {
+  "first": "1999-01-04",
+  "last": "2022-09-30",
+  "n": 5959
+ },
+ "fx_EURUSD": {
+  "first": "1999-01-04",
+  "last": "2022-09-30",
+  "n": 5959
+ },
+ "fx_GBPUSD": {
+  "first": "1999-01-04",
+  "last": "2022-09-30",
+  "n": 5959
+ },
+ "fx_NZDUSD": {
+  "first": "1999-01-04",
+  "last": "2022-09-30",
+  "n": 5959
+ },
+ "events_by_ccy": {
+  "USD": 74,
+  "EUR": 56,
+  "GBP": 58,
+  "AUD": 67,
+  "NZD": 69
+ },
+ "events_pre_2022_10": {
+  "USD": 64,
+  "EUR": 43,
+  "GBP": 48,
+  "AUD": 58,
+  "NZD": 61
+ },
+ "events_dev_2022_10_to_2024_12": {
+  "USD": 9,
+  "EUR": 12,
+  "GBP": 9,
+  "AUD": 8,
+  "NZD": 8
+ }
+}
+{
+ "USD": {
+  "official_changes": 74,
+  "bis_changes": 74,
+  "same_date": 72,
+  "same_date_same_level": 72,
+  "official_only_dates": [
+   "2015-12-16",
+   "2016-12-14"
+  ],
+  "bis_only_dates": [
+   "2015-12-17",
+   "2016-12-15"
+  ]
+ },
+ "GBP": {
+  "official_changes": 58,
+  "bis_changes": 58,
+  "same_date": 58,
+  "same_date_same_level": 58,
+  "official_only_dates": [],
+  "bis_only_dates": []
+ },
+ "EUR": {
+  "official_changes": 56,
+  "bis_changes": 55,
+  "same_date": 51,
+  "same_date_same_level": 3,
+  "official_only_dates": [
+   "1999-01-22",
+   "2008-10-08",
+   "2008-10-09",
+   "2015-12-09",
+   "2019-09-18"
+  ],
+  "bis_only_dates": [
+   "2008-10-15",
+   "2009-05-13",
+   "2013-05-08",
+   "2013-11-13"
+  ]
+ }
+}

@@ -1,0 +1,73 @@
+strategy_id,engine_variant,closed_trades_scored,realised_usd,win_rate_pct,expectancy_usd,profit_factor,open_at_data_end (v4: unresolved scored),open_unrealised_usd (v4: unresolved usd),unresolved_event_quote,unresolved_event_unrealised_usd,not_filled_delayed_entry,guard_rejections,realised_2023 / 2024,note
+S001,v4_BASE (as published),363,-265.8200,45.1791,-0.7323,0.8274,4,16.3200,,,,,,includes unresolved marks as realised (defect)
+S001,v6_BASE_failclosed,359,-282.1400,44.5682,-0.7859,0.8168,4,16.3200,0,0,0,0,-145.26 / -136.88,
+S001,v6_BASE_firstavailable,359,-282.1400,44.5682,-0.7859,0.8168,4,16.3200,0,0,0,0,-145.26 / -136.88,
+S001,v6_BASE_failclosed_GUARD,58,-91.2900,37.9310,-1.5740,0.6412,1,5.0400,0,0,0,304,-57.22 / -34.07,"guard rejections: {""RISK_BUDGET"": 232, ""NOTIONAL_CAP"": 72}"
+S001,v6_BASE_failclosed_SWAP0.5,359,-381.9400,43.4540,-1.0639,0.7602,4,16.3200,0,0,0,0,-194.96 / -186.98,
+S001,v6_STRESS_failclosed,359,-333.3900,44.0111,-0.9287,0.7878,4,14.6400,0,0,0,0,-175.06 / -158.33,
+S002,v4_BASE (as published),598,-177.0600,28.7625,-0.2961,0.2588,0,0,,,,,,includes unresolved marks as realised (defect)
+S002,v6_BASE_failclosed,598,-177.0600,28.7625,-0.2961,0.2588,0,0,0,0,0,0,-78.89 / -98.17,
+S002,v6_BASE_firstavailable,598,-177.0600,28.7625,-0.2961,0.2588,0,0,0,0,0,0,-78.89 / -98.17,
+S002,v6_BASE_failclosed_GUARD,182,-55.1800,25.8242,-0.3032,0.1794,0,0,0,0,0,416,-22.85 / -32.33,"guard rejections: {""NOTIONAL_CAP"": 416}"
+S002,v6_BASE_failclosed_SWAP0.5,598,-177.0600,28.7625,-0.2961,0.2588,0,0,0,0,0,0,-78.89 / -98.17,
+S002,v6_STRESS_failclosed,598,-253.9100,21.0702,-0.4246,0.1455,0,0,0,0,0,0,-117.80 / -136.11,
+S003,v4_BASE (as published),2072,-263.3700,45.0772,-0.1271,0.7707,0,0,,,,,,includes unresolved marks as realised (defect)
+S003,v6_BASE_failclosed,2072,-263.3700,45.0772,-0.1271,0.7707,0,0,0,0,0,0,-66.94 / -196.43,
+S003,v6_BASE_firstavailable,2072,-263.3700,45.0772,-0.1271,0.7707,0,0,0,0,0,0,-66.94 / -196.43,
+S003,v6_BASE_failclosed_GUARD,518,-77.2700,42.8571,-0.1492,0.6911,0,0,0,0,0,1554,-29.23 / -48.04,"guard rejections: {""NOTIONAL_CAP"": 1554}"
+S003,v6_BASE_failclosed_SWAP0.5,2072,-263.3700,45.0772,-0.1271,0.7707,0,0,0,0,0,0,-66.94 / -196.43,
+S003,v6_STRESS_failclosed,2072,-532.7800,39.4788,-0.2571,0.5920,0,0,0,0,0,0,-203.32 / -329.46,
+S005,v4_BASE (as published),913,-124.4600,44.0307,-0.1363,0.8996,0,0,,,,,,includes unresolved marks as realised (defect)
+S005,v6_BASE_failclosed,913,-124.4600,44.0307,-0.1363,0.8996,0,0,0,0,0,0,-38.41 / -86.05,
+S005,v6_BASE_firstavailable,913,-124.4600,44.0307,-0.1363,0.8996,0,0,0,0,0,0,-38.41 / -86.05,
+S005,v6_BASE_failclosed_GUARD,207,-53.7600,44.4444,-0.2597,0.7830,0,0,0,0,0,706,-22.50 / -31.26,"guard rejections: {""NOTIONAL_CAP"": 706}"
+S005,v6_BASE_failclosed_SWAP0.5,913,-124.5600,44.0307,-0.1364,0.8995,0,0,0,0,0,0,-38.41 / -86.15,
+S005,v6_STRESS_failclosed,913,-268.2900,41.8401,-0.2939,0.7981,0,0,0,0,0,0,-119.48 / -148.81,
+S006,v4_BASE (as published),2504,-532.0200,45.1278,-0.2125,0.6336,0,0,,,,,,includes unresolved marks as realised (defect)
+S006,v6_BASE_failclosed,2504,-532.0200,45.1278,-0.2125,0.6336,0,0,0,0,0,0,-268.26 / -263.76,
+S006,v6_BASE_firstavailable,2504,-532.0200,45.1278,-0.2125,0.6336,0,0,0,0,0,0,-268.26 / -263.76,
+S006,v6_BASE_failclosed_GUARD,941,-225.5000,44.8459,-0.2396,0.6057,0,0,0,0,0,1563,-110.81 / -114.69,"guard rejections: {""NOTIONAL_CAP"": 1563}"
+S006,v6_BASE_failclosed_SWAP0.5,2504,-532.0200,45.1278,-0.2125,0.6336,0,0,0,0,0,0,-268.26 / -263.76,
+S006,v6_STRESS_failclosed,2504,-901.8200,40.0958,-0.3602,0.4674,0,0,0,0,0,0,-456.38 / -445.44,
+S007,v4_BASE (as published),192,-62.1000,51.5625,-0.3234,0.8485,0,0,,,,,,includes unresolved marks as realised (defect)
+S007,v6_BASE_failclosed,192,-62.1000,51.5625,-0.3234,0.8485,0,0,0,0,0,0,-12.29 / -49.81,
+S007,v6_BASE_firstavailable,192,-62.1000,51.5625,-0.3234,0.8485,0,0,0,0,0,0,-12.29 / -49.81,
+S007,v6_BASE_failclosed_GUARD,96,-46.0200,52.0833,-0.4794,0.7882,0,0,0,0,0,96,-23.67 / -22.35,"guard rejections: {""NOTIONAL_CAP"": 96}"
+S007,v6_BASE_failclosed_SWAP0.5,192,-77.3500,50.0000,-0.4029,0.8148,0,0,0,0,0,0,-19.79 / -57.56,
+S007,v6_STRESS_failclosed,192,-89.5400,49.4792,-0.4664,0.7910,0,0,0,0,0,0,-28.80 / -60.74,
+S008,v4_BASE (as published),122,60.0700,54.0984,0.4924,1.1540,1,6.9900,,,,,,includes unresolved marks as realised (defect)
+S008,v6_BASE_failclosed,121,53.0800,53.7190,0.4387,1.1361,1,6.9900,0,0,0,0,70.78 / -17.70,
+S008,v6_BASE_firstavailable,121,53.0800,53.7190,0.4387,1.1361,1,6.9900,0,0,0,0,70.78 / -17.70,
+S008,v6_BASE_failclosed_GUARD,11,27.1000,81.8182,2.4636,3.2947,0,0,0,0,0,111,0.00 / 27.10,"guard rejections: {""RISK_BUDGET"": 109, ""NOTIONAL_CAP"": 2}"
+S008,v6_BASE_failclosed_SWAP0.5,121,17.5300,52.0661,0.1449,1.0431,1,6.9900,0,0,0,0,52.38 / -34.85,
+S008,v6_STRESS_failclosed,121,37.5700,52.0661,0.3105,1.0946,1,6.4800,0,0,0,0,62.87 / -25.30,
+S009,v4_BASE (as published),2074,-601.1000,42.1408,-0.2898,0.7245,0,0,,,,,,includes unresolved marks as realised (defect)
+S009,v6_BASE_failclosed,2074,-601.1000,42.1408,-0.2898,0.7245,0,0,0,0,0,0,-334.84 / -266.26,
+S009,v6_BASE_firstavailable,2074,-601.1000,42.1408,-0.2898,0.7245,0,0,0,0,0,0,-334.84 / -266.26,
+S009,v6_BASE_failclosed_GUARD,519,-245.2700,36.0308,-0.4726,0.5621,0,0,0,0,0,1555,-152.29 / -92.98,"guard rejections: {""NOTIONAL_CAP"": 1555}"
+S009,v6_BASE_failclosed_SWAP0.5,2074,-601.2500,42.1408,-0.2899,0.7245,0,0,0,0,0,0,-334.89 / -266.36,
+S009,v6_STRESS_failclosed,2074,-872.9100,39.7782,-0.4209,0.6280,0,0,0,0,0,0,-471.55 / -401.36,
+S010,v4_BASE (as published),423,-93.5000,36.8794,-0.2210,0.6446,0,0,,,,,,includes unresolved marks as realised (defect)
+S010,v6_BASE_failclosed,423,-93.5000,36.8794,-0.2210,0.6446,0,0,0,0,0,0,-57.28 / -36.22,
+S010,v6_BASE_firstavailable,423,-93.5000,36.8794,-0.2210,0.6446,0,0,0,0,0,0,-57.28 / -36.22,
+S010,v6_BASE_failclosed_GUARD,166,-39.7600,37.9518,-0.2395,0.5954,0,0,0,0,0,257,-20.33 / -19.43,"guard rejections: {""NOTIONAL_CAP"": 257}"
+S010,v6_BASE_failclosed_SWAP0.5,423,-94.1500,36.6430,-0.2226,0.6427,0,0,0,0,0,0,-57.53 / -36.62,
+S010,v6_STRESS_failclosed,423,-184.7500,30.7329,-0.4368,0.4335,0,0,0,0,0,0,-121.56 / -63.19,
+S011,v4_BASE (as published),64,122.6000,68.7500,1.9156,3.8452,0,0,,,,,,includes unresolved marks as realised (defect)
+S011,v6_BASE_failclosed,64,122.6000,68.7500,1.9156,3.8452,0,0,0,0,0,0,49.50 / 73.10,
+S011,v6_BASE_firstavailable,64,122.6000,68.7500,1.9156,3.8452,0,0,0,0,0,0,49.50 / 73.10,
+S011,v6_BASE_failclosed_GUARD,16,24.0500,75.0000,1.5031,2.7402,0,0,0,0,0,48,11.17 / 12.88,"guard rejections: {""NOTIONAL_CAP"": 48}"
+S011,v6_BASE_failclosed_SWAP0.5,64,122.6000,68.7500,1.9156,3.8452,0,0,0,0,0,0,49.50 / 73.10,
+S011,v6_STRESS_failclosed,64,114.7900,62.5000,1.7936,3.5020,0,0,0,0,0,0,45.42 / 69.37,
+S012,v4_BASE (as published),135,2.2200,45.9259,0.0164,1.0141,0,0,,,,,,includes unresolved marks as realised (defect)
+S012,v6_BASE_failclosed,135,2.2200,45.9259,0.0164,1.0141,0,0,0,0,0,0,46.23 / -44.01,
+S012,v6_BASE_firstavailable,135,2.2200,45.9259,0.0164,1.0141,0,0,0,0,0,0,46.23 / -44.01,
+S012,v6_BASE_failclosed_GUARD,42,-16.1100,40.4762,-0.3836,0.6958,0,0,0,0,0,93,2.42 / -18.53,"guard rejections: {""NOTIONAL_CAP"": 93}"
+S012,v6_BASE_failclosed_SWAP0.5,135,2.2200,45.9259,0.0164,1.0141,0,0,0,0,0,0,46.23 / -44.01,
+S012,v6_STRESS_failclosed,135,-14.3200,43.7037,-0.1061,0.9143,0,0,0,0,0,0,38.99 / -53.31,
+S013,v4_BASE (as published),92,-19.6200,42.3913,-0.2133,0.5512,0,0,,,,,,includes unresolved marks as realised (defect)
+S013,v6_BASE_failclosed,92,-19.6200,42.3913,-0.2133,0.5512,0,0,0,0,0,0,-2.16 / -17.46,
+S013,v6_BASE_firstavailable,92,-19.6200,42.3913,-0.2133,0.5512,0,0,0,0,0,0,-2.16 / -17.46,
+S013,v6_BASE_failclosed_GUARD,23,-6.3700,34.7826,-0.2770,0.4556,0,0,0,0,0,69,-1.90 / -4.47,"guard rejections: {""NOTIONAL_CAP"": 69}"
+S013,v6_BASE_failclosed_SWAP0.5,92,-19.6200,42.3913,-0.2133,0.5512,0,0,0,0,0,0,-2.16 / -17.46,
+S013,v6_STRESS_failclosed,92,-31.5800,38.0435,-0.3433,0.3786,0,0,0,0,0,0,-7.88 / -23.70,

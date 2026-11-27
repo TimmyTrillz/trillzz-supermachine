@@ -1,0 +1,42 @@
+{
+ "seal": "8f6427d3",
+ "settings": 177,
+ "z_threshold_training": 3.4478958959096024,
+ "training_positive_net": 107,
+ "training_survivors_all_rules": 5,
+ "survivors_validated": [
+  "F078",
+  "F076",
+  "F077",
+  "F079",
+  "F080"
+ ],
+ "candidates": [],
+ "best_training_z": 4.134006818013597,
+ "by_family": {
+  "A1_MA_CROSS": {
+   "n": 66,
+   "net_pos": 66,
+   "z_max": 3.437,
+   "z_ge_threshold": 0
+  },
+  "A2_DONCHIAN": {
+   "n": 15,
+   "net_pos": 15,
+   "z_max": 4.134,
+   "z_ge_threshold": 6
+  },
+  "A3_TSMOM": {
+   "n": 24,
+   "net_pos": 24,
+   "z_max": 3.743,
+   "z_ge_threshold": 2
+  },
+  "B1_ZSCORE_MR": {
+   "n": 72,
+   "net_pos": 2,
+   "z_max": 1.071,
+   "z_ge_threshold": 0
+  }
+ }
+}

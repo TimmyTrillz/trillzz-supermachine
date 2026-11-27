@@ -1,0 +1,26 @@
+{
+ "preregistration_sha256": "8134f2b8778826e123b075e5231db7bd324954aa12035f0eec170b7c42565dc3",
+ "X1_tokyo_fix_USDJPY": {
+  "days": 2586,
+  "rms_pips": 16.081814942611874,
+  "cost_pips": 3.2821705359628774,
+  "cost_parts": {
+   "spread": 1.0,
+   "slippage_2_sides": 0.6,
+   "commission_mean": 1.6821705359628774
+  },
+  "MDE_net_pips": 1.1764236316057346,
+  "required_gross_pips": 4.458594167568612,
+  "ceiling_0.15_rms_pips": 2.412272241391781,
+  "required_per_trade_sharpe": 0.27724446422739923,
+  "cost_alone_over_ceiling": true,
+  "PASS": false,
+  "verdict": "FAIL"
+ },
+ "pilot_tick_spread_info_not_used": {
+  "sample": "2024-05-13..17 pilot ticks",
+  "ticks_in_window": 12171,
+  "spread_pips_median": 0.899999999998613,
+  "spread_pips_p90": 0.9000000000014552
+ }
+}

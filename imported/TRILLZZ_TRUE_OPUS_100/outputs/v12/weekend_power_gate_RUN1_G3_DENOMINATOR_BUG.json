@@ -1,0 +1,130 @@
+{
+ "preregistration_sha256": "b48980254b95511affd6a79d69e87fd91e7700b823d5a5c2d03dadea01b7fd6f",
+ "computed_utc": "2026-11-20T21:41:30Z",
+ "events_total": 420,
+ "events_by_pair": {
+  "AUDUSD": 105,
+  "EURUSD": 105,
+  "GBPUSD": 105,
+  "NZDUSD": 105
+ },
+ "G3a_histdata_first_bar_lag_vs_broker_reopen": {
+  "0 min": 112,
+  "120 min": 3,
+  "420 min": 4,
+  "60 min": 13,
+  "none within 24h": 80
+ },
+ "G3a_share_within_15min": 0.5283018867924528,
+ "G3a_sampled_weekends": 212,
+ "G3b_share_windows_touching_provider_gaps": 0.1509433962264151,
+ "designs": {
+  "PRIMARY_large_gaps_ge10": {
+   "n_events": 112,
+   "abs_gap_mean_pips": 19.56517857142862,
+   "abs_gap_median_pips": 15.049999999999786,
+   "horizons": {
+    "A_4h": {
+     "rms_return_pips": 16.160451063365432,
+     "uncentred_crosspair_rho": 0.8362400576853635,
+     "mean_pairs_per_weekend": 1.8666666666666667,
+     "independent_weekends": 60,
+     "N_eff": 64.93727180357511,
+     "MDE_net_pips": 6.6981200310903,
+     "spread_cost_half_entry_plus_half_exit_pips": 2.3915178571423867,
+     "round_trip_cost_pips": {
+      "BASE_$0.14": 4.391517857142387,
+      "SENS_$0.07": 3.6915178571423866,
+      "SENS_$0.07_zero_slip": 3.091517857142387
+     },
+     "required_gross_pips_BASE": 11.089637888232687,
+     "ceiling_0.25_mean_abs_gap_pips": 4.891294642857155,
+     "required_as_share_of_mean_abs_gap": 0.5668048389002226,
+     "G2_pass": false,
+     "G2_pass_even_at_SENS_$0.07_zero_slip": false
+    },
+    "B_20h": {
+     "rms_return_pips": 38.82658445851608,
+     "uncentred_crosspair_rho": 0.5873421839123839,
+     "mean_pairs_per_weekend": 1.8666666666666667,
+     "independent_weekends": 60,
+     "N_eff": 74.21986836710052,
+     "MDE_net_pips": 15.052740150377973,
+     "spread_cost_half_entry_plus_half_exit_pips": 2.3580357142854953,
+     "round_trip_cost_pips": {
+      "BASE_$0.14": 4.358035714285496,
+      "SENS_$0.07": 3.6580357142854956,
+      "SENS_$0.07_zero_slip": 3.058035714285495
+     },
+     "required_gross_pips_BASE": 19.41077586466347,
+     "ceiling_0.25_mean_abs_gap_pips": 4.891294642857155,
+     "required_as_share_of_mean_abs_gap": 0.9921082904405162,
+     "G2_pass": false,
+     "G2_pass_even_at_SENS_$0.07_zero_slip": false
+    }
+   },
+   "G1_pass": true,
+   "G2_pass": false,
+   "G5_stop_pips_2xRMS_B_plus_cost": 82.01120463131765,
+   "G5_stop_risk_usd_0.01lot": 8.201120463131765,
+   "G5_pass": true
+  },
+  "SECONDARY_all_weekends": {
+   "n_events": 420,
+   "abs_gap_mean_pips": 8.136666666666706,
+   "abs_gap_median_pips": 5.499999999999949,
+   "horizons": {
+    "A_4h": {
+     "rms_return_pips": 14.201021090048414,
+     "uncentred_crosspair_rho": 0.33534406012233714,
+     "mean_pairs_per_weekend": 4.0,
+     "independent_weekends": 105,
+     "N_eff": 209.36852564506685,
+     "MDE_net_pips": 3.2780105110363915,
+     "spread_cost_half_entry_plus_half_exit_pips": 2.206249999999535,
+     "round_trip_cost_pips": {
+      "BASE_$0.14": 4.206249999999535,
+      "SENS_$0.07": 3.506249999999535,
+      "SENS_$0.07_zero_slip": 2.9062499999995346
+     },
+     "required_gross_pips_BASE": 7.484260511035927,
+     "ceiling_0.25_mean_abs_gap_pips": 2.0341666666666764,
+     "required_as_share_of_mean_abs_gap": 0.9198189894759391,
+     "G2_pass": false,
+     "G2_pass_even_at_SENS_$0.07_zero_slip": false
+    },
+    "B_20h": {
+     "rms_return_pips": 35.769932172413256,
+     "uncentred_crosspair_rho": 0.2361148889244775,
+     "mean_pairs_per_weekend": 4.0,
+     "independent_weekends": 105,
+     "N_eff": 245.85202750289156,
+     "MDE_net_pips": 7.619521280748537,
+     "spread_cost_half_entry_plus_half_exit_pips": 2.174999999999816,
+     "round_trip_cost_pips": {
+      "BASE_$0.14": 4.174999999999816,
+      "SENS_$0.07": 3.474999999999816,
+      "SENS_$0.07_zero_slip": 2.874999999999816
+     },
+     "required_gross_pips_BASE": 11.794521280748352,
+     "ceiling_0.25_mean_abs_gap_pips": 2.0341666666666764,
+     "required_as_share_of_mean_abs_gap": 1.4495519804278938,
+     "G2_pass": false,
+     "G2_pass_even_at_SENS_$0.07_zero_slip": false
+    }
+   },
+   "G1_pass": true,
+   "G2_pass": false,
+   "G5_stop_pips_2xRMS_B_plus_cost": 75.71486434482632,
+   "G5_stop_risk_usd_0.01lot": 7.571486434482633,
+   "G5_pass": true
+  }
+ },
+ "G3_pass": false,
+ "G4_pass_weak_abstract_only": true,
+ "GATE_PASS": false,
+ "failed_conditions": [
+  "G2",
+  "G3"
+ ]
+}

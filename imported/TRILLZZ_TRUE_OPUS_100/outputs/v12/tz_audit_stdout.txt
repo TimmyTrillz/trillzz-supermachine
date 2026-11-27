@@ -1,0 +1,387 @@
+AUDUSD 201803 1077791
+AUDUSD 201903 1364317
+AUDUSD 202003 3616650
+AUDUSD 202103 1872458
+AUDUSD 202203 2119829
+AUDUSD 202302 2065628
+AUDUSD 202305 894822
+AUDUSD 202308 1665639
+AUDUSD 202311 1332213
+AUDUSD 202402 1069845
+AUDUSD 202405 1061918
+AUDUSD 202408 1398292
+AUDUSD 202411 1906022
+EURUSD 201803 1338633
+EURUSD 201903 2751413
+EURUSD 202003 5726260
+EURUSD 202103 1870073
+EURUSD 202203 2703982
+EURUSD 202302 2401122
+EURUSD 202303 2269166
+EURUSD 202305 1566300
+EURUSD 202308 2237719
+EURUSD 202310 2212747
+EURUSD 202311 1940836
+EURUSD 202402 1702058
+EURUSD 202403 1476727
+EURUSD 202405 1240628
+EURUSD 202408 1840228
+EURUSD 202410 1772075
+EURUSD 202411 2312773
+GBPUSD 201803 1391349
+GBPUSD 201903 3509830
+GBPUSD 202003 5311959
+GBPUSD 202103 2008728
+GBPUSD 202203 2832613
+GBPUSD 202302 2606271
+GBPUSD 202305 1477960
+GBPUSD 202308 2393897
+GBPUSD 202311 1946597
+GBPUSD 202402 1577446
+GBPUSD 202405 1438772
+GBPUSD 202408 1739640
+GBPUSD 202411 2745142
+NZDUSD 201803 921110
+NZDUSD 201903 1434653
+NZDUSD 202003 2791445
+NZDUSD 202103 1454100
+NZDUSD 202203 1839368
+NZDUSD 202302 2039460
+NZDUSD 202305 869669
+NZDUSD 202308 1380101
+NZDUSD 202311 1304782
+NZDUSD 202402 1080445
+NZDUSD 202405 836167
+NZDUSD 202408 1313172
+NZDUSD 202411 1550879
+{
+ "by_day_type": {
+  "both_winter": {
+   "days": 400,
+   "EST_FIXED": 400,
+   "NY_LOCAL": 400,
+   "EU_DST": 400
+  },
+  "both_summer": {
+   "days": 481,
+   "EST_FIXED": 0,
+   "NY_LOCAL": 481,
+   "EU_DST": 481
+  },
+  "mismatch_US_summer_EU_winter": {
+   "days": 54,
+   "EST_FIXED": 54,
+   "NY_LOCAL": 0,
+   "EU_DST": 54
+  }
+ },
+ "days_total": 935,
+ "min_decisiveness_ratio": 3.6,
+ "days_with_ratio_below_3": [],
+ "days_disagreeing_with_NY_LOCAL": [
+  [
+   "AUDUSD",
+   202311,
+   "20231101",
+   "Wed",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "AUDUSD",
+   202311,
+   "20231102",
+   "Thu",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "AUDUSD",
+   202311,
+   "20231103",
+   "Fri",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   64
+  ],
+  [
+   "AUDUSD",
+   202411,
+   "20241101",
+   "Fri",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   64
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230312",
+   "Sun",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   20
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230313",
+   "Mon",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230314",
+   "Tue",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230315",
+   "Wed",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230316",
+   "Thu",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230317",
+   "Fri",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   44
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230319",
+   "Sun",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   24
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230320",
+   "Mon",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230321",
+   "Tue",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230322",
+   "Wed",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230323",
+   "Thu",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   68
+  ],
+  [
+   "EURUSD",
+   202303,
+   "20230324",
+   "Fri",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.20",
+   40
+  ],
+  [
+   "EURUSD",
+   202310,
+   "20231029",
+   "Sun",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   28
+  ],
+  [
+   "EURUSD",
+   202310,
+   "20231030",
+   "Mon",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202310,
+   "20231031",
+   "Tue",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202311,
+   "20231101",
+   "Wed",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202311,
+   "20231102",
+   "Thu",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202311,
+   "20231103",
+   "Fri",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   64
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240310",
+   "Sun",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   28
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240311",
+   "Mon",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240312",
+   "Tue",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240313",
+   "Wed",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.00",
+   96
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240314",
+   "Thu",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240315",
+   "Fri",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   64
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240317",
+   "Sun",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   28
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240318",
+   "Mon",
+   "mismatch_US_summer_EU_winter",
+   5,
+   "0.10",
+   96
+  ],
+  [
+   "EURUSD",
+   202403,
+   "20240319",
+   "Tue",
+   "mismatch_US_sum

@@ -1,0 +1,574 @@
+{
+ "files": {
+  "rates_AUDUSD_M15_201506.csv": {
+   "bars": 2112,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 10.0,
+   "spread_points_p90": 17.0,
+   "spread_points_max": 52,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 31.477999999999938
+  },
+  "rates_AUDUSD_M15_201903.csv": {
+   "bars": 2004,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 16.0,
+   "spread_points_p90": 16.0,
+   "spread_points_max": 35,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.6,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 14.39099999999995
+  },
+  "rates_AUDUSD_M15_202302.csv": {
+   "bars": 1920,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 1.0,
+   "spread_points_p90": 3.0,
+   "spread_points_max": 55,
+   "spread_zero_share": 0.09635416666666667,
+   "spread_pips_median": 0.1,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 27.767000000000635
+  },
+  "rates_AUDUSD_M15_202405.csv": {
+   "bars": 2208,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 2.0,
+   "spread_points_p90": 7.0,
+   "spread_points_max": 49,
+   "spread_zero_share": 0.0276268115942029,
+   "spread_pips_median": 0.2,
+   "open_vs_prev_close_jump_over_20pips": 3,
+   "bar_range_p99_pips": 14.800000000000368
+  },
+  "rates_EURUSD_M15_201506.csv": {
+   "bars": 2112,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 8.0,
+   "spread_points_p90": 12.0,
+   "spread_points_max": 42,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 0.8,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 46.08899999999994
+  },
+  "rates_EURUSD_M15_201903.csv": {
+   "bars": 2004,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 8.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 19,
+   "spread_zero_share": 0.000499001996007984,
+   "spread_pips_median": 0.8,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 16.99700000000033
+  },
+  "rates_EURUSD_M15_202302.csv": {
+   "bars": 1920,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 1.0,
+   "spread_points_max": 39,
+   "spread_zero_share": 0.8229166666666666,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 29.080999999999975
+  },
+  "rates_EURUSD_M15_202405.csv": {
+   "bars": 2208,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 5.0,
+   "spread_points_max": 46,
+   "spread_zero_share": 0.8419384057971014,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 15.093000000001162
+  },
+  "rates_GBPUSD_M15_201506.csv": {
+   "bars": 2112,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 10.0,
+   "spread_points_p90": 16.0,
+   "spread_points_max": 69,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 40.75799999999977
+  },
+  "rates_GBPUSD_M15_201903.csv": {
+   "bars": 2004,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 12.0,
+   "spread_points_p90": 13.0,
+   "spread_points_max": 58,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.2,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 50.08800000000174
+  },
+  "rates_GBPUSD_M15_202302.csv": {
+   "bars": 1920,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 4.0,
+   "spread_points_p90": 7.0,
+   "spread_points_max": 101,
+   "spread_zero_share": 0.004166666666666667,
+   "spread_pips_median": 0.4,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 40.3810000000003
+  },
+  "rates_GBPUSD_M15_202405.csv": {
+   "bars": 2208,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 6.0,
+   "spread_points_max": 98,
+   "spread_zero_share": 0.5751811594202898,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 22.758000000000536
+  },
+  "rates_NZDUSD_M15_201506.csv": {
+   "bars": 2112,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 14.0,
+   "spread_points_p90": 31.0,
+   "spread_points_max": 77,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.4,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 27.478000000000254
+  },
+  "rates_NZDUSD_M15_201903.csv": {
+   "bars": 2004,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 30.0,
+   "spread_points_p90": 31.0,
+   "spread_points_max": 73,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 3.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 13.196999999999862
+  },
+  "rates_NZDUSD_M15_202302.csv": {
+   "bars": 1920,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 5.0,
+   "spread_points_p90": 5.0,
+   "spread_points_max": 78,
+   "spread_zero_share": 0.34322916666666664,
+   "spread_pips_median": 0.5,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 24.100000000000023
+  },
+  "rates_NZDUSD_M15_202405.csv": {
+   "bars": 2208,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 4,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 23:45"
+   ],
+   "spread_points_median": 6.0,
+   "spread_points_p90": 9.0,
+   "spread_points_max": 45,
+   "spread_zero_share": 0.02309782608695652,
+   "spread_pips_median": 0.6,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 14.585999999999089
+  }
+ },
+ "clock_vs_histdata": {
+  "rates_AUDUSD_M15_201903.csv": {
+   "days": 21,
+   "agree_with_EU_DST_UTC+2/+3": 21,
+   "median_absdiff_pips": 0.49999999999994493,
+   "min_decisiveness": 3.800000000000888,
+   "disagreeing_days": []
+  },
+  "rates_AUDUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.49999999999994493,
+   "min_decisiveness": 7.333333333339501,
+   "disagreeing_days": []
+  },
+  "rates_AUDUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.2999999999997449,
+   "min_decisiveness": 7.333333333339501,
+   "disagreeing_days": []
+  },
+  "rates_EURUSD_M15_201903.csv": {
+   "days": 21,
+   "agree_with_EU_DST_UTC+2/+3": 21,
+   "median_absdiff_pips": 0.30000000000196536,
+   "min_decisiveness": 6.750000000030531,
+   "disagreeing_days": []
+  },
+  "rates_EURUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.20000000000131024,
+   "min_decisiveness": 9.333333333343202,
+   "disagreeing_days": []
+  },
+  "rates_EURUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.10000000000065512,
+   "min_decisiveness": 16.999999999888978,
+   "disagreeing_days": []
+  },
+  "rates_GBPUSD_M15_201903.csv": {
+   "days": 21,
+   "agree_with_EU_DST_UTC+2/+3": 21,
+   "median_absdiff_pips": 0.40000000000040004,
+   "min_decisiveness": 13.499999999986123,
+   "disagreeing_days": []
+  },
+  "rates_GBPUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.2999999999997449,
+   "min_decisiveness": 15.25000000006939,
+   "disagreeing_days": []
+  },
+  "rates_GBPUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.1999999999990898,
+   "min_decisiveness": 6.249999999990286,
+   "disagreeing_days": []
+  },
+  "rates_NZDUSD_M15_201903.csv": {
+   "days": 21,
+   "agree_with_EU_DST_UTC+2/+3": 21,
+   "median_absdiff_pips": 1.2000000000000899,
+   "min_decisiveness": 1.7500000000002314,
+   "disagreeing_days": []
+  },
+  "rates_NZDUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.4500000000001725,
+   "min_decisiveness": 5.800000000000888,
+   "disagreeing_days": []
+  },
+  "rates_NZDUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.1999999999990898,
+   "min_decisiveness": 8.499999999991674,
+   "disagreeing_days": []
+  }
+ },
+ "clock_vs_project": {
+  "rates_AUDUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 75.99999999998718,
+   "disagreeing_days": []
+  },
+  "rates_AUDUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 41.99999999998649,
+   "disagreeing_days": []
+  },
+  "rates_EURUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 50.0000000000167,
+   "disagreeing_days": []
+  },
+  "rates_EURUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 35.99999999996939,
+   "disagreeing_days": []
+  },
+  "rates_GBPUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 96.00000000000719,
+   "disagreeing_days": []
+  },
+  "rates_GBPUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 47.999999999959186,
+   "disagreeing_days": []
+  },
+  "rates_NZDUSD_M15_202302.csv": {
+   "days": 20,
+   "agree_with_EU_DST_UTC+2/+3": 20,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 53.999999999998494,
+   "disagreeing_days": []
+  },
+  "rates_NZDUSD_M15_202405.csv": {
+   "days": 23,
+   "agree_with_EU_DST_UTC+2/+3": 23,
+   "median_absdiff_pips": 0.0,
+   "min_decisiveness": 36.0000000000138,
+   "disagreeing_days": []
+  }
+ },
+ "ticks": {
+  "ticks_AUDUSD_20240513.csv": {
+   "ticks": 183836,
+   "with_bid_and_ask": 183836,
+   "non_monotonic": 0,
+   "post_cutoff": 0,
+   "spread_pips_median": 0.49999999999994493,
+   "spread_pips_p90": 0.700000000000145,
+   "spread_pips_p99": 2.0999999999993246,
+   "zero_or_negative_spread": 21
+  },
+  "ticks_EURUSD_20240513.csv": {
+   "ticks": 181541,
+   "with_bid_and_ask": 181541,
+   "non_monotonic": 0,
+   "post_cutoff": 0,
+   "spread_pips_median": 0.1999999999990898,
+   "spread_pips_p90": 0.2999999999997449,
+   "spread_pips_p99": 3.20000000000098,
+   "zero_or_negative_spread": 48520
+  }
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "seal": "0b6cedf8ac6232ee56583140572cf96fb31f58cd245132226f34682954e31a29",
+ "oil_sha": "01371ed8577f00207b0f7c8464c377ad6247e92cffaf34aa1c834510ebb74c0e",
+ "K": 3.8573,
+ "n_tests": 39,
+ "weeks_with_fills": 2028,
+ "n_signal_weeks": 2020,
+ "n_train": 1240,
+ "n_valid": 780,
+ "zero_signal_weeks": 8,
+ "rho1_weekly_usdcad": -0.0122,
+ "N_eff": 1971.1,
+ "rms_usd": 10.086,
+ "rms_pct": 1.009,
+ "cost_usd": 0.341,
+ "cost_over_rms": 0.0338,
+ "MDE": 0.0869,
+ "S_req": 0.1207,
+ "p_stop_50": 0.0017,
+ "P1": true,
+ "P2": true,
+ "P3": true,
+ "verdict": "PASS",
+ "dollars_per_week_25k": {
+  "notional_x1": 21.92,
+  "notional_x3": 65.77,
+  "notional_x5": 109.62
+ },
+ "mde_pct_per_trade": 0.0877
+}

@@ -1,0 +1,29 @@
+scenario,type,trades,event_days,net_usd,net_2023,net_2024,day_mean_usd,day_level_t,positive_days,gross_pips_per_trade,net_pips_per_trade_incl_comm,note
+"ORIGINAL frozen record (engine v2, BASE)",reference,64,16,127.11,49.50,77.61,7.944,2.22,11/16,21.99,19.86,batch-2 pre-registered result; unchanged
+"Standard execution costs (engine v3, BASE)",cost,64,16,127.11,49.50,77.61,7.944,2.22,11/16,21.99,19.86,corrected outage handling; identical to v2 for S011
+Doubled spreads and slippage (v3),cost,64,16,118.84,45.10,73.74,7.428,2.06,11/16,22.08,18.57,"spreads x2, entry/stop slip x2, commission unchanged"
+Pre-registered STRESS costs (v3),cost,64,16,119.30,45.42,73.88,7.456,2.07,11/16,22.06,18.64,batch-2 STRESS model
+Conservative gap treatment (v3 CONSERVATIVE),gap,64,16,127.11,49.50,77.61,7.944,2.22,11/16,21.99,19.86,close at first available open after any hole + 1 pip; no S011 trade touches a hole
+Leave out 2023-02-01,leave-one-out,60,15,121.44,43.83,77.61,8.096,2.11,10/15,22.37,20.24,
+Leave out 2023-03-22,leave-one-out,60,15,121.49,43.88,77.61,8.099,2.12,10/15,22.38,20.25,
+Leave out 2023-05-03,leave-one-out,60,15,109.24,31.63,77.61,7.283,1.93,10/15,20.34,18.21,
+Leave out 2023-06-14,leave-one-out,60,15,101.82,24.21,77.61,6.788,1.87,10/15,19.11,16.97,
+Leave out 2023-07-26,leave-one-out,60,15,135.73,58.12,77.61,9.049,2.48,11/15,24.75,22.62,
+Leave out 2023-09-20,leave-one-out,60,15,112.28,34.67,77.61,7.485,1.97,10/15,20.84,18.71,
+Leave out 2023-11-01,leave-one-out,60,15,131.43,53.82,77.61,8.762,2.35,11/15,24.04,21.90,
+Leave out 2023-12-13,leave-one-out,60,15,133.95,56.34,77.61,8.930,2.42,11/15,24.46,22.32,
+Leave out 2024-01-31,leave-one-out,60,15,125.57,49.50,76.07,8.371,2.20,10/15,23.06,20.93,
+Leave out 2024-03-20,leave-one-out,60,15,124.65,49.50,75.15,8.310,2.18,10/15,22.91,20.77,
+Leave out 2024-05-01,leave-one-out,60,15,125.48,49.50,75.98,8.365,2.20,10/15,23.05,20.91,
+Leave out 2024-06-12,leave-one-out,60,15,90.88,49.50,41.38,6.059,1.86,10/15,17.27,15.15,
+Leave out 2024-07-31,leave-one-out,60,15,127.22,49.50,77.72,8.481,2.24,11/15,23.33,21.20,
+Leave out 2024-09-18,leave-one-out,60,15,118.35,49.50,68.85,7.890,2.06,10/15,21.86,19.72,
+Leave out 2024-11-07,leave-one-out,60,15,91.84,49.50,42.34,6.123,1.86,10/15,17.44,15.31,
+Leave out 2024-12-18,leave-one-out,60,15,135.28,49.50,85.78,9.019,2.47,11/15,24.68,22.55,
+"Leave-two-out WORST pair (2024-06-12, 2024-11-07)",leave-two-out,56,14,55.61,49.50,6.11,3.972,1.48,9/14,12.05,9.93,of 120 pairs: 120 net positive; median net $115.82; min day-t 1.47
+"Leave-two-out MEDIAN pair (2023-02-01, 2023-03-22)",leave-two-out,56,14,115.82,38.21,77.61,8.273,2.01,9/14,22.81,20.68,
+Exclude 2024-06-12 (CPI same day),event-exclusion,60,15,90.88,49.50,41.38,6.059,1.86,10/15,17.27,15.15,
+Exclude 2024-11-07 (day after US election),event-exclusion,60,15,91.84,49.50,42.34,6.123,1.86,10/15,17.44,15.31,
+Exclude both 2024-06-12 and 2024-11-07,event-exclusion,56,14,55.61,49.50,6.11,3.972,1.48,9/14,12.05,9.93,
+Doubled costs AND exclude both,combined-worst,56,14,47.96,45.10,2.86,3.426,1.27,9/14,12.08,8.56,joint worst case of the requested diagnostics
+"All simultaneous positions as ONE $5,000 account (v3 BASE)",one-account,64,16,127.11,49.50,77.61,7.944,2.22,11/16,21.99,19.86,daily-MTM max DD $11.16 (0.22%); worst intraday combined floating $-12.48 close-marked / $-15.00 bar-low-marked; max simultaneous 4; max open stop-risk $37.50; max aggregate notional $3721.54

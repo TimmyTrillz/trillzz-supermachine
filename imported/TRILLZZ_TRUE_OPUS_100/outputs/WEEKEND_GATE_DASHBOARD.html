@@ -1,0 +1,82 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Weekend Gate Dashboard</title><style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1f2328;--muted:#5b616b;--line:#e3e0d8;--a:#3a6ea5;--b:#a8c1dc;--c:#7a7f87;--bad:#b42318;--badbg:#fef3f2;--ok:#1a7f37}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--card:#1f2228;--ink:#e8e6e1;--muted:#a2a7b0;--line:#33363d;--a:#7fa9d6;--b:#3f5f82;--c:#8b9099;--bad:#f97066;--badbg:#3a1d1b;--ok:#4ac26b}}
+:root[data-theme="dark"]{--bg:#16181c;--card:#1f2228;--ink:#e8e6e1;--muted:#a2a7b0;--line:#33363d;--a:#7fa9d6;--b:#3f5f82;--c:#8b9099;--bad:#f97066;--badbg:#3a1d1b;--ok:#4ac26b}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}h4{margin:0 0 8px;font-size:14px}
+.small{color:var(--muted);font-size:13px}.chips span{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:4px 6px 0 0;font-size:13px}
+.verdict{border:2px solid var(--bad);background:var(--badbg);border-radius:8px;padding:14px 16px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.br{display:grid;grid-template-columns:150px 1fr 40px;gap:8px;align-items:center;margin:3px 0;font-size:13px}.bt{display:flex;gap:2px;height:12px}
+.bf{display:block;height:12px;background:var(--a);border-radius:0 4px 4px 0}.bf.need{background:var(--a)}.bf.cost{background:var(--b)}.bf.ceil{background:var(--c)}.bv{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+.tw{overflow-x:auto}code{font-size:13px}
+</style></head><body><main>
+<h1>Weekend reopen: is there enough evidence to test it?</h1>
+<p class="small">TRILLZZ TRUE OPUS · v12 · 2026-11-20 · research only · development data 2023-24 · no 2025-26 prices used · HistData quotes are third-party, not FundedNext fills</p>
+<div class="chips"><span>S019 carry: RESEARCH ONLY</span><span>Old +$119/yr and −$414 carry figures: SUPERSEDED</span><span>No live trading · no payments · risk limits unchanged</span></div>
+<div class="verdict"><b>Power gate FAILED</b> (failed: G2, G3). No weekend strategy was built, no returns were looked at, and no extra data was downloaded beyond four audit months.
+Even with generous assumptions, the edge we would need to see is bigger than any plausible reversal after costs.</div>
+
+<h2>1 · What clock are the tick files on?</h2>
+<p>HistData says its times are "EST without daylight saving". We tested that, day by day, against the project's own candles. Three readings were compared. They only disagree in particular weeks, so a monthly average could not tell them apart.</p>
+<div class="tw"><table><tr><th>Kind of day</th><th>Days</th><th>Fixed EST fits</th><th>New York time fits</th><th>European DST fits</th></tr><tr><td>US and EU both on winter time</td><td>400</td><td>400</td><td>400</td><td><b>400</b></td></tr><tr><td>US and EU both on summer time</td><td>481</td><td>0</td><td>481</td><td><b>481</b></td></tr><tr><td>Mismatch weeks (US summer, EU winter)</td><td>54</td><td>54</td><td>0</td><td><b>54</b></td></tr></table></div>
+<p class="small">Winner: <b>European daylight-saving dates</b> (2019-2024). March 2018 behaves like New York time. The "mystery Sunday quotes" from v11 were just the normal Sunday open, shifted one hour by the wrong reading. Every day's best fit beats the runner-up by at least 3.6×.</p>
+
+<h2>2 · What does trading cost around the reopen?</h2>
+<p>Median bid/ask spread (pips) at each step of the weekend timeline, on the sampled weekends. Hover a bar for the 90th percentile. The plan waits 60 minutes after the reopen before entering, to avoid the widest spreads.</p>
+<div class="grid"><div class="card"><h4>AUDUSD</h4><div class="br"><span class="bl">Friday last bar (close)</span><span class="bt"><span class="bf" style="width:45.7%" title="Friday last bar (close): 5.80 pips (p90 7.5; 28 weekends)"></span></span><span class="bv">5.8</span></div>
+<div class="br"><span class="bl">reopen bar (open)</span><span class="bt"><span class="bf" style="width:52.8%" title="reopen bar (open): 6.70 pips (p90 7.7; 29 weekends)"></span></span><span class="bv">6.7</span></div>
+<div class="br"><span class="bl">+15 min</span><span class="bt"><span class="bf" style="width:33.1%" title="+15 min: 4.20 pips (p90 5.9; 29 weekends)"></span></span><span class="bv">4.2</span></div>
+<div class="br"><span class="bl">+30 min</span><span class="bt"><span class="bf" style="width:37.8%" title="+30 min: 4.80 pips (p90 7.1; 29 weekends)"></span></span><span class="bv">4.8</span></div>
+<div class="br"><span class="bl">+60 min</span><span class="bt"><span class="bf" style="width:20.5%" title="+60 min: 2.60 pips (p90 4.0; 28 weekends)"></span></span><span class="bv">2.6</span></div>
+<div class="br"><span class="bl">ENTRY bar (open)</span><span class="bt"><span class="bf" style="width:20.5%" title="ENTRY bar (open): 2.60 pips (p90 4.0; 28 weekends)"></span></span><span class="bv">2.6</span></div>
+<div class="br"><span class="bl">EXIT A_4h (close)</span><span class="bt"><span class="bf" style="width:7.9%" title="EXIT A_4h (close): 1.00 pips (p90 1.2; 32 weekends)"></span></span><span class="bv">1.0</span></div>
+<div class="br"><span class="bl">EXIT B_20h (close)</span><span class="bt"><span class="bf" style="width:7.9%" title="EXIT B_20h (close): 1.00 pips (p90 1.1; 28 weekends)"></span></span><span class="bv">1.0</span></div></div><div class="card"><h4>EURUSD</h4><div class="br"><span class="bl">Friday last bar (close)</span><span class="bt"><span class="bf" style="width:32.3%" title="Friday last bar (close): 4.10 pips (p90 8.1; 28 weekends)"></span></span><span class="bv">4.1</span></div>
+<div class="br"><span class="bl">reopen bar (open)</span><span class="bt"><span class="bf" style="width:40.9%" title="reopen bar (open): 5.20 pips (p90 8.3; 29 weekends)"></span></span><span class="bv">5.2</span></div>
+<div class="br"><span class="bl">+15 min</span><span class="bt"><span class="bf" style="width:18.9%" title="+15 min: 2.40 pips (p90 4.1; 29 weekends)"></span></span><span class="bv">2.4</span></div>
+<div class="br"><span class="bl">+30 min</span><span class="bt"><span class="bf" style="width:17.3%" title="+30 min: 2.20 pips (p90 3.4; 29 weekends)"></span></span><span class="bv">2.2</span></div>
+<div class="br"><span class="bl">+60 min</span><span class="bt"><span class="bf" style="width:16.5%" title="+60 min: 2.10 pips (p90 3.6; 29 weekends)"></span></span><span class="bv">2.1</span></div>
+<div class="br"><span class="bl">ENTRY bar (open)</span><span class="bt"><span class="bf" style="width:16.5%" title="ENTRY bar (open): 2.10 pips (p90 3.6; 29 weekends)"></span></span><span class="bv">2.1</span></div>
+<div class="br"><span class="bl">EXIT A_4h (close)</span><span class="bt"><span class="bf" style="width:2.4%" title="EXIT A_4h (close): 0.30 pips (p90 0.4; 32 weekends)"></span></span><span class="bv">0.3</span></div>
+<div class="br"><span class="bl">EXIT B_20h (close)</span><span class="bt"><span class="bf" style="width:1.6%" title="EXIT B_20h (close): 0.20 pips (p90 0.5; 32 weekends)"></span></span><span class="bv">0.2</span></div></div><div class="card"><h4>GBPUSD</h4><div class="br"><span class="bl">Friday last bar (close)</span><span class="bt"><span class="bf" style="width:66.9%" title="Friday last bar (close): 8.50 pips (p90 14.2; 27 weekends)"></span></span><span class="bv">8.5</span></div>
+<div class="br"><span class="bl">reopen bar (open)</span><span class="bt"><span class="bf" style="width:100.0%" title="reopen bar (open): 12.70 pips (p90 22.4; 27 weekends)"></span></span><span class="bv">12.7</span></div>
+<div class="br"><span class="bl">+15 min</span><span class="bt"><span class="bf" style="width:44.9%" title="+15 min: 5.70 pips (p90 9.4; 27 weekends)"></span></span><span class="bv">5.7</span></div>
+<div class="br"><span class="bl">+30 min</span><span class="bt"><span class="bf" style="width:49.6%" title="+30 min: 6.30 pips (p90 9.4; 27 weekends)"></span></span><span class="bv">6.3</span></div>
+<div class="br"><span class="bl">+60 min</span><span class="bt"><span class="bf" style="width:45.7%" title="+60 min: 5.80 pips (p90 8.8; 30 weekends)"></span></span><span class="bv">5.8</span></div>
+<div class="br"><span class="bl">ENTRY bar (open)</span><span class="bt"><span class="bf" style="width:45.7%" title="ENTRY bar (open): 5.80 pips (p90 8.8; 30 weekends)"></span></span><span class="bv">5.8</span></div>
+<div class="br"><span class="bl">EXIT A_4h (close)</span><span class="bt"><span class="bf" style="width:7.9%" title="EXIT A_4h (close): 1.00 pips (p90 1.3; 32 weekends)"></span></span><span class="bv">1.0</span></div>
+<div class="br"><span class="bl">EXIT B_20h (close)</span><span class="bt"><span class="bf" style="width:6.7%" title="EXIT B_20h (close): 0.85 pips (p90 1.2; 30 weekends)"></span></span><span class="bv">0.8</span></div></div><div class="card"><h4>NZDUSD</h4><div class="br"><span class="bl">Friday last bar (close)</span><span class="bt"><span class="bf" style="width:46.1%" title="Friday last bar (close): 5.85 pips (p90 12.3; 26 weekends)"></span></span><span class="bv">5.8</span></div>
+<div class="br"><span class="bl">reopen bar (open)</span><span class="bt"><span class="bf" style="width:76.4%" title="reopen bar (open): 9.70 pips (p90 14.4; 27 weekends)"></span></span><span class="bv">9.7</span></div>
+<div class="br"><span class="bl">+15 min</span><span class="bt"><span class="bf" style="width:50.4%" title="+15 min: 6.40 pips (p90 10.2; 27 weekends)"></span></span><span class="bv">6.4</span></div>
+<div class="br"><span class="bl">+30 min</span><span class="bt"><span class="bf" style="width:38.6%" title="+30 min: 4.90 pips (p90 9.5; 27 weekends)"></span></span><span class="bv">4.9</span></div>
+<div class="br"><span class="bl">+60 min</span><span class="bt"><span class="bf" style="width:29.5%" title="+60 min: 3.75 pips (p90 6.0; 30 weekends)"></span></span><span class="bv">3.8</span></div>
+<div class="br"><span class="bl">ENTRY bar (open)</span><span class="bt"><span class="bf" style="width:29.5%" title="ENTRY bar (open): 3.75 pips (p90 6.0; 30 weekends)"></span></span><span class="bv">3.8</span></div>
+<div class="br"><span class="bl">EXIT A_4h (close)</span><span class="bt"><span class="bf" style="width:8.7%" title="EXIT A_4h (close): 1.10 pips (p90 1.2; 32 weekends)"></span></span><span class="bv">1.1</span></div>
+<div class="br"><span class="bl">EXIT B_20h (close)</span><span class="bt"><span class="bf" style="width:8.7%" title="EXIT B_20h (close): 1.10 pips (p90 1.3; 28 weekends)"></span></span><span class="bv">1.1</span></div></div></div>
+<p class="small">Only 132 pair-weekends fall in the sampled months. HistData's first quote of the week arrives within 15 minutes of the broker's first bar on 85% of them, and 21% of their trade windows touch a provider data gap.</p>
+
+<h2>3 · Could we even detect an edge?</h2>
+<p>With only about two years of weekends, a test can only "see" an edge above a certain size. Add costs (spread, slippage and the $7-per-side commission, about 1.4 pips at 0.01 lot) and you get the gross reversal we would need. We compared that with a deliberately generous ceiling: a quarter of the average gap reversing after entry.</p>
+<div class="grid"><div class="card"><h4>Large gaps (primary) · hold 4h</h4>
+<div class="br"><span class="bl">Needed per trade</span><span class="bt"><span class="bf need" style="width:54.9%" title="Smallest detectable net edge: 6.70 pips"></span><span class="bf cost" style="width:36.0%" title="Round-trip cost: 4.39 pips"></span></span><span class="bv">11.1</span></div>
+<div class="br"><span class="bl">Generous ceiling</span><span class="bt"><span class="bf ceil" style="width:40.1%" title="A quarter of the average gap: 4.89 pips"></span></span><span class="bv">4.9</span></div>
+<p class="small">112 pair-weekends, about 65 effectively independent. Needed = smallest detectable edge 6.7 + costs 4.4 pips. Needs 57% of the average gap (19.6 pips) to reverse after entry.</p></div><div class="card"><h4>Large gaps (primary) · hold 20h</h4>
+<div class="br"><span class="bl">Needed per trade</span><span class="bt"><span class="bf need" style="width:70.5%" title="Smallest detectable net edge: 15.05 pips"></span><span class="bf cost" style="width:20.4%" title="Round-trip cost: 4.36 pips"></span></span><span class="bv">19.4</span></div>
+<div class="br"><span class="bl">Generous ceiling</span><span class="bt"><span class="bf ceil" style="width:22.9%" title="A quarter of the average gap: 4.89 pips"></span></span><span class="bv">4.9</span></div>
+<p class="small">112 pair-weekends, about 74 effectively independent. Needed = smallest detectable edge 15.1 + costs 4.4 pips. Needs 99% of the average gap (19.6 pips) to reverse after entry.</p></div><div class="card"><h4>All weekends (information only) · hold 4h</h4>
+<div class="br"><span class="bl">Needed per trade</span><span class="bt"><span class="bf need" style="width:39.8%" title="Smallest detectable net edge: 3.28 pips"></span><span class="bf cost" style="width:51.1%" title="Round-trip cost: 4.21 pips"></span></span><span class="bv">7.5</span></div>
+<div class="br"><span class="bl">Generous ceiling</span><span class="bt"><span class="bf ceil" style="width:24.7%" title="A quarter of the average gap: 2.03 pips"></span></span><span class="bv">2.0</span></div>
+<p class="small">420 pair-weekends, about 209 effectively independent. Needed = smallest detectable edge 3.3 + costs 4.2 pips. Needs 92% of the average gap (8.1 pips) to reverse after entry.</p></div><div class="card"><h4>All weekends (information only) · hold 20h</h4>
+<div class="br"><span class="bl">Needed per trade</span><span class="bt"><span class="bf need" style="width:58.7%" title="Smallest detectable net edge: 7.62 pips"></span><span class="bf cost" style="width:32.2%" title="Round-trip cost: 4.17 pips"></span></span><span class="bv">11.8</span></div>
+<div class="br"><span class="bl">Generous ceiling</span><span class="bt"><span class="bf ceil" style="width:15.7%" title="A quarter of the average gap: 2.03 pips"></span></span><span class="bv">2.0</span></div>
+<p class="small">420 pair-weekends, about 246 effectively independent. Needed = smallest detectable edge 7.6 + costs 4.2 pips. Needs 145% of the average gap (8.1 pips) to reverse after entry.</p></div></div>
+<p class="small">Dark bar: smallest detectable net edge (t = 2.5, 80% power). Light bar: costs. Grey bar: generous ceiling. Built only from gap sizes, spreads and return volatility; no strategy return was computed.</p>
+
+<h2>4 · What happens next</h2>
+<ul><li>The weekend-reopen idea is <b>not implemented</b> and not downloaded further. The blocker is <b>power versus cost</b>: too few independent weekends and costs that are large relative to the gaps.</li>
+<li>Recommended next distinct mechanism: see <code>WEEKEND_REOPEN_POWER_GATE.md</code> §6.</li>
+<li>Owner items still open: the account's real symbol specification (commission basis, swaps, minimum lot) and the <code>/status</code> row in MODEL_ID.md.</li></ul>
+<p class="small">Sources: outputs/v12/weekend_power_gate.json · tz_audit_summary.json · REOPEN_SPREAD_PROFILE.csv. Preregistration hash b48980254b95511a….</p>
+</main></body></html>

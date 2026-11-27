@@ -1,0 +1,4 @@
+gate,symbols,sample,verdict,failure_type,needed,allowed,unit,n_events,rms,cost,mde_net,seal_sha256_prefix,returns_computed
+X1_TOKYO_FIX_USDJPY,USDJPY,"weekdays 2015-2024, 00:00-01:00 UTC",FAIL,power+cost,4.4586,2.4123,pips,2586,16.0818,3.2822,1.1764,8134f2b8,no (RMS only)
+X2_G7_CARRY,"AUD,NZD,EUR,GBP,JPY,CHF,CAD vs USD",2010-2024 monthly,FAIL,data (D2: no historical financing),,,,,,,,8134f2b8,no
+X3_SAFE_HAVEN,"JPY,CHF vs AUD,NZD,CAD",2010-2024 daily,FAIL,data (no licensed equity-stress series),,,,,,,,8134f2b8,no

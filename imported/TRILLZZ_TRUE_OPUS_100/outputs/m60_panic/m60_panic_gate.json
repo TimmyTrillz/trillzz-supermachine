@@ -1,0 +1,57 @@
+{
+ "seal": "379da6d46bdcd93d9de7e4b906b94c919b650662f08410fb75eefd378922f447",
+ "K": 3.8494,
+ "n_tests": 38,
+ "per_cross": {
+  "AUDJPY": {
+   "windows": 8774,
+   "rms_usd": 21.593,
+   "rms_pct": 2.777,
+   "cost_usd": 2.838,
+   "cost_over_rms": 0.1314,
+   "p_stop_50": 0.024
+  },
+  "NZDJPY": {
+   "windows": 8774,
+   "rms_usd": 17.9,
+   "rms_pct": 2.727,
+   "cost_usd": 1.699,
+   "cost_over_rms": 0.0949,
+   "p_stop_50": 0.0125
+  },
+  "CADJPY": {
+   "windows": 8774,
+   "rms_usd": 20.607,
+   "rms_pct": 2.477,
+   "cost_usd": 0.765,
+   "cost_over_rms": 0.0371,
+   "p_stop_50": 0.0184
+  }
+ },
+ "rho_bar": 0.812,
+ "neff_per_event": 1.1433,
+ "mean_cost_over_rms": 0.0878,
+ "median_p_stop": 0.0184,
+ "P3": true,
+ "needed": {
+  "neff_for_P1": 3830.0,
+  "neff_for_P2": 300,
+  "events_needed": 3350.1,
+  "events_per_year_needed": 95.73,
+  "years": 35.0
+ },
+ "vix": "NOT ON DISK: event count, P1, P2 and the verdict are pending",
+ "dollars_per_week": {
+  "edge_sharpe_used": 0.0622,
+  "events_per_year_used": 95.73,
+  "avg_rms_pct": 2.66,
+  "table": {
+   "25000_x1": 76.16,
+   "25000_x3": 228.47,
+   "100000_x1": 304.63,
+   "100000_x3": 913.88,
+   "200000_x1": 609.25,
+   "200000_x3": 1827.75
+  }
+ }
+}

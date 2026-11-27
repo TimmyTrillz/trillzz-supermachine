@@ -1,0 +1,64 @@
+{
+ "preregistration_sha256": "9aa7ad18f69369b31625a4c6e1359d7281d7bb51cb9f69f0f4efd9185b5b6eba",
+ "G1_weekend_reopen_regate": {
+  "events": 769,
+  "abs_gap_mean": 23.261768530559177,
+  "A_4h": {
+   "rms": 22.682664966599436,
+   "rho": 0.5056628133632158,
+   "weeks": 385,
+   "N_eff": 511.1844351000717,
+   "MDE_net": 3.3508249004543154,
+   "cost": 4.384460338101521,
+   "required_gross": 7.735285238555836,
+   "ceiling": 5.815442132639794,
+   "pass": false
+  },
+  "B_20h": {
+   "rms": 53.54141379247724,
+   "rho": 0.5479302455224937,
+   "weeks": 385,
+   "N_eff": 497.2495922087324,
+   "MDE_net": 8.019533091742108,
+   "cost": 4.3501300390117486,
+   "required_gross": 12.369663130753857,
+   "ceiling": 5.815442132639794,
+   "pass": false
+  },
+  "PASS": false
+ },
+ "G2_tokyo_fix": {
+  "days": 2586,
+  "rho_AUD_NZD": 0.7015744879357391,
+  "m_eff": 1.1753819854376726,
+  "AUDUSD": {
+   "rms": 10.78822436715761,
+   "cost": 3.0,
+   "MDE_net": 0.6535708313252323,
+   "required_gross": 3.6535708313252324,
+   "ceiling_0.15_rms": 1.6182336550736416,
+   "required_per_trade_sharpe": 0.33866285191914713,
+   "pass": false
+  },
+  "NZDUSD": {
+   "rms": 9.324816783364186,
+   "cost": 3.1,
+   "MDE_net": 0.5649148599107712,
+   "required_gross": 3.6649148599107715,
+   "ceiling_0.15_rms": 1.3987225175046278,
+   "required_per_trade_sharpe": 0.3930280824872735,
+   "pass": false
+  },
+  "PASS": false
+ },
+ "G3_weekly_dollar_reversal": {
+  "weeks": 775,
+  "rms_weekly_basket_pct": 1.1549047719303918,
+  "cost_pct": 0.037434131900150255,
+  "MDE_net_pct": 0.13856124961031405,
+  "required_gross_pct": 0.1759953815104643,
+  "ceiling_0.15_rms_pct": 0.17323571578955876,
+  "required_per_trade_sharpe": 0.15238951798276218,
+  "PASS": false
+ }
+}

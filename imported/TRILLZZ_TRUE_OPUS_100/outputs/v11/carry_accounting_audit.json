@@ -1,0 +1,46 @@
+{
+ "months": 273,
+ "max_abs_diff_vs_frozen_series": {
+  "TR": 4.980713337937245e-07,
+  "A": 4.937052430729894e-07,
+  "B": 4.931506849316109e-07,
+  "E_S1": 4.985197962271461e-07,
+  "E_S3": 4.980041975789513e-07
+ },
+ "calc1_academic_TR_ann_pct": 3.4384583957783805,
+ "calc2_actual_broker_swap": "NOT COMPUTABLE: FundedNext publishes no historical per-symbol swap rates",
+ "calc3_proxy_S1_ann_pct": 2.1969278288418472,
+ "S3_full_charge_replacement_ann_pct": -0.3656167476781214,
+ "identity_checks": {
+  "TR_minus_A_equals_B_max_err": 4.336808689942018e-18,
+  "S1_equals_TR_minus_markup_minus_cost": true,
+  "S3_contains_no_differential_credit": "E_S3 = A - charge - cost (theoretical B fully replaced, not reduced by a markup)"
+ },
+ "sensitivity_B_ann_pct": {
+  "signal_time_ACT365 (frozen)": 1.5964338401324702,
+  "rates_in_force_each_night": 1.5885716031913297,
+  "ACT360": 1.6186065323565333
+ },
+ "commission_per_side_7_usd_effect": {
+  "BASE_rt_per_0.01lot": 0.07,
+  "official_per_side_basis_rt_per_0.01lot": 0.14,
+  "extra_cost_ann_pct": 0.0890942703916729,
+  "S1_ann_pct_with_corrected_commission": 2.1078335584501744
+ },
+ "gfc_daily_audit": {
+  "basis": "fixed 1,000 units per leg at 2008 prices (lot-based P&L), H.10 noon-to-noon daily changes",
+  "notional_2008_08_29_usd": 4841.3,
+  "sep_2008_month_pnl_usd": -193.4,
+  "worst_day_usd": [
+   -164.10000000000002,
+   "2008-10-06"
+  ],
+  "days_loss_over_50": 25,
+  "days_loss_over_200": 0,
+  "max_drawdown_usd_daily_obs": 1028.7000000000003,
+  "cum_pnl_end_usd": -1002.6000000000001,
+  "first_day_cum_loss_150": "2008-09-05",
+  "first_day_cum_loss_400": "2008-10-06",
+  "note": "noon fixings miss intraday extremes; daily-limit breaches are a LOWER bound"
+ }
+}

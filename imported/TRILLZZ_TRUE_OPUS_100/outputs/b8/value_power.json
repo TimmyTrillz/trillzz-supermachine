@@ -1,0 +1,371 @@
+{
+ "preregistration_sha256": "fff50a0a0b94feddb22891eb2e26405a2522ca958ad2140b8f03fe7e52748b39",
+ "months_fx": 312,
+ "first": "1999-01",
+ "last": "2024-12",
+ "crosspair_corr_monthly": 0.6578900129391054,
+ "m_eff": 1.3451391539025204,
+ "sig_cs_quarterly": 0.03089426115063877,
+ "signal_months": 312,
+ "cs_sd_5y_rel_reer_change": 0.10867630594038516,
+ "dev_sd_rel_reer": {
+  "AUDUSD": 0.2004526381636245,
+  "EURUSD": 0.13615131257109442,
+  "GBPUSD": 0.12285292533575322,
+  "NZDUSD": 0.16770813146983746
+ },
+ "thresholds": {
+  "binding_t": 3.6599999999999997,
+  "batch_t": 3.34
+ },
+ "sig_h": {
+  "3": {
+   "AUDUSD": 0.06320141243145388,
+   "EURUSD": 0.047370181109892044,
+   "GBPUSD": 0.04455182415747733,
+   "NZDUSD": 0.06307417975895177
+  },
+  "6": {
+   "AUDUSD": 0.09355243494121246,
+   "EURUSD": 0.0681871566949059,
+   "GBPUSD": 0.07114768661275447,
+   "NZDUSD": 0.09404546684769337
+  },
+  "12": {
+   "AUDUSD": 0.14071364645017953,
+   "EURUSD": 0.0983951865283797,
+   "GBPUSD": 0.09645184953276457,
+   "NZDUSD": 0.14805888324628275
+  },
+  "24": {
+   "AUDUSD": 0.19166141538192386,
+   "EURUSD": 0.11508350435833312,
+   "GBPUSD": 0.13051702367023918,
+   "NZDUSD": 0.19702323958307694
+  },
+  "36": {
+   "AUDUSD": 0.19860185635203795,
+   "EURUSD": 0.20217684518556428,
+   "GBPUSD": 0.1715723341107088,
+   "NZDUSD": 0.22084920956076917
+  }
+ },
+ "model_A": {
+  "primary_1999_2024_4ccy": {
+   "3": {
+    "expected_t": 1.6776374623738863,
+    "credible": false
+   },
+   "6": {
+    "expected_t": 1.6776374623738863,
+    "credible": false
+   },
+   "12": {
+    "expected_t": 1.6776374623738863,
+    "credible": false
+   },
+   "24": {
+    "expected_t": 0.8388187311869432,
+    "credible": false
+   },
+   "36": {
+    "expected_t": 0.5592124874579621,
+    "credible": false
+   }
+  },
+  "hypothetical_1975_2024_3ccy_noEUR": {
+   "3": {
+    "expected_t": 1.89955037026657,
+    "credible": false
+   },
+   "6": {
+    "expected_t": 1.89955037026657,
+    "credible": false
+   },
+   "12": {
+    "expected_t": 1.89955037026657,
+    "credible": false
+   },
+   "24": {
+    "expected_t": 0.949775185133285,
+    "credible": false
+   },
+   "36": {
+    "expected_t": 0.6331834567555233,
+    "credible": false
+   }
+  }
+ },
+ "model_B": {
+  "primary_1999_2024_4ccy": {
+   "HL3_phi1": {
+    "3": {
+     "expected_t": 1.9022732867791454,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 1.7449490240853995,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 1.5905141184147102,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 1.5556900641002505,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 1.347890492767332,
+     "credible": false
+    }
+   },
+   "HL3_phi0.5": {
+    "3": {
+     "expected_t": 0.9511366433895727,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.8724745120426998,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.7952570592073551,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.7778450320501252,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.673945246383666,
+     "credible": false
+    }
+   },
+   "HL5_phi1": {
+    "3": {
+     "expected_t": 1.1545232607737246,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 1.0710599735581325,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.9980207544420461,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 1.0179926419757108,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.9172288174725951,
+     "credible": false
+    }
+   },
+   "HL5_phi0.5": {
+    "3": {
+     "expected_t": 0.5772616303868623,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.5355299867790663,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.49901037722102304,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.5089963209878554,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.45861440873629755,
+     "credible": false
+    }
+   },
+   "HL8_phi1": {
+    "3": {
+     "expected_t": 0.7262591485099724,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.6780865697307629,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.6398767698464105,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.6688904363983582,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.6170496761244412,
+     "credible": false
+    }
+   },
+   "HL8_phi0.5": {
+    "3": {
+     "expected_t": 0.3631295742549862,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.33904328486538143,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.31993838492320525,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.3344452181991791,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.3085248380622206,
+     "credible": false
+    }
+   }
+  },
+  "hypothetical_1975_2024_3ccy_noEUR": {
+   "HL3_phi1": {
+    "3": {
+     "expected_t": 2.586208031530953,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 2.339777458474918,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 2.120232698927416,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 1.9923968763018567,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 1.9242694834872935,
+     "credible": false
+    }
+   },
+   "HL3_phi0.5": {
+    "3": {
+     "expected_t": 1.2931040157654765,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 1.169888729237459,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 1.060116349463708,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.9961984381509283,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.9621347417436468,
+     "credible": false
+    }
+   },
+   "HL5_phi1": {
+    "3": {
+     "expected_t": 1.569615338844301,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 1.4361691649528736,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 1.3304102197378294,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 1.3037592813474304,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 1.309450161054232,
+     "credible": false
+    }
+   },
+   "HL5_phi0.5": {
+    "3": {
+     "expected_t": 0.7848076694221505,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.7180845824764368,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.6652051098689147,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.6518796406737152,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.654725080527116,
+     "credible": false
+    }
+   },
+   "HL8_phi1": {
+    "3": {
+     "expected_t": 0.9873750821731365,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.9092366876345902,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.8529868644389295,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.8566585638245704,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.8809097385383365,
+     "credible": false
+    }
+   },
+   "HL8_phi0.5": {
+    "3": {
+     "expected_t": 0.49368754108656826,
+     "credible": false
+    },
+    "6": {
+     "expected_t": 0.4546183438172951,
+     "credible": false
+    },
+    "12": {
+     "expected_t": 0.42649343221946473,
+     "credible": false
+    },
+    "24": {
+     "expected_t": 0.4283292819122852,
+     "credible": false
+    },
+    "36": {
+     "expected_t": 0.44045486926916827,
+     "credible": false
+    }
+   }
+  }
+ },
+ "any_credible_horizon_primary": false,
+ "verdict_power": "INSUFFICIENT EVIDENCE"
+}

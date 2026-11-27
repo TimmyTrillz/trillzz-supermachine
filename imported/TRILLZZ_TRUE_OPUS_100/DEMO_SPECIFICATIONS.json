@@ -1,0 +1,192 @@
+{
+  "document": "MT5 demo server specifications, manually transcribed from owner screenshots",
+  "recorded_on": "2026-11-21",
+  "source_classification": "C_OWNER_MT5_DEMO (NOT FUNDEDNEXT SERVER)",
+  "scope": "EURUSD AUDUSD GBPUSD NZDUSD",
+  "source_notices": [
+    "This does not establish FundedNext symbol terms or commissions.",
+    "Broker server, account leverage, commission, margin call/stopout, currency of account, spreads by session, precise tick value in account currency, actual slippage and execution quality are not established by these screenshots.",
+    "GBP/lot on the margin display is a display unit, not evidence that the account deposit currency is GBP.",
+    "Do not mistake points for pips: five-digit FX quotes have 10 points per pip.",
+    "Swap figures are current snapshots, not historical rates; Wednesday multiplier is 3.",
+    "Broker specifications can change."
+  ],
+  "symbols": [
+    {
+      "symbol": "EURUSD",
+      "source_category": "C_OWNER_MT5_DEMO",
+      "source": "iPhone MetaTrader 5 symbol specification screenshots",
+      "account_server_name": null,
+      "capture_date": "2026-11-21",
+      "base_currency": "EUR",
+      "quote_currency": "USD",
+      "digits": 5,
+      "contract_size_base_units_per_lot": 100000,
+      "min_volume_lots": 0.01,
+      "max_volume_lots": 500.0,
+      "volume_step_lots": 0.01,
+      "spread_mode": "floating",
+      "stops_level_points": 0,
+      "trade_mode": "full_access",
+      "execution_mode": "market_execution",
+      "fill_modes_observed": [
+        "FOK"
+      ],
+      "hedged_margin_display": 100000,
+      "chart_mode": "by_bid_price",
+      "swap_type": "points",
+      "swap_long_points": -0.7,
+      "swap_short_points": -1.0,
+      "swap_multipliers": {
+        "Mon": 1,
+        "Tue": 1,
+        "Wed": 3,
+        "Thu": 1,
+        "Fri": 1
+      },
+      "pip_size_derived": 0.0001,
+      "point_size_derived": 1e-05,
+      "pip_value_usd_per_0_01_lot_derived": 0.1,
+      "long_swap_usd_per_0_01_lot_per_1x_rollover_derived": -0.007,
+      "short_swap_usd_per_0_01_lot_per_1x_rollover_derived": -0.01,
+      "screenshot_files": [
+        "IMG_4180.png",
+        "IMG_4181.png",
+        "IMG_4182.png",
+        "IMG_4183.png"
+      ]
+    },
+    {
+      "symbol": "AUDUSD",
+      "source_category": "C_OWNER_MT5_DEMO",
+      "source": "iPhone MetaTrader 5 symbol specification screenshots",
+      "account_server_name": null,
+      "capture_date": "2026-11-21",
+      "base_currency": "AUD",
+      "quote_currency": "USD",
+      "digits": 5,
+      "contract_size_base_units_per_lot": 100000,
+      "min_volume_lots": 0.01,
+      "max_volume_lots": 500.0,
+      "volume_step_lots": 0.01,
+      "spread_mode": "floating",
+      "stops_level_points": 0,
+      "trade_mode": "full_access",
+      "execution_mode": "market_execution",
+      "fill_modes_observed": [
+        "FOK"
+      ],
+      "hedged_margin_display": 100000,
+      "chart_mode": "by_bid_price",
+      "swap_type": "points",
+      "swap_long_points": 6.3,
+      "swap_short_points": -14.8,
+      "swap_multipliers": {
+        "Mon": 1,
+        "Tue": 1,
+        "Wed": 3,
+        "Thu": 1,
+        "Fri": 1
+      },
+      "pip_size_derived": 0.0001,
+      "point_size_derived": 1e-05,
+      "pip_value_usd_per_0_01_lot_derived": 0.1,
+      "long_swap_usd_per_0_01_lot_per_1x_rollover_derived": 0.063,
+      "short_swap_usd_per_0_01_lot_per_1x_rollover_derived": -0.148,
+      "screenshot_files": [
+        "IMG_4184.png",
+        "IMG_4185.png",
+        "IMG_4186.png"
+      ]
+    },
+    {
+      "symbol": "GBPUSD",
+      "source_category": "C_OWNER_MT5_DEMO",
+      "source": "iPhone MetaTrader 5 symbol specification screenshots",
+      "account_server_name": null,
+      "capture_date": "2026-11-21",
+      "base_currency": "GBP",
+      "quote_currency": "USD",
+      "digits": 5,
+      "contract_size_base_units_per_lot": 100000,
+      "min_volume_lots": 0.01,
+      "max_volume_lots": 500.0,
+      "volume_step_lots": 0.01,
+      "spread_mode": "floating",
+      "stops_level_points": 0,
+      "trade_mode": "full_access",
+      "execution_mode": "market_execution",
+      "fill_modes_observed": [
+        "FOK"
+      ],
+      "hedged_margin_display": 100000,
+      "chart_mode": "by_bid_price",
+      "swap_type": "points",
+      "swap_long_points": -0.2,
+      "swap_short_points": -2.2,
+      "swap_multipliers": {
+        "Mon": 1,
+        "Tue": 1,
+        "Wed": 3,
+        "Thu": 1,
+        "Fri": 1
+      },
+      "pip_size_derived": 0.0001,
+      "point_size_derived": 1e-05,
+      "pip_value_usd_per_0_01_lot_derived": 0.1,
+      "long_swap_usd_per_0_01_lot_per_1x_rollover_derived": -0.002,
+      "short_swap_usd_per_0_01_lot_per_1x_rollover_derived": -0.022,
+      "screenshot_files": [
+        "IMG_4187.png",
+        "IMG_4188.png",
+        "IMG_4189.png",
+        "IMG_4190.png"
+      ]
+    },
+    {
+      "symbol": "NZDUSD",
+      "source_category": "C_OWNER_MT5_DEMO",
+      "source": "iPhone MetaTrader 5 symbol specification screenshots",
+      "account_server_name": null,
+      "capture_date": "2026-11-21",
+      "base_currency": "NZD",
+      "quote_currency": "USD",
+      "digits": 5,
+      "contract_size_base_units_per_lot": 100000,
+      "min_volume_lots": 0.01,
+      "max_volume_lots": 500.0,
+      "volume_step_lots": 0.01,
+      "spread_mode": "floating",
+      "stops_level_points": 0,
+      "trade_mode": "full_access",
+      "execution_mode": "market_execution",
+      "fill_modes_observed": [
+        "FOK",
+        "IOC"
+      ],
+      "hedged_margin_display": 100000,
+      "chart_mode": "by_bid_price",
+      "swap_type": "points",
+      "swap_long_points": 2.8,
+      "swap_short_points": -6.7,
+      "swap_multipliers": {
+        "Mon": 1,
+        "Tue": 1,
+        "Wed": 3,
+        "Thu": 1,
+        "Fri": 1
+      },
+      "pip_size_derived": 0.0001,
+      "point_size_derived": 1e-05,
+      "pip_value_usd_per_0_01_lot_derived": 0.1,
+      "long_swap_usd_per_0_01_lot_per_1x_rollover_derived": 0.028,
+      "short_swap_usd_per_0_01_lot_per_1x_rollover_derived": -0.067,
+      "screenshot_files": [
+        "IMG_4191.png",
+        "IMG_4192.png",
+        "IMG_4193.png",
+        "IMG_4194.png"
+      ]
+    }
+  ]
+}

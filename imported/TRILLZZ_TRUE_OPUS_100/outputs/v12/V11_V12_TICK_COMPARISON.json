@@ -1,0 +1,425 @@
+{
+ "weekend_window_ticks": {
+  "v11_NY_LOCAL": 30830,
+  "v12": 0
+ },
+ "intraweek_gaps_over_10min": {
+  "v11": 709,
+  "v12": 709
+ },
+ "embargo_ticks": {
+  "v11": 0,
+  "v12": 0
+ },
+ "reconciliation": [
+  {
+   "pair": "GBPUSD",
+   "month": "202311",
+   "v11_median_close_diff": "0.30",
+   "v12_median_close_diff": "0.20",
+   "v11_matched": "2080",
+   "v12_matched": "2080",
+   "v11_shift": "0",
+   "v12_shift": "0"
+  },
+  {
+   "pair": "NZDUSD",
+   "month": "202311",
+   "v11_median_close_diff": "0.40",
+   "v12_median_close_diff": "0.30",
+   "v11_matched": "2080",
+   "v12_matched": "2080",
+   "v11_shift": "0",
+   "v12_shift": "0"
+  }
+ ],
+ "session_spread_changes_ge_0.05pips": [
+  [
+   "AUDUSD",
+   "2018-22",
+   "Asia (22-07 UTC)",
+   "spread_p99_pips",
+   "3.20",
+   "3.30"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "London (07-12 UTC)",
+   "spread_p99_pips",
+   "2.00",
+   "2.10"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "London-NY overlap (12-16 UTC)",
+   "spread_p99_pips",
+   "2.20",
+   "2.10"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p90_pips",
+   "1.90",
+   "1.50"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "7.55",
+   "3.89"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_median_pips",
+   "1.30",
+   "1.90"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "3.50",
+   "5.70"
+  ],
+  [
+   "AUDUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p99_pips",
+   "7.60",
+   "11.56"
+  ],
+  [
+   "AUDUSD",
+   "2023-24",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "1.60",
+   "1.50"
+  ],
+  [
+   "AUDUSD",
+   "2023-24",
+   "Rollover (21-22 UTC)",
+   "spread_median_pips",
+   "1.80",
+   "1.90"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "Asia (22-07 UTC)",
+   "spread_p99_pips",
+   "2.20",
+   "2.40"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "London (07-12 UTC)",
+   "spread_p99_pips",
+   "0.80",
+   "0.90"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p90_pips",
+   "0.80",
+   "0.50"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "5.00",
+   "1.80"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_median_pips",
+   "0.60",
+   "0.90"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "2.30",
+   "4.00"
+  ],
+  [
+   "EURUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p99_pips",
+   "6.30",
+   "9.40"
+  ],
+  [
+   "EURUSD",
+   "2023-24",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "2.80",
+   "2.90"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "Asia (22-07 UTC)",
+   "spread_p90_pips",
+   "2.40",
+   "2.60"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "Asia (22-07 UTC)",
+   "spread_p99_pips",
+   "5.90",
+   "6.70"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "London (07-12 UTC)",
+   "spread_p90_pips",
+   "1.50",
+   "1.60"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "London (07-12 UTC)",
+   "spread_p99_pips",
+   "3.00",
+   "3.20"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p90_pips",
+   "2.70",
+   "1.80"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "15.00",
+   "6.10"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_median_pips",
+   "1.60",
+   "2.80"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "5.73",
+   "11.00"
+  ],
+  [
+   "GBPUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p99_pips",
+   "15.40",
+   "28.80"
+  ],
+  [
+   "GBPUSD",
+   "2023-24",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "1.50",
+   "1.44"
+  ],
+  [
+   "GBPUSD",
+   "2023-24",
+   "Rollover (21-22 UTC)",
+   "spread_median_pips",
+   "1.40",
+   "1.50"
+  ],
+  [
+   "GBPUSD",
+   "2023-24",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "5.60",
+   "5.70"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "Asia (22-07 UTC)",
+   "spread_p90_pips",
+   "2.10",
+   "2.20"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "Asia (22-07 UTC)",
+   "spread_p99_pips",
+   "4.10",
+   "4.50"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "London (07-12 UTC)",
+   "spread_p99_pips",
+   "2.60",
+   "2.70"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "London-NY overlap (12-16 UTC)",
+   "spread_p90_pips",
+   "1.70",
+   "1.60"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p90_pips",
+   "2.30",
+   "1.90"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "11.30",
+   "5.30"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_median_pips",
+   "1.55",
+   "2.10"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "4.75",
+   "8.60"
+  ],
+  [
+   "NZDUSD",
+   "2018-22",
+   "Rollover (21-22 UTC)",
+   "spread_p99_pips",
+   "13.47",
+   "17.80"
+  ],
+  [
+   "NZDUSD",
+   "2023-24",
+   "New York (16-21 UTC)",
+   "spread_p90_pips",
+   "1.40",
+   "1.30"
+  ],
+  [
+   "NZDUSD",
+   "2023-24",
+   "New York (16-21 UTC)",
+   "spread_p99_pips",
+   "2.50",
+   "2.10"
+  ],
+  [
+   "NZDUSD",
+   "2023-24",
+   "Rollover (21-22 UTC)",
+   "spread_p90_pips",
+   "5.80",
+   "5.90"
+  ]
+ ],
+ "hourly_2023_24_max_abs_change_pips": {
+  "median": 0.04999999999921734,
+  "p90": 0.0999999999995449
+ },
+ "execution_regression_totals_excl_S008": {
+  "BASE (frozen assumption)": {
+   "v11": -2030.55,
+   "v12": -2030.55,
+   "change": 0.0
+  },
+  "BASE + commission $7/lot PER SIDE ($0.14 RT per 0.01)": {
+   "v11": -2690.37,
+   "v12": -2690.37,
+   "change": 0.0
+  },
+  "OBS_MEDIAN spreads (HistData 2023-24 by pair/hour), slip 0.1/0.3, comm $0.14": {
+   "v11": -2222.03,
+   "v12": -2222.0,
+   "change": 0.03
+  },
+  "OBS_P90 spreads, slip 0.1/0.3, comm $0.14": {
+   "v11": -2446.9,
+   "v12": -2444.8,
+   "change": 2.1
+  },
+  "OBS_MEDIAN, zero slippage, comm $0.14": {
+   "v11": -2095.33,
+   "v12": -2095.3,
+   "change": 0.03
+  },
+  "OBS_MEDIAN, slippage 0.5/1.5, comm $0.14": {
+   "v11": -2764.53,
+   "v12": -2764.5,
+   "change": 0.03
+  },
+  "STRESS (frozen)": {
+   "v11": -3368.5,
+   "v12": -3368.5,
+   "change": 0.0
+  },
+  "ZERO cost (gross diagnostic)": {
+   "v11": 9.66,
+   "v12": 9.66,
+   "change": 0.0
+  },
+  "BASE, missing-bar policy FIRST_AVAILABLE (v4-style late fill)": {
+   "v11": -2030.55,
+   "v12": -2030.55,
+   "change": 0.0
+  }
+ }
+}

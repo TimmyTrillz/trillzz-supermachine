@@ -1,0 +1,45 @@
+{
+ "preregistration_sha256": "5ab979727d61a44f005dded2458523c0a91d3bd5e774fef6f43196de19166707",
+ "NOT_EVIDENCE": "M01 gate FAILED on power (72554366); descriptive mechanics check only",
+ "trades": 96,
+ "wins": 42,
+ "win_rate": 0.4375,
+ "net_usd_total": -300.1,
+ "gross_usd_total": -234.84,
+ "costs_usd_total": 65.26,
+ "net_usd_per_year": -21.44,
+ "max_drawdown_usd_closed": -604.22,
+ "worst_month_usd": -154.84,
+ "best_month_usd": 223.5,
+ "exit_reasons": {
+  "TIME": 79,
+  "STOP": 14,
+  "OVERALL_SHUTDOWN": 3
+ },
+ "by_year": {
+  "2011": 13.08,
+  "2012": -168.25,
+  "2013": -144.93
+ },
+ "by_pair": {
+  "AUDUSD": -154.4,
+  "EURUSD": -79.38,
+  "GBPUSD": -27.31,
+  "NZDUSD": -115.33,
+  "USDCAD": -47.84,
+  "USDCHF": 5.22,
+  "USDJPY": 118.94
+ },
+ "descriptive_annual_sharpe_NOT_EVIDENCE": -0.514,
+ "descriptive_t_months_NOT_EVIDENCE": -0.81,
+ "limit_events": [
+  {
+   "t": "2013.09.16 14:45",
+   "event": "OVERALL_SHUTDOWN",
+   "equity": -300.12
+  }
+ ],
+ "entries_rejected": 0,
+ "shutdown": "2013.09.16 14:45",
+ "benchmark_do_nothing_usd": 0.0
+}

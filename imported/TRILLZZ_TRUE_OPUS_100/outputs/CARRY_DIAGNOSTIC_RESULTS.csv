@@ -1,0 +1,27 @@
+sample,series,months,mean_pct_per_month,ann_mean_pct,ann_sd_pct,sharpe_ann,naive_t,block_bootstrap_p_one_sided,worst_month_pct,max_drawdown_pct,skew,component
+PRETEST_2000_2022,TR_theoretical,273,0.2865,3.438,7.710,0.446,2.13,0.0247,-11.95,26.84,-0.74,A+B theoretical total return
+PRETEST_2000_2022,A_spot,273,0.1535,1.842,7.726,0.238,1.14,0.1456,-12.26,30.60,-0.80,A spot only
+PRETEST_2000_2022,B_gross_diff,273,0.1330,1.596,0.234,6.810,32.48,0.0001,0.02,0.00,0.56,B gross differential (proxy for C)
+PRETEST_2000_2022,E_S0_proxy,273,0.2639,3.167,7.708,0.411,1.96,0.0343,-11.97,26.99,-0.74,E with S0 swap proxy
+PRETEST_2000_2022,E_S1_markup,273,0.1831,2.197,7.708,0.285,1.36,0.1063,-12.06,27.96,-0.74,E with S1 markup
+PRETEST_2000_2022,E_S2_nocredit,273,0.0905,1.086,7.724,0.141,0.67,0.2703,-12.33,32.55,-0.80,E with S2 no credit
+PRETEST_2000_2022,E_S3_conservative,273,-0.0305,-0.366,7.709,-0.047,-0.23,0.5904,-12.44,41.91,-0.79,E with S3 0.5 pip/night
+PRETEST_2000_2022,carry_minus_control,273,0.0166,0.200,2.101,0.095,0.45,0.3116,-2.36,7.17,-0.11,carry beyond USD exposure
+ERA 2000-2007 pre-crisis,TR_theoretical,96,0.5623,6.748,5.897,1.144,3.24,0.0060,-4.65,7.67,-0.42,A+B theoretical total return
+ERA 2000-2007 pre-crisis,carry_minus_control,96,0.0538,0.645,2.068,0.312,0.88,0.1541,-2.36,4.52,-0.76,carry beyond USD exposure
+ERA 2000-2007 pre-crisis,E_S1_markup,96,0.4620,5.544,5.891,0.941,2.66,0.0201,-4.73,8.09,-0.41,E with S1 markup
+ERA 2000-2007 pre-crisis,E_S3_conservative,96,0.2032,2.438,5.843,0.417,1.18,,-4.88,12.20,-0.41,E with S3 0.5 pip/night
+ERA 2008-2014 crisis and unwind,TR_theoretical,84,0.0241,0.289,11.237,0.026,0.07,0.4802,-11.95,26.84,-0.53,A+B theoretical total return
+ERA 2008-2014 crisis and unwind,carry_minus_control,84,-0.0169,-0.203,1.398,-0.145,-0.38,0.6415,-1.51,5.58,-0.35,carry beyond USD exposure
+ERA 2008-2014 crisis and unwind,E_S1_markup,84,-0.0792,-0.950,11.235,-0.085,-0.22,0.5951,-12.06,27.51,-0.53,E with S1 markup
+ERA 2008-2014 crisis and unwind,E_S3_conservative,84,-0.2996,-3.596,11.284,-0.319,-0.84,,-12.44,30.67,-0.56,E with S3 0.5 pip/night
+ERA 2015-2022Q3,TR_theoretical,92,0.2101,2.521,4.851,0.520,1.44,0.0486,-3.27,6.57,-0.15,A+B theoretical total return
+ERA 2015-2022Q3,carry_minus_control,92,0.0004,0.005,2.616,0.002,0.01,0.4895,-2.23,6.06,0.27,carry beyond USD exposure
+ERA 2015-2022Q3,E_S1_markup,92,0.1030,1.236,4.849,0.255,0.71,0.2020,-3.38,9.63,-0.15,E with S1 markup
+ERA 2015-2022Q3,E_S3_conservative,92,-0.0571,-0.686,4.842,-0.142,-0.39,,-3.58,15.42,-0.19,E with S3 0.5 pip/night
+DEV_M15_2023_24,TR_theoretical,24,-0.0443,-0.532,3.991,-0.133,-0.19,,-1.99,4.54,1.10,A+B theoretical total return
+DEV_M15_2023_24,A_spot,24,-0.1097,-1.316,3.993,-0.330,-0.47,,-2.09,5.25,1.06,A spot only
+DEV_M15_2023_24,B_gross_diff,24,0.0653,0.784,0.055,14.317,20.25,,0.04,0.00,0.78,B gross differential (proxy for C)
+DEV_M15_2023_24,E_S1_markup,24,-0.1538,-1.845,3.996,-0.462,-0.65,,-2.10,5.90,1.10,E with S1 markup
+DEV_M15_2023_24,E_S3_conservative,24,-0.3210,-3.852,4.007,-0.961,-1.36,,-2.31,8.77,1.07,E with S3 0.5 pip/night
+DEV_M15_2023_24,carry_minus_control,24,-0.0063,-0.075,1.927,-0.039,-0.06,,-0.95,1.37,0.33,carry beyond USD exposure

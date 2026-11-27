@@ -1,0 +1,19 @@
+Pre-freeze proxy check (no returns computed). Generated 2026-11-20T11:18:36 UTC
+EURUSD: valid days 564; CS bps p10 1.023 p50 1.577 p90 2.430; days with CS=0: 0
+GBPUSD: valid days 567; CS bps p10 1.189 p50 1.785 p90 3.012; days with CS=0: 0
+NZDUSD: valid days 562; CS bps p10 1.593 p50 2.347 p90 3.548; days with CS=0: 0
+proxy=cs thr=1.5: shock days 2023 8, 2024 9; independent (non-overlapping) 2023 5, 2024 6
+proxy=cs thr=2.0: shock days 2023 5, 2024 3; independent (non-overlapping) 2023 3, 2024 2
+proxy=cs thr=2.5: shock days 2023 1, 2024 3; independent (non-overlapping) 2023 1, 2024 2
+proxy=rv thr=1.5: shock days 2023 11, 2024 13; independent (non-overlapping) 2023 9, 2024 13
+proxy=rv thr=2.0: shock days 2023 6, 2024 11; independent (non-overlapping) 2023 6, 2024 11
+proxy=rv thr=2.5: shock days 2023 4, 2024 8; independent (non-overlapping) 2023 4, 2024 8
+proxy=spr thr=1.5: shock days 2023 14, 2024 28; independent (non-overlapping) 2023 7, 2024 12
+proxy=spr thr=2.0: shock days 2023 6, 2024 14; independent (non-overlapping) 2023 2, 2024 6
+proxy=spr thr=2.5: shock days 2023 5, 2024 10; independent (non-overlapping) 2023 2, 2024 5
+corr(CS stress, RV stress) 2023-24 = 0.515 over 502 days
+
+--- Check 2: z of the cross-pair mean (60-day baseline, D excluded) ---
+proxy=cs thr=2.0: shock days 2023 6, 2024 8; independent 2023 4, 2024 6
+proxy=rv thr=2.0: shock days 2023 8, 2024 11; independent 2023 7, 2024 10
+proxy=spr thr=2.0: shock days 2023 11, 2024 16; independent 2023 4, 2024 6

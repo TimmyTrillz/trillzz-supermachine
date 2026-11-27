@@ -1,0 +1,26 @@
+{
+ "shocks": {
+  "worst_open_gap": 0.007835921513887258,
+  "worst_15min_move": 0.01350038353362318,
+  "worst_daily_close_move": 0.023396599385356653,
+  "hypothetical_5pct": 0.05
+ },
+ "notional_limits": {
+  "worst_open_gap": {
+   "max_notional_within_50": 6380.8704453442015,
+   "max_notional_within_150": 19142.611336032605
+  },
+  "worst_15min_move": {
+   "max_notional_within_50": 3703.598484848467,
+   "max_notional_within_150": 11110.795454545401
+  },
+  "worst_daily_close_move": {
+   "max_notional_within_50": 2137.062706270628,
+   "max_notional_within_150": 6411.188118811884
+  },
+  "hypothetical_5pct": {
+   "max_notional_within_50": 1000.0,
+   "max_notional_within_150": 3000.0
+  }
+ }
+}

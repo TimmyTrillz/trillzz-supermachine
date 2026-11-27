@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Multi-Currency Check</title><style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1f2328;--muted:#5b616b;--line:#e3e0d8;--ok:#1a7f37;--bad:#b42318;--a:#2f5d8c;--b:#7a9cc6;--c:#b9cbe3;--d:#8a6d3b;--al:#1f2328}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--card:#1f2228;--ink:#e8e6e1;--muted:#a2a7b0;--line:#33363d;--ok:#4ac26b;--bad:#f97066;--a:#8fb6e3;--b:#5d84b3;--c:#3c587c;--d:#c9a86a;--al:#e8e6e1}}
+:root[data-theme="dark"]{--bg:#16181c;--card:#1f2228;--ink:#e8e6e1;--muted:#a2a7b0;--line:#33363d;--ok:#4ac26b;--bad:#f97066;--a:#8fb6e3;--b:#5d84b3;--c:#3c587c;--d:#c9a86a;--al:#e8e6e1}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}main{max-width:980px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:30px 0 8px}.small{color:var(--muted);font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.card h4{margin:0 0 6px;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}.yes{color:var(--ok);font-weight:600}.no{color:var(--bad);font-weight:600}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:13px}td,th{border:1px solid var(--line);padding:5px 8px;text-align:center}.tw{overflow-x:auto}
+.track{position:relative;height:22px;display:flex;gap:2px;margin:24px 0 10px}.seg{height:22px}.seg:last-child{border-radius:0 4px 4px 0}
+.a{background:var(--a)}.b{background:var(--b)}.c{background:var(--c)}.d{background:var(--d)}.allow{position:absolute;top:-8px;bottom:-8px;width:3px;background:var(--al)}.allow::after{content:"allowed";position:absolute;top:-18px;left:4px;font-size:11px;color:var(--ink)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--muted)}.sw{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+</style></head><body><main>
+<h1>Adding four new currencies: did anything pass?</h1>
+<p class="small">TRILLZZ TRUE OPUS · 2026-11-26 · MetaQuotes-Demo · read-only MT5 scripts · no orders · data stops at 31 Dec 2024 · 2025-26 never opened</p>
+<div class="cards">
+<div class="card"><h4>Money check</h4><span class="yes">✓</span> Profit maths correct on all 8 symbols. Your demo is <b>£5,000.00 GBP</b>; the risk rules stay in USD.</div>
+<div class="card"><h4>New data</h4><span class="yes">✓</span> USDJPY, USDCHF, USDCAD, EURGBP: 15 years each, clean, nothing after 2024.</div>
+<div class="card"><h4>Strategy gates</h4><span class="no">✗</span> 0 of 3 passed. Nothing gets built or backtested.</div>
+<div class="card"><h4>Still unknown</h4>Real commission; server clock before 2015; historical swap rates.</div>
+</div>
+<h2>1 · The new data (2010-2024, 15-minute bars)</h2>
+<div class="tw"><table><tr><th>Symbol</th><th>Years</th><th>Bars</th><th>After 2024</th><th>Duplicates</th><th>Broken candles</th></tr><tr><td>USDJPY</td><td>15</td><td>371,866</td><td>0</td><td>0</td><td>0</td></tr><tr><td>USDCHF</td><td>15</td><td>371,798</td><td>0</td><td>0</td><td>0</td></tr><tr><td>USDCAD</td><td>15</td><td>371,857</td><td>0</td><td>0</td><td>0</td></tr><tr><td>EURGBP</td><td>15</td><td>371,871</td><td>0</td><td>0</td><td>0</td></tr></table></div>
+<p class="small">EURGBP lines up with EURUSD ÷ GBPUSD to within about 1 basis point. The demo's stored spreads are often zero, so they're ignored for costs.</p>
+<h2>2 · Tokyo fix in USDJPY: needed vs allowed (pips)</h2>
+<div class="card"><div class="track"><div class="seg a" style="width:23.99%" title="Detectable edge: 1.18 pips"></div><div class="seg b" style="width:20.39%" title="Spread: 1.00 pips"></div><div class="seg c" style="width:12.23%" title="Slippage: 0.60 pips"></div><div class="seg d" style="width:34.30%" title="Commission: 1.68 pips"></div><div class="allow" style="left:49.19%" title="Allowed: 2.41 pips"></div></div>
+<div class="legend"><span><i class="sw a"></i>Detectable edge 1.18</span><span><i class="sw b"></i>Spread 1.00</span><span><i class="sw c"></i>Slippage 0.60</span><span><i class="sw d"></i>Commission 1.68</span><span><i class="sw" style="background:var(--al);width:2px"></i>Allowed 2.41</span></div>
+<p>Needed <b>4.46</b> pips; allowed <b>2.41</b>. <span class="no">FAIL</span>. Costs alone (3.28) are past the line, and it still fails with zero commission.</p></div>
+<p class="small">The 9:55 Tokyo fix moves USDJPY about 16 pips in a typical hour. A believable edge is at most 15% of that. Retail costs eat more than all of it. The demo's real tick spreads in that hour (May 2024) were about 0.9 pips, close to the 1.0 used.</p>
+<h2>3 · The other two ideas</h2>
+<ul><li><b>Carry across 7 currencies:</b> needs years of historical swap rates. None exist for any retail account, so it can't be tested honestly.</li>
+<li><b>Safe-haven rotation (yen/franc after stock-market stress):</b> needs a licensed stock-stress series. None free was found, and using FX prices instead isn't allowed.</li></ul>
+<h2>4 · Where this leaves us</h2>
+<p>About 28 ideas have now been tested. None beat costs. The tools work, but there's still no strategy.</p>
+<p class="small">Sources: DEMO_GBP_USD_CURRENCY_AUDIT.md · MULTI_CURRENCY_DATA_QUALITY.md · EXPANDED_UNIVERSE_POWER_GATES.md · outputs/mt5/expanded_gates_x1.json</p>
+</main></body></html>

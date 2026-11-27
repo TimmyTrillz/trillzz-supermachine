@@ -1,0 +1,190 @@
+{
+ "preregistration_sha256": "72554366db2b1d410f256e17b8539aaa3d3b8275068221d326cdf2266e4503e3",
+ "eval_months": [
+  "2011.01",
+  "2024.12",
+  168
+ ],
+ "pairs": {
+  "AUDUSD": {
+   "months": 168,
+   "rms_monthly_ret": 0.03135352347484718,
+   "rms_monthly_pips_at_avg_price": 248.25880387563672,
+   "avg_price": 0.7918051190476186,
+   "cost_ret_mean": 0.0032895273329928256,
+   "cost_over_rms": 0.1049173097126322,
+   "swap_pips_month_conservative": 22.2,
+   "trade_cost_pips_ex_swap": 3.2,
+   "sleeveC_stop_pips_for_50usd": 496.79999999999995,
+   "sleeveC_target_4R_pips": 1987.1999999999998,
+   "P_stop_hit_within_month": 0.04537757501557771,
+   "annual_vol_usd_0.01lot": 85.99937234777602
+  },
+  "NZDUSD": {
+   "months": 168,
+   "rms_monthly_ret": 0.03479720390283373,
+   "rms_monthly_pips_at_avg_price": 246.37565771168065,
+   "avg_price": 0.7080329166666662,
+   "cost_ret_mean": 0.001951641508477664,
+   "cost_over_rms": 0.05608615893183105,
+   "swap_pips_month_conservative": 10.05,
+   "trade_cost_pips_ex_swap": 3.6000000000000005,
+   "sleeveC_stop_pips_for_50usd": 496.4,
+   "sleeveC_target_4R_pips": 1985.6,
+   "P_stop_hit_within_month": 0.043924619957988575,
+   "annual_vol_usd_0.01lot": 85.34703138096596
+  },
+  "EURUSD": {
+   "months": 168,
+   "rms_monthly_ret": 0.022399133455378643,
+   "rms_monthly_pips_at_avg_price": 264.3324005648214,
+   "avg_price": 1.1801010119047617,
+   "cost_ret_mean": 0.00047433015509789684,
+   "cost_over_rms": 0.02117627255727597,
+   "swap_pips_month_conservative": 2.55,
+   "trade_cost_pips_ex_swap": 3.0,
+   "sleeveC_stop_pips_for_50usd": 497.0,
+   "sleeveC_target_4R_pips": 1988.0,
+   "P_stop_hit_within_month": 0.06007968121346996,
+   "annual_vol_usd_0.01lot": 91.56742957298376
+  },
+  "GBPUSD": {
+   "months": 168,
+   "rms_monthly_ret": 0.023554586992540587,
+   "rms_monthly_pips_at_avg_price": 330.0362313135695,
+   "avg_price": 1.4011548214285712,
+   "cost_ret_mean": 0.0005053193054967847,
+   "cost_over_rms": 0.02145311678174669,
+   "swap_pips_month_conservative": 3.6000000000000005,
+   "trade_cost_pips_ex_swap": 3.4000000000000004,
+   "sleeveC_stop_pips_for_50usd": 496.59999999999997,
+   "sleeveC_target_4R_pips": 1986.3999999999999,
+   "P_stop_hit_within_month": 0.1324055230045177,
+   "annual_vol_usd_0.01lot": 114.32790419473137
+  },
+  "USDJPY": {
+   "months": 168,
+   "rms_monthly_ret": 0.027184479638716737,
+   "rms_monthly_pips_at_avg_price": 304.33251492873717,
+   "avg_price": 111.95083333333336,
+   "cost_ret_mean": 0.0003844600456514539,
+   "cost_over_rms": 0.014142630308210771,
+   "swap_pips_month_conservative": 1.05,
+   "trade_cost_pips_ex_swap": 3.1673116666666674,
+   "sleeveC_stop_pips_for_50usd": 556.5868550000001,
+   "sleeveC_target_4R_pips": 2226.3474200000005,
+   "P_stop_hit_within_month": 0.06741797835339214,
+   "annual_vol_usd_0.01lot": 94.16979982315804
+  },
+  "USDCHF": {
+   "months": 168,
+   "rms_monthly_ret": 0.025072312957612683,
+   "rms_monthly_pips_at_avg_price": 235.39166391047536,
+   "avg_price": 0.9388510119047617,
+   "cost_ret_mean": 0.000524366152686381,
+   "cost_over_rms": 0.020914151541298793,
+   "swap_pips_month_conservative": 1.5,
+   "trade_cost_pips_ex_swap": 3.4143914166666667,
+   "sleeveC_stop_pips_for_50usd": 466.01111453571417,
+   "sleeveC_target_4R_pips": 1864.0444581428567,
+   "P_stop_hit_within_month": 0.04773426936876857,
+   "annual_vol_usd_0.01lot": 86.85303981170534
+  },
+  "USDCAD": {
+   "months": 168,
+   "rms_monthly_ret": 0.02215088955094277,
+   "rms_monthly_pips_at_avg_price": 273.3800027523629,
+   "avg_price": 1.2341716666666667,
+   "cost_ret_mean": 0.0004603332407223339,
+   "cost_over_rms": 0.02078170448476375,
+   "swap_pips_month_conservative": 1.8000000000000003,
+   "trade_cost_pips_ex_swap": 3.8278403333333335,
+   "sleeveC_stop_pips_for_50usd": 613.2579929999999,
+   "sleeveC_target_4R_pips": 2453.0319719999998,
+   "P_stop_hit_within_month": 0.024881098011243052,
+   "annual_vol_usd_0.01lot": 76.73293227015886
+  }
+ },
+ "correlation": {
+  "AUDUSD": {
+   "AUDUSD": 1.0,
+   "NZDUSD": 0.8502371905990016,
+   "EURUSD": 0.6330390257560862,
+   "GBPUSD": 0.5597369957230885,
+   "USDJPY": -0.31374365244367247,
+   "USDCHF": -0.5719216723967981,
+   "USDCAD": -0.7898761429245632
+  },
+  "NZDUSD": {
+   "AUDUSD": 0.8502371905990016,
+   "NZDUSD": 1.0,
+   "EURUSD": 0.6560194141076471,
+   "GBPUSD": 0.5784719075952242,
+   "USDJPY": -0.31322348912205417,
+   "USDCHF": -0.603499323941542,
+   "USDCAD": -0.7463457805921119
+  },
+  "EURUSD": {
+   "AUDUSD": 0.6330390257560862,
+   "NZDUSD": 0.6560194141076471,
+   "EURUSD": 1.0,
+   "GBPUSD": 0.6752099561218732,
+   "USDJPY": -0.30588802926684633,
+   "USDCHF": -0.7120294084302924,
+   "USDCAD": -0.6586397493622851
+  },
+  "GBPUSD": {
+   "AUDUSD": 0.5597369957230885,
+   "NZDUSD": 0.5784719075952242,
+   "EURUSD": 0.6752099561218732,
+   "GBPUSD": 1.0,
+   "USDJPY": -0.18365386182461382,
+   "USDCHF": -0.5070489022571039,
+   "USDCAD": -0.6004044983667702
+  },
+  "USDJPY": {
+   "AUDUSD": -0.31374365244367247,
+   "NZDUSD": -0.31322348912205417,
+   "EURUSD": -0.30588802926684633,
+   "GBPUSD": -0.18365386182461382,
+   "USDJPY": 1.0,
+   "USDCHF": 0.43958588227778334,
+   "USDCAD": 0.2183252659997414
+  },
+  "USDCHF": {
+   "AUDUSD": -0.5719216723967981,
+   "NZDUSD": -0.603499323941542,
+   "EURUSD": -0.7120294084302924,
+   "GBPUSD": -0.5070489022571039,
+   "USDJPY": 0.43958588227778334,
+   "USDCHF": 1.0,
+   "USDCAD": 0.47420262498618165
+  },
+  "USDCAD": {
+   "AUDUSD": -0.7898761429245632,
+   "NZDUSD": -0.7463457805921119,
+   "EURUSD": -0.6586397493622851,
+   "GBPUSD": -0.6004044983667702,
+   "USDJPY": 0.2183252659997414,
+   "USDCHF": 0.47420262498618165,
+   "USDCAD": 1.0000000000000002
+  }
+ },
+ "m_eff": 2.3607459818004624,
+ "tradable_breadth": 2.3607459818004624,
+ "N_eff": 396.6053249424777,
+ "K_binding_30_tests": 3.7768207024396125,
+ "K_sensitivity_69_tests": 4.026274512579231,
+ "MDE_sharpe_per_trade": 0.18964748930095762,
+ "mean_cost_over_rms": 0.03706733490253704,
+ "S_req": 0.22671482420349465,
+ "S_req_if_69_tests": 0.23924077989924109,
+ "ceiling_P1": 0.15,
+ "literature_P2": 0.11547005383792516,
+ "median_P_stop": 0.04773426936876857,
+ "illustrative_expected_usd_per_year_at_lit_sharpe_3pos": 108.85671589739647,
+ "P1_power": false,
+ "P2_plausible": false,
+ "P3_account": true,
+ "PASS": false
+}

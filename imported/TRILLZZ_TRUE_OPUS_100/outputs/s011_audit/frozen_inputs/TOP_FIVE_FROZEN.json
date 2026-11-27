@@ -1,0 +1,42 @@
+{
+ "frozen_utc": "2026-11-20",
+ "model": "claude-opus-5-5",
+ "selection_rule": "decision == CANDIDATE under the pre-registered gates (PREREGISTRATION_BATCH1.md, BATCH2_PREREGISTRATION.md)",
+ "previous_version": "outputs/archive_batch1/TOP_FIVE_FROZEN_batch1.json (empty list after batch 1)",
+ "frozen": [
+  {
+   "id": "S011",
+   "name": "FOMC-day short-USD (pre-announcement)",
+   "status": "CANDIDATE_FOR_REFEREE_HOLDOUT_ONLY - not a profitability claim",
+   "rule": "On each scheduled FOMC statement day: decide on the completed broker 00:45 bar; BUY AUDUSD, NZDUSD, EURUSD, GBPUSD at the 01:00 broker open; stop 1.0 x prior-20-completed-day ATR, target 2.0 x ATR; time exit at the close of the bar ending at 14:00 ET (broker clock UTC+2/+3 on EU DST rules). 0.01 lot each.",
+   "params": {"entry": "BROKER_0100", "exit": "PRE_ANNOUNCEMENT", "k_stop": 1.0, "k_tgt": 2.0},
+   "source": {"path": "src/fxlab/strategies/s011_fomc_short_usd.py", "sha256": "d8c34d45b7f152f92c710ec2186c2877720549684c4976335cf6b7333a46f998"},
+   "engine": {"path": "src/fxlab/engine_v2.py", "version": "v2.0", "sha256": "d62d8627a73e3a51b904d28ee71caafbb4f50f8e54130c4e0c58fab42bcf4a9d"},
+   "dependencies_sha256": {
+    "src/fxlab/strategies/common.py": "ba3e2ac8d43fbc311668f5709b5a7007ed17b6d979bca58c6d87d80556fd1139",
+    "src/fxlab/tz.py": "88cb192d8570cdc24f2801d2eac699185c246ecfdbc0e50d89f6451f89933a5a",
+    "src/fxlab/indicators.py": "4ab05481fa4408bd9b2bb639e5e87836024dbdfbe3680ff23d622a58771faf88",
+    "src/fxlab/data.py": "f843819f4718b13cf85de14f22fd2e5aaf12480a3066656d803c167b35b13d41",
+    "src/run_batch2_v2.py": "a0b64c8b2804bdb8cd7d225540ab378eab7c404b66a94b0c7c0636c0f9165516"
+   },
+   "signals": {"path": "outputs/signals/S011.csv", "rows": 64, "sha256": "205fcdf363263da7bd6e8c40f445af5b7c3103086d4a16e71155534aaadb9d4e"},
+   "development_evidence": {"trades": 64, "events": 16, "net_usd_2023_base": 49.50, "net_usd_2024_base": 77.61, "net_usd_stress": 119.30, "gross_exp_pips": 21.99, "net_exp_pips_incl_comm": 19.86, "trade_level_t": 4.00, "day_level_t": 2.22, "bonferroni_t_threshold": 3.20, "max_dd_usd_daily_mtm": 11.16},
+   "why_selected": "Only hypothesis to pass every pre-registered gate; mechanism and sign match peer-reviewed evidence (Mueller-Tahbaz-Salehi-Vedolin 2017, JF) read at the methods level; placebo non-FOMC days lose money; gross edge about 10x modelled cost.",
+   "largest_weaknesses": [
+    "Only 16 independent events; day-level t 2.22 is below the Bonferroni threshold of 3.20",
+    "Two events (2024-06-12 with a US CPI release; 2024-11-07 after the US election) provide more than half the profit",
+    "Four positions on one day are one correlated short-USD bet",
+    "Paper sample ends 2010; the effect is strongest under Fed easing, so regime-dependent",
+    "Broker timezone inferred (strongly supported, not documented); exit timing depends on it",
+    "Costs are hypotheses; swap not modelled (primary exits same day)"
+   ],
+   "referee_requirements": [
+    "Supply the official FOMC statement dates for the holdout period from https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm (the FOMC_DAYS constant holds 2023-24 only; extending it is a calendar input, not a parameter change)",
+    "Use common execution assumptions; fill at the next bar open after the 00:45 signal bar",
+    "Judge at the day level (one observation per FOMC day), not per trade",
+    "Minimum 16 further events before any conclusion; report post-announcement-free (pre-14:00 ET) exits as specified"
+   ]
+  }
+ ],
+ "not_selected_note": "All other implemented strategies (S001-S003, S005-S010, S012, S013) were rejected by the pre-registered gates; S004 and S014-S016 are blocked by missing data."
+}

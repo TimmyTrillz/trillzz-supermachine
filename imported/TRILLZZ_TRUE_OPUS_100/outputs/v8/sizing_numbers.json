@@ -1,0 +1,73 @@
+{
+ "AUDUSD": {
+  "sd_pips": {
+   "1h": 8.408657571512997,
+   "4h": 16.901133860030598,
+   "1d": 39.93218784088346,
+   "5d": 85.08589086181718
+  },
+  "trading_days_2023_24": 520,
+  "days_per_year_observed": 260.0,
+  "annual_usd_vol_0.01_full_time_sqrt260": 64.38871816533515,
+  "annual_usd_vol_0.01_full_time_observed_days": 64.38871816533515,
+  "mean_abs_daily_move_pips": 30.508076923076946,
+  "annual_absolute_price_travel_usd_0.01 (sum of |daily moves|)": 793.2100000000006,
+  "net_change_2023_24_pips": -616.9999999999998,
+  "notional_0.01": 661.90009596929
+ },
+ "EURUSD": {
+  "sd_pips": {
+   "1h": 9.389215712117023,
+   "4h": 18.79433812867428,
+   "1d": 45.60746076950569,
+   "5d": 90.52901696484598
+  },
+  "trading_days_2023_24": 520,
+  "days_per_year_observed": 260.0,
+  "annual_usd_vol_0.01_full_time_sqrt260": 73.53982079383387,
+  "annual_usd_vol_0.01_full_time_observed_days": 73.53982079383387,
+  "mean_abs_daily_move_pips": 34.94153846153847,
+  "annual_absolute_price_travel_usd_0.01 (sum of |daily moves|)": 908.4800000000004,
+  "net_change_2023_24_pips": -317.2000000000019,
+  "notional_0.01": 1081.6382149712103
+ },
+ "GBPUSD": {
+  "sd_pips": {
+   "1h": 12.015542454954172,
+   "4h": 24.191529774900268,
+   "1d": 57.28837153357323,
+   "5d": 119.15767990820093
+  },
+  "trading_days_2023_24": 520,
+  "days_per_year_observed": 260.0,
+  "annual_usd_vol_0.01_full_time_sqrt260": 92.37472345679137,
+  "annual_usd_vol_0.01_full_time_observed_days": 92.37472345679137,
+  "mean_abs_daily_move_pips": 44.19538461538458,
+  "annual_absolute_price_travel_usd_0.01 (sum of |daily moves|)": 1149.0799999999992,
+  "net_change_2023_24_pips": 463.99999999999994,
+  "notional_0.01": 1260.9028406909788
+ },
+ "NZDUSD": {
+  "sd_pips": {
+   "1h": 7.876953801284681,
+   "4h": 15.666072214084377,
+   "1d": 36.91590624981121,
+   "5d": 78.12882990164287
+  },
+  "trading_days_2023_24": 520,
+  "days_per_year_observed": 260.0,
+  "annual_usd_vol_0.01_full_time_sqrt260": 59.52511023960065,
+  "annual_usd_vol_0.01_full_time_observed_days": 59.52511023960065,
+  "mean_abs_daily_move_pips": 28.291730769230792,
+  "annual_absolute_price_travel_usd_0.01 (sum of |daily moves|)": 735.5850000000006,
+  "net_change_2023_24_pips": -726.4999999999999,
+  "notional_0.01": 609.4034932821498
+ },
+ "zero_edge_p_400_before_minus150_no_time_limit": 0.2727272727272727,
+ "zero_edge_p_within_12m_by_vol": {
+  "20": 0.0,
+  "64": 0.0,
+  "110": 0.0,
+  "160": 0.0125
+ }
+}

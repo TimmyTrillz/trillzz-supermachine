@@ -1,0 +1,242 @@
+{
+ "pretest": {
+  "h1": {
+   "clusters": 251,
+   "pair_events": 438,
+   "mean": 0.0005637751129879905,
+   "sd": 0.00836176734171249,
+   "t": 1.068180589423027,
+   "pos_share": 0.4900398406374502
+  },
+  "h1_net_pips_mean_pair_events": -4.425114155251138,
+  "h1_gross_pips_mean_pair_events": 1.1849315068493238,
+  "h5": {
+   "clusters": 251,
+   "pair_events": 438,
+   "mean": -0.00056713772290022,
+   "sd": 0.019773859011378642,
+   "t": -0.45439543806213617,
+   "pos_share": 0.5099601593625498
+  },
+  "h5_net_pips_mean_pair_events": -9.657990867579837,
+  "h5_gross_pips_mean_pair_events": -4.04794520547938,
+  "h10": {
+   "clusters": 250,
+   "pair_events": 434,
+   "mean": -0.0018770953446237315,
+   "sd": 0.02608776487714287,
+   "t": -1.1376782760547077,
+   "pos_share": 0.5
+  },
+  "h10_net_pips_mean_pair_events": -27.393548387096768,
+  "h10_gross_pips_mean_pair_events": -21.783410138248858,
+  "h20": {
+   "clusters": 248,
+   "pair_events": 432,
+   "mean": -0.002184440627860286,
+   "sd": 0.033925346739629866,
+   "t": -1.0140089553744,
+   "pos_share": 0.5
+  },
+  "h20_net_pips_mean_pair_events": -24.47222222222219,
+  "h20_gross_pips_mean_pair_events": -18.861111111111068,
+  "subperiods": [
+   {
+    "from": "2000-01-01",
+    "to": "2007-12-31",
+    "clusters": 126,
+    "pair_events": 236,
+    "mean": 0.00030840620321170766,
+    "sd": 0.01677162293895597,
+    "t": 0.20641121361493436,
+    "pos_share": 0.49206349206349204
+   },
+   {
+    "from": "2008-01-01",
+    "to": "2014-12-31",
+    "clusters": 62,
+    "pair_events": 83,
+    "mean": -0.0016400188553194436,
+    "sd": 0.025786319067751827,
+    "t": -0.5007896375742394,
+    "pos_share": 0.5645161290322581
+   },
+   {
+    "from": "2015-01-01",
+    "to": "2022-09-30",
+    "clusters": 63,
+    "pair_events": 119,
+    "mean": -0.0012623743019496024,
+    "sd": 0.0187646983819705,
+    "t": -0.5339699679340135,
+    "pos_share": 0.49206349206349204
+   }
+  ],
+  "by_pair": {
+   "AUDUSD": {
+    "clusters": 117,
+    "pair_events": 117,
+    "mean": -0.0007005219357025824,
+    "sd": 0.0194807869560805,
+    "t": -0.3889628942286522,
+    "pos_share": 0.5042735042735043
+   },
+   "EURUSD": {
+    "clusters": 101,
+    "pair_events": 101,
+    "mean": -0.0023910807681400783,
+    "sd": 0.016510403304882355,
+    "t": -1.4554498685538444,
+    "pos_share": 0.4752475247524752
+   },
+   "GBPUSD": {
+    "clusters": 98,
+    "pair_events": 98,
+    "mean": 0.0006805267582881419,
+    "sd": 0.017720707975843398,
+    "t": 0.3801694157527912,
+    "pos_share": 0.5306122448979592
+   },
+   "NZDUSD": {
+    "clusters": 122,
+    "pair_events": 122,
+    "mean": -0.0013919642468286728,
+    "sd": 0.018908684350921235,
+    "t": -0.813105097314229,
+    "pos_share": 0.4672131147540984
+   }
+  },
+  "usd_driven_vs_foreign_driven": {
+   "usd_driven(>=3 pairs same date)": {
+    "clusters": 61,
+    "pair_events": 243,
+    "mean": -0.001477209342949321,
+    "sd": 0.013020237160654992,
+    "t": -0.8861108787542101,
+    "pos_share": 0.4262295081967213
+   },
+   "foreign_driven": {
+    "clusters": 190,
+    "pair_events": 195,
+    "mean": -0.00027495683435814033,
+    "sd": 0.021518177158949967,
+    "t": -0.1761310161877088,
+    "pos_share": 0.5368421052631579
+   }
+  }
+ },
+ "gates": {
+  "G1_primary_t_ge_2.5_and_mean_gt_0": false,
+  "G2_positive_in_ge_2_of_3_subperiods": false,
+  "G3_mean_net_pips_after_costs_gt_0": false,
+  "G4_actual_above_placebo_p95": false,
+  "G5_dev_2023_24_mean_net_pips_gt_0": true
+ },
+ "placebo": {
+  "draws": 1000,
+  "p05": -0.0010109518483419338,
+  "p50": 0.0003160944718039786,
+  "p95": 0.0017231624997358056,
+  "actual_percentile": 13.5
+ },
+ "dev_confirmation": {
+  "pair_events": 53,
+  "missing_bar_events": 0,
+  "clusters": 32,
+  "mean": 0.0008370393237592999,
+  "sd": 0.010660190120229344,
+  "t": 0.4441768300749738,
+  "pos_share": 0.5625,
+  "mean_net_pips": 3.660377358490514,
+  "mean_gross_pips": 9.23584905660372
+ },
+ "decision": "REJECT",
+ "secondary_D1_carry_level": {
+  "AUDUSD": {
+   "spot_only": {
+    "n_weeks": 1134,
+    "mean_pct_per_week": 0.10376998411497525,
+    "t_iid": 2.057433877926911
+   },
+   "spot_plus_financing": {
+    "n_weeks": 1134,
+    "mean_pct_per_week": 0.14393116984282714,
+    "t_iid": 2.8552459427216106
+   }
+  },
+  "EURUSD": {
+   "spot_only": {
+    "n_weeks": 1081,
+    "mean_pct_per_week": 0.01533913362447826,
+    "t_iid": 0.3802968549165249
+   },
+   "spot_plus_financing": {
+    "n_weeks": 1081,
+    "mean_pct_per_week": 0.03744073114813861,
+    "t_iid": 0.9281993151318225
+   }
+  },
+  "GBPUSD": {
+   "spot_only": {
+    "n_weeks": 1101,
+    "mean_pct_per_week": -0.030877377213972462,
+    "t_iid": -0.7539549117929211
+   },
+   "spot_plus_financing": {
+    "n_weeks": 1101,
+    "mean_pct_per_week": -0.012391996790581176,
+    "t_iid": -0.30254469722375993
+   }
+  },
+  "NZDUSD": {
+   "spot_only": {
+    "n_weeks": 1103,
+    "mean_pct_per_week": 0.07472865264721242,
+    "t_iid": 1.3956099508423971
+   },
+   "spot_plus_financing": {
+    "n_weeks": 1103,
+    "mean_pct_per_week": 0.12002687776751363,
+    "t_iid": 2.2427350005122366
+   }
+  }
+ },
+ "secondary_D3_financing_2023_24": {
+  "AUDUSD": {
+   "avg_differential_pct": -1.0167920656634597,
+   "min": -1.525,
+   "max": -0.025000000000000355,
+   "long_financing_usd_per_night_0.01lot_ACT360": -0.018280531724805937,
+   "in_pips_per_night": -0.18280531724805935,
+   "model_swap_cost_used_pips_per_night": 0.5,
+   "note": "broker swap = financing minus broker markup; FundedNext swap rates are not published in readable text"
+  },
+  "EURUSD": {
+   "avg_differential_pct": -1.6092681258549932,
+   "min": -2.625,
+   "max": -1.375,
+   "long_financing_usd_per_night_0.01lot_ACT360": -0.04740107999455605,
+   "in_pips_per_night": -0.47401079994556045,
+   "model_swap_cost_used_pips_per_night": 0.5,
+   "note": "broker swap = financing minus broker markup; FundedNext swap rates are not published in readable text"
+  },
+  "GBPUSD": {
+   "avg_differential_pct": -0.23546511627906977,
+   "min": -0.875,
+   "max": 0.375,
+   "long_financing_usd_per_night_0.01lot_ACT360": -0.008340598713662785,
+   "in_pips_per_night": -0.08340598713662783,
+   "model_swap_cost_used_pips_per_night": 0.5,
+   "note": "broker swap = financing minus broker markup; FundedNext swap rates are not published in readable text"
+  },
+  "NZDUSD": {
+   "avg_differential_pct": 0.09251025991792065,
+   "min": -0.375,
+   "max": 0.375,
+   "long_financing_usd_per_night_0.01lot_ACT360": 0.0015072348604271153,
+   "in_pips_per_night": 0.015072348604271152,
+   "model_swap_cost_used_pips_per_night": 0.5,
+   "note": "broker swap = financing minus broker markup; FundedNext swap rates are not published in readable text"
+  }
+ }
+}

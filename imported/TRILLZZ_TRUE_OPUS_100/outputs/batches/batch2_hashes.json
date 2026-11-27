@@ -1,0 +1,33 @@
+{
+ "engine_version": "v2.0",
+ "source": {
+  "src/fxlab/engine_v2.py": "d62d8627a73e3a51b904d28ee71caafbb4f50f8e54130c4e0c58fab42bcf4a9d",
+  "src/fxlab/engine.py": "836e760b663a65c2b085ea21ddae195e9feea891349a1101e693517e1e2e96df",
+  "src/fxlab/engine_v1_frozen.py": "836e760b663a65c2b085ea21ddae195e9feea891349a1101e693517e1e2e96df",
+  "src/fxlab/data.py": "f843819f4718b13cf85de14f22fd2e5aaf12480a3066656d803c167b35b13d41",
+  "src/fxlab/tz.py": "88cb192d8570cdc24f2801d2eac699185c246ecfdbc0e50d89f6451f89933a5a",
+  "src/fxlab/indicators.py": "4ab05481fa4408bd9b2bb639e5e87836024dbdfbe3680ff23d622a58771faf88",
+  "src/fxlab/strategies/common.py": "ba3e2ac8d43fbc311668f5709b5a7007ed17b6d979bca58c6d87d80556fd1139",
+  "src/run_batch2_v2.py": "a0b64c8b2804bdb8cd7d225540ab378eab7c404b66a94b0c7c0636c0f9165516",
+  "src/fxlab/strategies/s011_fomc_short_usd.py": "d8c34d45b7f152f92c710ec2186c2877720549684c4976335cf6b7333a46f998",
+  "src/fxlab/strategies/s012_us_data_shock_drift.py": "ae0277152da34d8f5574edaef70cde3d3e06ec07ed2039abd61cd78bb10c36b6",
+  "src/fxlab/strategies/s013_month_end_fix_reversal.py": "36538877c78c3c87c78acf080735dc2d019ecee3b87380140df49b632c4b3c97",
+  "src/fxlab/strategies/s014_016_blocked.py": "7ebc6075272283cd3bdc2db738f57b9178c2997c3085103ccacc3125a9d39e5f"
+ },
+ "outputs": {
+  "outputs/signals/S011.csv": "205fcdf363263da7bd6e8c40f445af5b7c3103086d4a16e71155534aaadb9d4e",
+  "outputs/v2/trades/S011_BASE.csv": "8725857a41297f8a5c1fcd5fa12005e85c8136a44079cc551ba29a22c566f4f2",
+  "outputs/v2/trades/S011_STRESS.csv": "ca9cb18539496d54a8ac74298eadbea1b5665ecbbb6b2f86bb87ac1a6a4932f2",
+  "outputs/v2/trades/S011_ZERO_DIAGNOSTIC.csv": "6a4af69c78146160a1c8187fe3ba8117ee7d60ec06f1b15bccd3a723f225ad42",
+  "outputs/signals/S012.csv": "d5210ac202e807ed9b032338d4c91ee59d678fc7c9cf0402fb259a61315423e1",
+  "outputs/v2/trades/S012_BASE.csv": "79ba0fa2b170d59fa3edabea382017fa131a7f7697b673b7364194bf8230e411",
+  "outputs/v2/trades/S012_STRESS.csv": "f5d1b8e86ac6933ec74cbca1ee0734eedcc95c3467d91c8150426da97188078c",
+  "outputs/v2/trades/S012_ZERO_DIAGNOSTIC.csv": "71726f75a6f571ebbe60e9f40b13e83c5cf68c3702a49d6ca5ade0ca15edf5de",
+  "outputs/signals/S013.csv": "86226fb3477a3ba927acb627eb1e4f1731a26f169713648bb42c256d7f82c710",
+  "outputs/v2/trades/S013_BASE.csv": "0b0e0073f7c3b8dff8e5fb87e19618fba24f2eb6776063e730d485b83602e7bd",
+  "outputs/v2/trades/S013_STRESS.csv": "c4417986dfc273d97d0875fe6e60bf4cf5f230dcb015959726d98e48f60ff618",
+  "outputs/v2/trades/S013_ZERO_DIAGNOSTIC.csv": "0e1b18b783a030a437c270f8b7a47fdc0b1d20e2788ebf9718a0d78f8cf798dd",
+  "outputs/batches/batch2_results.json": "a2572aac143fee4c575e0c26b15aad853e0859b52e374501b3403060025608b5",
+  "outputs/BATCH2_COMPLETE_RESULTS.csv": "855bb9861b874a486e0e273aa173d2ea64abd8302535b6c5f01d85c45e1edf2f"
+ }
+}

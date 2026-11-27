@@ -1,0 +1,101 @@
+symbol,field,required,A_official_value,A_source,B_actual_server_value,C_third_party_value,C_source,D_assumption_value,used_in_conservative_research,used_category,actual_mode_status
+AUDUSD,contract_size,yes,100000.0,https://help.fundednext.com/en/articles/8020350-what-is-the-contract-size-of-the-instruments,UNKNOWN,,,,100000.0,A_OFFICIAL,BLOCKED_UNKNOWN
+AUDUSD,min_volume,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,volume_step,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,max_volume,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+AUDUSD,digits,yes,,,UNKNOWN,,,5,5,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,tick_size,yes,,,UNKNOWN,,,1e-05,1e-05,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,tick_value_usd_per_lot,yes,,,UNKNOWN,,,1.0,1.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,spread_typical_pips,yes,,,UNKNOWN,1.0,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,1.2,1.2,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,spread_rollover_pips,no,,,UNKNOWN,1.9,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,2.4,2.4,D_ASSUMPTION,UNKNOWN_OPTIONAL
+AUDUSD,commission_usd,yes,7.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,7.0,7.0,A_OFFICIAL,BLOCKED_UNKNOWN
+AUDUSD,commission_basis,yes,per_side_unknown_lot_basis,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,per_side_per_lot,per_side_per_lot,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,swap_long,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,swap_short,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,swap_unit,yes,,,UNKNOWN,,,pips,pips,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,swap_triple_day,yes,Wednesday,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,Wednesday,Wednesday,A_OFFICIAL,BLOCKED_UNKNOWN
+AUDUSD,leverage,yes,100.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,margin_currency,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+AUDUSD,stops_level_points,yes,,,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,freeze_level_points,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+AUDUSD,execution_mode,yes,,,UNKNOWN,,,market,market,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,trade_mode,yes,,,UNKNOWN,,,full,full,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,margin_call_level_pct,no,,,UNKNOWN,,,100.0,100.0,D_ASSUMPTION,UNKNOWN_OPTIONAL
+AUDUSD,stop_out_level_pct,yes,,,UNKNOWN,,,50.0,50.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+AUDUSD,server_gmt_offset,yes,GMT+2 winter / GMT+3 DST,https://help.fundednext.com/en/articles/9857265-trading-session-time,UNKNOWN,,,GMT+2 winter / GMT+3 DST,GMT+2 winter / GMT+3 DST,A_OFFICIAL,BLOCKED_UNKNOWN
+AUDUSD,slippage_pips_per_side,yes,,,UNKNOWN,,,0.5,0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,contract_size,yes,100000.0,https://help.fundednext.com/en/articles/8020350-what-is-the-contract-size-of-the-instruments,UNKNOWN,,,,100000.0,A_OFFICIAL,BLOCKED_UNKNOWN
+NZDUSD,min_volume,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,volume_step,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,max_volume,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+NZDUSD,digits,yes,,,UNKNOWN,,,5,5,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,tick_size,yes,,,UNKNOWN,,,1e-05,1e-05,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,tick_value_usd_per_lot,yes,,,UNKNOWN,,,1.0,1.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,spread_typical_pips,yes,,,UNKNOWN,1.1,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,1.6,1.6,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,spread_rollover_pips,no,,,UNKNOWN,1.8,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,3.2,3.2,D_ASSUMPTION,UNKNOWN_OPTIONAL
+NZDUSD,commission_usd,yes,7.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,7.0,7.0,A_OFFICIAL,BLOCKED_UNKNOWN
+NZDUSD,commission_basis,yes,per_side_unknown_lot_basis,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,per_side_per_lot,per_side_per_lot,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,swap_long,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,swap_short,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,swap_unit,yes,,,UNKNOWN,,,pips,pips,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,swap_triple_day,yes,Wednesday,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,Wednesday,Wednesday,A_OFFICIAL,BLOCKED_UNKNOWN
+NZDUSD,leverage,yes,100.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,margin_currency,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+NZDUSD,stops_level_points,yes,,,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,freeze_level_points,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+NZDUSD,execution_mode,yes,,,UNKNOWN,,,market,market,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,trade_mode,yes,,,UNKNOWN,,,full,full,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,margin_call_level_pct,no,,,UNKNOWN,,,100.0,100.0,D_ASSUMPTION,UNKNOWN_OPTIONAL
+NZDUSD,stop_out_level_pct,yes,,,UNKNOWN,,,50.0,50.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+NZDUSD,server_gmt_offset,yes,GMT+2 winter / GMT+3 DST,https://help.fundednext.com/en/articles/9857265-trading-session-time,UNKNOWN,,,GMT+2 winter / GMT+3 DST,GMT+2 winter / GMT+3 DST,A_OFFICIAL,BLOCKED_UNKNOWN
+NZDUSD,slippage_pips_per_side,yes,,,UNKNOWN,,,0.5,0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,contract_size,yes,100000.0,https://help.fundednext.com/en/articles/8020350-what-is-the-contract-size-of-the-instruments,UNKNOWN,,,,100000.0,A_OFFICIAL,BLOCKED_UNKNOWN
+EURUSD,min_volume,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,volume_step,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,max_volume,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+EURUSD,digits,yes,,,UNKNOWN,,,5,5,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,tick_size,yes,,,UNKNOWN,,,1e-05,1e-05,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,tick_value_usd_per_lot,yes,,,UNKNOWN,,,1.0,1.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,spread_typical_pips,yes,,,UNKNOWN,0.3,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,1.0,1.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,spread_rollover_pips,no,,,UNKNOWN,0.7,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,2.0,2.0,D_ASSUMPTION,UNKNOWN_OPTIONAL
+EURUSD,commission_usd,yes,7.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,7.0,7.0,A_OFFICIAL,BLOCKED_UNKNOWN
+EURUSD,commission_basis,yes,per_side_unknown_lot_basis,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,per_side_per_lot,per_side_per_lot,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,swap_long,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,swap_short,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,swap_unit,yes,,,UNKNOWN,,,pips,pips,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,swap_triple_day,yes,Wednesday,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,Wednesday,Wednesday,A_OFFICIAL,BLOCKED_UNKNOWN
+EURUSD,leverage,yes,100.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,margin_currency,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+EURUSD,stops_level_points,yes,,,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,freeze_level_points,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+EURUSD,execution_mode,yes,,,UNKNOWN,,,market,market,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,trade_mode,yes,,,UNKNOWN,,,full,full,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,margin_call_level_pct,no,,,UNKNOWN,,,100.0,100.0,D_ASSUMPTION,UNKNOWN_OPTIONAL
+EURUSD,stop_out_level_pct,yes,,,UNKNOWN,,,50.0,50.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+EURUSD,server_gmt_offset,yes,GMT+2 winter / GMT+3 DST,https://help.fundednext.com/en/articles/9857265-trading-session-time,UNKNOWN,,,GMT+2 winter / GMT+3 DST,GMT+2 winter / GMT+3 DST,A_OFFICIAL,BLOCKED_UNKNOWN
+EURUSD,slippage_pips_per_side,yes,,,UNKNOWN,,,0.5,0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,contract_size,yes,100000.0,https://help.fundednext.com/en/articles/8020350-what-is-the-contract-size-of-the-instruments,UNKNOWN,,,,100000.0,A_OFFICIAL,BLOCKED_UNKNOWN
+GBPUSD,min_volume,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,volume_step,yes,,,UNKNOWN,,,0.01,0.01,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,max_volume,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+GBPUSD,digits,yes,,,UNKNOWN,,,5,5,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,tick_size,yes,,,UNKNOWN,,,1e-05,1e-05,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,tick_value_usd_per_lot,yes,,,UNKNOWN,,,1.0,1.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,spread_typical_pips,yes,,,UNKNOWN,0.8,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,1.4,1.4,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,spread_rollover_pips,no,,,UNKNOWN,1.5,outputs/v12/ticks_v12/EXECUTION_COST_DISTRIBUTIONS.csv sha256:1f2962f7d7f5bb06,2.8,2.8,D_ASSUMPTION,UNKNOWN_OPTIONAL
+GBPUSD,commission_usd,yes,7.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,7.0,7.0,A_OFFICIAL,BLOCKED_UNKNOWN
+GBPUSD,commission_basis,yes,per_side_unknown_lot_basis,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,per_side_per_lot,per_side_per_lot,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,swap_long,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,swap_short,yes,,,UNKNOWN,,,-0.5,-0.5,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,swap_unit,yes,,,UNKNOWN,,,pips,pips,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,swap_triple_day,yes,Wednesday,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,Wednesday,Wednesday,A_OFFICIAL,BLOCKED_UNKNOWN
+GBPUSD,leverage,yes,100.0,https://fundednext.com/general-rules/cfds/symbols-and-conditions,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,margin_currency,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+GBPUSD,stops_level_points,yes,,,UNKNOWN,,,30.0,30.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,freeze_level_points,no,,,UNKNOWN,,,,,NONE,UNKNOWN_OPTIONAL
+GBPUSD,execution_mode,yes,,,UNKNOWN,,,market,market,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,trade_mode,yes,,,UNKNOWN,,,full,full,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,margin_call_level_pct,no,,,UNKNOWN,,,100.0,100.0,D_ASSUMPTION,UNKNOWN_OPTIONAL
+GBPUSD,stop_out_level_pct,yes,,,UNKNOWN,,,50.0,50.0,D_ASSUMPTION,BLOCKED_UNKNOWN
+GBPUSD,server_gmt_offset,yes,GMT+2 winter / GMT+3 DST,https://help.fundednext.com/en/articles/9857265-trading-session-time,UNKNOWN,,,GMT+2 winter / GMT+3 DST,GMT+2 winter / GMT+3 DST,A_OFFICIAL,BLOCKED_UNKNOWN
+GBPUSD,slippage_pips_per_side,yes,,,UNKNOWN,,,0.5,0.5,D_ASSUMPTION,BLOCKED_UNKNOWN

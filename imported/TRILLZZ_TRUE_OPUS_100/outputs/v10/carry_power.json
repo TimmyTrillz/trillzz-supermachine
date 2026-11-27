@@ -1,0 +1,15 @@
+{
+ "months_pretest": 273,
+ "pair_monthly_spot_sd_pct": {
+  "AUD": 3.497450117889557,
+  "EUR": 2.7235898552946547,
+  "GBP": 2.52006996783676,
+  "NZD": 3.71659195334127
+ },
+ "book_monthly_sd_proxy_pct": 2.7006982305918936,
+ "se_mean_pct_month": 0.16345369265841322,
+ "MDE_ann_pct_at_80pct_power_one_sided_0.025": 5.492044073322685,
+ "power_if_true_ann_sharpe_0.5": 0.6645262593675519,
+ "note": "power uses spot volatility only; no carry signs or returns",
+ "power_if_true_ann_sharpe_0.3": 0.29837109360050806
+}

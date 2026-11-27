@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Historical Extension Check</title><style>
+:root{--bg:#fbfaf7;--card:#fff;--ink:#1f2328;--muted:#5b616b;--line:#e3e0d8;--a:#3a6ea5;--b:#a8c1dc;--c:#7a7f87;--bad:#b42318;--badbg:#fef3f2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#16181c;--card:#1f2228;--ink:#e8e6e1;--muted:#a2a7b0;--line:#33363d;--a:#7fa9d6;--b:#3f5f82;--c:#8b9099;--bad:#f97066;--badbg:#3a1d1b}}
+:root[data-theme="dark"]{--bg:#16181c;--card:#1f2228;--ink:#e8e6e1;--muted:#a2a7b0;--line:#33363d;--a:#7fa9d6;--b:#3f5f82;--c:#8b9099;--bad:#f97066;--badbg:#3a1d1b}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:24px 16px 64px}h1{font-size:26px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}h4{margin:0 0 8px;font-size:14px}
+.small{color:var(--muted);font-size:13px}.verdict{border:2px solid var(--bad);background:var(--badbg);border-radius:8px;padding:14px 16px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.br{display:grid;grid-template-columns:190px 1fr 44px;gap:8px;align-items:center;margin:4px 0;font-size:13px}.bt{height:12px}
+.bf{display:block;height:12px;border-radius:0 4px 4px 0}.gross{background:var(--a)}.cost{background:var(--b)}.need{background:var(--c)}.bv{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;background:var(--card);font-size:14px}td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}.tw{overflow-x:auto}
+</style></head><body><main>
+<h1>Does more history rescue the month-end idea?</h1>
+<p class="small">TRILLZZ TRUE OPUS · batch 7 · 2026-11-20 · research only · 2018-22 is extra development data (partly seen before), not a holdout · no 2025-26 FX prices</p>
+<div class="verdict"><b>No.</b> S004 stays <b>BLOCKED</b>. The stock-market data it needs isn't freely and legally available for four of the five countries, and even if it were, the expected profit per trade is close to zero after costs. Nothing was traded, bought or downloaded in bulk (220 tick files, about 3.2 GB, deliberately <i>not</i> fetched).</div>
+
+<h2>1 · The missing ingredient: daily stock-market data</h2>
+<div class="tw"><table><tr><th>Country</th><th>What we found</th><th>Why it can't be used</th></tr>
+<tr><td>US</td><td>S&amp;P 500 on FRED (daily)</td><td>Fits, but the owner's permission is needed beyond personal use</td></tr>
+<tr><td>Euro area, UK, Australia, NZ</td><td>Nasdaq country indices on FRED (daily)</td><td>Priced in <b>US dollars</b> (so they already contain the currency move), close times unknown, owner pre-approval required</td></tr>
+<tr><td>Official alternatives</td><td>ECB (monthly averages), RBA (month-end), STOXX / FTSE / NZX (licensed)</td><td>Wrong frequency or paid licence</td></tr></table></div>
+
+<h2>2 · Even with the data: the expected profit, per pair (pips)</h2>
+<div class="grid"><div class="card"><h4>EURUSD</h4>
+<div class="br"><span class="bl">Expected move (typical month)</span><span class="bt"><span class="bf gross" style="width:25.1%" title="Paper&#x27;s effect applied to the actual equity gaps, assumed true"></span></span><span class="bv">+2.5</span></div>
+<div class="br"><span class="bl">Trading cost</span><span class="bt"><span class="bf cost" style="width:22.1%" title="Spread + slippage + $0.14 commission at 0.01 lot"></span></span><span class="bv">+2.2</span></div>
+<div class="br"><span class="bl">Noise to beat (84 months)</span><span class="bt"><span class="bf need" style="width:92.6%" title="Smallest edge 84 month-ends could detect"></span></span><span class="bv">+9.2</span></div>
+<p class="small">Typical stock-market gap vs the US: 1.3% (the paper's example is 10%). Expected profit after costs: <b>+0.3 pips</b> per trade, about $+0.03 at 0.01 lot.</p></div><div class="card"><h4>GBPUSD</h4>
+<div class="br"><span class="bl">Expected move (typical month)</span><span class="bt"><span class="bf gross" style="width:26.4%" title="Paper&#x27;s effect applied to the actual equity gaps, assumed true"></span></span><span class="bv">+3.6</span></div>
+<div class="br"><span class="bl">Trading cost</span><span class="bt"><span class="bf cost" style="width:21.6%" title="Spread + slippage + $0.14 commission at 0.01 lot"></span></span><span class="bv">+2.9</span></div>
+<div class="br"><span class="bl">Noise to beat (84 months)</span><span class="bt"><span class="bf need" style="width:92.6%" title="Smallest edge 84 month-ends could detect"></span></span><span class="bv">+12.6</span></div>
+<p class="small">Typical stock-market gap vs the US: 1.7% (the paper's example is 10%). Expected profit after costs: <b>+0.7 pips</b> per trade, about $+0.07 at 0.01 lot.</p></div><div class="card"><h4>AUDUSD</h4>
+<div class="br"><span class="bl">Expected move (typical month)</span><span class="bt"><span class="bf gross" style="width:17.2%" title="Paper&#x27;s effect applied to the actual equity gaps, assumed true"></span></span><span class="bv">+1.5</span></div>
+<div class="br"><span class="bl">Trading cost</span><span class="bt"><span class="bf cost" style="width:35.2%" title="Spread + slippage + $0.14 commission at 0.01 lot"></span></span><span class="bv">+3.0</span></div>
+<div class="br"><span class="bl">Noise to beat (84 months)</span><span class="bt"><span class="bf need" style="width:92.6%" title="Smallest edge 84 month-ends could detect"></span></span><span class="bv">+8.0</span></div>
+<p class="small">Typical stock-market gap vs the US: 1.3% (the paper's example is 10%). Expected profit after costs: <b>-1.6 pips</b> per trade, about $-0.16 at 0.01 lot.</p></div><div class="card"><h4>NZDUSD</h4>
+<div class="br"><span class="bl">Expected move (typical month)</span><span class="bt"><span class="bf gross" style="width:27.1%" title="Paper&#x27;s effect applied to the actual equity gaps, assumed true"></span></span><span class="bv">+2.2</span></div>
+<div class="br"><span class="bl">Trading cost</span><span class="bt"><span class="bf cost" style="width:38.2%" title="Spread + slippage + $0.14 commission at 0.01 lot"></span></span><span class="bv">+3.1</span></div>
+<div class="br"><span class="bl">Noise to beat (84 months)</span><span class="bt"><span class="bf need" style="width:92.6%" title="Smallest edge 84 month-ends could detect"></span></span><span class="bv">+7.4</span></div>
+<p class="small">Typical stock-market gap vs the US: 2.2% (the paper's example is 10%). Expected profit after costs: <b>-0.9 pips</b> per trade, about $-0.09 at 0.01 lot.</p></div></div>
+<p class="small">Assumes the paper's effect is fully real today (optimistic). With 84 month-ends a pooled test would expect t ≈ 1.35; reliable detection needs about 3.3. The four currencies move together at the fix, so a month counts as about 1.5 independent observations, not 4.</p>
+
+<h2>3 · Why short-term trading struggles at 0.01 lot</h2>
+<div class="tw"><table><tr><th>Holding time</th><th>Typical EURUSD move (pips)</th><th>Cost as share of the move (EUR / AUD)</th><th>Observations</th><th>Edge needed per trade (Sharpe)</th></tr><tr><td>1h</td><td>9</td><td>23% / 36%</td><td>12,428</td><td>0.26</td></tr><tr><td>1 day</td><td>46</td><td>5% / 8%</td><td>520</td><td>0.19</td></tr><tr><td>1 week</td><td>156</td><td>1% / 2%</td><td>1,238</td><td>0.11</td></tr><tr><td>1 month</td><td>331</td><td>1% / 1%</td><td>284</td><td>0.20</td></tr></table></div>
+<p class="small">Fixed costs (about 2-3 pips) eat a quarter or more of an hourly move but only 1-3% of a weekly one. That's why the next ideas focus on slower, weekly-to-monthly mechanisms (NEXT_RESEARCH_PRIORITIES.md).</p>
+
+<h2>4 · Is the tick-data clock right? (independent check with Fed announcements)</h2>
+<div class="tw"><table><tr><th>Year</th><th>Where the 2 pm New York FOMC spike appears in the raw stamps</th></tr><tr><td>2018</td><td>NY_LOCAL (spike at raw 14:00) ×4</td></tr><tr><td>2019</td><td>EU_DST (spike at raw 13:00) ×4</td></tr><tr><td>2021</td><td>EU_DST (spike at raw 13:00) ×4</td></tr><tr><td>2022</td><td>INCONCLUSIVE ×3, EU_DST (spike at raw 13:00) ×1</td></tr></table></div>
+<p class="small">Confirms the existing rule: 2018 files use New York time, 2019 onward European daylight-saving dates. Late-October weeks 2018-22 remain unchecked (no files).</p>
+</main></body></html>

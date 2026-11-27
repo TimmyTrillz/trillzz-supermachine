@@ -1,0 +1,79 @@
+{
+ "seals": [
+  "3709a3ce",
+  "4e7554f3"
+ ],
+ "first_usable_z": "1992-06-30",
+ "weeks_counted": 1695,
+ "first_trade_week": "1992-07-07",
+ "last_trade_week": "2024-12-24",
+ "trades_per_week_histogram": {
+  "0": 115,
+  "1": 270,
+  "2": 462,
+  "3": 848
+ },
+ "pair_trades_total": 3738,
+ "mean_abs_corr_weekly": 0.42022217539107715,
+ "N_eff": 2302.8773142845203,
+ "K": 3.824325109061492,
+ "MDE_sharpe": 0.07969285837791965,
+ "mean_cost_over_rms": 0.03686373638061498,
+ "S_req": 0.11655659475853462,
+ "median_P_stop_week": 0.000454802957160938,
+ "P1_power": true,
+ "P2_sample": true,
+ "P3_account": true,
+ "per_pair": {
+  "EURUSD": {
+   "weeks": 1356,
+   "rms_weekly_ret": 0.012729498237870894,
+   "rms_pips": 150.77587490851315,
+   "cost_over_rms": 0.024270337469108526,
+   "P_stop_week": 0.00097973161095255
+  },
+  "GBPUSD": {
+   "weeks": 2034,
+   "rms_weekly_ret": 0.013565751236971854,
+   "rms_pips": 212.52610768552367,
+   "cost_over_rms": 0.020285673595148837,
+   "P_stop_week": 0.019457177211852916
+  },
+  "AUDUSD": {
+   "weeks": 2034,
+   "rms_weekly_ret": 0.015091761303865343,
+   "rms_pips": 113.2132810973019,
+   "cost_over_rms": 0.07581550147438273,
+   "P_stop_week": 1.1430434607606621e-05
+  },
+  "NZDUSD": {
+   "weeks": 2034,
+   "rms_weekly_ret": 0.0158195392217927,
+   "rms_pips": 101.2892197329642,
+   "cost_over_rms": 0.060271418872202435,
+   "P_stop_week": 9.543858998650734e-07
+  },
+  "USDJPY": {
+   "weeks": 2034,
+   "rms_weekly_ret": 0.01418189684306975,
+   "rms_pips": 165.02091423166075,
+   "cost_over_rms": 0.021367017328348673,
+   "P_stop_week": 0.000454802957160938
+  },
+  "USDCHF": {
+   "weeks": 2034,
+   "rms_weekly_ret": 0.015065943731359515,
+   "rms_pips": 184.94222189291483,
+   "cost_over_rms": 0.023193497646801658,
+   "P_stop_week": 0.000973428705399515
+  },
+  "USDCAD": {
+   "weeks": 2034,
+   "rms_weekly_ret": 0.010385264560980437,
+   "rms_pips": 132.15067896771944,
+   "cost_over_rms": 0.03284270827831199,
+   "P_stop_week": 1.7086627188689363e-06
+  }
+ },
+ "PASS": true
+}

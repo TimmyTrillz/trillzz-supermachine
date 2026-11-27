@@ -1,0 +1,139 @@
+{
+ "preregistration_sha256": "569d322bdbc4403cd0696ca55d29bf9c05790d7d4f6ae45ac7120b0f2416306d",
+ "gate": {
+  "per_symbol": {
+   "AUDUSD": {
+    "weeks": 731,
+    "rms_weekly": 0.01469582018272461,
+    "cost_over_rms": 0.07190402945944822
+   },
+   "NZDUSD": {
+    "weeks": 731,
+    "rms_weekly": 0.015353700636399811,
+    "cost_over_rms": 0.05648611116885239
+   },
+   "EURUSD": {
+    "weeks": 731,
+    "rms_weekly": 0.011358704457914467,
+    "cost_over_rms": 0.026079751084871684
+   },
+   "GBPUSD": {
+    "weeks": 731,
+    "rms_weekly": 0.012224233887976655,
+    "cost_over_rms": 0.025366044304407528
+   },
+   "USDJPY": {
+    "weeks": 731,
+    "rms_weekly": 0.01284027562624823,
+    "cost_over_rms": 0.023062542887983112
+   },
+   "USDCHF": {
+    "weeks": 731,
+    "rms_weekly": 0.013675834251492136,
+    "cost_over_rms": 0.03046413296542699
+   },
+   "USDCAD": {
+    "weeks": 731,
+    "rms_weekly": 0.0100027720125758,
+    "cost_over_rms": 0.03563675527053671
+   },
+   "XAUUSD": {
+    "weeks": 731,
+    "rms_weekly": 0.02072752174204504,
+    "cost_over_rms": 0.07594706802708781
+   },
+   "XAGUSD": {
+    "weeks": 731,
+    "rms_weekly": 0.04032258149289888,
+    "cost_over_rms": 0.09055807531827721
+   },
+   "US500": {
+    "weeks": 647,
+    "rms_weekly": 0.022273106742164914,
+    "cost_over_rms": 0.06644130143785813
+   },
+   "US30": {
+    "weeks": 647,
+    "rms_weekly": 0.02234898919055843,
+    "cost_over_rms": 0.05820305651606615
+   },
+   "DE40": {
+    "weeks": 647,
+    "rms_weekly": 0.026606918113922823,
+    "cost_over_rms": 0.05135672173780421
+   }
+  },
+  "mean_abs_corr": 0.39065391342030403,
+  "weeks": 731,
+  "N_eff": 1231.1179274890317,
+  "K": 3.7967880810707486,
+  "mean_cost_over_rms": 0.05095879918155168,
+  "S_req": 0.15916858308961634,
+  "ceiling": 0.15,
+  "literature": 0.05547001962252292,
+  "PASS": false
+ },
+ "trades": 180,
+ "wins": 68,
+ "net_usd": -283.36,
+ "gross_usd": 211.95,
+ "carry_usd": 423.06,
+ "max_drawdown_usd": -519.78,
+ "years_positive": 3,
+ "by_year": {
+  "2011": -38.32,
+  "2012": -132.12,
+  "2013": -102.28,
+  "2014": 256.49,
+  "2015": 158.72,
+  "2016": -233.33,
+  "2017": 11.83,
+  "2018": -83.51,
+  "2019": -120.84,
+  "2020": 0.0,
+  "2021": 0.0,
+  "2022": 0.0,
+  "2023": 0.0,
+  "2024": 0.0
+ },
+ "by_symbol": {
+  "USDJPY": 569.58,
+  "US500": 110.97,
+  "EURUSD": -6.12,
+  "XAUUSD": -8.6,
+  "USDCHF": -20.4,
+  "XAGUSD": -43.9,
+  "GBPUSD": -91.07,
+  "AUDUSD": -142.76,
+  "NZDUSD": -243.85,
+  "USDCAD": -407.21
+ },
+ "exit_reasons": {
+  "REBALANCE": 149,
+  "STOP": 23,
+  "TARGET": 5,
+  "DAILY_LIMIT": 3
+ },
+ "events": {
+  "UNAFFORDABLE_SKIPPED": 1578,
+  "ENTRY_REJECTED:MAX_POSITIONS": 66,
+  "ENTRY_REJECTED:MIN_LOT_DOES_NOT_FIT_RISK_OR_NOTIONAL": 9,
+  "DAILY_LIMIT": 1,
+  "ENTRY_REJECTED:OVERALL_LIMIT": 907
+ },
+ "limit_events": [
+  {
+   "t": "2018.02.05 22:00",
+   "event": "DAILY_LIMIT",
+   "equity": 8.74
+  }
+ ],
+ "shutdown": null,
+ "W": {
+  "W1_no_shutdown": true,
+  "W2_net_positive": false,
+  "W3_9_of_14_years": false,
+  "W4_drawdown_under_300": false
+ },
+ "WIN": false
+}

@@ -1,0 +1,28 @@
+category,symbol,field,value,unit,source,captured_utc,note
+D_ASSUMPTION,AUDUSD,spread_typical_pips,1.2,pips,,,engine BASE assumption
+D_ASSUMPTION,AUDUSD,spread_rollover_pips,2.4,pips,,,engine rule: rollover x2 (HistData p90 is higher: light in the tail)
+D_ASSUMPTION,NZDUSD,spread_typical_pips,1.6,pips,,,engine BASE assumption
+D_ASSUMPTION,NZDUSD,spread_rollover_pips,3.2,pips,,,engine rule: rollover x2 (HistData p90 is higher: light in the tail)
+D_ASSUMPTION,EURUSD,spread_typical_pips,1.0,pips,,,engine BASE assumption
+D_ASSUMPTION,EURUSD,spread_rollover_pips,2.0,pips,,,engine rule: rollover x2 (HistData p90 is higher: light in the tail)
+D_ASSUMPTION,GBPUSD,spread_typical_pips,1.4,pips,,,engine BASE assumption
+D_ASSUMPTION,GBPUSD,spread_rollover_pips,2.8,pips,,,engine rule: rollover x2 (HistData p90 is higher: light in the tail)
+D_ASSUMPTION,*,min_volume,0.01,lots,,,MT4/MT5 retail convention; NOT published by FundedNext
+D_ASSUMPTION,*,volume_step,0.01,lots,,,convention; not published
+D_ASSUMPTION,*,digits,5,,,,5-digit USD-quoted pairs (project data has 5 digits)
+D_ASSUMPTION,*,tick_size,0.00001,price,,,consistent with 5 digits
+D_ASSUMPTION,*,tick_value_usd_per_lot,1.0,USD,,,"100,000 x 0.00001 for USD-quoted pairs"
+D_ASSUMPTION,*,commission_basis,per_side_per_lot,,,,"stricter reading of '$7 per side': $0.07 per side at 0.01 lot, $0.14 round trip"
+D_ASSUMPTION,*,commission_usd,7,USD,,,"official amount, stricter basis"
+D_ASSUMPTION,*,swap_long,-0.5,pips,,,scenario S3: 0.5 pip/night charged on BOTH sides (actual swaps unknown)
+D_ASSUMPTION,*,swap_short,-0.5,pips,,,scenario S3
+D_ASSUMPTION,*,swap_unit,pips,,,,
+D_ASSUMPTION,*,swap_triple_day,Wednesday,,,,official statement; server may differ
+D_ASSUMPTION,*,leverage,30,x,,,conservative stress (official 1:100)
+D_ASSUMPTION,*,stops_level_points,30,points,,,conservative 3-pip minimum stop distance (unknown)
+D_ASSUMPTION,*,execution_mode,market,,,,assumed
+D_ASSUMPTION,*,trade_mode,full,,,,assumed
+D_ASSUMPTION,*,stop_out_level_pct,50,%,,,assumed (not published)
+D_ASSUMPTION,*,margin_call_level_pct,100,%,,,assumed (not published)
+D_ASSUMPTION,*,server_gmt_offset,GMT+2 winter / GMT+3 DST,,,,project broker-clock hypothesis (matches official page)
+D_ASSUMPTION,*,slippage_pips_per_side,0.5,pips,,,conservative (BASE 0.1 liquid / 0.3 thin)

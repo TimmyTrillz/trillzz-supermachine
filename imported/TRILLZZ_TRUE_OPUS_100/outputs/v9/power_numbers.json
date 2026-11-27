@@ -1,0 +1,19 @@
+{
+ "pretest_event_dates_clusters": 251,
+ "pretest_pair_events": 438,
+ "share_clusters_usd_driven": 0.24302788844621515,
+ "uncond_5d_return_sd_by_pair": {
+  "AUDUSD": 0.017030497149264717,
+  "EURUSD": 0.013316380126632622,
+  "GBPUSD": 0.013467371515195984,
+  "NZDUSD": 0.017854728036020607
+ },
+ "assumed_cross_pair_corr": 0.6,
+ "cluster_sd": 0.014844585741543499,
+ "se_of_mean": 0.0009369819436367709,
+ "MDE_80pct_power_at_t_2.5_pct": 0.3129519691746815,
+ "MDE_in_pips_at_price_0.75": 23.471397688101106,
+ "mean_cost_pips_incl_swap": 5.6,
+ "dev_pair_events_2023_24": 54,
+ "dev_mde_note": "dev sample is ~ 40-50 pair-events / ~ 30 dates: directional confirmation only, no power for significance"
+}

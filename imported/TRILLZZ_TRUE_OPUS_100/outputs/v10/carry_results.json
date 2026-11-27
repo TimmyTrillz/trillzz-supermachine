@@ -1,0 +1,1113 @@
+{
+ "months": 273,
+ "first_hold": "1999-12-31",
+ "last_exit": "2022-09-30",
+ "full": {
+  "TR_theoretical": {
+   "n": 273,
+   "mean_pct_month": 0.2865381996481984,
+   "ann_mean_pct": 3.4384583957783805,
+   "ann_sd_pct": 7.710328725705448,
+   "sharpe_ann": 0.44595483773796973,
+   "worst_month_pct": -11.948644107428253,
+   "max_drawdown_pct": 26.838463630743803,
+   "skew": -0.7384521996186193,
+   "naive_t": 2.127069008898912,
+   "block_boot_p_one_sided": 0.024697530246975304
+  },
+  "A_spot": {
+   "n": 273,
+   "mean_pct_month": 0.15350204630382597,
+   "ann_mean_pct": 1.8420245556459116,
+   "ann_sd_pct": 7.726111389037652,
+   "sharpe_ann": 0.23841548003818647,
+   "worst_month_pct": -12.261829038935101,
+   "max_drawdown_pct": 30.602233372381495,
+   "skew": -0.7954205192082009,
+   "naive_t": 1.1371693631653266,
+   "block_boot_p_one_sided": 0.14558544145585442
+  },
+  "B_gross_diff": {
+   "n": 273,
+   "mean_pct_month": 0.13303615334437252,
+   "ann_mean_pct": 1.5964338401324702,
+   "ann_sd_pct": 0.2344324853485365,
+   "sharpe_ann": 6.809780810705534,
+   "worst_month_pct": 0.015342465753424657,
+   "max_drawdown_pct": 0.0,
+   "skew": 0.5568965684240005,
+   "naive_t": 32.480584341944386,
+   "block_boot_p_one_sided": 9.999000099990002e-05
+  },
+  "E_S0_proxy": {
+   "n": 273,
+   "mean_pct_month": 0.26394439719750623,
+   "ann_mean_pct": 3.1673327663700745,
+   "ann_sd_pct": 7.708306369125559,
+   "sharpe_ann": 0.4108986610932255,
+   "worst_month_pct": -11.970223617417716,
+   "max_drawdown_pct": 26.98861468025179,
+   "skew": -0.738532948047109,
+   "naive_t": 1.9598617031328185,
+   "block_boot_p_one_sided": 0.0342965703429657
+  },
+  "E_S1_markup": {
+   "n": 273,
+   "mean_pct_month": 0.18307731907015393,
+   "ann_mean_pct": 2.196927828841847,
+   "ann_sd_pct": 7.708257354875352,
+   "sharpe_ann": 0.28500966271609035,
+   "worst_month_pct": -12.055155124267031,
+   "max_drawdown_pct": 27.956910627370878,
+   "skew": -0.738695200268059,
+   "naive_t": 1.3594094502375011,
+   "block_boot_p_one_sided": 0.10628937106289371
+  },
+  "E_S2_nocredit": {
+   "n": 273,
+   "mean_pct_month": 0.09047470478945743,
+   "ann_mean_pct": 1.085696457473489,
+   "ann_sd_pct": 7.723988881850222,
+   "sharpe_ann": 0.14056162872329495,
+   "worst_month_pct": -12.325874302349222,
+   "max_drawdown_pct": 32.5488283232914,
+   "skew": -0.7956180254119651,
+   "naive_t": 0.670436239270826,
+   "block_boot_p_one_sided": 0.2702729727027297
+  },
+  "E_S3_conservative": {
+   "n": 273,
+   "mean_pct_month": -0.03046806230651012,
+   "ann_mean_pct": -0.3656167476781214,
+   "ann_sd_pct": 7.709113610966021,
+   "sharpe_ann": -0.04742656109750941,
+   "worst_month_pct": -12.439640754969082,
+   "max_drawdown_pct": 41.912538107971756,
+   "skew": -0.7948406032625434,
+   "naive_t": -0.22621027909655053,
+   "block_boot_p_one_sided": 0.5904409559044096
+  },
+  "carry_minus_control": {
+   "n": 273,
+   "mean_pct_month": 0.01663867749617925,
+   "ann_mean_pct": 0.19966412995415103,
+   "ann_sd_pct": 2.1010344416338715,
+   "sharpe_ann": 0.0950313455113482,
+   "worst_month_pct": -2.359919377008507,
+   "max_drawdown_pct": 7.171337225789243,
+   "skew": -0.1072855793580452,
+   "naive_t": 0.45327062923336675,
+   "block_boot_p_one_sided": 0.31156884311568844
+  },
+  "USD_matched_control": {
+   "n": 273,
+   "mean_pct_month": 0.2698995221520192,
+   "ann_mean_pct": 3.2387942658242297,
+   "ann_sd_pct": 7.356991405212182,
+   "sharpe_ann": 0.44023352583090586,
+   "worst_month_pct": -11.948644107428251,
+   "max_drawdown_pct": 26.838463630743824,
+   "skew": -0.7783879144210006,
+   "naive_t": 2.099780090340503,
+   "block_boot_p_one_sided": 0.0287971202879712
+  },
+  "EW_long_foreign_TR": {
+   "n": 273,
+   "mean_pct_month": 0.09663102478838957,
+   "ann_mean_pct": 1.1595722974606748,
+   "ann_sd_pct": 9.38156111601857,
+   "sharpe_ann": 0.12360120912933777,
+   "worst_month_pct": -11.948644107428251,
+   "max_drawdown_pct": 32.28938248695074,
+   "skew": -0.2888296113855272,
+   "naive_t": 0.5895401936550467,
+   "block_boot_p_one_sided": 0.31716828317168283
+  },
+  "EW_long_foreign_spot": {
+   "n": 273,
+   "mean_pct_month": 0.018413477495499844,
+   "ann_mean_pct": 0.22096172994599814,
+   "ann_sd_pct": 9.355493102593055,
+   "sharpe_ann": 0.023618394832096486,
+   "worst_month_pct": -12.261829038935101,
+   "max_drawdown_pct": 34.4983913008947,
+   "skew": -0.330149950206941,
+   "naive_t": 0.11265256352440119,
+   "block_boot_p_one_sided": 0.46795320467953205
+  },
+  "long_USD_TR": {
+   "n": 273,
+   "mean_pct_month": -0.09663102478838957,
+   "ann_mean_pct": -1.1595722974606748,
+   "ann_sd_pct": 9.38156111601857,
+   "sharpe_ann": -0.12360120912933777,
+   "worst_month_pct": -9.361005844394674,
+   "max_drawdown_pct": 59.3451438678781,
+   "skew": 0.2888296113855272,
+   "naive_t": -0.5895401936550467,
+   "block_boot_p_one_sided": 0.682931706829317
+  },
+  "AUD_long_TR": {
+   "n": 273,
+   "mean_pct_month": 0.212772299469032,
+   "ann_mean_pct": 2.553267593628384,
+   "ann_sd_pct": 12.153881864227332,
+   "sharpe_ann": 0.21007836197120258,
+   "worst_month_pct": -16.402265542676496,
+   "max_drawdown_pct": 36.79526754459545,
+   "skew": -0.37879906648029454,
+   "naive_t": 1.002009924268945,
+   "block_boot_p_one_sided": 0.18788121187881213
+  },
+  "NZD_long_TR": {
+   "n": 273,
+   "mean_pct_month": 0.2780126675112228,
+   "ann_mean_pct": 3.3361520101346733,
+   "ann_sd_pct": 12.896365331040249,
+   "sharpe_ann": 0.25868932249498955,
+   "worst_month_pct": -12.612099432807089,
+   "max_drawdown_pct": 33.57756788078591,
+   "skew": -0.21014785576126946,
+   "naive_t": 1.233869428579805,
+   "block_boot_p_one_sided": 0.13538646135386462
+  },
+  "AUD_long_spot": {
+   "n": 273,
+   "mean_pct_month": 0.054741038492565286,
+   "ann_mean_pct": 0.6568924619107834,
+   "ann_sd_pct": 12.115522602244944,
+   "sharpe_ann": 0.05421907774651542,
+   "worst_month_pct": -16.826923076923073,
+   "max_drawdown_pct": 44.19598218343782,
+   "skew": -0.4248685657065725,
+   "naive_t": 0.25860851863537104,
+   "block_boot_p_one_sided": 0.406959304069593
+  },
+  "NZD_long_spot": {
+   "n": 273,
+   "mean_pct_month": 0.09680814144368322,
+   "ann_mean_pct": 1.1616976973241986,
+   "ann_sd_pct": 12.874652188377475,
+   "sharpe_ann": 0.09023138492027885,
+   "worst_month_pct": -13.079222720478324,
+   "max_drawdown_pct": 37.336489348448964,
+   "skew": -0.23058592115700316,
+   "naive_t": 0.4303762763679792,
+   "block_boot_p_one_sided": 0.35726427357264273
+  },
+  "zero_carry_spot_same_signs": {
+   "n": 273,
+   "mean_pct_month": 0.15350204630382597,
+   "ann_mean_pct": 1.8420245556459116,
+   "ann_sd_pct": 7.726111389037652,
+   "sharpe_ann": 0.23841548003818647,
+   "worst_month_pct": -12.261829038935101,
+   "max_drawdown_pct": 30.602233372381495,
+   "skew": -0.7954205192082009,
+   "naive_t": 1.1371693631653266,
+   "block_boot_p_one_sided": 0.14558544145585442
+  }
+ },
+ "eras": {
+  "2000-2007 pre-crisis": {
+   "TR_theoretical": {
+    "n": 96,
+    "mean_pct_month": 0.5623029183368027,
+    "ann_mean_pct": 6.747635020041631,
+    "ann_sd_pct": 5.896775029941381,
+    "sharpe_ann": 1.1442924286207183,
+    "worst_month_pct": -4.652616792592375,
+    "max_drawdown_pct": 7.6739690846372,
+    "skew": -0.41587219639583023,
+    "naive_t": 3.236547743752533,
+    "block_boot_p_one_sided": 0.0059994000599940004
+   },
+   "A_spot": {
+    "n": 96,
+    "mean_pct_month": 0.39542756160164283,
+    "ann_mean_pct": 4.7451307392197135,
+    "ann_sd_pct": 5.865009998151587,
+    "sharpe_ann": 0.809057570356263,
+    "worst_month_pct": -4.72213734053758,
+    "max_drawdown_pct": 8.871413009355534,
+    "skew": -0.41440946040149834,
+    "naive_t": 2.2883603774769035
+   },
+   "B_gross_diff": {
+    "n": 96,
+    "mean_pct_month": 0.16687535673515985,
+    "ann_mean_pct": 2.0025042808219182,
+    "ann_sd_pct": 0.19970221711259542,
+    "sharpe_ann": 10.027451421297306,
+    "worst_month_pct": 0.05753424657534247,
+    "max_drawdown_pct": 0.0,
+    "skew": -0.11406350590292348,
+    "naive_t": 28.36191559207203
+   },
+   "E_S0_proxy": {
+    "n": 96,
+    "mean_pct_month": 0.5386762583301367,
+    "ann_mean_pct": 6.4641150999616395,
+    "ann_sd_pct": 5.893952521538333,
+    "sharpe_ann": 1.0967368801054562,
+    "worst_month_pct": -4.67116538021186,
+    "max_drawdown_pct": 7.781436589444857,
+    "skew": -0.41601936176537285,
+    "naive_t": 3.1020403403997827
+   },
+   "E_S1_markup": {
+    "n": 96,
+    "mean_pct_month": 0.46200673778219153,
+    "ann_mean_pct": 5.544080853386299,
+    "ann_sd_pct": 5.8907214771447025,
+    "sharpe_ann": 0.94115481013602,
+    "worst_month_pct": -4.73075442130775,
+    "max_drawdown_pct": 8.089195491975632,
+    "skew": -0.4112171747789834,
+    "naive_t": 2.6619877935740694,
+    "block_boot_p_one_sided": 0.020097990200979902
+   },
+   "E_S2_nocredit": {
+    "n": 96,
+    "mean_pct_month": 0.3334661413210039,
+    "ann_mean_pct": 4.001593695852047,
+    "ann_sd_pct": 5.860627137621876,
+    "sharpe_ann": 0.6827927458759665,
+    "worst_month_pct": -4.77048044870501,
+    "max_drawdown_pct": 9.677406297321145,
+    "skew": -0.4120333293541828,
+    "naive_t": 1.9312295230155159
+   },
+   "E_S3_conservative": {
+    "n": 96,
+    "mean_pct_month": 0.20318178891767716,
+    "ann_mean_pct": 2.438181467012126,
+    "ann_sd_pct": 5.8433375344804475,
+    "sharpe_ann": 0.4172583652107842,
+    "worst_month_pct": -4.876781710203185,
+    "max_drawdown_pct": 12.201628836375711,
+    "skew": -0.41369025379048324,
+    "naive_t": 1.180184878189434
+   },
+   "carry_minus_control": {
+    "n": 96,
+    "mean_pct_month": 0.053790073458292335,
+    "ann_mean_pct": 0.645480881499508,
+    "ann_sd_pct": 2.0677414871532154,
+    "sharpe_ann": 0.31216710865930364,
+    "worst_month_pct": -2.359919377008507,
+    "max_drawdown_pct": 4.519996366687717,
+    "skew": -0.7623388622614488,
+    "naive_t": 0.8829419175855656,
+    "block_boot_p_one_sided": 0.15408459154084592
+   },
+   "USD_matched_control": {
+    "n": 96,
+    "mean_pct_month": 0.5085128448785103,
+    "ann_mean_pct": 6.102154138542124,
+    "ann_sd_pct": 5.439161301298938,
+    "sharpe_ann": 1.1218924757912316,
+    "worst_month_pct": -5.006141480074781,
+    "max_drawdown_pct": 7.894860186849472,
+    "skew": -0.15986018467677993,
+    "naive_t": 3.173191109576578
+   },
+   "EW_long_foreign_TR": {
+    "n": 96,
+    "mean_pct_month": 0.51215701179841,
+    "ann_mean_pct": 6.14588414158092,
+    "ann_sd_pct": 8.255395896569874,
+    "sharpe_ann": 0.7444687351862241,
+    "worst_month_pct": -4.87739540591972,
+    "max_drawdown_pct": 16.916794453595095,
+    "skew": -0.002431704290556631,
+    "naive_t": 2.1056755641262046
+   },
+   "EW_long_foreign_spot": {
+    "n": 96,
+    "mean_pct_month": 0.41254763679841017,
+    "ann_mean_pct": 4.950571641580922,
+    "ann_sd_pct": 8.161298243767465,
+    "sharpe_ann": 0.6065911934245904,
+    "worst_month_pct": -4.87225841961835,
+    "max_drawdown_pct": 16.051661766857695,
+    "skew": 0.029739551399468645,
+    "naive_t": 1.7156989851142745
+   },
+   "long_USD_TR": {
+    "n": 96,
+    "mean_pct_month": -0.51215701179841,
+    "ann_mean_pct": -6.14588414158092,
+    "ann_sd_pct": 8.255395896569874,
+    "sharpe_ann": -0.7444687351862241,
+    "worst_month_pct": -6.674855306766375,
+    "max_drawdown_pct": 50.01905665655666,
+    "skew": 0.002431704290556631,
+    "naive_t": -2.1056755641262046
+   },
+   "AUD_long_TR": {
+    "n": 96,
+    "mean_pct_month": 0.566203057348588,
+    "ann_mean_pct": 6.794436688183056,
+    "ann_sd_pct": 10.67923764459006,
+    "sharpe_ann": 0.6362286255166363,
+    "worst_month_pct": -6.972592298696973,
+    "max_drawdown_pct": 23.760108126591007,
+    "skew": -0.16294924662917398,
+    "naive_t": 1.79952630195124
+   },
+   "NZD_long_TR": {
+    "n": 96,
+    "mean_pct_month": 0.7783879119135878,
+    "ann_mean_pct": 9.340654942963054,
+    "ann_sd_pct": 11.560159202412034,
+    "sharpe_ann": 0.8080040057765051,
+    "worst_month_pct": -8.68882181127318,
+    "max_drawdown_pct": 20.13661832105885,
+    "skew": -0.45594320754918405,
+    "naive_t": 2.2853804468418444
+   },
+   "AUD_long_spot": {
+    "n": 96,
+    "mean_pct_month": 0.40122018063625914,
+    "ann_mean_pct": 4.814642167635109,
+    "ann_sd_pct": 10.590994029051622,
+    "sharpe_ann": 0.45459776055281564,
+    "worst_month_pct": -6.9931402439024515,
+    "max_drawdown_pct": 23.51927295518651,
+    "skew": -0.13131013704966885,
+    "naive_t": 1.2857966367964573
+   },
+   "NZD_long_spot": {
+    "n": 96,
+    "mean_pct_month": 0.5399461310916703,
+    "ann_mean_pct": 6.479353573100044,
+    "ann_sd_pct": 11.47094069013131,
+    "sharpe_ann": 0.5648493657258962,
+    "worst_month_pct": -8.943616331821126,
+    "max_drawdown_pct": 20.1209677419355,
+    "skew": -0.4290674381171462,
+    "naive_t": 1.5976352674148055
+   },
+   "zero_carry_spot_same_signs": {
+    "n": 96,
+    "mean_pct_month": 0.39542756160164283,
+    "ann_mean_pct": 4.7451307392197135,
+    "ann_sd_pct": 5.865009998151587,
+    "sharpe_ann": 0.809057570356263,
+    "worst_month_pct": -4.72213734053758,
+    "max_drawdown_pct": 8.871413009355534,
+    "skew": -0.41440946040149834,
+    "naive_t": 2.2883603774769035
+   }
+  },
+  "2008-2014 crisis and unwind": {
+   "TR_theoretical": {
+    "n": 84,
+    "mean_pct_month": 0.024077297878491933,
+    "ann_mean_pct": 0.2889275745419032,
+    "ann_sd_pct": 11.236816949383392,
+    "sharpe_ann": 0.02571258176077681,
+    "worst_month_pct": -11.948644107428253,
+    "max_drawdown_pct": 26.838463630743814,
+    "skew": -0.5253254453554055,
+    "naive_t": 0.06802909690443074,
+    "block_boot_p_one_sided": 0.4801519848015198
+   },
+   "A_spot": {
+    "n": 84,
+    "mean_pct_month": -0.13594064080383017,
+    "ann_mean_pct": -1.631287689645962,
+    "ann_sd_pct": 11.29674174770043,
+    "sharpe_ann": -0.14440337984870968,
+    "worst_month_pct": -12.261829038935101,
+    "max_drawdown_pct": 29.19873511923665,
+    "skew": -0.5524743911253076,
+    "naive_t": -0.38205543155688176
+   },
+   "B_gross_diff": {
+    "n": 84,
+    "mean_pct_month": 0.1600179386823223,
+    "ann_mean_pct": 1.9202152641878678,
+    "ann_sd_pct": 0.20794178346527628,
+    "sharpe_ann": 9.23438874183033,
+    "worst_month_pct": 0.10068493150684932,
+    "max_drawdown_pct": 0.0,
+    "skew": 1.7382576052797356,
+    "naive_t": 24.431896120577694
+   },
+   "E_S0_proxy": {
+    "n": 84,
+    "mean_pct_month": 0.0039269470227890945,
+    "ann_mean_pct": 0.04712336427346914,
+    "ann_sd_pct": 11.235271220426188,
+    "sharpe_ann": 0.0041942346872585416,
+    "worst_month_pct": -11.970223617417716,
+    "max_drawdown_pct": 26.976595314762385,
+    "skew": -0.5267305508788096,
+    "naive_t": 0.01109690192272687
+   },
+   "E_S1_markup": {
+    "n": 84,
+    "mean_pct_month": -0.0791862297547711,
+    "ann_mean_pct": -0.9502347570572532,
+    "ann_sd_pct": 11.234845176837306,
+    "sharpe_ann": -0.08457924805375479,
+    "worst_month_pct": -12.055155124267031,
+    "max_drawdown_pct": 27.50822152467358,
+    "skew": -0.526546076274928,
+    "naive_t": -0.22377565642707897,
+    "block_boot_p_one_sided": 0.5951404859514049
+   },
+   "E_S2_nocredit": {
+    "n": 84,
+    "mean_pct_month": -0.1976475800483133,
+    "ann_mean_pct": -2.3717709605797594,
+    "ann_sd_pct": 11.295009445190448,
+    "sharpe_ann": -0.2099839731953202,
+    "worst_month_pct": -12.325874302349222,
+    "max_drawdown_pct": 29.737743762836246,
+    "skew": -0.553779519161318,
+    "naive_t": -0.5555653723840702
+   },
+   "E_S3_conservative": {
+    "n": 84,
+    "mean_pct_month": -0.29963750372907494,
+    "ann_mean_pct": -3.5956500447488993,
+    "ann_sd_pct": 11.284026923188017,
+    "sharpe_ann": -0.3186495449917837,
+    "worst_month_pct": -12.439640754969082,
+    "max_drawdown_pct": 30.672114554088502,
+    "skew": -0.5628183677843887,
+    "naive_t": -0.843067451432147
+   },
+   "carry_minus_control": {
+    "n": 84,
+    "mean_pct_month": -0.0169023379234292,
+    "ann_mean_pct": -0.2028280550811504,
+    "ann_sd_pct": 1.3976617515910545,
+    "sharpe_ann": -0.14511955761131565,
+    "worst_month_pct": -1.513534588531464,
+    "max_drawdown_pct": 5.5820782293455,
+    "skew": -0.3544467581307342,
+    "naive_t": -0.3839502598112518,
+    "block_boot_p_one_sided": 0.6415358464153584
+   },
+   "USD_matched_control": {
+    "n": 84,
+    "mean_pct_month": 0.040979635801921134,
+    "ann_mean_pct": 0.4917556296230536,
+    "ann_sd_pct": 11.08176395180641,
+    "sharpe_ann": 0.044375212444666245,
+    "worst_month_pct": -11.948644107428251,
+    "max_drawdown_pct": 26.838463630743803,
+    "skew": -0.5658013141994149,
+    "naive_t": 0.11740577650424545
+   },
+   "EW_long_foreign_TR": {
+    "n": 84,
+    "mean_pct_month": 0.0002782750292018445,
+    "ann_mean_pct": 0.0033393003504221335,
+    "ann_sd_pct": 11.789116313728911,
+    "sharpe_ann": 0.00028325281230225715,
+    "worst_month_pct": -11.948644107428251,
+    "max_drawdown_pct": 26.838463630743824,
+    "skew": -0.49435385182636593,
+    "naive_t": 0.0007494164995114292
+   },
+   "EW_long_foreign_spot": {
+    "n": 84,
+    "mean_pct_month": -0.15709411570791482,
+    "ann_mean_pct": -1.885129388494978,
+    "ann_sd_pct": 11.842511821702997,
+    "sharpe_ann": -0.15918323890040156,
+    "worst_month_pct": -12.261829038935101,
+    "max_drawdown_pct": 28.791583811917178,
+    "skew": -0.5169750991769697,
+    "naive_t": -0.42115926302024537
+   },
+   "long_USD_TR": {
+    "n": 84,
+    "mean_pct_month": -0.0002782750292018445,
+    "ann_mean_pct": -0.0033393003504221335,
+    "ann_sd_pct": 11.789116313728911,
+    "sharpe_ann": -0.00028325281230225715,
+    "worst_month_pct": -9.361005844394674,
+    "max_drawdown_pct": 36.56514859592335,
+    "skew": 0.49435385182636593,
+    "naive_t": -0.0007494164995114292
+   },
+   "AUD_long_TR": {
+    "n": 84,
+    "mean_pct_month": 0.22826255123897699,
+    "ann_mean_pct": 2.739150614867724,
+    "ann_sd_pct": 15.405697244473506,
+    "sharpe_ann": 0.1778011453425349,
+    "worst_month_pct": -16.402265542676496,
+    "max_drawdown_pct": 31.250971000835815,
+    "skew": -0.6263459708696612,
+    "naive_t": 0.4704176133987975
+   },
+   "NZD_long_TR": {
+    "n": 84,
+    "mean_pct_month": 0.25528209245065575,
+    "ann_mean_pct": 3.0633851094078692,
+    "ann_sd_pct": 15.61408052523845,
+    "sharpe_ann": 0.19619375629940186,
+    "worst_month_pct": -12.612099432807089,
+    "max_drawdown_pct": 33.57756788078593,
+    "skew": -0.16675479214845076,
+    "naive_t": 0.5190798879518292
+   },
+   "AUD_long_spot": {
+    "n": 84,
+    "mean_pct_month": -0.07133382840877267,
+    "ann_mean_pct": -0.8560059409052722,
+    "ann_sd_pct": 15.43143735585758,
+    "sharpe_ann": -0.05547156244524058,
+    "worst_month_pct": -16.826923076923073,
+    "max_drawdown_pct": 33.27755699644427,
+    "skew": -0.6480873585893495,
+    "naive_t": -0.14676395906629658
+   },
+   "NZD_long_spot": {
+    "n": 84,
+    "mean_pct_month": 0.002407826305841909,
+    "ann_mean_pct": 0.02889391567010291,
+    "ann_sd_pct": 15.703569099138564,
+    "sharpe_ann": 0.001839958514379251,
+    "worst_month_pct": -13.079222720478324,
+    "max_drawdown_pct": 37.336489348449,
+    "skew": -0.18414853686228677,
+    "naive_t": 0.00486807265172336
+   },
+   "zero_carry_spot_same_signs": {
+    "n": 84,
+    "mean_pct_month": -0.13594064080383017,
+    "ann_mean_pct": -1.631287689645962,
+    "ann_sd_pct": 11.29674174770043,
+    "sharpe_ann": -0.14440337984870968,
+    "worst_month_pct": -12.261829038935101,
+    "max_drawdown_pct": 29.19873511923665,
+    "skew": -0.5524743911253076,
+    "naive_t": -0.38205543155688176
+   }
+  },
+  "2015-2022Q3": {
+   "TR_theoretical": {
+    "n": 92,
+    "mean_pct_month": 0.21008921123146373,
+    "ann_mean_pct": 2.521070534777565,
+    "ann_sd_pct": 4.851337597427436,
+    "sharpe_ann": 0.5196650375588037,
+    "worst_month_pct": -3.2713885363627604,
+    "max_drawdown_pct": 6.565273058178212,
+    "skew": -0.14723953779134427,
+    "naive_t": 1.4388873339033919,
+    "block_boot_p_one_sided": 0.048595140485951406
+   },
+   "A_spot": {
+    "n": 92,
+    "mean_pct_month": 0.13659159360192233,
+    "ann_mean_pct": 1.639099123223068,
+    "ann_sd_pct": 4.849784215975616,
+    "sharpe_ann": 0.33797361907850065,
+    "worst_month_pct": -3.3700186733490622,
+    "max_drawdown_pct": 8.962212105968248,
+    "skew": -0.18458053997358398,
+    "naive_t": 0.9358065764247523
+   },
+   "B_gross_diff": {
+    "n": 92,
+    "mean_pct_month": 0.07349761762954138,
+    "ann_mean_pct": 0.8819714115544964,
+    "ann_sd_pct": 0.13209181300616932,
+    "sharpe_ann": 6.676957424403767,
+    "worst_month_pct": 0.015342465753424657,
+    "max_drawdown_pct": 0.0,
+    "skew": -0.17448303699743023,
+    "naive_t": 18.48765795774678
+   },
+   "E_S0_proxy": {
+    "n": 92,
+    "mean_pct_month": 0.1863526345086379,
+    "ann_mean_pct": 2.2362316141036547,
+    "ann_sd_pct": 4.850624833500431,
+    "sharpe_ann": 0.46101928944479675,
+    "worst_month_pct": -3.2964646188181588,
+    "max_drawdown_pct": 7.0620790577653025,
+    "skew": -0.1481729737516231,
+    "naive_t": 1.2765046103225612
+   },
+   "E_S1_markup": {
+    "n": 92,
+    "mean_pct_month": 0.10296966845741701,
+    "ann_mean_pct": 1.235636021489004,
+    "ann_sd_pct": 4.849300925828024,
+    "sharpe_ann": 0.2548070413423596,
+    "worst_month_pct": -3.3841358516948716,
+    "max_drawdown_pct": 9.630814162360391,
+    "skew": -0.14906524116781938,
+    "naive_t": 0.7055287500179989,
+    "block_boot_p_one_sided": 0.201979802019798
+   },
+   "E_S2_nocredit": {
+    "n": 92,
+    "mean_pct_month": 0.07116353385348612,
+    "ann_mean_pct": 0.8539624062418334,
+    "ann_sd_pct": 4.848428559661053,
+    "sharpe_ann": 0.17613179110171986,
+    "worst_month_pct": -3.438930372242817,
+    "max_drawdown_pct": 11.01416610315603,
+    "skew": -0.1860104482099781,
+    "naive_t": 0.48768684632801595
+   },
+   "E_S3_conservative": {
+    "n": 92,
+    "mean_pct_month": -0.05713198136504147,
+    "ann_mean_pct": -0.6855837763804976,
+    "ann_sd_pct": 4.841575577831166,
+    "sharpe_ann": -0.1416034440357971,
+    "worst_month_pct": -3.5837790794421327,
+    "max_drawdown_pct": 15.415676826533053,
+    "skew": -0.19438637362185024,
+    "naive_t": -0.3920821824330455
+   },
+   "carry_minus_control": {
+    "n": 92,
+    "mean_pct_month": 0.00041162625117663066,
+    "ann_mean_pct": 0.004939515014119568,
+    "ann_sd_pct": 2.615956314748375,
+    "sharpe_ann": 0.0018882253446937593,
+    "worst_month_pct": -2.231810157704558,
+    "max_drawdown_pct": 6.05711687362569,
+    "skew": 0.26971015694743394,
+    "naive_t": 0.005228259235599963,
+    "block_boot_p_one_sided": 0.4894510548945106
+   },
+   "USD_matched_control": {
+    "n": 92,
+    "mean_pct_month": 0.20967758498028705,
+    "ann_mean_pct": 2.5161310197634443,
+    "ann_sd_pct": 4.133284779950795,
+    "sharpe_ann": 0.6087485265879496,
+    "worst_month_pct": -3.2713885363627604,
+    "max_drawdown_pct": 5.259657508226034,
+    "skew": 0.07763759217066471,
+    "naive_t": 1.6855483458238936
+   },
+   "EW_long_foreign_TR": {
+    "n": 92,
+    "mean_pct_month": -0.21702789329399944,
+    "ann_mean_pct": -2.604334719527993,
+    "ann_sd_pct": 7.7807141295883815,
+    "sharpe_ann": -0.3347166694666584,
+    "worst_month_pct": -5.435934783075753,
+    "max_drawdown_pct": 23.580994566203294,
+    "skew": 0.127039115993934,
+    "naive_t": -0.9267884913027353
+   },
+   "EW_long_foreign_spot": {
+    "n": 92,
+    "mean_pct_month": -0.20254047518798393,
+    "ann_mean_pct": -2.4304857022558073,
+    "ann_sd_pct": 7.762362985527658,
+    "sharpe_ann": -0.3131115752751147,
+    "worst_month_pct": -5.387306993576671,
+    "max_drawdown_pct": 21.29469097611728,
+    "skew": 0.12477252961050703,
+    "naive_t": -0.8669666943120454
+   },
+   "long_USD_TR": {
+    "n": 92,
+    "mean_pct_month": 0.21702789329399944,
+    "ann_mean_pct": 2.604334719527993,
+    "ann_sd_pct": 7.7807141295883815,
+    "sharpe_ann": 0.3347166694666584,
+    "worst_month_pct": -5.151560697210316,
+    "max_drawdown_pct": 15.77083692772222,
+    "skew": -0.127039115993934,
+    "naive_t": 0.9267884913027353
+   },
+   "AUD_long_TR": {
+    "n": 92,
+    "mean_pct_month": -0.13790032246654144,
+    "ann_mean_pct": -1.654803869598497,
+    "ann_sd_pct": 10.087581516899473,
+    "sharpe_ann": -0.16404366763492773,
+    "worst_month_pct": -6.291330119828091,
+    "max_drawdown_pct": 25.018045131631894,
+    "skew": 0.18658191107204425,
+    "naive_t": -0.45421634804563066
+   },
+   "NZD_long_TR": {
+    "n": 92,
+    "mean_pct_month": -0.1615246575028634,
+    "ann_mean_pct": -1.938295890034361,
+    "ann_sd_pct": 11.200701815448731,
+    "sharpe_ann": -0.17305128928268923,
+    "worst_month_pct": -7.9994775946134205,
+    "max_drawdown_pct": 24.654159008613064,
+    "skew": -0.028776064542746227,
+    "naive_t": -0.4791573230214417
+   },
+   "AUD_long_spot": {
+    "n": 92,
+    "mean_pct_month": -0.16160193056660105,
+    "ann_mean_pct": -1.9392231667992126,
+    "ann_sd_pct": 10.058631470654596,
+    "sharpe_ann": -0.19279194912914047,
+    "worst_month_pct": -6.248179434896583,
+    "max_drawdown_pct": 23.918701202131597,
+    "skew": 0.18944020720030252,
+    "naive_t": -0.5338167350715353
+   },
+   "NZD_long_spot": {
+    "n": 92,
+    "mean_pct_month": -0.21999696244628217,
+    "ann_mean_pct": -2.639963549355386,
+    "ann_sd_pct": 11.199015170064706,
+    "sharpe_ann": -0.23573175937935015,
+    "worst_month_pct": -8.05084745762712,
+    "max_drawdown_pct": 25.67514161507044,
+    "skew": -0.04343148095957889,
+    "naive_t": -0.6527116859027239
+   },
+   "zero_carry_spot_same_signs": {
+    "n": 92,
+    "mean_pct_month": 0.13659159360192233,
+    "ann_mean_pct": 1.639099123223068,
+    "ann_sd_pct": 4.849784215975616,
+    "sharpe_ann": 0.33797361907850065,
+    "worst_month_pct": -3.3700186733490622,
+    "max_drawdown_pct": 8.962212105968248,
+    "skew": -0.18458053997358398,
+    "naive_t": 0.9358065764247523
+   }
+  }
+ },
+ "crash_episodes_cum_pct": {
+  "GFC carry crash 2008-08..2009-02": {
+   "TR_theoretical": -15.278580177523205,
+   "E_S1_markup": -15.933719615743092,
+   "EW_long_foreign_TR": -15.278580177523205,
+   "AUD_long_TR": -16.95676746108916
+  },
+  "Covid 2020-02..2020-03": {
+   "TR_theoretical": 5.508359171478006,
+   "E_S1_markup": 5.2801616194538825,
+   "EW_long_foreign_TR": -0.774100803033495,
+   "AUD_long_TR": 0.35929305296669156
+  },
+  "Aug 2011 risk-off": {
+   "TR_theoretical": -2.0999334448086993,
+   "E_S1_markup": -2.302943198783425,
+   "EW_long_foreign_TR": -2.0999334448086993,
+   "AUD_long_TR": -0.08659184596473413
+  }
+ },
+ "alpha_vs_AUD_NZD_EW": {
+  "alpha_pct_month": 0.2003769511196229,
+  "alpha_ann_pct": 2.4045234134354745,
+  "betas": [
+   0.20050596312548333,
+   0.0932774652204138,
+   0.18179271937734448
+  ],
+  "block_boot_p_one_sided": 0.0451954804519548
+ },
+ "alpha_vs_EW_only": {
+  "alpha_pct_month": 0.23481907456666712,
+  "alpha_ann_pct": 2.8178288948000056,
+  "betas": [
+   0.5352227733772875
+  ],
+  "block_boot_p_one_sided": 0.026997300269973004
+ },
+ "gates": {
+  "C1_theoretical_total_return_positive_Holm": true,
+  "C2_beyond_USD_exposure_Holm": false,
+  "C3_positive_in_ge_2_of_3_eras": true,
+  "C4_min_240_independent_months": true,
+  "C5_executable_S1_after_costs_positive_p_le_0.05": false,
+  "F_historical_broker_swaps_reconstructable": false
+ },
+ "project_wide_bonferroni_alpha": 0.002631578947368421,
+ "C1_passes_project_wide": false,
+ "decision": "RESEARCH_ONLY",
+ "dev_2023_24": {
+  "months": 24,
+  "first": "2022-12-30",
+  "last_exit": "2024-12-31",
+  "TR_theoretical": {
+   "n": 24,
+   "mean_pct_month": -0.044333546923674166,
+   "ann_mean_pct": -0.53200256308409,
+   "ann_sd_pct": 3.9914015198224138,
+   "sharpe_ann": -0.13328715751648057,
+   "worst_month_pct": -1.9915225956912845,
+   "max_drawdown_pct": 4.536189771080734,
+   "skew": 1.0977009338667614,
+   "naive_t": -0.18849650584996583
+  },
+  "A_spot": {
+   "n": 24,
+   "mean_pct_month": -0.10966031633006686,
+   "ann_mean_pct": -1.3159237959608023,
+   "ann_sd_pct": 3.993144791849474,
+   "sharpe_ann": -0.32954572512541325,
+   "worst_month_pct": -2.0934404039104626,
+   "max_drawdown_pct": 5.251577599288559,
+   "skew": 1.0604379865282672,
+   "naive_t": -0.4660480338944354
+  },
+  "B_gross_diff": {
+   "n": 24,
+   "mean_pct_month": 0.0653267694063927,
+   "ann_mean_pct": 0.7839212328767124,
+   "ann_sd_pct": 0.054752891190140575,
+   "sharpe_ann": 14.317439971423356,
+   "worst_month_pct": 0.04164383561643836,
+   "max_drawdown_pct": 0.0,
+   "skew": 0.7772458216034697,
+   "naive_t": 20.247917786049562
+  },
+  "E_S1_markup": {
+   "n": 24,
+   "mean_pct_month": -0.15379009888743694,
+   "ann_mean_pct": -1.8454811866492433,
+   "ann_sd_pct": 3.9964650700718236,
+   "sharpe_ann": -0.4617783852208363,
+   "worst_month_pct": -2.104739033442212,
+   "max_drawdown_pct": 5.895042663069184,
+   "skew": 1.1008856057875287,
+   "naive_t": -0.6530532551900542
+  },
+  "E_S3_conservative": {
+   "n": 24,
+   "mean_pct_month": -0.32102382654950395,
+   "ann_mean_pct": -3.8522859185940472,
+   "ann_sd_pct": 4.0067234077860645,
+   "sharpe_ann": -0.9614554154419778,
+   "worst_month_pct": -2.311174292050097,
+   "max_drawdown_pct": 8.767910596635609,
+   "skew": 1.0704043740598967,
+   "naive_t": -1.3597032881351032
+  },
+  "EW_long_foreign_TR": {
+   "n": 24,
+   "mean_pct_month": -0.2602293702011184,
+   "ann_mean_pct": -3.122752442413421,
+   "ann_sd_pct": 7.862568686747184,
+   "sharpe_ann": -0.39716695228074783,
+   "worst_month_pct": -4.159580492273609,
+   "max_drawdown_pct": 9.095795070542579,
+   "skew": 0.1174680922159655,
+   "naive_t": -0.5616788904418214
+  },
+  "carry_minus_control": {
+   "n": 24,
+   "mean_pct_month": -0.006283625151687405,
+   "ann_mean_pct": -0.07540350182024887,
+   "ann_sd_pct": 1.9270661994908578,
+   "sharpe_ann": -0.03912865154304035,
+   "worst_month_pct": -0.9485942857310131,
+   "max_drawdown_pct": 1.3732999935802015,
+   "skew": 0.3334292136621571,
+   "naive_t": -0.05533626968953859
+  },
+  "positions": [
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": -1,
+    "t0": "2022-12-30"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": -1,
+    "t0": "2023-01-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-02-28"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": -1,
+    "t0": "2023-03-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-04-28"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-05-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-06-30"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-07-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-08-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-09-29"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-10-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-11-30"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2023-12-29"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-01-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-02-29"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-03-29"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-04-30"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-05-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-06-28"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": 1,
+    "t0": "2024-07-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": -1,
+    "NZD": -1,
+    "t0": "2024-08-30"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": 1,
+    "NZD": 1,
+    "t0": "2024-09-30"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": 1,
+    "NZD": -1,
+    "t0": "2024-10-31"
+   },
+   {
+    "AUD": -1,
+    "EUR": -1,
+    "GBP": 1,
+    "NZD": 1,
+    "t0": "2024-11-29"
+   }
+  ]
+ },
+ "stop_feasibility_pretest": {
+  "single_leg_12.50": {
+   "stop_pips": 113,
+   "leg_months": 1059,
+   "stopped_share_daily_closes": 0.5552407932011332
+  },
+  "basket_share_6.25": {
+   "stop_pips": 55,
+   "leg_months": 1059,
+   "stopped_share_daily_closes": 0.7016052880075543
+  }
+ },
+ "account_scaling_P1_4x0.01": {
+  "notional_usd": 3463.16,
+  "TR_ann_usd": 119.07931577923856,
+  "E_S1_ann_usd": 76.0831257973193,
+  "E_S3_ann_usd": -12.66189295888963,
+  "worst_month_TR_usd": -413.80066327081227,
+  "max_drawdown_TR_usd": 929.4589370744671,
+  "gfc_crash_TR_usd": -529.1216772759126,
+  "swap_S3_minus_S0_usd_per_month": -10.19597453255929,
+  "P0_note": "4-leg basket needs ~$3,600 notional > $1,000: not executable under P0 without selecting currencies (forbidden)"
+ }
+}

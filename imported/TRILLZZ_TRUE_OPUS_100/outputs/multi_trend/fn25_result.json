@@ -1,0 +1,69 @@
+{
+ "preregistration_sha256": "f19e62e02f37525ef1f3f80635e3ea785d3c3d60d024d4144538f87d21c1dab6",
+ "S_req_breadth4": 0.15443816507748073,
+ "N_eff4": 1346.2483918564549,
+ "trades": 420,
+ "wins": 157,
+ "net_usd": 1907.94,
+ "net_pct_per_year": 0.55,
+ "gross_usd": 6131.19,
+ "carry_usd": 3349.54,
+ "max_drawdown_usd": -3323.86,
+ "years_positive": 8,
+ "by_year": {
+  "2011": 522.39,
+  "2012": -903.07,
+  "2013": 909.83,
+  "2014": 70.95,
+  "2015": 1268.77,
+  "2016": -1359.12,
+  "2017": 385.21,
+  "2018": 508.06,
+  "2019": -938.94,
+  "2020": -266.53,
+  "2021": -154.45,
+  "2022": 1255.72,
+  "2023": -1412.38,
+  "2024": 2021.5
+ },
+ "by_symbol": {
+  "USDJPY": 2815.32,
+  "US500": 1381.53,
+  "EURUSD": 616.63,
+  "US30": 460.88,
+  "XAUUSD": 399.78,
+  "DE40": 184.5,
+  "XAGUSD": 118.56,
+  "USDCHF": -156.61,
+  "USDCAD": -384.31,
+  "NZDUSD": -823.54,
+  "AUDUSD": -826.2,
+  "GBPUSD": -1878.6
+ },
+ "exit_reasons": {
+  "REBALANCE": 330,
+  "STOP": 64,
+  "TARGET": 22,
+  "END_OF_DATA": 4
+ },
+ "events": {
+  "UNAFFORDABLE_SKIPPED": 169,
+  "ENTRY_REJECTED:MAX_POSITIONS": 177
+ },
+ "limit_events": [],
+ "shutdown": null,
+ "challenge_phase1_by_start_month": {
+  "pass": 59,
+  "fail": 22,
+  "neither": 75,
+  "median_months_to_pass": 26,
+  "start_months": 156
+ },
+ "W": {
+  "W1_no_shutdown": true,
+  "W2_net_positive": true,
+  "W3_9_of_14_years": false,
+  "W4_avg_4pct_per_year": false
+ },
+ "WIN": false
+}

@@ -1,0 +1,33 @@
+{
+ "seal": "ed9539d8b7093aaefc0d7a414489fb0060673c9e03af439cdfcb1587ae4a02ad",
+ "valid_2018_2024": {
+  "trades": 1788,
+  "trades_per_month": 21.3,
+  "gross": 822.25,
+  "net": -701.99,
+  "z_twin": 2.305,
+  "annual_sharpe": -0.745,
+  "years_pos": 1,
+  "years": 7,
+  "by_year": {
+   "2018": -56.64,
+   "2019": -69.15,
+   "2020": -102.77,
+   "2021": 21.1,
+   "2022": -26.89,
+   "2023": -335.69,
+   "2024": -131.95
+  },
+  "twin_mc_p": 0.01,
+  "net_at_C14": -1533.33,
+  "pass6m_strategy": 0.117,
+  "pass6m_luck": 0.23
+ },
+ "criteria": {
+  "V1_net_pos": false,
+  "V2_twin_z": true,
+  "V3_years_4of7": false,
+  "V4_2x_luck": false
+ },
+ "WIN": false
+}

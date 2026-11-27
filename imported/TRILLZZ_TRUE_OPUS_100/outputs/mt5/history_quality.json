@@ -1,0 +1,3948 @@
+{
+ "files": 60,
+ "per_chunk": {
+  "AUDUSD_M15_2010.csv": {
+   "bars": 24713,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 7,
+   "intraweek_missing_bars": 25,
+   "intraweek_gap_examples": [
+    [
+     "2010-01-08T17:15:00",
+     "2010-01-08T19:45:00"
+    ],
+    [
+     "2010-01-08T19:45:00",
+     "2010-01-08T21:45:00"
+    ],
+    [
+     "2010-01-08T21:45:00",
+     "2010-01-08T22:30:00"
+    ],
+    [
+     "2010-01-13T23:15:00",
+     "2010-01-14T00:15:00"
+    ],
+    [
+     "2010-05-14T18:30:00",
+     "2010-05-14T19:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Mon 00:45",
+    "Mon 01:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 20.0,
+   "spread_points_p90": 30.0,
+   "spread_points_max": 50,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 2.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 37.30000000000011,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24713,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0137,
+   "sunday_bars": 0,
+   "first": "2010-01-04T00:00:00",
+   "last": "2010-12-31T22:45:00"
+  },
+  "AUDUSD_M15_2011.csv": {
+   "bars": 24714,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 12,
+   "intraweek_gap_examples": [
+    [
+     "2011-03-02T03:00:00",
+     "2011-03-02T05:15:00"
+    ],
+    [
+     "2011-06-30T00:15:00",
+     "2011-06-30T01:00:00"
+    ],
+    [
+     "2011-08-12T00:15:00",
+     "2011-08-12T01:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 08:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:30",
+    "Fri 21:30",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 17.0,
+   "spread_points_p90": 30.0,
+   "spread_points_max": 150,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.7,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 41.30000000000064,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24714,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0099,
+   "sunday_bars": 0,
+   "first": "2011-01-03T00:00:00",
+   "last": "2011-12-30T23:00:00"
+  },
+  "AUDUSD_M15_2012.csv": {
+   "bars": 24715,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 147,
+   "intraweek_gap_examples": [
+    [
+     "2012-12-24T19:00:00",
+     "2012-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 15.0,
+   "spread_points_p90": 30.0,
+   "spread_points_max": 161,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.5,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 26.285999999999067,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24715,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0136,
+   "sunday_bars": 0,
+   "first": "2012-01-02T00:00:00",
+   "last": "2012-12-31T18:45:00"
+  },
+  "AUDUSD_M15_2013.csv": {
+   "bars": 24596,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 148,
+   "intraweek_gap_examples": [
+    [
+     "2013-12-24T18:45:00",
+     "2013-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 5.0,
+   "spread_points_p90": 10.0,
+   "spread_points_max": 72,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 0.5,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 30.00000000000008,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24596,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0184,
+   "sunday_bars": 0,
+   "first": "2013-01-01T22:45:00",
+   "last": "2013-12-31T18:45:00"
+  },
+  "AUDUSD_M15_2014.csv": {
+   "bars": 24585,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 4,
+   "intraweek_missing_bars": 163,
+   "intraweek_gap_examples": [
+    [
+     "2014-05-01T03:00:00",
+     "2014-05-01T05:30:00"
+    ],
+    [
+     "2014-05-01T05:30:00",
+     "2014-05-01T06:45:00"
+    ],
+    [
+     "2014-12-24T19:45:00",
+     "2014-12-26T09:00:00"
+    ],
+    [
+     "2014-12-29T06:45:00",
+     "2014-12-29T07:30:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 4.0,
+   "spread_points_p90": 10.0,
+   "spread_points_max": 65,
+   "spread_zero_share": 0.02167988610941631,
+   "spread_pips_median": 0.4,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 24.715999999999813,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24585,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0188,
+   "sunday_bars": 0,
+   "first": "2014-01-01T23:00:00",
+   "last": "2014-12-31T19:45:00"
+  },
+  "AUDUSD_M15_2015.csv": {
+   "bars": 24776,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 1,
+   "intraweek_gap_examples": [
+    [
+     "2015-10-02T17:15:00",
+     "2015-10-02T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 18:45"
+   ],
+   "spread_points_median": 9.0,
+   "spread_points_p90": 16.0,
+   "spread_points_max": 64,
+   "spread_zero_share": 0.0016548272521795286,
+   "spread_pips_median": 0.9,
+   "open_vs_prev_close_jump_over_20pips": 5,
+   "bar_range_p99_pips": 28.9250000000002,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24776,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0112,
+   "sunday_bars": 0,
+   "first": "2015-01-02T09:00:00",
+   "last": "2015-12-31T20:00:00"
+  },
+  "AUDUSD_M15_2016.csv": {
+   "bars": 24916,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 8,
+   "intraweek_gap_examples": [
+    [
+     "2016-10-13T15:30:00",
+     "2016-10-13T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 9.0,
+   "spread_points_p90": 10.0,
+   "spread_points_max": 191,
+   "spread_zero_share": 0.007344678118478086,
+   "spread_pips_median": 0.9,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 26.1699999999994,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24916,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0056,
+   "sunday_bars": 0,
+   "first": "2016-01-04T00:00:00",
+   "last": "2016-12-30T23:45:00"
+  },
+  "AUDUSD_M15_2017.csv": {
+   "bars": 24812,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 14,
+   "intraweek_missing_bars": 15,
+   "intraweek_gap_examples": [
+    [
+     "2017-07-04T23:30:00",
+     "2017-07-05T00:00:00"
+    ],
+    [
+     "2017-07-17T23:45:00",
+     "2017-07-18T00:15:00"
+    ],
+    [
+     "2017-07-24T23:30:00",
+     "2017-07-25T00:00:00"
+    ],
+    [
+     "2017-08-08T23:30:00",
+     "2017-08-09T00:00:00"
+    ],
+    [
+     "2017-08-09T23:45:00",
+     "2017-08-10T00:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Tue 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 9.0,
+   "spread_points_p90": 9.0,
+   "spread_points_max": 213,
+   "spread_zero_share": 0.21304207641463807,
+   "spread_pips_median": 0.9,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 19.000000000000128,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24812,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0059,
+   "sunday_bars": 0,
+   "first": "2017-01-02T00:00:00",
+   "last": "2017-12-29T23:45:00"
+  },
+  "AUDUSD_M15_2018.csv": {
+   "bars": 24812,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 132,
+   "intraweek_gap_examples": [
+    [
+     "2018-12-24T20:45:00",
+     "2018-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 16.0,
+   "spread_points_max": 60,
+   "spread_zero_share": 0.00012090923746574239,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 17.800000000000036,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24812,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0097,
+   "sunday_bars": 0,
+   "first": "2018-01-02T00:00:00",
+   "last": "2018-12-31T22:45:00"
+  },
+  "AUDUSD_M15_2019.csv": {
+   "bars": 24785,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 131,
+   "intraweek_gap_examples": [
+    [
+     "2019-12-24T21:00:00",
+     "2019-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 8.0,
+   "spread_points_p90": 16.0,
+   "spread_points_max": 64,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 0.8,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 15.116000000000026,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24785,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0108,
+   "sunday_bars": 0,
+   "first": "2019-01-02T06:00:00",
+   "last": "2019-12-31T22:45:00"
+  },
+  "AUDUSD_M15_2020.csv": {
+   "bars": 24901,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 4,
+   "intraweek_gap_examples": [
+    [
+     "2020-12-31T20:45:00",
+     "2020-12-31T22:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 20:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 6.0,
+   "spread_points_max": 55,
+   "spread_zero_share": 0.08630175494960042,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 30.000000000000025,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24901,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.01,
+   "sunday_bars": 0,
+   "first": "2020-01-02T06:00:00",
+   "last": "2020-12-31T23:00:00"
+  },
+  "AUDUSD_M15_2021.csv": {
+   "bars": 24913,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 5,
+   "intraweek_missing_bars": 20,
+   "intraweek_gap_examples": [
+    [
+     "2021-05-31T15:30:00",
+     "2021-05-31T16:00:00"
+    ],
+    [
+     "2021-06-15T00:45:00",
+     "2021-06-15T01:45:00"
+    ],
+    [
+     "2021-06-16T15:30:00",
+     "2021-06-16T17:15:00"
+    ],
+    [
+     "2021-06-17T21:15:00",
+     "2021-06-17T22:30:00"
+    ],
+    [
+     "2021-06-18T16:30:00",
+     "2021-06-18T18:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:45",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 4.0,
+   "spread_points_max": 70,
+   "spread_zero_share": 0.09974711997752178,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 19.299999999999873,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24913,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0057,
+   "sunday_bars": 0,
+   "first": "2021-01-04T00:00:00",
+   "last": "2021-12-31T23:00:00"
+  },
+  "AUDUSD_M15_2022.csv": {
+   "bars": 24911,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 1,
+   "intraweek_gap_examples": [
+    [
+     "2022-12-26T11:45:00",
+     "2022-12-26T12:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 09:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 3.0,
+   "spread_points_max": 196,
+   "spread_zero_share": 0.5252699610613785,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 26.199999999999555,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24911,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.002,
+   "sunday_bars": 0,
+   "first": "2022-01-03T00:00:00",
+   "last": "2022-12-30T23:45:00"
+  },
+  "AUDUSD_M15_2023.csv": {
+   "bars": 24825,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 88,
+   "intraweek_gap_examples": [
+    [
+     "2023-01-02T08:00:00",
+     "2023-01-02T08:30:00"
+    ],
+    [
+     "2023-08-31T17:00:00",
+     "2023-08-31T17:30:00"
+    ],
+    [
+     "2023-12-25T02:15:00",
+     "2023-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 1.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 251,
+   "spread_zero_share": 0.35206445115810675,
+   "spread_pips_median": 0.1,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 22.199999999999996,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24825,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0054,
+   "sunday_bars": 0,
+   "first": "2023-01-02T07:00:00",
+   "last": "2023-12-29T23:45:00"
+  },
+  "AUDUSD_M15_2024.csv": {
+   "bars": 24897,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 143,
+   "intraweek_gap_examples": [
+    [
+     "2024-03-20T04:45:00",
+     "2024-03-20T05:15:00"
+    ],
+    [
+     "2024-07-02T12:00:00",
+     "2024-07-03T00:00:00"
+    ],
+    [
+     "2024-12-25T00:00:00",
+     "2024-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 5.0,
+   "spread_points_p90": 9.0,
+   "spread_points_max": 122,
+   "spread_zero_share": 0.012812788689400329,
+   "spread_pips_median": 0.5,
+   "open_vs_prev_close_jump_over_20pips": 8,
+   "bar_range_p99_pips": 17.399999999999636,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24897,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.0101,
+   "sunday_bars": 0,
+   "first": "2024-01-02T00:00:00",
+   "last": "2024-12-31T23:45:00"
+  },
+  "EURUSD_M15_2010.csv": {
+   "bars": 24723,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 7,
+   "intraweek_missing_bars": 25,
+   "intraweek_gap_examples": [
+    [
+     "2010-01-08T17:15:00",
+     "2010-01-08T19:45:00"
+    ],
+    [
+     "2010-01-08T19:45:00",
+     "2010-01-08T21:45:00"
+    ],
+    [
+     "2010-01-08T21:45:00",
+     "2010-01-08T22:30:00"
+    ],
+    [
+     "2010-01-13T23:15:00",
+     "2010-01-14T00:15:00"
+    ],
+    [
+     "2010-05-14T18:30:00",
+     "2010-05-14T19:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Mon 00:45",
+    "Mon 01:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 12.0,
+   "spread_points_p90": 15.0,
+   "spread_points_max": 20,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.2,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 43.999999999999595,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24723,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0133,
+   "sunday_bars": 0,
+   "first": "2010-01-04T00:00:00",
+   "last": "2010-12-31T22:45:00"
+  },
+  "EURUSD_M15_2011.csv": {
+   "bars": 24714,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 12,
+   "intraweek_gap_examples": [
+    [
+     "2011-03-02T03:00:00",
+     "2011-03-02T05:15:00"
+    ],
+    [
+     "2011-06-30T00:15:00",
+     "2011-06-30T01:00:00"
+    ],
+    [
+     "2011-08-12T00:15:00",
+     "2011-08-12T01:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 08:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:30",
+    "Fri 21:30",
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 10.0,
+   "spread_points_p90": 14.0,
+   "spread_points_max": 73,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 46.96100000000092,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24714,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0099,
+   "sunday_bars": 0,
+   "first": "2011-01-03T00:00:00",
+   "last": "2011-12-30T23:00:00"
+  },
+  "EURUSD_M15_2012.csv": {
+   "bars": 24711,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 147,
+   "intraweek_gap_examples": [
+    [
+     "2012-12-24T19:00:00",
+     "2012-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 10.0,
+   "spread_points_p90": 13.0,
+   "spread_points_max": 108,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 32.90000000000015,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24711,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0138,
+   "sunday_bars": 0,
+   "first": "2012-01-02T00:00:00",
+   "last": "2012-12-31T19:00:00"
+  },
+  "EURUSD_M15_2013.csv": {
+   "bars": 24592,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 148,
+   "intraweek_gap_examples": [
+    [
+     "2013-12-24T18:45:00",
+     "2013-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 2.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 122,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 0.2,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 32.49999999999975,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24592,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0185,
+   "sunday_bars": 0,
+   "first": "2013-01-01T23:00:00",
+   "last": "2013-12-31T18:45:00"
+  },
+  "EURUSD_M15_2014.csv": {
+   "bars": 24586,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 164,
+   "intraweek_gap_examples": [
+    [
+     "2014-05-01T03:00:00",
+     "2014-05-01T06:45:00"
+    ],
+    [
+     "2014-12-24T19:45:00",
+     "2014-12-26T09:00:00"
+    ],
+    [
+     "2014-12-29T06:45:00",
+     "2014-12-29T07:30:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 2.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 60,
+   "spread_zero_share": 0.04701862848775726,
+   "spread_pips_median": 0.2,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 27.399999999999647,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24586,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0188,
+   "sunday_bars": 0,
+   "first": "2014-01-01T23:00:00",
+   "last": "2014-12-31T19:45:00"
+  },
+  "EURUSD_M15_2015.csv": {
+   "bars": 24776,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 1,
+   "intraweek_gap_examples": [
+    [
+     "2015-10-02T17:15:00",
+     "2015-10-02T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 18:45"
+   ],
+   "spread_points_median": 7.0,
+   "spread_points_p90": 12.0,
+   "spread_points_max": 55,
+   "spread_zero_share": 0.0016951888924765903,
+   "spread_pips_median": 0.7,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 41.399999999998656,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24776,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0112,
+   "sunday_bars": 0,
+   "first": "2015-01-02T09:00:00",
+   "last": "2015-12-31T20:00:00"
+  },
+  "EURUSD_M15_2016.csv": {
+   "bars": 24898,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 26,
+   "intraweek_gap_examples": [
+    [
+     "2016-03-22T15:30:00",
+     "2016-03-22T17:15:00"
+    ],
+    [
+     "2016-03-23T17:15:00",
+     "2016-03-23T20:30:00"
+    ],
+    [
+     "2016-10-13T15:30:00",
+     "2016-10-13T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 7.0,
+   "spread_points_p90": 7.0,
+   "spread_points_max": 98,
+   "spread_zero_share": 0.0075508072937585345,
+   "spread_pips_median": 0.7,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 33.70000000000095,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24898,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0063,
+   "sunday_bars": 0,
+   "first": "2016-01-04T00:00:00",
+   "last": "2016-12-30T23:45:00"
+  },
+  "EURUSD_M15_2017.csv": {
+   "bars": 24804,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 20,
+   "intraweek_missing_bars": 23,
+   "intraweek_gap_examples": [
+    [
+     "2017-07-12T23:30:00",
+     "2017-07-13T00:00:00"
+    ],
+    [
+     "2017-07-17T23:45:00",
+     "2017-07-18T00:15:00"
+    ],
+    [
+     "2017-07-24T23:45:00",
+     "2017-07-25T00:15:00"
+    ],
+    [
+     "2017-07-26T23:45:00",
+     "2017-07-27T00:15:00"
+    ],
+    [
+     "2017-07-27T23:30:00",
+     "2017-07-28T00:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Tue 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 7.0,
+   "spread_points_p90": 7.0,
+   "spread_points_max": 97,
+   "spread_zero_share": 0.23798580874052572,
+   "spread_pips_median": 0.7,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 25.399999999999867,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24804,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0062,
+   "sunday_bars": 0,
+   "first": "2017-01-02T00:00:00",
+   "last": "2017-12-29T23:45:00"
+  },
+  "EURUSD_M15_2018.csv": {
+   "bars": 24812,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 132,
+   "intraweek_gap_examples": [
+    [
+     "2018-12-24T20:45:00",
+     "2018-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 1.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 49,
+   "spread_zero_share": 0.00020151539577623732,
+   "spread_pips_median": 0.1,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 26.100000000000012,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24812,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0097,
+   "sunday_bars": 0,
+   "first": "2018-01-02T00:00:00",
+   "last": "2018-12-31T22:45:00"
+  },
+  "EURUSD_M15_2019.csv": {
+   "bars": 24784,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 132,
+   "intraweek_gap_examples": [
+    [
+     "2019-12-24T20:45:00",
+     "2019-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 4.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 36,
+   "spread_zero_share": 4.034861200774693e-05,
+   "spread_pips_median": 0.4,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 19.016999999999687,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24784,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0109,
+   "sunday_bars": 0,
+   "first": "2019-01-02T06:00:00",
+   "last": "2019-12-31T22:45:00"
+  },
+  "EURUSD_M15_2020.csv": {
+   "bars": 24901,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 4,
+   "intraweek_gap_examples": [
+    [
+     "2020-12-31T20:45:00",
+     "2020-12-31T22:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 20:45"
+   ],
+   "spread_points_median": 1.0,
+   "spread_points_p90": 2.0,
+   "spread_points_max": 42,
+   "spread_zero_share": 0.30468655877274003,
+   "spread_pips_median": 0.1,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 30.400000000001537,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24901,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.01,
+   "sunday_bars": 0,
+   "first": "2020-01-02T06:00:00",
+   "last": "2020-12-31T23:00:00"
+  },
+  "EURUSD_M15_2021.csv": {
+   "bars": 24914,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 4,
+   "intraweek_missing_bars": 19,
+   "intraweek_gap_examples": [
+    [
+     "2021-06-15T00:45:00",
+     "2021-06-15T01:45:00"
+    ],
+    [
+     "2021-06-16T15:30:00",
+     "2021-06-16T17:15:00"
+    ],
+    [
+     "2021-06-17T21:15:00",
+     "2021-06-17T22:30:00"
+    ],
+    [
+     "2021-06-18T16:30:00",
+     "2021-06-18T18:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:45",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 1.0,
+   "spread_points_max": 65,
+   "spread_zero_share": 0.7351689812956571,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 19.98700000000012,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24914,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0057,
+   "sunday_bars": 0,
+   "first": "2021-01-04T00:00:00",
+   "last": "2021-12-31T23:00:00"
+  },
+  "EURUSD_M15_2022.csv": {
+   "bars": 24912,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 09:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 2.0,
+   "spread_points_max": 82,
+   "spread_zero_share": 0.8124197174052665,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 3,
+   "bar_range_p99_pips": 34.18899999999989,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24912,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0019,
+   "sunday_bars": 0,
+   "first": "2022-01-03T00:00:00",
+   "last": "2022-12-30T23:45:00"
+  },
+  "EURUSD_M15_2023.csv": {
+   "bars": 24824,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 2,
+   "intraweek_missing_bars": 89,
+   "intraweek_gap_examples": [
+    [
+     "2023-08-31T17:00:00",
+     "2023-08-31T17:30:00"
+    ],
+    [
+     "2023-12-25T01:45:00",
+     "2023-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 2.0,
+   "spread_points_max": 105,
+   "spread_zero_share": 0.734692233322591,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 25.600000000001177,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24824,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0054,
+   "sunday_bars": 0,
+   "first": "2023-01-02T07:00:00",
+   "last": "2023-12-29T23:45:00"
+  },
+  "EURUSD_M15_2024.csv": {
+   "bars": 24897,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 143,
+   "intraweek_gap_examples": [
+    [
+     "2024-03-20T04:45:00",
+     "2024-03-20T05:15:00"
+    ],
+    [
+     "2024-07-02T12:00:00",
+     "2024-07-03T00:00:00"
+    ],
+    [
+     "2024-12-25T00:00:00",
+     "2024-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 1.0,
+   "spread_points_p90": 4.0,
+   "spread_points_max": 112,
+   "spread_zero_share": 0.3455034743141744,
+   "spread_pips_median": 0.1,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 21.199999999999086,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24897,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.0101,
+   "sunday_bars": 0,
+   "first": "2024-01-02T00:00:00",
+   "last": "2024-12-31T23:45:00"
+  },
+  "GBPUSD_M15_2010.csv": {
+   "bars": 24719,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 7,
+   "intraweek_missing_bars": 25,
+   "intraweek_gap_examples": [
+    [
+     "2010-01-08T17:15:00",
+     "2010-01-08T19:45:00"
+    ],
+    [
+     "2010-01-08T19:45:00",
+     "2010-01-08T21:45:00"
+    ],
+    [
+     "2010-01-08T21:45:00",
+     "2010-01-08T22:30:00"
+    ],
+    [
+     "2010-01-13T23:15:00",
+     "2010-01-14T00:15:00"
+    ],
+    [
+     "2010-05-14T18:30:00",
+     "2010-05-14T19:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Mon 00:45",
+    "Mon 01:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 24.0,
+   "spread_points_p90": 26.0,
+   "spread_points_max": 50,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 2.4,
+   "open_vs_prev_close_jump_over_20pips": 3,
+   "bar_range_p99_pips": 47.96399999999926,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24719,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0134,
+   "sunday_bars": 0,
+   "first": "2010-01-04T00:00:00",
+   "last": "2010-12-31T22:45:00"
+  },
+  "GBPUSD_M15_2011.csv": {
+   "bars": 24715,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 12,
+   "intraweek_gap_examples": [
+    [
+     "2011-03-02T03:00:00",
+     "2011-03-02T05:15:00"
+    ],
+    [
+     "2011-06-30T00:15:00",
+     "2011-06-30T01:00:00"
+    ],
+    [
+     "2011-08-12T00:15:00",
+     "2011-08-12T01:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 08:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:30",
+    "Fri 21:30",
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 18.0,
+   "spread_points_p90": 28.0,
+   "spread_points_max": 132,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.8,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 41.20000000000092,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24715,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0098,
+   "sunday_bars": 0,
+   "first": "2011-01-03T00:00:00",
+   "last": "2011-12-30T23:00:00"
+  },
+  "GBPUSD_M15_2012.csv": {
+   "bars": 24713,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 147,
+   "intraweek_gap_examples": [
+    [
+     "2012-12-24T19:00:00",
+     "2012-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 15.0,
+   "spread_points_p90": 18.0,
+   "spread_points_max": 168,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.5,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 30.58800000000065,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24713,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0137,
+   "sunday_bars": 0,
+   "first": "2012-01-02T00:00:00",
+   "last": "2012-12-31T19:00:00"
+  },
+  "GBPUSD_M15_2013.csv": {
+   "bars": 24593,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 148,
+   "intraweek_gap_examples": [
+    [
+     "2013-12-24T18:45:00",
+     "2013-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 5.0,
+   "spread_points_p90": 10.0,
+   "spread_points_max": 202,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 0.5,
+   "open_vs_prev_close_jump_over_20pips": 5,
+   "bar_range_p99_pips": 35.10800000000092,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24593,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0185,
+   "sunday_bars": 0,
+   "first": "2013-01-01T23:00:00",
+   "last": "2013-12-31T18:45:00"
+  },
+  "GBPUSD_M15_2014.csv": {
+   "bars": 24583,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 164,
+   "intraweek_gap_examples": [
+    [
+     "2014-05-01T03:00:00",
+     "2014-05-01T06:45:00"
+    ],
+    [
+     "2014-12-24T19:45:00",
+     "2014-12-26T09:00:00"
+    ],
+    [
+     "2014-12-29T06:45:00",
+     "2014-12-29T07:30:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 10.0,
+   "spread_points_max": 64,
+   "spread_zero_share": 0.03791237847292845,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 30.599999999998406,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24583,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0189,
+   "sunday_bars": 0,
+   "first": "2014-01-01T23:00:00",
+   "last": "2014-12-31T19:45:00"
+  },
+  "GBPUSD_M15_2015.csv": {
+   "bars": 24776,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 1,
+   "intraweek_gap_examples": [
+    [
+     "2015-10-02T17:15:00",
+     "2015-10-02T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 18:45"
+   ],
+   "spread_points_median": 11.0,
+   "spread_points_p90": 16.0,
+   "spread_points_max": 95,
+   "spread_zero_share": 0.0014530190506942201,
+   "spread_pips_median": 1.1,
+   "open_vs_prev_close_jump_over_20pips": 6,
+   "bar_range_p99_pips": 37.699999999998845,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24776,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0112,
+   "sunday_bars": 0,
+   "first": "2015-01-02T09:00:00",
+   "last": "2015-12-31T20:00:00"
+  },
+  "GBPUSD_M15_2016.csv": {
+   "bars": 24916,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 8,
+   "intraweek_gap_examples": [
+    [
+     "2016-10-13T15:30:00",
+     "2016-10-13T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 11.0,
+   "spread_points_p90": 14.0,
+   "spread_points_max": 234,
+   "spread_zero_share": 0.00830791459303259,
+   "spread_pips_median": 1.1,
+   "open_vs_prev_close_jump_over_20pips": 3,
+   "bar_range_p99_pips": 53.78500000000138,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24916,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0056,
+   "sunday_bars": 0,
+   "first": "2016-01-04T00:00:00",
+   "last": "2016-12-30T23:45:00"
+  },
+  "GBPUSD_M15_2017.csv": {
+   "bars": 24806,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 17,
+   "intraweek_missing_bars": 20,
+   "intraweek_gap_examples": [
+    [
+     "2017-07-05T23:30:00",
+     "2017-07-06T00:00:00"
+    ],
+    [
+     "2017-07-12T23:30:00",
+     "2017-07-13T00:00:00"
+    ],
+    [
+     "2017-07-24T23:30:00",
+     "2017-07-25T00:15:00"
+    ],
+    [
+     "2017-07-26T23:45:00",
+     "2017-07-27T00:15:00"
+    ],
+    [
+     "2017-07-27T23:30:00",
+     "2017-07-28T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Tue 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 11.0,
+   "spread_points_p90": 12.0,
+   "spread_points_max": 250,
+   "spread_zero_share": 0.14198177860195113,
+   "spread_pips_median": 1.1,
+   "open_vs_prev_close_jump_over_20pips": 2,
+   "bar_range_p99_pips": 36.09500000000117,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24806,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0062,
+   "sunday_bars": 0,
+   "first": "2017-01-02T00:00:00",
+   "last": "2017-12-29T23:45:00"
+  },
+  "GBPUSD_M15_2018.csv": {
+   "bars": 24813,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 132,
+   "intraweek_gap_examples": [
+    [
+     "2018-12-24T20:45:00",
+     "2018-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 4.0,
+   "spread_points_p90": 12.0,
+   "spread_points_max": 181,
+   "spread_zero_share": 0.00012090436464756378,
+   "spread_pips_median": 0.4,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 35.78799999999946,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24813,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0097,
+   "sunday_bars": 0,
+   "first": "2018-01-02T00:00:00",
+   "last": "2018-12-31T22:45:00"
+  },
+  "GBPUSD_M15_2019.csv": {
+   "bars": 24786,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 131,
+   "intraweek_gap_examples": [
+    [
+     "2019-12-24T21:00:00",
+     "2019-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 12.0,
+   "spread_points_p90": 12.0,
+   "spread_points_max": 130,
+   "spread_zero_share": 0.00980392156862745,
+   "spread_pips_median": 1.2,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 36.39999999999899,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24786,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0108,
+   "sunday_bars": 0,
+   "first": "2019-01-02T06:00:00",
+   "last": "2019-12-31T23:00:00"
+  },
+  "GBPUSD_M15_2020.csv": {
+   "bars": 24901,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 4,
+   "intraweek_gap_examples": [
+    [
+     "2020-12-31T20:45:00",
+     "2020-12-31T22:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 20:45"
+   ],
+   "spread_points_median": 2.0,
+   "spread_points_p90": 6.0,
+   "spread_points_max": 156,
+   "spread_zero_share": 0.2326412593871732,
+   "spread_pips_median": 0.2,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 46.899999999998606,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24901,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.01,
+   "sunday_bars": 0,
+   "first": "2020-01-02T06:00:00",
+   "last": "2020-12-31T23:00:00"
+  },
+  "GBPUSD_M15_2021.csv": {
+   "bars": 24913,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 5,
+   "intraweek_missing_bars": 20,
+   "intraweek_gap_examples": [
+    [
+     "2021-05-31T15:30:00",
+     "2021-05-31T16:00:00"
+    ],
+    [
+     "2021-06-15T00:45:00",
+     "2021-06-15T01:45:00"
+    ],
+    [
+     "2021-06-16T15:30:00",
+     "2021-06-16T17:15:00"
+    ],
+    [
+     "2021-06-17T21:15:00",
+     "2021-06-17T22:30:00"
+    ],
+    [
+     "2021-06-18T16:30:00",
+     "2021-06-18T18:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:45",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 11.0,
+   "spread_points_max": 98,
+   "spread_zero_share": 0.628667763818087,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 27.199999999998337,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24913,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0057,
+   "sunday_bars": 0,
+   "first": "2021-01-04T00:00:00",
+   "last": "2021-12-31T23:00:00"
+  },
+  "GBPUSD_M15_2022.csv": {
+   "bars": 24912,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 09:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 0.0,
+   "spread_points_p90": 10.0,
+   "spread_points_max": 246,
+   "spread_zero_share": 0.5347222222222222,
+   "spread_pips_median": 0.0,
+   "open_vs_prev_close_jump_over_20pips": 8,
+   "bar_range_p99_pips": 46.38899999999988,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24912,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0019,
+   "sunday_bars": 0,
+   "first": "2022-01-03T00:00:00",
+   "last": "2022-12-30T23:45:00"
+  },
+  "GBPUSD_M15_2023.csv": {
+   "bars": 24826,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 2,
+   "intraweek_missing_bars": 87,
+   "intraweek_gap_examples": [
+    [
+     "2023-08-31T17:00:00",
+     "2023-08-31T17:30:00"
+    ],
+    [
+     "2023-12-25T02:15:00",
+     "2023-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 4.0,
+   "spread_points_p90": 8.0,
+   "spread_points_max": 489,
+   "spread_zero_share": 0.10617900588093128,
+   "spread_pips_median": 0.4,
+   "open_vs_prev_close_jump_over_20pips": 7,
+   "bar_range_p99_pips": 32.874999999999986,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24826,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0054,
+   "sunday_bars": 0,
+   "first": "2023-01-02T07:00:00",
+   "last": "2023-12-29T23:45:00"
+  },
+  "GBPUSD_M15_2024.csv": {
+   "bars": 24897,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 143,
+   "intraweek_gap_examples": [
+    [
+     "2024-03-20T04:45:00",
+     "2024-03-20T05:15:00"
+    ],
+    [
+     "2024-07-02T12:00:00",
+     "2024-07-03T00:00:00"
+    ],
+    [
+     "2024-12-25T00:00:00",
+     "2024-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 6.0,
+   "spread_points_max": 177,
+   "spread_zero_share": 0.22436438125075311,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 4,
+   "bar_range_p99_pips": 25.89999999999879,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24897,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.0101,
+   "sunday_bars": 0,
+   "first": "2024-01-02T00:00:00",
+   "last": "2024-12-31T23:45:00"
+  },
+  "NZDUSD_M15_2010.csv": {
+   "bars": 24699,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 8,
+   "intraweek_missing_bars": 45,
+   "intraweek_gap_examples": [
+    [
+     "2010-01-08T17:15:00",
+     "2010-01-08T19:45:00"
+    ],
+    [
+     "2010-01-08T19:45:00",
+     "2010-01-08T21:45:00"
+    ],
+    [
+     "2010-01-08T21:45:00",
+     "2010-01-08T22:30:00"
+    ],
+    [
+     "2010-01-13T23:15:00",
+     "2010-01-14T00:15:00"
+    ],
+    [
+     "2010-05-14T18:30:00",
+     "2010-05-14T19:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Mon 00:45",
+    "Mon 01:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 34.0,
+   "spread_points_p90": 42.0,
+   "spread_points_max": 79,
+   "spread_zero_share": 0.004534596542370137,
+   "spread_pips_median": 3.4,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 30.600000000000627,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24699,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0142,
+   "sunday_bars": 0,
+   "first": "2010-01-04T00:00:00",
+   "last": "2010-12-31T22:45:00"
+  },
+  "NZDUSD_M15_2011.csv": {
+   "bars": 24717,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 10,
+   "intraweek_gap_examples": [
+    [
+     "2011-03-02T03:15:00",
+     "2011-03-02T05:00:00"
+    ],
+    [
+     "2011-06-30T00:15:00",
+     "2011-06-30T01:00:00"
+    ],
+    [
+     "2011-08-12T00:15:00",
+     "2011-08-12T01:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 08:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:30",
+    "Fri 21:30",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 30.0,
+   "spread_points_p90": 42.0,
+   "spread_points_max": 200,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 3.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 34.20000000000072,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24717,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0097,
+   "sunday_bars": 0,
+   "first": "2011-01-03T00:00:00",
+   "last": "2011-12-30T23:00:00"
+  },
+  "NZDUSD_M15_2012.csv": {
+   "bars": 24708,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 146,
+   "intraweek_gap_examples": [
+    [
+     "2012-12-24T19:00:00",
+     "2012-12-26T07:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00"
+   ],
+   "spread_points_median": 30.0,
+   "spread_points_p90": 44.0,
+   "spread_points_max": 192,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 3.0,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 22.19300000000006,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24708,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0139,
+   "sunday_bars": 0,
+   "first": "2012-01-02T00:00:00",
+   "last": "2012-12-31T18:45:00"
+  },
+  "NZDUSD_M15_2013.csv": {
+   "bars": 24588,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 148,
+   "intraweek_gap_examples": [
+    [
+     "2013-12-24T18:45:00",
+     "2013-12-26T08:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 8.0,
+   "spread_points_p90": 25.0,
+   "spread_points_max": 148,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 0.8,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 27.61300000000003,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24588,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0187,
+   "sunday_bars": 0,
+   "first": "2013-01-01T23:00:00",
+   "last": "2013-12-31T18:45:00"
+  },
+  "NZDUSD_M15_2014.csv": {
+   "bars": 24583,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 4,
+   "intraweek_missing_bars": 163,
+   "intraweek_gap_examples": [
+    [
+     "2014-05-01T03:00:00",
+     "2014-05-01T05:30:00"
+    ],
+    [
+     "2014-05-01T05:30:00",
+     "2014-05-01T06:45:00"
+    ],
+    [
+     "2014-12-24T19:45:00",
+     "2014-12-26T09:00:00"
+    ],
+    [
+     "2014-12-29T06:45:00",
+     "2014-12-29T07:30:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 21:45",
+    "Fri 22:45",
+    "Fri 23:00",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 9.0,
+   "spread_points_p90": 18.0,
+   "spread_points_max": 179,
+   "spread_zero_share": 0.0038237806614326974,
+   "spread_pips_median": 0.9,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 24.718000000000778,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24583,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0189,
+   "sunday_bars": 0,
+   "first": "2014-01-01T23:00:00",
+   "last": "2014-12-31T19:45:00"
+  },
+  "NZDUSD_M15_2015.csv": {
+   "bars": 24775,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 2,
+   "intraweek_missing_bars": 2,
+   "intraweek_gap_examples": [
+    [
+     "2015-10-02T17:15:00",
+     "2015-10-02T17:45:00"
+    ],
+    [
+     "2015-10-15T23:45:00",
+     "2015-10-16T00:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 18:45"
+   ],
+   "spread_points_median": 21.0,
+   "spread_points_p90": 29.0,
+   "spread_points_max": 209,
+   "spread_zero_share": 0.001574167507568113,
+   "spread_pips_median": 2.1,
+   "open_vs_prev_close_jump_over_20pips": 4,
+   "bar_range_p99_pips": 29.000000000000135,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24775,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0112,
+   "sunday_bars": 0,
+   "first": "2015-01-02T09:00:00",
+   "last": "2015-12-31T20:00:00"
+  },
+  "NZDUSD_M15_2016.csv": {
+   "bars": 24916,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 8,
+   "intraweek_gap_examples": [
+    [
+     "2016-10-13T15:30:00",
+     "2016-10-13T17:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 21.0,
+   "spread_points_p90": 24.0,
+   "spread_points_max": 215,
+   "spread_zero_share": 0.007665756943329587,
+   "spread_pips_median": 2.1,
+   "open_vs_prev_close_jump_over_20pips": 7,
+   "bar_range_p99_pips": 26.100000000000012,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24916,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0056,
+   "sunday_bars": 0,
+   "first": "2016-01-04T00:00:00",
+   "last": "2016-12-30T23:45:00"
+  },
+  "NZDUSD_M15_2017.csv": {
+   "bars": 24813,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 13,
+   "intraweek_missing_bars": 14,
+   "intraweek_gap_examples": [
+    [
+     "2017-07-05T23:30:00",
+     "2017-07-06T00:00:00"
+    ],
+    [
+     "2017-07-18T23:45:00",
+     "2017-07-19T00:15:00"
+    ],
+    [
+     "2017-07-27T23:30:00",
+     "2017-07-28T00:00:00"
+    ],
+    [
+     "2017-08-08T23:30:00",
+     "2017-08-09T00:00:00"
+    ],
+    [
+     "2017-08-09T23:45:00",
+     "2017-08-10T00:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 00:15",
+    "Tue 06:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 21.0,
+   "spread_points_p90": 23.0,
+   "spread_points_max": 386,
+   "spread_zero_share": 0.08169104904687059,
+   "spread_pips_median": 2.1,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 19.700000000000273,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24813,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0059,
+   "sunday_bars": 0,
+   "first": "2017-01-02T00:00:00",
+   "last": "2017-12-29T23:45:00"
+  },
+  "NZDUSD_M15_2018.csv": {
+   "bars": 24812,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 132,
+   "intraweek_gap_examples": [
+    [
+     "2018-12-24T20:45:00",
+     "2018-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 6.0,
+   "spread_points_p90": 30.0,
+   "spread_points_max": 119,
+   "spread_zero_share": 4.030307915524746e-05,
+   "spread_pips_median": 0.6,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 16.400000000000738,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24812,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0097,
+   "sunday_bars": 0,
+   "first": "2018-01-02T00:00:00",
+   "last": "2018-12-31T22:45:00"
+  },
+  "NZDUSD_M15_2019.csv": {
+   "bars": 24785,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 131,
+   "intraweek_gap_examples": [
+    [
+     "2019-12-24T21:00:00",
+     "2019-12-26T06:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 13.0,
+   "spread_points_p90": 30.0,
+   "spread_points_max": 83,
+   "spread_zero_share": 0.0,
+   "spread_pips_median": 1.3,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 14.09999999999929,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24785,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0108,
+   "sunday_bars": 0,
+   "first": "2019-01-02T06:00:00",
+   "last": "2019-12-31T22:45:00"
+  },
+  "NZDUSD_M15_2020.csv": {
+   "bars": 24901,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 1,
+   "intraweek_missing_bars": 4,
+   "intraweek_gap_examples": [
+    [
+     "2020-12-31T20:45:00",
+     "2020-12-31T22:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45",
+    "Thu 20:45"
+   ],
+   "spread_points_median": 5.0,
+   "spread_points_p90": 11.0,
+   "spread_points_max": 301,
+   "spread_zero_share": 0.1346130677482832,
+   "spread_pips_median": 0.5,
+   "open_vs_prev_close_jump_over_20pips": 0,
+   "bar_range_p99_pips": 27.400000000000755,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24901,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.01,
+   "sunday_bars": 0,
+   "first": "2020-01-02T06:00:00",
+   "last": "2020-12-31T23:00:00"
+  },
+  "NZDUSD_M15_2021.csv": {
+   "bars": 24913,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 5,
+   "intraweek_missing_bars": 20,
+   "intraweek_gap_examples": [
+    [
+     "2021-05-31T15:30:00",
+     "2021-05-31T16:00:00"
+    ],
+    [
+     "2021-06-15T00:45:00",
+     "2021-06-15T01:45:00"
+    ],
+    [
+     "2021-06-16T15:30:00",
+     "2021-06-16T17:15:00"
+    ],
+    [
+     "2021-06-17T21:15:00",
+     "2021-06-17T22:30:00"
+    ],
+    [
+     "2021-06-18T16:30:00",
+     "2021-06-18T18:15:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 20:45",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 9.0,
+   "spread_points_max": 112,
+   "spread_zero_share": 0.13117649419981536,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 1,
+   "bar_range_p99_pips": 18.899999999999473,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24913,
+   "expected_weekday_slots": 25056,
+   "missing_weekday_share": 0.0057,
+   "sunday_bars": 0,
+   "first": "2021-01-04T00:00:00",
+   "last": "2021-12-31T23:00:00"
+  },
+  "NZDUSD_M15_2022.csv": {
+   "bars": 24912,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 0,
+   "intraweek_missing_bars": 0,
+   "intraweek_gap_examples": [],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00",
+    "Mon 09:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 3.0,
+   "spread_points_p90": 9.0,
+   "spread_points_max": 374,
+   "spread_zero_share": 0.24032594733461785,
+   "spread_pips_median": 0.3,
+   "open_vs_prev_close_jump_over_20pips": 9,
+   "bar_range_p99_pips": 24.399999999999977,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24912,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0019,
+   "sunday_bars": 0,
+   "first": "2022-01-03T00:00:00",
+   "last": "2022-12-30T23:45:00"
+  },
+  "NZDUSD_M15_2023.csv": {
+   "bars": 24843,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 51,
+   "intraweek_gaps": 8,
+   "intraweek_missing_bars": 70,
+   "intraweek_gap_examples": [
+    [
+     "2023-01-02T07:15:00",
+     "2023-01-02T08:00:00"
+    ],
+    [
+     "2023-01-02T08:00:00",
+     "2023-01-02T08:30:00"
+    ],
+    [
+     "2023-01-02T08:30:00",
+     "2023-01-02T09:00:00"
+    ],
+    [
+     "2023-08-31T17:00:00",
+     "2023-08-31T17:30:00"
+    ],
+    [
+     "2023-12-25T00:15:00",
+     "2023-12-25T01:45:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:00",
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 5.0,
+   "spread_points_p90": 6.0,
+   "spread_points_max": 392,
+   "spread_zero_share": 0.33454091695849936,
+   "spread_pips_median": 0.5,
+   "open_vs_prev_close_jump_over_20pips": 5,
+   "bar_range_p99_pips": 21.799999999999596,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24843,
+   "expected_weekday_slots": 24960,
+   "missing_weekday_share": 0.0047,
+   "sunday_bars": 0,
+   "first": "2023-01-02T07:00:00",
+   "last": "2023-12-29T23:45:00"
+  },
+  "NZDUSD_M15_2024.csv": {
+   "bars": 24897,
+   "post_cutoff": 0,
+   "non_increasing": 0,
+   "duplicates": 0,
+   "off_grid": 0,
+   "ohlc_violations": 0,
+   "weekend_gaps": 52,
+   "intraweek_gaps": 3,
+   "intraweek_missing_bars": 143,
+   "intraweek_gap_examples": [
+    [
+     "2024-03-20T04:45:00",
+     "2024-03-20T05:15:00"
+    ],
+    [
+     "2024-07-02T12:00:00",
+     "2024-07-03T00:00:00"
+    ],
+    [
+     "2024-12-25T00:00:00",
+     "2024-12-26T00:00:00"
+    ]
+   ],
+   "first_bar_after_weekend_server_time": [
+    "Mon 00:00"
+   ],
+   "last_bar_before_weekend_server_time": [
+    "Fri 22:45",
+    "Fri 23:45"
+   ],
+   "spread_points_median": 8.0,
+   "spread_points_p90": 12.0,
+   "spread_points_max": 226,
+   "spread_zero_share": 0.010563521709442905,
+   "spread_pips_median": 0.8,
+   "open_vs_prev_close_jump_over_20pips": 3,
+   "bar_range_p99_pips": 16.40000000000086,
+   "rejected_post_cutoff": 0,
+   "weekday_bars": 24897,
+   "expected_weekday_slots": 25152,
+   "missing_weekday_share": 0.0101,
+   "sunday_bars": 0,
+   "first": "2024-01-02T00:00:00",
+   "last": "2024-12-31T23:45:00"
+  }
+ },
+ "summary": {
+  "AUDUSD": {
+   "2010": {
+    "bars": 24713,
+    "missing_weekday_share": 0.0137,
+    "intraweek_missing_bars": 25,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 20.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Mon 00:45",
+     "Mon 01:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2011": {
+    "bars": 24714,
+    "missing_weekday_share": 0.0099,
+    "intraweek_missing_bars": 12,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 17.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 08:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:30",
+     "Fri 21:30",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2012": {
+    "bars": 24715,
+    "missing_weekday_share": 0.0136,
+    "intraweek_missing_bars": 147,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 15.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2013": {
+    "bars": 24596,
+    "missing_weekday_share": 0.0184,
+    "intraweek_missing_bars": 148,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 5.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2014": {
+    "bars": 24585,
+    "missing_weekday_share": 0.0188,
+    "intraweek_missing_bars": 163,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 4.0,
+    "spread_zero_share": 0.02167988610941631,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2015": {
+    "bars": 24776,
+    "missing_weekday_share": 0.0112,
+    "intraweek_missing_bars": 1,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 9.0,
+    "spread_zero_share": 0.0016548272521795286,
+    "open_vs_prev_close_jump_over_20pips": 5,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 18:45"
+    ]
+   },
+   "2016": {
+    "bars": 24916,
+    "missing_weekday_share": 0.0056,
+    "intraweek_missing_bars": 8,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 9.0,
+    "spread_zero_share": 0.007344678118478086,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2017": {
+    "bars": 24812,
+    "missing_weekday_share": 0.0059,
+    "intraweek_missing_bars": 15,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 9.0,
+    "spread_zero_share": 0.21304207641463807,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Tue 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2018": {
+    "bars": 24812,
+    "missing_weekday_share": 0.0097,
+    "intraweek_missing_bars": 132,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.00012090923746574239,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2019": {
+    "bars": 24785,
+    "missing_weekday_share": 0.0108,
+    "intraweek_missing_bars": 131,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 8.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2020": {
+    "bars": 24901,
+    "missing_weekday_share": 0.01,
+    "intraweek_missing_bars": 4,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.08630175494960042,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 20:45"
+    ]
+   },
+   "2021": {
+    "bars": 24913,
+    "missing_weekday_share": 0.0057,
+    "intraweek_missing_bars": 20,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.09974711997752178,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:45",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2022": {
+    "bars": 24911,
+    "missing_weekday_share": 0.002,
+    "intraweek_missing_bars": 1,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 0.0,
+    "spread_zero_share": 0.5252699610613785,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 09:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2023": {
+    "bars": 24825,
+    "missing_weekday_share": 0.0054,
+    "intraweek_missing_bars": 88,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 1.0,
+    "spread_zero_share": 0.35206445115810675,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2024": {
+    "bars": 24897,
+    "missing_weekday_share": 0.0101,
+    "intraweek_missing_bars": 143,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 5.0,
+    "spread_zero_share": 0.012812788689400329,
+    "open_vs_prev_close_jump_over_20pips": 8,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   }
+  },
+  "EURUSD": {
+   "2010": {
+    "bars": 24723,
+    "missing_weekday_share": 0.0133,
+    "intraweek_missing_bars": 25,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 12.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Mon 00:45",
+     "Mon 01:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2011": {
+    "bars": 24714,
+    "missing_weekday_share": 0.0099,
+    "intraweek_missing_bars": 12,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 10.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 08:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:30",
+     "Fri 21:30",
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2012": {
+    "bars": 24711,
+    "missing_weekday_share": 0.0138,
+    "intraweek_missing_bars": 147,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 10.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2013": {
+    "bars": 24592,
+    "missing_weekday_share": 0.0185,
+    "intraweek_missing_bars": 148,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 2.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2014": {
+    "bars": 24586,
+    "missing_weekday_share": 0.0188,
+    "intraweek_missing_bars": 164,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 2.0,
+    "spread_zero_share": 0.04701862848775726,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2015": {
+    "bars": 24776,
+    "missing_weekday_share": 0.0112,
+    "intraweek_missing_bars": 1,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 7.0,
+    "spread_zero_share": 0.0016951888924765903,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 18:45"
+    ]
+   },
+   "2016": {
+    "bars": 24898,
+    "missing_weekday_share": 0.0063,
+    "intraweek_missing_bars": 26,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 7.0,
+    "spread_zero_share": 0.0075508072937585345,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2017": {
+    "bars": 24804,
+    "missing_weekday_share": 0.0062,
+    "intraweek_missing_bars": 23,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 7.0,
+    "spread_zero_share": 0.23798580874052572,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Tue 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2018": {
+    "bars": 24812,
+    "missing_weekday_share": 0.0097,
+    "intraweek_missing_bars": 132,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 1.0,
+    "spread_zero_share": 0.00020151539577623732,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2019": {
+    "bars": 24784,
+    "missing_weekday_share": 0.0109,
+    "intraweek_missing_bars": 132,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 4.0,
+    "spread_zero_share": 4.034861200774693e-05,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2020": {
+    "bars": 24901,
+    "missing_weekday_share": 0.01,
+    "intraweek_missing_bars": 4,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 1.0,
+    "spread_zero_share": 0.30468655877274003,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 20:45"
+    ]
+   },
+   "2021": {
+    "bars": 24914,
+    "missing_weekday_share": 0.0057,
+    "intraweek_missing_bars": 19,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 0.0,
+    "spread_zero_share": 0.7351689812956571,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:45",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2022": {
+    "bars": 24912,
+    "missing_weekday_share": 0.0019,
+    "intraweek_missing_bars": 0,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 0.0,
+    "spread_zero_share": 0.8124197174052665,
+    "open_vs_prev_close_jump_over_20pips": 3,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 09:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2023": {
+    "bars": 24824,
+    "missing_weekday_share": 0.0054,
+    "intraweek_missing_bars": 89,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 0.0,
+    "spread_zero_share": 0.734692233322591,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2024": {
+    "bars": 24897,
+    "missing_weekday_share": 0.0101,
+    "intraweek_missing_bars": 143,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 1.0,
+    "spread_zero_share": 0.3455034743141744,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   }
+  },
+  "GBPUSD": {
+   "2010": {
+    "bars": 24719,
+    "missing_weekday_share": 0.0134,
+    "intraweek_missing_bars": 25,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 24.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 3,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Mon 00:45",
+     "Mon 01:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2011": {
+    "bars": 24715,
+    "missing_weekday_share": 0.0098,
+    "intraweek_missing_bars": 12,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 18.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 08:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:30",
+     "Fri 21:30",
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2012": {
+    "bars": 24713,
+    "missing_weekday_share": 0.0137,
+    "intraweek_missing_bars": 147,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 15.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2013": {
+    "bars": 24593,
+    "missing_weekday_share": 0.0185,
+    "intraweek_missing_bars": 148,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 5.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 5,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2014": {
+    "bars": 24583,
+    "missing_weekday_share": 0.0189,
+    "intraweek_missing_bars": 164,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.03791237847292845,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2015": {
+    "bars": 24776,
+    "missing_weekday_share": 0.0112,
+    "intraweek_missing_bars": 1,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 11.0,
+    "spread_zero_share": 0.0014530190506942201,
+    "open_vs_prev_close_jump_over_20pips": 6,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 18:45"
+    ]
+   },
+   "2016": {
+    "bars": 24916,
+    "missing_weekday_share": 0.0056,
+    "intraweek_missing_bars": 8,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 11.0,
+    "spread_zero_share": 0.00830791459303259,
+    "open_vs_prev_close_jump_over_20pips": 3,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2017": {
+    "bars": 24806,
+    "missing_weekday_share": 0.0062,
+    "intraweek_missing_bars": 20,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 11.0,
+    "spread_zero_share": 0.14198177860195113,
+    "open_vs_prev_close_jump_over_20pips": 2,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Tue 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2018": {
+    "bars": 24813,
+    "missing_weekday_share": 0.0097,
+    "intraweek_missing_bars": 132,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 4.0,
+    "spread_zero_share": 0.00012090436464756378,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2019": {
+    "bars": 24786,
+    "missing_weekday_share": 0.0108,
+    "intraweek_missing_bars": 131,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 12.0,
+    "spread_zero_share": 0.00980392156862745,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2020": {
+    "bars": 24901,
+    "missing_weekday_share": 0.01,
+    "intraweek_missing_bars": 4,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 2.0,
+    "spread_zero_share": 0.2326412593871732,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 20:45"
+    ]
+   },
+   "2021": {
+    "bars": 24913,
+    "missing_weekday_share": 0.0057,
+    "intraweek_missing_bars": 20,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 0.0,
+    "spread_zero_share": 0.628667763818087,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:45",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2022": {
+    "bars": 24912,
+    "missing_weekday_share": 0.0019,
+    "intraweek_missing_bars": 0,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 0.0,
+    "spread_zero_share": 0.5347222222222222,
+    "open_vs_prev_close_jump_over_20pips": 8,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 09:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2023": {
+    "bars": 24826,
+    "missing_weekday_share": 0.0054,
+    "intraweek_missing_bars": 87,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 4.0,
+    "spread_zero_share": 0.10617900588093128,
+    "open_vs_prev_close_jump_over_20pips": 7,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2024": {
+    "bars": 24897,
+    "missing_weekday_share": 0.0101,
+    "intraweek_missing_bars": 143,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.22436438125075311,
+    "open_vs_prev_close_jump_over_20pips": 4,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   }
+  },
+  "NZDUSD": {
+   "2010": {
+    "bars": 24699,
+    "missing_weekday_share": 0.0142,
+    "intraweek_missing_bars": 45,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 34.0,
+    "spread_zero_share": 0.004534596542370137,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Mon 00:45",
+     "Mon 01:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2011": {
+    "bars": 24717,
+    "missing_weekday_share": 0.0097,
+    "intraweek_missing_bars": 10,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 30.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 08:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:30",
+     "Fri 21:30",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2012": {
+    "bars": 24708,
+    "missing_weekday_share": 0.0139,
+    "intraweek_missing_bars": 146,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 30.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00"
+    ]
+   },
+   "2013": {
+    "bars": 24588,
+    "missing_weekday_share": 0.0187,
+    "intraweek_missing_bars": 148,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 8.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2014": {
+    "bars": 24583,
+    "missing_weekday_share": 0.0189,
+    "intraweek_missing_bars": 163,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 9.0,
+    "spread_zero_share": 0.0038237806614326974,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 21:45",
+     "Fri 22:45",
+     "Fri 23:00",
+     "Fri 23:45"
+    ]
+   },
+   "2015": {
+    "bars": 24775,
+    "missing_weekday_share": 0.0112,
+    "intraweek_missing_bars": 2,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 21.0,
+    "spread_zero_share": 0.001574167507568113,
+    "open_vs_prev_close_jump_over_20pips": 4,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 18:45"
+    ]
+   },
+   "2016": {
+    "bars": 24916,
+    "missing_weekday_share": 0.0056,
+    "intraweek_missing_bars": 8,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 21.0,
+    "spread_zero_share": 0.007665756943329587,
+    "open_vs_prev_close_jump_over_20pips": 7,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2017": {
+    "bars": 24813,
+    "missing_weekday_share": 0.0059,
+    "intraweek_missing_bars": 14,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 21.0,
+    "spread_zero_share": 0.08169104904687059,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 00:15",
+     "Tue 06:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2018": {
+    "bars": 24812,
+    "missing_weekday_share": 0.0097,
+    "intraweek_missing_bars": 132,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 6.0,
+    "spread_zero_share": 4.030307915524746e-05,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2019": {
+    "bars": 24785,
+    "missing_weekday_share": 0.0108,
+    "intraweek_missing_bars": 131,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 13.0,
+    "spread_zero_share": 0.0,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2020": {
+    "bars": 24901,
+    "missing_weekday_share": 0.01,
+    "intraweek_missing_bars": 4,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 5.0,
+    "spread_zero_share": 0.1346130677482832,
+    "open_vs_prev_close_jump_over_20pips": 0,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45",
+     "Thu 20:45"
+    ]
+   },
+   "2021": {
+    "bars": 24913,
+    "missing_weekday_share": 0.0057,
+    "intraweek_missing_bars": 20,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.13117649419981536,
+    "open_vs_prev_close_jump_over_20pips": 1,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 20:45",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2022": {
+    "bars": 24912,
+    "missing_weekday_share": 0.0019,
+    "intraweek_missing_bars": 0,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 3.0,
+    "spread_zero_share": 0.24032594733461785,
+    "open_vs_prev_close_jump_over_20pips": 9,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00",
+     "Mon 09:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2023": {
+    "bars": 24843,
+    "missing_weekday_share": 0.0047,
+    "intraweek_missing_bars": 70,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 5.0,
+    "spread_zero_share": 0.33454091695849936,
+    "open_vs_prev_close_jump_over_20pips": 5,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:00",
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   },
+   "2024": {
+    "bars": 24897,
+    "missing_weekday_share": 0.0101,
+    "intraweek_missing_bars": 143,
+    "duplicates": 0,
+    "ohlc_violations": 0,
+    "non_increasing": 0,
+    "rejected_post_cutoff": 0,
+    "spread_points_median": 8.0,
+    "spread_zero_share": 0.010563521709442905,
+    "open_vs_prev_close_jump_over_20pips": 3,
+    "first_bar_after_weekend_server_time": [
+     "Mon 00:00"
+    ],
+    "last_bar_before_weekend_server_time": [
+     "Fri 22:45",
+     "Fri 23:45"
+    ]
+   }
+  }
+ }
+}

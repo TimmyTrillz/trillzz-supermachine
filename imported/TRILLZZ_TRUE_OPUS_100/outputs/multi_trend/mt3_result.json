@@ -1,0 +1,77 @@
+{
+ "preregistration_sha256": "d451b4677f8945b80b9452ae54c754a0a7b9890d72a09ce0d85f80b668fb476f",
+ "S_req_K33_breadth4": 0.15469654484198336,
+ "trades": 99,
+ "wins": 26,
+ "net_usd": -1750.83,
+ "net_pct_per_year": -0.5,
+ "gross_usd": -998.18,
+ "carry_usd": 525.26,
+ "max_drawdown_usd": -4554.71,
+ "median_hold_days": 77,
+ "years_positive": 4,
+ "by_year": {
+  "2011": 617.64,
+  "2012": -700.75,
+  "2013": 488.38,
+  "2014": 423.7,
+  "2015": 1291.22,
+  "2016": -13.71,
+  "2017": -1065.43,
+  "2018": -1020.75,
+  "2019": -1409.32,
+  "2020": -361.81,
+  "2021": 0.0,
+  "2022": 0.0,
+  "2023": 0.0,
+  "2024": 0.0
+ },
+ "by_symbol": {
+  "USDJPY": 1382.82,
+  "EURUSD": 426.81,
+  "XAGUSD": 389.8,
+  "USDCHF": -7.78,
+  "AUDUSD": -263.6,
+  "US30": -342.37,
+  "NZDUSD": -439.93,
+  "XAUUSD": -441.32,
+  "USDCAD": -652.48,
+  "DE40": -680.82,
+  "GBPUSD": -1121.96
+ },
+ "exit_reasons": {
+  "STOP": 50,
+  "TARGET": 10,
+  "TREND_FLIP": 38,
+  "OVERALL_SHUTDOWN": 1
+ },
+ "events": {
+  "UNAFFORDABLE_SKIPPED": 15,
+  "CARRY_FILTER_SKIPPED": 191,
+  "ENTRY_REJECTED:MAX_POSITIONS": 9,
+  "ENTRY_REJECTED:OVERALL_LIMIT": 2,
+  "OVERALL_SHUTDOWN": 1
+ },
+ "limit_events": [
+  {
+   "t": "2020.03.12 14:30",
+   "event": "OVERALL_SHUTDOWN",
+   "equity": -1750.83
+  }
+ ],
+ "shutdown": "2020.03.12 14:30",
+ "challenge_phase1_by_start_month": {
+  "pass": 35,
+  "fail": 61,
+  "neither": 60,
+  "median_months_to_pass": 42,
+  "start_months": 156
+ },
+ "W": {
+  "W1_no_shutdown": false,
+  "W2_net_positive": false,
+  "W3_9_of_14_years": false,
+  "W4_avg_4pct_per_year": false
+ },
+ "WIN": false
+}

@@ -1,0 +1,57 @@
+{
+ "USD": {
+  "official_convention": "openmarket table date",
+  "official_changes": 61,
+  "series_changes": 61,
+  "matched": 59,
+  "series_only": [
+   "2015-12-16",
+   "2016-12-14"
+  ],
+  "official_only": [
+   "2015-12-17",
+   "2016-12-15"
+  ]
+ },
+ "GBP": {
+  "official_convention": "Bank Rate 'date changed' (= MPC announcement day)",
+  "official_changes": 42,
+  "series_changes": 42,
+  "matched": 42,
+  "series_only": [],
+  "official_only": []
+ },
+ "EUR": {
+  "official_convention": "ECB 'with effect from' (after the announcement)",
+  "official_changes": 34,
+  "series_changes": 34,
+  "matched": 34,
+  "series_only": [],
+  "official_only": []
+ },
+ "AUD": {
+  "official_convention": "RBA effective date (day after the 2.30 pm announcement since 2008)",
+  "official_changes": 57,
+  "series_changes": 57,
+  "matched": 57,
+  "series_only": [],
+  "official_only": []
+ },
+ "USD_dev_effective_vs_announcement": {
+  "2022-11-03": "2022-11-02",
+  "2022-12-15": "2022-12-14",
+  "2023-02-02": "2023-02-01",
+  "2023-03-23": "2023-03-22",
+  "2023-05-04": "2023-05-03",
+  "2023-07-27": "2023-07-26",
+  "2024-09-19": "2024-09-18",
+  "2024-11-08": "2024-11-07",
+  "2024-12-19": "2024-12-18"
+ },
+ "NZD": {
+  "note": "RBNZ pages refused automated access (HTTP 403); NZD dates are BIS-only and NOT verified against RBNZ"
+ },
+ "lag_rule": "signal uses the rate in force at the close of the 3rd business day before each month-end observation",
+ "changes_deferred_one_month_by_lag": 28,
+ "total_changes": 324
+}

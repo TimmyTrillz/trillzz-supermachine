@@ -1,0 +1,13 @@
+TRILLZZ TRUE OPUS — OWNER MT5 DEMO SPECIFICATIONS
+
+The owner does not have a FundedNext account. The owner supplied 15 iPhone MT5 symbol-specification screenshots for their existing demo account. A separate handoff contains README_AND_HANDOFF.md, DEMO_SPECIFICATIONS.json, and the original screenshots.
+
+1. Read and validate DEMO_SPECIFICATIONS.json and the evidence screenshots.
+2. Classify all values strictly C_OWNER_MT5_DEMO; B_FUNDEDNEXT_SERVER remains UNKNOWN.
+3. Import only confirmed screenshot properties. In particular swap is IN POINTS, not pips (10 points/pip for 5-digit major pairs).
+4. Use separate structures for demo specs, FundedNext published terms, and conservative historical execution assumptions.
+5. Preserve previous strategy hashes and findings. Update only the read-only specification layer.
+6. Add tests for point-to-pip and swap-to-USD conversions; test Wed 3x and FOK/IOC handling; do not infer or invent demo commission, exact leverage or actual broker swaps.
+7. Reassess what can now be done on the $5,000 demo without needing to purchase a FundedNext account. The unresolved central priority remains discovery and validation of a genuinely profitable strategy.
+8. Do not send live or demo orders without the owner's explicit permission; do not open 2025-2026 holdout prices, buy paid data, change risk budgets, or claim tested P&L from a screenshot.
+9. Report import success, unavailable fields, and the next concrete research/testing task. Stop treating missing FundedNext server information as a blocker to demo research.

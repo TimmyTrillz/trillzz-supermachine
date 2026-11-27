@@ -1,0 +1,215 @@
+{
+ "assumptions": {
+  "swap_pips_per_night_S3": 0.5,
+  "nights_per_year": 365,
+  "lot": "0.01 (minimum assumed; broker spec unconfirmed)"
+ },
+ "per_pair": {
+  "AUDUSD": {
+   "price_2023_24": 0.6621381983830046,
+   "annual_vol_pct": 14.071364645017953,
+   "annual_vol_pips": 931.7188034842494,
+   "notional_usd_0.01lot": 662.1381983830046,
+   "fits_P0_1000": true,
+   "swap_S3_usd_per_year": 18.25,
+   "horizons": {
+    "3": {
+     "swap_pips_over_hold": 45.625,
+     "stop_room_pips_after_cost_and_swap": 76.325,
+     "P_stop_hit_before_horizon": 0.8698594749311057,
+     "one_sd_move_usd_0.01lot": 46.585940174212475,
+     "P_single_leg_reaches_minus_150_usd": 0.0012825518616155218
+    },
+    "6": {
+     "swap_pips_over_hold": 91.25,
+     "stop_room_pips_after_cost_and_swap": 30.700000000000003,
+     "P_stop_hit_before_horizon": 0.9628335203725906,
+     "one_sd_move_usd_0.01lot": 65.8824684102729,
+     "P_single_leg_reaches_minus_150_usd": 0.022799263429382988
+    },
+    "12": {
+     "swap_pips_over_hold": 182.5,
+     "stop_room_pips_after_cost_and_swap": -60.55,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 93.17188034842495,
+     "P_single_leg_reaches_minus_150_usd": 0.10741361998355092
+    },
+    "24": {
+     "swap_pips_over_hold": 365.0,
+     "stop_room_pips_after_cost_and_swap": -243.05,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 131.7649368205458,
+     "P_single_leg_reaches_minus_150_usd": 0.2549573080896601
+    },
+    "36": {
+     "swap_pips_over_hold": 547.5,
+     "stop_room_pips_after_cost_and_swap": -425.55,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 161.37843060020023,
+     "P_single_leg_reaches_minus_150_usd": 0.3526340415519522
+    }
+   }
+  },
+  "EURUSD": {
+   "price_2023_24": 1.0818342603728788,
+   "annual_vol_pct": 9.83951865283797,
+   "annual_vol_pips": 1064.4728384218108,
+   "notional_usd_0.01lot": 1081.8342603728788,
+   "fits_P0_1000": false,
+   "swap_S3_usd_per_year": 18.25,
+   "horizons": {
+    "3": {
+     "swap_pips_over_hold": 45.625,
+     "stop_room_pips_after_cost_and_swap": 77.175,
+     "P_stop_hit_before_horizon": 0.8847098048789017,
+     "one_sd_move_usd_0.01lot": 53.22364192109055,
+     "P_single_leg_reaches_minus_150_usd": 0.004827921473832486
+    },
+    "6": {
+     "swap_pips_over_hold": 91.25,
+     "stop_room_pips_after_cost_and_swap": 31.549999999999997,
+     "P_stop_hit_before_horizon": 0.9665656656476647,
+     "one_sd_move_usd_0.01lot": 75.26959624369546,
+     "P_single_leg_reaches_minus_150_usd": 0.046279351674909375
+    },
+    "12": {
+     "swap_pips_over_hold": 182.5,
+     "stop_room_pips_after_cost_and_swap": -59.7,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 106.4472838421811,
+     "P_single_leg_reaches_minus_150_usd": 0.15879134654804083
+    },
+    "24": {
+     "swap_pips_over_hold": 365.0,
+     "stop_room_pips_after_cost_and_swap": -242.2,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 150.53919248739092,
+     "P_single_leg_reaches_minus_150_usd": 0.3190469652854353
+    },
+    "36": {
+     "swap_pips_over_hold": 547.5,
+     "stop_room_pips_after_cost_and_swap": -424.7,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 184.37210394236325,
+     "P_single_leg_reaches_minus_150_usd": 0.415890125803944
+    }
+   }
+  },
+  "GBPUSD": {
+   "price_2023_24": 1.2609256366269006,
+   "annual_vol_pct": 9.645184953276457,
+   "annual_vol_pips": 1216.186097759432,
+   "notional_usd_0.01lot": 1260.9256366269005,
+   "fits_P0_1000": false,
+   "swap_S3_usd_per_year": 18.25,
+   "horizons": {
+    "3": {
+     "swap_pips_over_hold": 45.625,
+     "stop_room_pips_after_cost_and_swap": 76.475,
+     "P_stop_hit_before_horizon": 0.8999203199060803,
+     "one_sd_move_usd_0.01lot": 60.8093048879716,
+     "P_single_leg_reaches_minus_150_usd": 0.01363539843080308
+    },
+    "6": {
+     "swap_pips_over_hold": 91.25,
+     "stop_room_pips_after_cost_and_swap": 30.849999999999994,
+     "P_stop_hit_before_horizon": 0.9713834645729544,
+     "one_sd_move_usd_0.01lot": 85.99734369104999,
+     "P_single_leg_reaches_minus_150_usd": 0.08111726280742948
+    },
+    "12": {
+     "swap_pips_over_hold": 182.5,
+     "stop_room_pips_after_cost_and_swap": -60.400000000000006,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 121.6186097759432,
+     "P_single_leg_reaches_minus_150_usd": 0.21744003599960293
+    },
+    "24": {
+     "swap_pips_over_hold": 365.0,
+     "stop_room_pips_after_cost_and_swap": -242.9,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 171.99468738209998,
+     "P_single_leg_reaches_minus_150_usd": 0.383142937889563
+    },
+    "36": {
+     "swap_pips_over_hold": 547.5,
+     "stop_room_pips_after_cost_and_swap": -425.4,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 210.64961127782655,
+     "P_single_leg_reaches_minus_150_usd": 0.47641340168105795
+    }
+   }
+  },
+  "NZDUSD": {
+   "price_2023_24": 0.6096334764776882,
+   "annual_vol_pct": 14.805888324628274,
+   "annual_vol_pips": 902.6165171683549,
+   "notional_usd_0.01lot": 609.6334764776882,
+   "fits_P0_1000": true,
+   "swap_S3_usd_per_year": 18.25,
+   "horizons": {
+    "3": {
+     "swap_pips_over_hold": 45.625,
+     "stop_room_pips_after_cost_and_swap": 76.325,
+     "P_stop_hit_before_horizon": 0.8657026941952275,
+     "one_sd_move_usd_0.01lot": 45.13082585841775,
+     "P_single_leg_reaches_minus_150_usd": 0.0008884105818958155
+    },
+    "6": {
+     "swap_pips_over_hold": 91.25,
+     "stop_room_pips_after_cost_and_swap": 30.700000000000003,
+     "P_stop_hit_before_horizon": 0.9616361030659979,
+     "one_sd_move_usd_0.01lot": 63.82462601007276,
+     "P_single_leg_reaches_minus_150_usd": 0.018763828549559936
+    },
+    "12": {
+     "swap_pips_over_hold": 182.5,
+     "stop_room_pips_after_cost_and_swap": -60.55,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 90.2616517168355,
+     "P_single_leg_reaches_minus_150_usd": 0.09654580017620473
+    },
+    "24": {
+     "swap_pips_over_hold": 365.0,
+     "stop_room_pips_after_cost_and_swap": -243.05,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 127.64925202014552,
+     "P_single_leg_reaches_minus_150_usd": 0.23995670393097912
+    },
+    "36": {
+     "swap_pips_over_hold": 547.5,
+     "stop_room_pips_after_cost_and_swap": -425.55,
+     "P_stop_hit_before_horizon": 1.0,
+     "one_sd_move_usd_0.01lot": 156.33776674864566,
+     "P_single_leg_reaches_minus_150_usd": 0.33732652557916376
+    }
+   }
+  }
+ },
+ "P1_book": {
+  "4_legs_same_direction_vs_USD": {
+   "annual_sd_usd": 355.09914586327284,
+   "P_reach_minus_150_within_3m": 0.3982032639307591,
+   "P_reach_minus_150_within_6m": 0.5502482399208053,
+   "P_reach_minus_150_within_12m": 0.6727204987158226,
+   "P_reach_minus_150_within_24m": 0.7651734647844828,
+   "P_reach_minus_150_within_36m": 0.8073216639111354,
+   "P_any_day_below_minus_50_in_1y_approx": 0.9600949131380243
+  },
+  "2_long_2_short_cross_section": {
+   "annual_sd_usd": 121.62492252774008,
+   "P_reach_minus_150_within_3m": 0.013640274167394884,
+   "P_reach_minus_150_within_6m": 0.08113304378232034,
+   "P_reach_minus_150_within_12m": 0.21746390988622655,
+   "P_reach_minus_150_within_24m": 0.38316763011750243,
+   "P_reach_minus_150_within_36m": 0.47643628744235844,
+   "P_any_day_below_minus_50_in_1y_approx": 8.510680160611628e-09
+  }
+ },
+ "phase1_target": {
+  "implied_annual_sharpe_modelA": 0.32901177528379727,
+  "expected_usd_per_year_P1_cross_section": 40.01603167960607,
+  "minus_swap_S3_4_legs_usd_per_year": -32.98396832039393,
+  "years_to_400_before_swaps": 9.995993685797124
+ }
+}

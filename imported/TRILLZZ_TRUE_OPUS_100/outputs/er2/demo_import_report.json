@@ -1,0 +1,417 @@
+{
+ "source_json_sha256": "6db174775d166d8e61c92e5891a678d1f83fa12066991b3c544f1622147a9636",
+ "screenshots_sha256": {
+  "IMG_4180.png": "e1f9686375bc0ddd0fbb868071430abe57113cf2dca05438138eefe11603ec7e",
+  "IMG_4181.png": "7dde35ccf0563b2c063a645b630b1035a98ee87ee57ce574d442591be1e5e46e",
+  "IMG_4182.png": "071555e94e6a8ce78fbdf85760ed7c4917834289ebbd0a95140f48f3cb4b56b1",
+  "IMG_4183.png": "6dd763f6987b63d68272383fd6ec6aeffde0d19d727cd5d7408388d597d6955b",
+  "IMG_4184.png": "0375e5711f9cba88fe2f446d2c09c3d4304991d268a50afa4e06f248b13724ca",
+  "IMG_4185.png": "bd2e5985eac469c2d474159e04a84df1748256d9903f35f48fdd30278e2596dd",
+  "IMG_4186.png": "6ac8a601b8206f605e5bebf190c8106c0c8c59323e99fc33fa6e56ccb937834a",
+  "IMG_4187.png": "c7267f34ee045705b7f575b265d602e1142fd329e560aef057129511913bb7ef",
+  "IMG_4188.png": "caaa6debb88c5635681be55d40fc1e4cce705c1341ad78f5acf594208a72e0db",
+  "IMG_4189.png": "a9cf5379cbe97ab0adb59e04b8629355932d55245065c749ce621d58ef83acfd",
+  "IMG_4190.png": "ce3c7a307299ad6931eb475e6b7d8e61738e1213a4691337f4683a7cd6b64a53",
+  "IMG_4191.png": "4c934698190e2b541e574f3b9c90b5285e268bffaa7d5fc34599715753e88b32",
+  "IMG_4192.png": "67b416ad9fd148b4551fb0ff4e30f47e10422dcc610d7b6d3db3d56fa0048bd5",
+  "IMG_4193.png": "79b22b3244e2703d41c3c90a3734ad970ae41fbe05df847dcfcab899948ae3e4",
+  "IMG_4194.png": "8e243e5c7e6303a5854874b6b823599092865e09ffe92bfe0ad6e802bd7a3404"
+ },
+ "imported_records": 81,
+ "derived_checks": [
+  {
+   "symbol": "EURUSD",
+   "check": "swap long USD per 0.01 lot per 1x rollover",
+   "json": -0.007,
+   "recomputed": -0.007,
+   "ok": true
+  },
+  {
+   "symbol": "EURUSD",
+   "check": "swap short USD per 0.01 lot per 1x rollover",
+   "json": -0.01,
+   "recomputed": -0.01,
+   "ok": true
+  },
+  {
+   "symbol": "EURUSD",
+   "check": "pip value USD per 0.01 lot",
+   "json": 0.1,
+   "recomputed": 0.1,
+   "ok": true
+  },
+  {
+   "symbol": "EURUSD",
+   "check": "point size = 10^-digits",
+   "json": 1e-05,
+   "recomputed": 1e-05,
+   "ok": true
+  },
+  {
+   "symbol": "AUDUSD",
+   "check": "swap long USD per 0.01 lot per 1x rollover",
+   "json": 0.063,
+   "recomputed": 0.063,
+   "ok": true
+  },
+  {
+   "symbol": "AUDUSD",
+   "check": "swap short USD per 0.01 lot per 1x rollover",
+   "json": -0.148,
+   "recomputed": -0.148,
+   "ok": true
+  },
+  {
+   "symbol": "AUDUSD",
+   "check": "pip value USD per 0.01 lot",
+   "json": 0.1,
+   "recomputed": 0.1,
+   "ok": true
+  },
+  {
+   "symbol": "AUDUSD",
+   "check": "point size = 10^-digits",
+   "json": 1e-05,
+   "recomputed": 1e-05,
+   "ok": true
+  },
+  {
+   "symbol": "GBPUSD",
+   "check": "swap long USD per 0.01 lot per 1x rollover",
+   "json": -0.002,
+   "recomputed": -0.002,
+   "ok": true
+  },
+  {
+   "symbol": "GBPUSD",
+   "check": "swap short USD per 0.01 lot per 1x rollover",
+   "json": -0.022,
+   "recomputed": -0.022,
+   "ok": true
+  },
+  {
+   "symbol": "GBPUSD",
+   "check": "pip value USD per 0.01 lot",
+   "json": 0.1,
+   "recomputed": 0.1,
+   "ok": true
+  },
+  {
+   "symbol": "GBPUSD",
+   "check": "point size = 10^-digits",
+   "json": 1e-05,
+   "recomputed": 1e-05,
+   "ok": true
+  },
+  {
+   "symbol": "NZDUSD",
+   "check": "swap long USD per 0.01 lot per 1x rollover",
+   "json": 0.028,
+   "recomputed": 0.028,
+   "ok": true
+  },
+  {
+   "symbol": "NZDUSD",
+   "check": "swap short USD per 0.01 lot per 1x rollover",
+   "json": -0.067,
+   "recomputed": -0.067,
+   "ok": true
+  },
+  {
+   "symbol": "NZDUSD",
+   "check": "pip value USD per 0.01 lot",
+   "json": 0.1,
+   "recomputed": 0.1,
+   "ok": true
+  },
+  {
+   "symbol": "NZDUSD",
+   "check": "point size = 10^-digits",
+   "json": 1e-05,
+   "recomputed": 1e-05,
+   "ok": true
+  }
+ ],
+ "derived_checks_all_ok": true,
+ "validation_issues": [],
+ "readiness": {
+  "fundednext_actual": {
+   "AUDUSD": {
+    "status": "BLOCKED_NOT_AVAILABLE (no FundedNext account; expected, not a research blocker)",
+    "missing": [
+     "contract_size",
+     "min_volume",
+     "volume_step",
+     "digits",
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "swap_long",
+     "swap_short",
+     "swap_unit",
+     "swap_triple_day",
+     "leverage",
+     "stops_level_points",
+     "slippage_pips_per_side"
+    ],
+    "categories": {}
+   },
+   "NZDUSD": {
+    "status": "BLOCKED_NOT_AVAILABLE (no FundedNext account; expected, not a research blocker)",
+    "missing": [
+     "contract_size",
+     "min_volume",
+     "volume_step",
+     "digits",
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "swap_long",
+     "swap_short",
+     "swap_unit",
+     "swap_triple_day",
+     "leverage",
+     "stops_level_points",
+     "slippage_pips_per_side"
+    ],
+    "categories": {}
+   },
+   "EURUSD": {
+    "status": "BLOCKED_NOT_AVAILABLE (no FundedNext account; expected, not a research blocker)",
+    "missing": [
+     "contract_size",
+     "min_volume",
+     "volume_step",
+     "digits",
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "swap_long",
+     "swap_short",
+     "swap_unit",
+     "swap_triple_day",
+     "leverage",
+     "stops_level_points",
+     "slippage_pips_per_side"
+    ],
+    "categories": {}
+   },
+   "GBPUSD": {
+    "status": "BLOCKED_NOT_AVAILABLE (no FundedNext account; expected, not a research blocker)",
+    "missing": [
+     "contract_size",
+     "min_volume",
+     "volume_step",
+     "digits",
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "swap_long",
+     "swap_short",
+     "swap_unit",
+     "swap_triple_day",
+     "leverage",
+     "stops_level_points",
+     "slippage_pips_per_side"
+    ],
+    "categories": {}
+   }
+  },
+  "demo_actual": {
+   "AUDUSD": {
+    "status": "PARTIAL (unknown: spread_typical_pips, spread_rollover_pips, commission_usd, commission_basis, leverage)",
+    "missing": [
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "leverage"
+    ],
+    "categories": {
+     "contract_size": "C_OWNER_DEMO",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "swap_long": "C_OWNER_DEMO",
+     "swap_short": "C_OWNER_DEMO",
+     "swap_unit": "C_OWNER_DEMO",
+     "swap_triple_day": "C_OWNER_DEMO",
+     "stops_level_points": "C_OWNER_DEMO",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   },
+   "NZDUSD": {
+    "status": "PARTIAL (unknown: spread_typical_pips, spread_rollover_pips, commission_usd, commission_basis, leverage)",
+    "missing": [
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "leverage"
+    ],
+    "categories": {
+     "contract_size": "C_OWNER_DEMO",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "swap_long": "C_OWNER_DEMO",
+     "swap_short": "C_OWNER_DEMO",
+     "swap_unit": "C_OWNER_DEMO",
+     "swap_triple_day": "C_OWNER_DEMO",
+     "stops_level_points": "C_OWNER_DEMO",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   },
+   "EURUSD": {
+    "status": "PARTIAL (unknown: spread_typical_pips, spread_rollover_pips, commission_usd, commission_basis, leverage)",
+    "missing": [
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "leverage"
+    ],
+    "categories": {
+     "contract_size": "C_OWNER_DEMO",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "swap_long": "C_OWNER_DEMO",
+     "swap_short": "C_OWNER_DEMO",
+     "swap_unit": "C_OWNER_DEMO",
+     "swap_triple_day": "C_OWNER_DEMO",
+     "stops_level_points": "C_OWNER_DEMO",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   },
+   "GBPUSD": {
+    "status": "PARTIAL (unknown: spread_typical_pips, spread_rollover_pips, commission_usd, commission_basis, leverage)",
+    "missing": [
+     "spread_typical_pips",
+     "spread_rollover_pips",
+     "commission_usd",
+     "commission_basis",
+     "leverage"
+    ],
+    "categories": {
+     "contract_size": "C_OWNER_DEMO",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "swap_long": "C_OWNER_DEMO",
+     "swap_short": "C_OWNER_DEMO",
+     "swap_unit": "C_OWNER_DEMO",
+     "swap_triple_day": "C_OWNER_DEMO",
+     "stops_level_points": "C_OWNER_DEMO",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   }
+  },
+  "research": {
+   "AUDUSD": {
+    "status": "READY_CONSERVATIVE",
+    "missing": [],
+    "categories": {
+     "contract_size": "A_FN_OFFICIAL",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "spread_typical_pips": "E_ASSUMPTION",
+     "spread_rollover_pips": "E_ASSUMPTION",
+     "commission_usd": "A_FN_OFFICIAL",
+     "commission_basis": "E_ASSUMPTION",
+     "swap_long": "E_ASSUMPTION",
+     "swap_short": "C_OWNER_DEMO",
+     "swap_unit": "NORMALISED",
+     "swap_triple_day": "A_FN_OFFICIAL",
+     "leverage": "E_ASSUMPTION",
+     "stops_level_points": "E_ASSUMPTION",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   },
+   "NZDUSD": {
+    "status": "READY_CONSERVATIVE",
+    "missing": [],
+    "categories": {
+     "contract_size": "A_FN_OFFICIAL",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "spread_typical_pips": "E_ASSUMPTION",
+     "spread_rollover_pips": "E_ASSUMPTION",
+     "commission_usd": "A_FN_OFFICIAL",
+     "commission_basis": "E_ASSUMPTION",
+     "swap_long": "E_ASSUMPTION",
+     "swap_short": "C_OWNER_DEMO",
+     "swap_unit": "NORMALISED",
+     "swap_triple_day": "A_FN_OFFICIAL",
+     "leverage": "E_ASSUMPTION",
+     "stops_level_points": "E_ASSUMPTION",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   },
+   "EURUSD": {
+    "status": "READY_CONSERVATIVE",
+    "missing": [],
+    "categories": {
+     "contract_size": "A_FN_OFFICIAL",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "spread_typical_pips": "E_ASSUMPTION",
+     "spread_rollover_pips": "E_ASSUMPTION",
+     "commission_usd": "A_FN_OFFICIAL",
+     "commission_basis": "E_ASSUMPTION",
+     "swap_long": "E_ASSUMPTION",
+     "swap_short": "E_ASSUMPTION",
+     "swap_unit": "NORMALISED",
+     "swap_triple_day": "A_FN_OFFICIAL",
+     "leverage": "E_ASSUMPTION",
+     "stops_level_points": "E_ASSUMPTION",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   },
+   "GBPUSD": {
+    "status": "READY_CONSERVATIVE",
+    "missing": [],
+    "categories": {
+     "contract_size": "A_FN_OFFICIAL",
+     "min_volume": "C_OWNER_DEMO",
+     "volume_step": "C_OWNER_DEMO",
+     "digits": "C_OWNER_DEMO",
+     "spread_typical_pips": "E_ASSUMPTION",
+     "spread_rollover_pips": "E_ASSUMPTION",
+     "commission_usd": "A_FN_OFFICIAL",
+     "commission_basis": "E_ASSUMPTION",
+     "swap_long": "E_ASSUMPTION",
+     "swap_short": "E_ASSUMPTION",
+     "swap_unit": "NORMALISED",
+     "swap_triple_day": "A_FN_OFFICIAL",
+     "leverage": "E_ASSUMPTION",
+     "stops_level_points": "E_ASSUMPTION",
+     "slippage_pips_per_side": "E_ASSUMPTION"
+    }
+   }
+  }
+ },
+ "not_imported": [
+  "server_name",
+  "account_currency",
+  "leverage",
+  "commission_usd",
+  "commission_basis",
+  "spread_typical_pips",
+  "spread_rollover_pips",
+  "slippage",
+  "tick_value_usd_per_lot (account currency)",
+  "margin_call_level",
+  "stop_out_level",
+  "freeze_level_points",
+  "server_gmt_offset_hours",
+  "margin tiers (GBP display; not proof of leverage)"
+ ]
+}
