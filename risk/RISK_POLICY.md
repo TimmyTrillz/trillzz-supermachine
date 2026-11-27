@@ -42,3 +42,9 @@ P0 ($12.50/trade, $1,000 notional, $4,850 floor), Sleeve C ($50/trade), ACCOUNT_
    - **What it means later:** a passing monthly FX strategy would run on a $10k Stellar Lite account (EAs are allowed; higher challenge fee). Nothing is bought now.
    - Other bots stay on the $5k basis unless they hit the same minimum-lot problem, and must then ask the owner.
 2. **No paid data or services until the bot is making money.** M36 (consensus news surprise) and M37 (CLS order flow) stay PARKED.
+3. **Balanced long/short FX baskets: total open risk up to 3%** (owner, 2026-11-27 night; chose "Yes, up to 3%").
+   - **Applies only to** a portfolio that holds equal numbers of long and short currency positions vs USD, rebalanced together (e.g. EMOM top-3 / bottom-3).
+   - On the $10k basis, aggregate open risk (the sum of stops) may reach **$300** instead of $100. This equals FundedNext's own 3%-at-risk ceiling for funded accounts.
+   - **Unchanged:** $50 per position, $200 daily loss, $9,400 floor, $20,000 notional, $2,500 margin.
+   - **Why:** EMOM's tradable 2-position version had only ~23% power; 6 positions give ~71% at the paper's Sharpe (~29% if the edge has halved).
+   - **What it means:** if every stop hit at once, the loss could be $300 (3%), up from $100.

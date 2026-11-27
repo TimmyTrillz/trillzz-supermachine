@@ -57,7 +57,9 @@
       "daily_loss_usd": 200,
       "equity_floor_usd": 9400,
       "gross_notional_usd": 20000,
-      "margin_usd": 2500
+      "margin_usd": 2500,
+      "balanced_fx_basket_aggregate_open_risk_usd": 300,
+      "balanced_fx_basket_rule": "equal numbers of long and short currency positions vs USD, rebalanced together; approved by owner 2026-11-27"
     }
   },
   "no_paid_data_until_profitable": true
