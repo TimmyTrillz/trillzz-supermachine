@@ -33,9 +33,7 @@
 | **Independent reviewer** | Claude cloud session "Bot direction and progress review" | Checks every preregistration before it runs and every result after it runs (`docs/REVIEWER_PROTOCOL.md`); gives PASS / FAIL / NOT-YET; keeps the audit report | Designs strategies; edits other roles' files except the shared register and audit |
 | **CVM demo operator** | OPUS 1 | Keeps the CVM demo forward test running untouched and reports each monthly rebalance | New research; any change to the live EA |
 
-**Parked:** Codex Chats 2 (COSTS), 3 (LEADS-AUDIT) and 4 (INDEPENDENT-REPLAY / STRUCT-FX generator).
-- Chat 4's autonomous generator stays **off**.
-- Any parked chat can be woken for one specific task from the queue.
+**Superseded during the Codex phase (owner, 2026-11-27 evening):** the "one builder, Chats 2–4 parked" setup above is **not in force**. Codex Chats 1, 2, 3 and 4 are all **active**, and each owns and designs its own bot (BOT-1 to BOT-4, see the Codex phase box at the top). Each chat may design strategies, not just implement them. The honesty rules and the reviewer steps still apply. Chat 4's old autonomous STRUCT-FX generator stays **off**. The table above applies again when the Claude sessions resume, unless the owner changes it.
 
 ## One source of truth: this GitHub repo
 - **Target:** `TARGET.md`.
