@@ -1,0 +1,281 @@
+{
+ "clock": {
+  "AUDUSD": {
+   "mm_1430": {
+    "n": 35,
+    "mean_tickvol": 1661.9,
+    "mean_abs_pips": 7.97
+   },
+   "mm_1530": {
+    "n": 35,
+    "mean_tickvol": 1355.0,
+    "mean_abs_pips": 4.52
+   },
+   "nm_1430": {
+    "n": 483,
+    "mean_tickvol": 523.0,
+    "mean_abs_pips": 2.71
+   },
+   "nm_1530": {
+    "n": 483,
+    "mean_tickvol": 1502.8,
+    "mean_abs_pips": 7.1
+   }
+  },
+  "NZDUSD": {
+   "mm_1430": {
+    "n": 35,
+    "mean_tickvol": 891.3,
+    "mean_abs_pips": 7.19
+   },
+   "mm_1530": {
+    "n": 35,
+    "mean_tickvol": 772.3,
+    "mean_abs_pips": 3.8
+   },
+   "nm_1430": {
+    "n": 483,
+    "mean_tickvol": 396.3,
+    "mean_abs_pips": 2.43
+   },
+   "nm_1530": {
+    "n": 483,
+    "mean_tickvol": 963.9,
+    "mean_abs_pips": 7.12
+   }
+  },
+  "EURUSD": {
+   "mm_1430": {
+    "n": 35,
+    "mean_tickvol": 1952.1,
+    "mean_abs_pips": 9.03
+   },
+   "mm_1530": {
+    "n": 35,
+    "mean_tickvol": 1477.9,
+    "mean_abs_pips": 5.4
+   },
+   "nm_1430": {
+    "n": 483,
+    "mean_tickvol": 805.1,
+    "mean_abs_pips": 3.23
+   },
+   "nm_1530": {
+    "n": 483,
+    "mean_tickvol": 2209.5,
+    "mean_abs_pips": 9.13
+   }
+  },
+  "GBPUSD": {
+   "mm_1430": {
+    "n": 35,
+    "mean_tickvol": 2331.1,
+    "mean_abs_pips": 10.48
+   },
+   "mm_1530": {
+    "n": 35,
+    "mean_tickvol": 1739.2,
+    "mean_abs_pips": 7.36
+   },
+   "nm_1430": {
+    "n": 483,
+    "mean_tickvol": 966.4,
+    "mean_abs_pips": 4.55
+   },
+   "nm_1530": {
+    "n": 483,
+    "mean_tickvol": 2410.7,
+    "mean_abs_pips": 11.14
+   }
+  }
+ },
+ "mm_votes": 4,
+ "nm_votes": 4,
+ "schedules": {
+  "S034_recorded": {
+   "n": 519,
+   "gross_pips": 1.559,
+   "base_C07": {
+    "net_2023": 3.9,
+    "net_2024": 2.57,
+    "total": 6.47,
+    "pf": 1.013,
+    "max_dd": 38.31
+   },
+   "base_C14": {
+    "net_2023": -14.23,
+    "net_2024": -15.63,
+    "total": -29.86,
+    "pf": 0.941,
+    "max_dd": 60.95
+   },
+   "stress_C07": {
+    "net_2023": -19.47,
+    "net_2024": -21.67,
+    "total": -41.14,
+    "pf": 0.92,
+    "max_dd": 70.72
+   },
+   "stress_C14": {
+    "net_2023": -37.6,
+    "net_2024": -39.87,
+    "total": -77.47,
+    "pf": 0.854,
+    "max_dd": 100.26
+   }
+  },
+  "S034_EU_clock": {
+   "n": 519,
+   "gross_pips": 1.673,
+   "base_C07": {
+    "net_2023": 11.89,
+    "net_2024": 0.25,
+    "total": 12.14,
+    "pf": 1.025,
+    "max_dd": 38.31
+   },
+   "base_C14": {
+    "net_2023": -6.24,
+    "net_2024": -17.95,
+    "total": -24.19,
+    "pf": 0.952,
+    "max_dd": 56.65
+   },
+   "stress_C07": {
+    "net_2023": -11.74,
+    "net_2024": -23.99,
+    "total": -35.73,
+    "pf": 0.929,
+    "max_dd": 66.55
+   },
+   "stress_C14": {
+    "net_2023": -29.87,
+    "net_2024": -42.19,
+    "total": -72.06,
+    "pf": 0.863,
+    "max_dd": 96.09
+   }
+  },
+  "S040_recorded": {
+   "n": 518,
+   "gross_pips": 1.866,
+   "base_C07": {
+    "net_2023": 43.47,
+    "net_2024": -34.2,
+    "total": 9.27,
+    "pf": 1.019,
+    "max_dd": 60.69
+   },
+   "base_C14": {
+    "net_2023": 25.34,
+    "net_2024": -52.33,
+    "total": -26.99,
+    "pf": 0.947,
+    "max_dd": 71.08
+   },
+   "stress_C07": {
+    "net_2023": 16.58,
+    "net_2024": -61.57,
+    "total": -44.99,
+    "pf": 0.914,
+    "max_dd": 83.16
+   },
+   "stress_C14": {
+    "net_2023": -1.55,
+    "net_2024": -79.7,
+    "total": -81.25,
+    "pf": 0.85,
+    "max_dd": 109.41
+   }
+  },
+  "S040_EU_clock": {
+   "n": 518,
+   "gross_pips": 2.064,
+   "base_C07": {
+    "net_2023": 57.39,
+    "net_2024": -37.8,
+    "total": 19.59,
+    "pf": 1.039,
+    "max_dd": 61.56
+   },
+   "base_C14": {
+    "net_2023": 39.26,
+    "net_2024": -55.93,
+    "total": -16.67,
+    "pf": 0.968,
+    "max_dd": 73.81
+   },
+   "stress_C07": {
+    "net_2023": 30.58,
+    "net_2024": -65.17,
+    "total": -34.59,
+    "pf": 0.934,
+    "max_dd": 85.57
+   },
+   "stress_C14": {
+    "net_2023": 12.45,
+    "net_2024": -83.3,
+    "total": -70.85,
+    "pf": 0.87,
+    "max_dd": 110.98
+   }
+  }
+ },
+ "event_studies": {
+  "S034_legA_EURUSD": {
+   "n": 518,
+   "mean": 1.9,
+   "y2023": 2.083,
+   "y2024": 1.717,
+   "ci95": [
+    0.079,
+    3.585
+   ]
+  },
+  "S040_GBPUSD": {
+   "n": 517,
+   "mean": 2.008,
+   "y2023": 3.865,
+   "y2024": 0.159,
+   "ci95": [
+    0.065,
+    3.768
+   ]
+  },
+  "S040_EURUSD": {
+   "n": 517,
+   "mean": 1.144,
+   "y2023": 2.087,
+   "y2024": 0.205,
+   "ci95": [
+    -0.426,
+    2.477
+   ]
+  }
+ },
+ "break_even": {
+  "EURUSD": {
+   "C07": 1.4,
+   "C14": 2.0999999999999996
+  },
+  "GBPUSD": {
+   "C07": 1.7,
+   "C14": 2.4
+  }
+ },
+ "changed_signals": {
+  "S034": 35,
+  "S040": 35,
+  "S034_n": [
+   519,
+   519
+  ],
+  "S040_n": [
+   518,
+   518
+  ]
+ },
+ "c14_positive_both_years_base_and_stress": [
+  "S030"
+ ]
+}

@@ -1,0 +1,543 @@
+{
+ "seal": "dd3059f46b7ff77d6fe235fa2ad17c7e8fd45fb614c36b96378ef6ef6cf747f6",
+ "account_policy_seal": "fc979d9f9b49a46265efa48afe53e53d77f01954168a506df66092d735510b88",
+ "months": 168,
+ "pairs": {
+  "AUDUSD": {
+   "rms_monthly_pct": 3.14,
+   "rms_pips": 248.3,
+   "rms_usd": 24.83,
+   "pipval_usd": 0.1,
+   "swap_long_pips": 0.63,
+   "swap_short_pips": -1.48,
+   "swap_month_view_a": 22.5,
+   "swap_month_markup_b": 12.9,
+   "cost_pips_a": 25.7,
+   "cost_pips_b": 16.12,
+   "cost_over_rms_a": 0.1035,
+   "notional_usd_end2024": 618.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": true,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 474.3,
+     "p_stop_touch_month": 0.051,
+     "share_natural_2rms_stop_over_cap": 0.372
+    },
+    "P0": {
+     "stop_pips": 99.3,
+     "p_stop_touch_month": 0.667,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 224.3,
+     "p_stop_touch_month": 0.289,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "5pos_30": {
+     "stop_pips": 274.3,
+     "p_stop_touch_month": 0.229,
+     "share_natural_2rms_stop_over_cap": 1.0
+    }
+   }
+  },
+  "NZDUSD": {
+   "rms_monthly_pct": 3.48,
+   "rms_pips": 246.4,
+   "rms_usd": 24.64,
+   "pipval_usd": 0.1,
+   "swap_long_pips": 0.27999999999999997,
+   "swap_short_pips": -0.67,
+   "swap_month_view_a": 10.2,
+   "swap_month_markup_b": 5.9,
+   "cost_pips_a": 13.78,
+   "cost_pips_b": 9.53,
+   "cost_over_rms_a": 0.0559,
+   "notional_usd_end2024": 559.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": true,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 486.2,
+     "p_stop_touch_month": 0.06,
+     "share_natural_2rms_stop_over_cap": 0.391
+    },
+    "P0": {
+     "stop_pips": 111.2,
+     "p_stop_touch_month": 0.586,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 236.2,
+     "p_stop_touch_month": 0.295,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "5pos_30": {
+     "stop_pips": 286.2,
+     "p_stop_touch_month": 0.196,
+     "share_natural_2rms_stop_over_cap": 1.0
+    }
+   }
+  },
+  "EURUSD": {
+   "rms_monthly_pct": 2.24,
+   "rms_pips": 264.3,
+   "rms_usd": 26.43,
+   "pipval_usd": 0.1,
+   "swap_long_pips": -0.06999999999999999,
+   "swap_short_pips": -0.1,
+   "swap_month_view_a": 2.6,
+   "swap_month_markup_b": 2.6,
+   "cost_pips_a": 5.58,
+   "cost_pips_b": 5.58,
+   "cost_over_rms_a": 0.0211,
+   "notional_usd_end2024": 1035.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": false,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 494.4,
+     "p_stop_touch_month": 0.08,
+     "share_natural_2rms_stop_over_cap": 0.449
+    },
+    "P0": {
+     "stop_pips": 119.4,
+     "p_stop_touch_month": 0.61,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 244.4,
+     "p_stop_touch_month": 0.369,
+     "share_natural_2rms_stop_over_cap": 0.994
+    },
+    "5pos_30": {
+     "stop_pips": 294.4,
+     "p_stop_touch_month": 0.292,
+     "share_natural_2rms_stop_over_cap": 0.962
+    }
+   }
+  },
+  "GBPUSD": {
+   "rms_monthly_pct": 2.36,
+   "rms_pips": 330.0,
+   "rms_usd": 33.0,
+   "pipval_usd": 0.1,
+   "swap_long_pips": -0.02,
+   "swap_short_pips": -0.22000000000000003,
+   "swap_month_view_a": 3.6,
+   "swap_month_markup_b": 3.6,
+   "cost_pips_a": 7.05,
+   "cost_pips_b": 7.05,
+   "cost_over_rms_a": 0.0214,
+   "notional_usd_end2024": 1251.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": false,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 493.0,
+     "p_stop_touch_month": 0.134,
+     "share_natural_2rms_stop_over_cap": 0.846
+    },
+    "P0": {
+     "stop_pips": 118.0,
+     "p_stop_touch_month": 0.723,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 243.0,
+     "p_stop_touch_month": 0.467,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "5pos_30": {
+     "stop_pips": 293.0,
+     "p_stop_touch_month": 0.378,
+     "share_natural_2rms_stop_over_cap": 1.0
+    }
+   }
+  },
+  "USDJPY": {
+   "rms_monthly_pct": 2.72,
+   "rms_pips": 304.3,
+   "rms_usd": 28.07,
+   "pipval_usd": 0.0922,
+   "swap_long_pips": -0.01,
+   "swap_short_pips": -0.06,
+   "swap_month_view_a": 1.1,
+   "swap_month_markup_b": 1.1,
+   "cost_pips_a": 4.18,
+   "cost_pips_b": 4.18,
+   "cost_over_rms_a": 0.0137,
+   "notional_usd_end2024": 1000.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": true,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 537.8,
+     "p_stop_touch_month": 0.089,
+     "share_natural_2rms_stop_over_cap": 0.519
+    },
+    "P0": {
+     "stop_pips": 131.3,
+     "p_stop_touch_month": 0.598,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 266.8,
+     "p_stop_touch_month": 0.301,
+     "share_natural_2rms_stop_over_cap": 0.936
+    },
+    "5pos_30": {
+     "stop_pips": 321.0,
+     "p_stop_touch_month": 0.226,
+     "share_natural_2rms_stop_over_cap": 0.878
+    }
+   }
+  },
+  "USDCHF": {
+   "rms_monthly_pct": 2.51,
+   "rms_pips": 235.4,
+   "rms_usd": 25.13,
+   "pipval_usd": 0.1068,
+   "swap_long_pips": 0.01,
+   "swap_short_pips": -0.1,
+   "swap_month_view_a": 1.5,
+   "swap_month_markup_b": 1.4,
+   "cost_pips_a": 4.93,
+   "cost_pips_b": 4.78,
+   "cost_over_rms_a": 0.0209,
+   "notional_usd_end2024": 1000.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": true,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 463.4,
+     "p_stop_touch_month": 0.048,
+     "share_natural_2rms_stop_over_cap": 0.34
+    },
+    "P0": {
+     "stop_pips": 112.1,
+     "p_stop_touch_month": 0.61,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 229.2,
+     "p_stop_touch_month": 0.318,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "5pos_30": {
+     "stop_pips": 276.1,
+     "p_stop_touch_month": 0.217,
+     "share_natural_2rms_stop_over_cap": 0.974
+    }
+   }
+  },
+  "USDCAD": {
+   "rms_monthly_pct": 2.22,
+   "rms_pips": 273.4,
+   "rms_usd": 22.45,
+   "pipval_usd": 0.0821,
+   "swap_long_pips": -0.08,
+   "swap_short_pips": -0.04,
+   "swap_month_view_a": 1.8,
+   "swap_month_markup_b": 1.8,
+   "cost_pips_a": 5.63,
+   "cost_pips_b": 5.63,
+   "cost_over_rms_a": 0.0206,
+   "notional_usd_end2024": 1000.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": true,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 603.1,
+     "p_stop_touch_month": 0.03,
+     "share_natural_2rms_stop_over_cap": 0.218
+    },
+    "P0": {
+     "stop_pips": 146.6,
+     "p_stop_touch_month": 0.53,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 298.7,
+     "p_stop_touch_month": 0.217,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "5pos_30": {
+     "stop_pips": 359.6,
+     "p_stop_touch_month": 0.149,
+     "share_natural_2rms_stop_over_cap": 0.987
+    }
+   }
+  },
+  "EURGBP": {
+   "rms_monthly_pct": 1.86,
+   "rms_pips": 156.8,
+   "rms_usd": 21.97,
+   "pipval_usd": 0.1401,
+   "swap_long_pips": -0.12,
+   "swap_short_pips": -0.04,
+   "swap_month_view_a": 2.4,
+   "swap_month_markup_b": 2.4,
+   "cost_pips_a": 5.53,
+   "cost_pips_b": 5.53,
+   "cost_over_rms_a": 0.0353,
+   "notional_usd_end2024": 1035.0,
+   "fits_notional_ACCOUNT_C": true,
+   "fits_notional_P0": false,
+   "feas": {
+    "ACCOUNT_C": {
+     "stop_pips": 351.3,
+     "p_stop_touch_month": 0.042,
+     "share_natural_2rms_stop_over_cap": 0.276
+    },
+    "P0": {
+     "stop_pips": 83.7,
+     "p_stop_touch_month": 0.577,
+     "share_natural_2rms_stop_over_cap": 1.0
+    },
+    "6pos_25": {
+     "stop_pips": 172.9,
+     "p_stop_touch_month": 0.283,
+     "share_natural_2rms_stop_over_cap": 0.846
+    },
+    "5pos_30": {
+     "stop_pips": 208.6,
+     "p_stop_touch_month": 0.193,
+     "share_natural_2rms_stop_over_cap": 0.763
+    }
+   }
+  }
+ },
+ "m_eff": 2.84,
+ "avg_abs_corr": 0.454,
+ "corr": {
+  "AUDUSD": {
+   "AUDUSD": 1.0,
+   "NZDUSD": 0.85,
+   "EURUSD": 0.63,
+   "GBPUSD": 0.56,
+   "USDJPY": -0.31,
+   "USDCHF": -0.57,
+   "USDCAD": -0.79,
+   "EURGBP": 0.06
+  },
+  "NZDUSD": {
+   "AUDUSD": 0.85,
+   "NZDUSD": 1.0,
+   "EURUSD": 0.66,
+   "GBPUSD": 0.58,
+   "USDJPY": -0.31,
+   "USDCHF": -0.6,
+   "USDCAD": -0.75,
+   "EURGBP": 0.06
+  },
+  "EURUSD": {
+   "AUDUSD": 0.63,
+   "NZDUSD": 0.66,
+   "EURUSD": 1.0,
+   "GBPUSD": 0.68,
+   "USDJPY": -0.31,
+   "USDCHF": -0.71,
+   "USDCAD": -0.66,
+   "EURGBP": 0.35
+  },
+  "GBPUSD": {
+   "AUDUSD": 0.56,
+   "NZDUSD": 0.58,
+   "EURUSD": 0.68,
+   "GBPUSD": 1.0,
+   "USDJPY": -0.18,
+   "USDCHF": -0.51,
+   "USDCAD": -0.6,
+   "EURGBP": -0.45
+  },
+  "USDJPY": {
+   "AUDUSD": -0.31,
+   "NZDUSD": -0.31,
+   "EURUSD": -0.31,
+   "GBPUSD": -0.18,
+   "USDJPY": 1.0,
+   "USDCHF": 0.44,
+   "USDCAD": 0.22,
+   "EURGBP": -0.14
+  },
+  "USDCHF": {
+   "AUDUSD": -0.57,
+   "NZDUSD": -0.6,
+   "EURUSD": -0.71,
+   "GBPUSD": -0.51,
+   "USDJPY": 0.44,
+   "USDCHF": 1.0,
+   "USDCAD": 0.47,
+   "EURGBP": -0.22
+  },
+  "USDCAD": {
+   "AUDUSD": -0.79,
+   "NZDUSD": -0.75,
+   "EURUSD": -0.66,
+   "GBPUSD": -0.6,
+   "USDJPY": 0.22,
+   "USDCHF": 0.47,
+   "USDCAD": 1.0,
+   "EURGBP": -0.03
+  },
+  "EURGBP": {
+   "AUDUSD": 0.06,
+   "NZDUSD": 0.06,
+   "EURUSD": 0.35,
+   "GBPUSD": -0.45,
+   "USDJPY": -0.14,
+   "USDCHF": -0.22,
+   "USDCAD": -0.03,
+   "EURGBP": 1.0
+  }
+ },
+ "K": 4.129,
+ "K_owner": 4.558,
+ "median_cost_over_rms": 0.0214,
+ "literature_per_trade_sharpe": {
+  "0.6": 0.17320508075688773,
+  "0.4": 0.11547005383792516
+ },
+ "power": {
+  "ACCOUNT_C_3pos": {
+   "breadth": 2.84,
+   "N_eff": 477,
+   "S_req": 0.1892,
+   "S_req_owner_K": 0.2088,
+   "years_needed": {
+    "0.6": 21.7,
+    "0.4": 56.6
+   }
+  },
+  "6pos_variant": {
+   "breadth": 2.84,
+   "N_eff": 477,
+   "S_req": 0.1892,
+   "S_req_owner_K": 0.2088,
+   "years_needed": {
+    "0.6": 21.7,
+    "0.4": 56.6
+   }
+  }
+ },
+ "economics": {
+  "3pos_S0.4": {
+   "expected_usd_per_year": 74.2,
+   "book_vol_usd_per_year": 213.9
+  },
+  "3pos_S0.6": {
+   "expected_usd_per_year": 127.8,
+   "book_vol_usd_per_year": 213.9
+  },
+  "6pos_S0.4": {
+   "expected_usd_per_year": 148.4,
+   "book_vol_usd_per_year": 396.0
+  },
+  "6pos_S0.6": {
+   "expected_usd_per_year": 255.7,
+   "book_vol_usd_per_year": 396.0
+  }
+ },
+ "demo_universe": {
+  "fx_symbols": 126,
+  "distinct_currencies": 34,
+  "currencies": [
+   "ARS",
+   "AUD",
+   "BRL",
+   "CAD",
+   "CHF",
+   "CLP",
+   "CNH",
+   "COP",
+   "CZK",
+   "DKK",
+   "EUR",
+   "GBP",
+   "GEL",
+   "HKD",
+   "HUF",
+   "IDR",
+   "ILS",
+   "INR",
+   "JPY",
+   "KRW",
+   "MXN",
+   "NGN",
+   "NOK",
+   "NZD",
+   "PLN",
+   "RMB",
+   "RUB",
+   "RUR",
+   "SEK",
+   "SGD",
+   "THB",
+   "TRY",
+   "USD",
+   "ZAR"
+  ],
+  "index_cfds": {
+   "AUS200": "10.0000",
+   "UK100": "10.0000",
+   "ESP35": "1.0000",
+   "EUSTX50": "1.0000",
+   "FRA40": "1.0000",
+   "HK50": "1.0000",
+   "JPN225": "100.0000",
+   "US500": "1.0000",
+   "US30M": "0.1000",
+   "US500M": "10.0000",
+   "USTECH100M": "1.0000",
+   "DE40": "1.0000",
+   "US30": "1.0000",
+   "USTEC": "1.0000",
+   "CA60": "1.0000",
+   "CHINA50": "1.0000",
+   "CHINAH": "1.0000",
+   "IT40": "1.0000",
+   "NETH25": "1.0000",
+   "NOR25": "1.0000",
+   "SA40": "1.0000",
+   "SE30": "1.0000",
+   "SWI20": "1.0000",
+   "US2000": "1.0000",
+   "MIDDE50": "1.0000",
+   "TECHDE30": "1.0000"
+  },
+  "metals": {
+   "XAUUSD": "100.0000",
+   "XAUEUR": "100.0000",
+   "XAUAUD": "100.0000",
+   "XAGUSD": "5000.0000",
+   "XAGEUR": "1000.0000",
+   "XPDUSD": "1.0000",
+   "XPTUSD": "1.0000",
+   "XAGAUD": "100000.0000",
+   "XAUCHF": "100000.0000",
+   "XAUGBP": "100000.0000",
+   "ALUMINIUM": "10.0000",
+   "COPPER": "1.0000",
+   "LEAD": "10.0000",
+   "NICKEL": "1.0000"
+  }
+ },
+ "decision": {
+  "P1": false,
+  "P2": false,
+  "P3": true,
+  "pairs_fit": [
+   "AUDUSD",
+   "NZDUSD",
+   "EURUSD",
+   "GBPUSD",
+   "USDJPY",
+   "USDCHF",
+   "USDCAD",
+   "EURGBP"
+  ],
+  "median_p_stop": 0.06,
+  "verdict": "FAIL"
+ }
+}

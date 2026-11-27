@@ -1,0 +1,91 @@
+{
+ "M": 127,
+ "K": 4.197,
+ "N": 2500,
+ "MDE_over_rms": 0.084,
+ "literature_per_trade": 0.101,
+ "cost_ceiling_over_rms_for_literature_pass": 0.0175,
+ "rms_needed_for_that_with_optimistic_cost_usd": 25.8,
+ "grid": [
+  {
+   "rms_usd": 6.0,
+   "costs": "conservative",
+   "cost_over_rms": 0.109,
+   "mde_plus_cost": 0.192,
+   "power_pass": false,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": -0.007
+  },
+  {
+   "rms_usd": 6.0,
+   "costs": "optimistic",
+   "cost_over_rms": 0.075,
+   "mde_plus_cost": 0.159,
+   "power_pass": false,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.026
+  },
+  {
+   "rms_usd": 8.0,
+   "costs": "conservative",
+   "cost_over_rms": 0.081,
+   "mde_plus_cost": 0.165,
+   "power_pass": false,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.02
+  },
+  {
+   "rms_usd": 8.0,
+   "costs": "optimistic",
+   "cost_over_rms": 0.056,
+   "mde_plus_cost": 0.14,
+   "power_pass": true,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.045
+  },
+  {
+   "rms_usd": 10.0,
+   "costs": "conservative",
+   "cost_over_rms": 0.065,
+   "mde_plus_cost": 0.149,
+   "power_pass": true,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.036
+  },
+  {
+   "rms_usd": 10.0,
+   "costs": "optimistic",
+   "cost_over_rms": 0.045,
+   "mde_plus_cost": 0.129,
+   "power_pass": true,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.056
+  },
+  {
+   "rms_usd": 12.0,
+   "costs": "conservative",
+   "cost_over_rms": 0.054,
+   "mde_plus_cost": 0.138,
+   "power_pass": true,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.047
+  },
+  {
+   "rms_usd": 12.0,
+   "costs": "optimistic",
+   "cost_over_rms": 0.038,
+   "mde_plus_cost": 0.122,
+   "power_pass": true,
+   "literature_effect": 0.101,
+   "literature_pass": false,
+   "net_edge_sd_if_literature_true": 0.064
+  }
+ ]
+}

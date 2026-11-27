@@ -1,0 +1,53 @@
+{
+ "M": 126,
+ "K": 4.197,
+ "indices": "ALL 26 index CFDs have trade_mode DISABLED on this demo (cannot be traded)",
+ "metals": {
+  "XAUUSD": {
+   "min_lot": 0.01,
+   "notional_usd": 2620,
+   "stop_at_40": "1.5% move",
+   "p_stop_touch_month": 0.73,
+   "monthly_rms_usd": 117.9,
+   "long_swap_usd_month": 3.83,
+   "fits_v5": false
+  },
+  "XAGUSD": {
+   "min_lot": 0.01,
+   "notional_usd": 1450,
+   "stop_at_40": "2.8% move",
+   "p_stop_touch_month": 0.73,
+   "monthly_rms_usd": 116.0,
+   "long_swap_usd_month": 3.5,
+   "fits_v5": false
+  },
+  "XPTUSD": {
+   "min_lot": 0.1,
+   "notional_usd": 93,
+   "stop_at_40": "43.0% move",
+   "p_stop_touch_month": 0.0,
+   "monthly_rms_usd": 6.5,
+   "long_swap_usd_month": 0.0,
+   "fits_v5": true
+  },
+  "XPDUSD": {
+   "min_lot": 0.1,
+   "notional_usd": 92,
+   "stop_at_40": "43.5% move",
+   "p_stop_touch_month": 0.0,
+   "monthly_rms_usd": 9.2,
+   "long_swap_usd_month": 0.0,
+   "fits_v5": true
+  }
+ },
+ "base_metals": "LEAD/NICKEL tradable but long financing -19%/-17% a year; ALUMINIUM/COPPER close-only",
+ "power": {
+  "assumed_months": 600,
+  "assumed_breadth": 2.5,
+  "S_req": 0.1084,
+  "literature_per_instrument_monthly_sharpe": "~0.09-0.12 (annual 0.3-0.4; Moskowitz-Ooi-Pedersen 2012, NOT read this session)",
+  "P1": "FAIL once cost/RMS (index financing ~0.11) is added; gold alone ~0.03",
+  "P2": "FAIL: literature 0.09-0.12 < S_req 0.11 + cost"
+ },
+ "combined_sharpe_with_CVM": "if edge2 ~0.35 annual and correlation ~0 with FX carry (literature, not read): sqrt(0.5^2+0.35^2) = 0.61, vs 0.50 alone"
+}

@@ -1,0 +1,161 @@
+{
+ "M": 92,
+ "K": 4.107,
+ "pairs": {
+  "EURUSD": {
+   "cost_pips": 3.0,
+   "1h": {
+    "rms_pips": 13.1,
+    "cost_over_rms": 0.229
+   },
+   "4h": {
+    "rms_pips": 26.1,
+    "cost_over_rms": 0.115
+   },
+   "1d": {
+    "rms_pips": 63.2,
+    "cost_over_rms": 0.047
+   },
+   "5d": {
+    "rms_pips": 139.8,
+    "cost_over_rms": 0.021
+   }
+  },
+  "AUDUSD": {
+   "cost_pips": 3.2,
+   "1h": {
+    "rms_pips": 11.4,
+    "cost_over_rms": 0.281
+   },
+   "4h": {
+    "rms_pips": 22.7,
+    "cost_over_rms": 0.141
+   },
+   "1d": {
+    "rms_pips": 54.9,
+    "cost_over_rms": 0.058
+   },
+   "5d": {
+    "rms_pips": 122.7,
+    "cost_over_rms": 0.026
+   }
+  },
+  "GBPUSD": {
+   "cost_pips": 3.4,
+   "1h": {
+    "rms_pips": 16.0,
+    "cost_over_rms": 0.213
+   },
+   "4h": {
+    "rms_pips": 31.6,
+    "cost_over_rms": 0.107
+   },
+   "1d": {
+    "rms_pips": 76.9,
+    "cost_over_rms": 0.044
+   },
+   "5d": {
+    "rms_pips": 173.8,
+    "cost_over_rms": 0.02
+   }
+  },
+  "NZDUSD": {
+   "cost_pips": 3.6,
+   "1h": {
+    "rms_pips": 10.4,
+    "cost_over_rms": 0.345
+   },
+   "4h": {
+    "rms_pips": 20.5,
+    "cost_over_rms": 0.175
+   },
+   "1d": {
+    "rms_pips": 49.6,
+    "cost_over_rms": 0.073
+   },
+   "5d": {
+    "rms_pips": 106.8,
+    "cost_over_rms": 0.034
+   }
+  },
+  "USDJPY": {
+   "cost_pips": 3.8,
+   "1h": {
+    "rms_pips": 13.5,
+    "cost_over_rms": 0.282
+   },
+   "4h": {
+    "rms_pips": 27.0,
+    "cost_over_rms": 0.141
+   },
+   "1d": {
+    "rms_pips": 68.6,
+    "cost_over_rms": 0.055
+   },
+   "5d": {
+    "rms_pips": 151.4,
+    "cost_over_rms": 0.025
+   }
+  }
+ },
+ "strategy_20_per_month": {
+  "1h": {
+   "mde_over_rms": 0.068,
+   "avg_cost_over_rms": 0.27,
+   "power_gate_pass": false,
+   "account_needs_gross_over_rms": 0.47,
+   "account_need_within_realistic_ceiling": false
+  },
+  "4h": {
+   "mde_over_rms": 0.068,
+   "avg_cost_over_rms": 0.136,
+   "power_gate_pass": false,
+   "account_needs_gross_over_rms": 0.336,
+   "account_need_within_realistic_ceiling": false
+  },
+  "1d": {
+   "mde_over_rms": 0.068,
+   "avg_cost_over_rms": 0.055,
+   "power_gate_pass": true,
+   "account_needs_gross_over_rms": 0.255,
+   "account_need_within_realistic_ceiling": false
+  },
+  "5d": {
+   "mde_over_rms": 0.068,
+   "avg_cost_over_rms": 0.025,
+   "power_gate_pass": true,
+   "account_needs_gross_over_rms": 0.225,
+   "account_need_within_realistic_ceiling": false
+  }
+ },
+ "strategy_40_per_month": {
+  "1h": {
+   "mde_over_rms": 0.048,
+   "avg_cost_over_rms": 0.27,
+   "power_gate_pass": false,
+   "account_needs_gross_over_rms": 0.47,
+   "account_need_within_realistic_ceiling": false
+  },
+  "4h": {
+   "mde_over_rms": 0.048,
+   "avg_cost_over_rms": 0.136,
+   "power_gate_pass": false,
+   "account_needs_gross_over_rms": 0.336,
+   "account_need_within_realistic_ceiling": false
+  },
+  "1d": {
+   "mde_over_rms": 0.048,
+   "avg_cost_over_rms": 0.055,
+   "power_gate_pass": true,
+   "account_needs_gross_over_rms": 0.255,
+   "account_need_within_realistic_ceiling": false
+  },
+  "5d": {
+   "mde_over_rms": 0.048,
+   "avg_cost_over_rms": 0.025,
+   "power_gate_pass": true,
+   "account_needs_gross_over_rms": 0.225,
+   "account_need_within_realistic_ceiling": false
+  }
+ }
+}

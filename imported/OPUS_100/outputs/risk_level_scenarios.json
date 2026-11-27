@@ -1,0 +1,336 @@
+{
+ "5000|x1.0": {
+  "breaks": [
+   "none"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.819,
+    "fail_share": 0.0,
+    "pass_within_2_months": 0.0,
+    "median_months": 62,
+    "p90_months": 101
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.779,
+    "fail_share": 0.051,
+    "pass_within_2_months": 0.0,
+    "median_months": 61,
+    "p90_months": 99
+   },
+   "avg_profit_per_year_usd": 106.0,
+   "ev_per_attempt_usd": 87.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.0,
+    "fail_share": 0.022,
+    "pass_within_2_months": 0.0,
+    "median_months": null,
+    "p90_months": null
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.0,
+    "fail_share": 0.123,
+    "pass_within_2_months": 0.0,
+    "median_months": null,
+    "p90_months": null
+   },
+   "avg_profit_per_year_usd": 21.0,
+   "ev_per_attempt_usd": -1.0
+  }
+ },
+ "5000|x1.5": {
+  "breaks": [
+   "v5 per-trade cap (1.2% > 0.8%) and danger total (3.6% > 2.4%)",
+   "FundedNext funded 3% risk rule (planned risk 3.6% > 3%)"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.846,
+    "fail_share": 0.044,
+    "pass_within_2_months": 0.0,
+    "median_months": 41,
+    "p90_months": 78
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.77,
+    "fail_share": 0.14,
+    "pass_within_2_months": 0.0,
+    "median_months": 37,
+    "p90_months": 68
+   },
+   "avg_profit_per_year_usd": 159.0,
+   "ev_per_attempt_usd": 133.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.011,
+    "fail_share": 0.268,
+    "pass_within_2_months": 0.0,
+    "median_months": 49,
+    "p90_months": 49
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.011,
+    "fail_share": 0.564,
+    "pass_within_2_months": 0.0,
+    "median_months": 49,
+    "p90_months": 49
+   },
+   "avg_profit_per_year_usd": 32.0,
+   "ev_per_attempt_usd": -8.0
+  }
+ },
+ "5000|x2.0": {
+  "breaks": [
+   "v5 per-trade cap (1.6% > 0.8%) and danger total (4.8% > 2.4%)",
+   "FundedNext funded 3% risk rule (planned risk 4.8% > 3%)"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.789,
+    "fail_share": 0.132,
+    "pass_within_2_months": 0.0,
+    "median_months": 29,
+    "p90_months": 54
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.686,
+    "fail_share": 0.26,
+    "pass_within_2_months": 0.0,
+    "median_months": 25,
+    "p90_months": 47
+   },
+   "avg_profit_per_year_usd": 212.0,
+   "ev_per_attempt_usd": 163.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.056,
+    "fail_share": 0.547,
+    "pass_within_2_months": 0.0,
+    "median_months": 41,
+    "p90_months": 44
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.05,
+    "fail_share": 0.631,
+    "pass_within_2_months": 0.0,
+    "median_months": 40,
+    "p90_months": 44
+   },
+   "avg_profit_per_year_usd": 42.0,
+   "ev_per_attempt_usd": -16.0
+  }
+ },
+ "5000|x3.0": {
+  "breaks": [
+   "v5 per-trade cap (2.4% > 0.8%) and danger total (7.2% > 2.4%)",
+   "FundedNext funded 3% risk rule (planned risk 7.2% > 3%)"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.674,
+    "fail_share": 0.277,
+    "pass_within_2_months": 0.005,
+    "median_months": 15,
+    "p90_months": 35
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.495,
+    "fail_share": 0.48,
+    "pass_within_2_months": 0.005,
+    "median_months": 13,
+    "p90_months": 28
+   },
+   "avg_profit_per_year_usd": 318.0,
+   "ev_per_attempt_usd": 205.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.257,
+    "fail_share": 0.531,
+    "pass_within_2_months": 0.0,
+    "median_months": 21,
+    "p90_months": 39
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.24,
+    "fail_share": 0.575,
+    "pass_within_2_months": 0.0,
+    "median_months": 20,
+    "p90_months": 39
+   },
+   "avg_profit_per_year_usd": 63.0,
+   "ev_per_attempt_usd": -1.0
+  }
+ },
+ "25000|x1.0": {
+  "breaks": [
+   "none"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.819,
+    "fail_share": 0.0,
+    "pass_within_2_months": 0.0,
+    "median_months": 62,
+    "p90_months": 101
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.779,
+    "fail_share": 0.051,
+    "pass_within_2_months": 0.0,
+    "median_months": 61,
+    "p90_months": 99
+   },
+   "avg_profit_per_year_usd": 530.0,
+   "ev_per_attempt_usd": 434.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.0,
+    "fail_share": 0.022,
+    "pass_within_2_months": 0.0,
+    "median_months": null,
+    "p90_months": null
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.0,
+    "fail_share": 0.123,
+    "pass_within_2_months": 0.0,
+    "median_months": null,
+    "p90_months": null
+   },
+   "avg_profit_per_year_usd": 106.0,
+   "ev_per_attempt_usd": -3.0
+  }
+ },
+ "25000|x1.5": {
+  "breaks": [
+   "v5 per-trade cap (1.2% > 0.8%) and danger total (3.6% > 2.4%)",
+   "FundedNext funded 3% risk rule (planned risk 3.6% > 3%)"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.846,
+    "fail_share": 0.044,
+    "pass_within_2_months": 0.0,
+    "median_months": 41,
+    "p90_months": 78
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.77,
+    "fail_share": 0.14,
+    "pass_within_2_months": 0.0,
+    "median_months": 37,
+    "p90_months": 68
+   },
+   "avg_profit_per_year_usd": 795.0,
+   "ev_per_attempt_usd": 666.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.011,
+    "fail_share": 0.268,
+    "pass_within_2_months": 0.0,
+    "median_months": 49,
+    "p90_months": 49
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.011,
+    "fail_share": 0.564,
+    "pass_within_2_months": 0.0,
+    "median_months": 49,
+    "p90_months": 49
+   },
+   "avg_profit_per_year_usd": 158.0,
+   "ev_per_attempt_usd": -36.0
+  }
+ },
+ "25000|x2.0": {
+  "breaks": [
+   "v5 per-trade cap (1.6% > 0.8%) and danger total (4.8% > 2.4%)",
+   "FundedNext funded 3% risk rule (planned risk 4.8% > 3%)"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.789,
+    "fail_share": 0.132,
+    "pass_within_2_months": 0.0,
+    "median_months": 29,
+    "p90_months": 54
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.686,
+    "fail_share": 0.26,
+    "pass_within_2_months": 0.0,
+    "median_months": 25,
+    "p90_months": 47
+   },
+   "avg_profit_per_year_usd": 1060.0,
+   "ev_per_attempt_usd": 818.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.056,
+    "fail_share": 0.547,
+    "pass_within_2_months": 0.0,
+    "median_months": 41,
+    "p90_months": 44
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.05,
+    "fail_share": 0.631,
+    "pass_within_2_months": 0.0,
+    "median_months": 40,
+    "p90_months": 44
+   },
+   "avg_profit_per_year_usd": 211.0,
+   "ev_per_attempt_usd": -65.0
+  }
+ },
+ "25000|x3.0": {
+  "breaks": [
+   "v5 per-trade cap (2.4% > 0.8%) and danger total (7.2% > 2.4%)",
+   "FundedNext funded 3% risk rule (planned risk 7.2% > 3%)"
+  ],
+  "1976_2009": {
+   "firm_rules": {
+    "pass_share": 0.674,
+    "fail_share": 0.277,
+    "pass_within_2_months": 0.005,
+    "median_months": 15,
+    "p90_months": 35
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.495,
+    "fail_share": 0.48,
+    "pass_within_2_months": 0.005,
+    "median_months": 13,
+    "p90_months": 28
+   },
+   "avg_profit_per_year_usd": 1590.0,
+   "ev_per_attempt_usd": 1033.0
+  },
+  "2010_2024": {
+   "firm_rules": {
+    "pass_share": 0.257,
+    "fail_share": 0.531,
+    "pass_within_2_months": 0.0,
+    "median_months": 21,
+    "p90_months": 39
+   },
+   "with_own_6pct_stop": {
+    "pass_share": 0.24,
+    "fail_share": 0.575,
+    "pass_within_2_months": 0.0,
+    "median_months": 20,
+    "p90_months": 39
+   },
+   "avg_profit_per_year_usd": 317.0,
+   "ev_per_attempt_usd": 7.0
+  }
+ }
+}

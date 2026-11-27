@@ -1,0 +1,135 @@
+{
+ "preregistration_seal": "99d60a5a8491d38ec8cbc635793252d76f3f3a099a02b689c8812af6052091f2",
+ "policy_seal": "152698d51ad11d240bab05803fa629e8d61673d5358b68f02e0dac1b8bc27e0f",
+ "markup_pips_per_night": {
+  "EURUSD": 0.085,
+  "AUDUSD": 0.425,
+  "GBPUSD": 0.12,
+  "NZDUSD": 0.195,
+  "USDJPY": 0.035,
+  "USDCHF": 0.045,
+  "USDCAD": 0.06
+ },
+ "decisive": {
+  "1976_2009": {
+   "months": 408,
+   "net": 3576.21,
+   "per_year": 105.18,
+   "sharpe_annual": 0.578,
+   "worst_month": -138.79,
+   "worst_12m": -378.36,
+   "pos_years": 25,
+   "years": 34
+  },
+  "2010_2024": {
+   "months": 179,
+   "net": 916.73,
+   "per_year": 61.46,
+   "sharpe_annual": 0.428,
+   "worst_month": -154.38,
+   "worst_12m": -188.83,
+   "pos_years": 10,
+   "years": 15
+  },
+  "1976_2024": {
+   "months": 587,
+   "net": 4492.95,
+   "per_year": 91.85,
+   "sharpe_annual": 0.536,
+   "worst_month": -154.38,
+   "worst_12m": -378.36,
+   "pos_years": 35,
+   "years": 49
+  }
+ },
+ "bootstrap": {
+  "1976_2009": {
+   "ci95": [
+    1625.9,
+    5843.39
+   ],
+   "p_le0": 0.0002
+  },
+  "2010_2024": {
+   "ci95": [
+    -150.56,
+    1787.28
+   ],
+   "p_le0": 0.0464
+  }
+ },
+ "twin": {
+  "twin_mean": -867.02,
+  "twin_sd": 1270.96,
+  "z": 4.217,
+  "p_empirical": 4.999750012499375e-05,
+  "p_normal": 1.2364459184359267e-05,
+  "p_used": 4.999750012499375e-05,
+  "p_RC": 0.0050997450127493625
+ },
+ "trades": {
+  "n": 520,
+  "segments": 1761,
+  "stopped": 154
+ },
+ "by_currency": {
+  "AUD": 92.5,
+  "NZD": 464.41,
+  "GBP": 2780.34,
+  "JPY": 801.83,
+  "CHF": 50.1,
+  "CAD": -76.46,
+  "EUR": 380.22
+ },
+ "crashes": {
+  "2008-08_2009-02": 49.54,
+  "2020-02_2020-04": -98.36,
+  "1992-09_1992-10": -49.12
+ },
+ "stress": {
+  "1976_2009": {
+   "months": 408,
+   "net": 2986.49,
+   "per_year": 87.84,
+   "sharpe_annual": 0.482,
+   "worst_month": -140.69,
+   "worst_12m": -392.51,
+   "pos_years": 22,
+   "years": 34
+  },
+  "2010_2024": {
+   "months": 179,
+   "net": 605.62,
+   "per_year": 40.6,
+   "sharpe_annual": 0.283,
+   "worst_month": -155.31,
+   "worst_12m": -202.78,
+   "pos_years": 9,
+   "years": 15
+  }
+ },
+ "no_costs_diagnostic": {
+  "1976_2009": 4105.79,
+  "2010_2024": 1164.59
+ },
+ "single_signal_diagnostic": {
+  "carry": {
+   "1976_2009": 3013.9,
+   "2010_2024": -50.42
+  },
+  "mom": {
+   "1976_2009": 1240.53,
+   "2010_2024": -725.16
+  },
+  "value": {
+   "1976_2009": 3503.76,
+   "2010_2024": 657.9
+  }
+ },
+ "decision": {
+  "replication_positive": true,
+  "post_publication_positive": true,
+  "twin_ok": true,
+  "verdict": "PASS"
+ }
+}

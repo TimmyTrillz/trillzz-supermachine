@@ -1,0 +1,65 @@
+# Causality (truncation) test
+Data truncated at 2024.03.01 00:00:00; compare signals with signal_bar_open < 2024.02.20 00:00:00.
+
+- S001: full=369 truncated=369 identical=True
+- S002: full=2373 truncated=2373 identical=True
+- S003: full=826 truncated=826 identical=True
+- S004: full=1015 truncated=1015 identical=True
+- S005: full=641 truncated=641 identical=True
+- S006: full=3325 truncated=3325 identical=True
+- S007: full=1297 truncated=1297 identical=True
+- S008: full=762 truncated=762 identical=True
+- S009: full=1098 truncated=1098 identical=True
+- S010: full=1301 truncated=1301 identical=True
+- S011: full=940 truncated=940 identical=True
+- S012: full=176 truncated=176 identical=True
+- S013: full=106 truncated=106 identical=True
+- S014: full=146 truncated=146 identical=True
+- S015: full=56 truncated=56 identical=True
+- S016: full=2078 truncated=2078 identical=True
+- S017: full=2154 truncated=2154 identical=True
+- S018: full=5861 truncated=5861 identical=True
+- S019: full=1202 truncated=1202 identical=True
+- S020: full=667 truncated=667 identical=True
+- S021: full=831 truncated=831 identical=True
+- S022: full=964 truncated=964 identical=True
+- S023: full=99 truncated=99 identical=True
+- S024: full=2298 truncated=2298 identical=True
+- S025: full=384 truncated=384 identical=True
+- S026: full=747 truncated=747 identical=True
+- S027: full=169 truncated=169 identical=True
+- S028: full=406 truncated=406 identical=True
+- S029: full=334 truncated=334 identical=True
+- S030: full=25 truncated=25 identical=True
+
+ALL PASS: True
+- schema S001: rows=649 bad=0
+- schema S002: rows=2590 bad=0
+- schema S003: rows=1351 bad=0
+- schema S004: rows=1804 bad=0
+- schema S005: rows=537 bad=0
+- schema S006: rows=3270 bad=0
+- schema S007: rows=798 bad=0
+- schema S008: rows=1362 bad=0
+- schema S009: rows=1649 bad=0
+- schema S010: rows=2083 bad=0
+- schema S011: rows=1663 bad=0
+- schema S012: rows=283 bad=0
+- schema S013: rows=192 bad=0
+- schema S014: rows=41 bad=0
+- schema S015: rows=106 bad=0
+- schema S016: rows=3632 bad=0
+- schema S017: rows=2594 bad=0
+- schema S018: rows=4133 bad=0
+- schema S019: rows=919 bad=0
+- schema S020: rows=481 bad=0
+- schema S021: rows=878 bad=0
+- schema S022: rows=1443 bad=0
+- schema S023: rows=125 bad=0
+- schema S024: rows=3028 bad=0
+- schema S025: rows=669 bad=0
+- schema S026: rows=489 bad=0
+- schema S027: rows=43 bad=0
+- schema S028: rows=750 bad=0
+- schema S029: rows=592 bad=0
+- schema S030: rows=52 bad=0

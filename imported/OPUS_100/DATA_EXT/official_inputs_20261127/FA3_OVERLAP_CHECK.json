@@ -1,0 +1,22 @@
+{
+ "GBP_cpi": {
+  "rule": "FA3: overlap from 2000-01",
+  "overlap_points": 303,
+  "share_within_0_15pp": 0.9208,
+  "max_diff": 0.331,
+  "PASS": true,
+  "last_common": "2025-03",
+  "splice_ratio": 0.99707,
+  "extension": "2025-04..2026-10"
+ },
+ "AUD_cpi": {
+  "rule": "FA3: overlap from 2000-01",
+  "overlap_points": 101,
+  "share_within_0_15pp": 1.0,
+  "max_diff": 0.114,
+  "PASS": true,
+  "last_common": "2025-01",
+  "splice_ratio": 1.337472,
+  "extension": "2025-04..2026-07"
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "seals": {
+  "REGISTER_15Y.md": true,
+  "PRE_REGISTERED_HYPOTHESES.csv": true,
+  "NEXT_BATCH_REGISTER.csv": true,
+  "mirror_gate/T15M_PREREGISTRATION.md": true,
+  "premia_gate/CVM_GATE_PREREGISTRATION.md": true,
+  "account_policy/ACCOUNT_C_POLICY.md": true
+ },
+ "ledger": {
+  "rows": 207,
+  "duplicate_trial_ids": {},
+  "configs": 100,
+  "empty_decision": [],
+  "n_empty_decision": 0
+ },
+ "conservative_rescore": {
+  "files": 32,
+  "positive_total": [
+   "S025",
+   "S030"
+  ],
+  "positive_both_years": [
+   "S030"
+  ],
+  "positive_under_stress": [
+   "S030"
+  ]
+ }
+}

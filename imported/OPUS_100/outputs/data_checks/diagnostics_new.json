@@ -1,0 +1,382 @@
+{
+ "S040": {
+  "AUDUSD": {
+   "n": 510,
+   "mean": -0.195,
+   "sd": 17.641,
+   "t_naive": -0.25,
+   "effect_size": -0.011,
+   "share_pos": 0.514,
+   "ci95": [
+    -1.525,
+    1.093
+   ],
+   "ci975": [
+    -1.715,
+    1.257
+   ],
+   "y2023": {
+    "n": 255,
+    "mean": 0.031,
+    "t": 0.03
+   },
+   "y2024": {
+    "n": 255,
+    "mean": -0.422,
+    "t": -0.43
+   },
+   "break_even_pips": 1.7,
+   "primary": false,
+   "support": null
+  },
+  "NZDUSD": {
+   "n": 510,
+   "mean": 0.251,
+   "sd": 15.477,
+   "t_naive": 0.37,
+   "effect_size": 0.016,
+   "share_pos": 0.496,
+   "ci95": [
+    -1.001,
+    1.462
+   ],
+   "ci975": [
+    -1.175,
+    1.649
+   ],
+   "y2023": {
+    "n": 255,
+    "mean": 0.647,
+    "t": 0.61
+   },
+   "y2024": {
+    "n": 255,
+    "mean": -0.145,
+    "t": -0.17
+   },
+   "break_even_pips": 2.1,
+   "primary": false,
+   "support": null
+  },
+  "EURUSD": {
+   "n": 510,
+   "mean": 1.059,
+   "sd": 19.891,
+   "t_naive": 1.2,
+   "effect_size": 0.053,
+   "share_pos": 0.531,
+   "ci95": [
+    -0.613,
+    2.393
+   ],
+   "ci975": [
+    -0.868,
+    2.616
+   ],
+   "y2023": {
+    "n": 255,
+    "mean": 1.864,
+    "t": 1.39
+   },
+   "y2024": {
+    "n": 255,
+    "mean": 0.254,
+    "t": 0.22
+   },
+   "break_even_pips": 1.4,
+   "primary": true,
+   "support": {
+    "criteria": [
+     "2023>0",
+     "2024>0",
+     "95%CI_lower>0",
+     "mean>=break_even"
+    ],
+    "passed": [
+     true,
+     true,
+     false,
+     false
+    ],
+    "SUPPORTED": false
+   }
+  },
+  "GBPUSD": {
+   "n": 510,
+   "mean": 1.962,
+   "sd": 25.586,
+   "t_naive": 1.73,
+   "effect_size": 0.077,
+   "share_pos": 0.547,
+   "ci95": [
+    0.056,
+    3.697
+   ],
+   "ci975": [
+    -0.231,
+    3.963
+   ],
+   "y2023": {
+    "n": 255,
+    "mean": 3.44,
+    "t": 2.0
+   },
+   "y2024": {
+    "n": 255,
+    "mean": 0.483,
+    "t": 0.33
+   },
+   "break_even_pips": 1.7,
+   "primary": true,
+   "support": {
+    "criteria": [
+     "2023>0",
+     "2024>0",
+     "95%CI_lower>0",
+     "mean>=break_even"
+    ],
+    "passed": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "SUPPORTED": true
+   }
+  }
+ },
+ "S041": {
+  "pairs": {
+   "AUDUSD": {
+    "n": 473,
+    "mean": -0.237,
+    "sd": 3.671,
+    "t_naive": -1.41,
+    "effect_size": -0.065,
+    "share_pos": 0.461,
+    "ci95": [
+     -0.608,
+     0.05
+    ],
+    "ci975": [
+     -0.655,
+     0.097
+    ],
+    "y2023": {
+     "n": 239,
+     "mean": -0.262,
+     "t": -1.12
+    },
+    "y2024": {
+     "n": 234,
+     "mean": -0.212,
+     "t": -0.87
+    }
+   },
+   "NZDUSD": {
+    "n": 470,
+    "mean": -0.244,
+    "sd": 3.263,
+    "t_naive": -1.62,
+    "effect_size": -0.075,
+    "share_pos": 0.451,
+    "ci95": [
+     -0.566,
+     0.07
+    ],
+    "ci975": [
+     -0.607,
+     0.107
+    ],
+    "y2023": {
+     "n": 241,
+     "mean": -0.171,
+     "t": -0.85
+    },
+    "y2024": {
+     "n": 229,
+     "mean": -0.322,
+     "t": -1.43
+    }
+   },
+   "EURUSD": {
+    "n": 485,
+    "mean": -0.315,
+    "sd": 3.768,
+    "t_naive": -1.84,
+    "effect_size": -0.084,
+    "share_pos": 0.445,
+    "ci95": [
+     -0.65,
+     0.028
+    ],
+    "ci975": [
+     -0.698,
+     0.071
+    ],
+    "y2023": {
+     "n": 247,
+     "mean": -0.281,
+     "t": -1.11
+    },
+    "y2024": {
+     "n": 238,
+     "mean": -0.351,
+     "t": -1.53
+    }
+   },
+   "GBPUSD": {
+    "n": 487,
+    "mean": 0.038,
+    "sd": 5.26,
+    "t_naive": 0.16,
+    "effect_size": 0.007,
+    "share_pos": 0.485,
+    "ci95": [
+     -0.381,
+     0.516
+    ],
+    "ci975": [
+     -0.447,
+     0.578
+    ],
+    "y2023": {
+     "n": 246,
+     "mean": 0.103,
+     "t": 0.3
+    },
+    "y2024": {
+     "n": 241,
+     "mean": -0.029,
+     "t": -0.09
+    }
+   }
+  },
+  "pooled_by_day": {
+   "n": 509,
+   "mean": -0.168,
+   "sd": 2.94,
+   "t_naive": -1.29,
+   "effect_size": -0.057,
+   "share_pos": 0.46,
+   "ci95": [
+    -0.451,
+    0.105
+   ],
+   "ci975": [
+    -0.492,
+    0.146
+   ],
+   "y2023": {
+    "n": 255,
+    "mean": -0.125,
+    "t": -0.74
+   },
+   "y2024": {
+    "n": 254,
+    "mean": -0.21,
+    "t": -1.05
+   },
+   "break_even_pips": 1.73,
+   "support": {
+    "criteria": [
+     "2023>0",
+     "2024>0",
+     "95%CI_lower>0",
+     "mean>=avg_break_even"
+    ],
+    "passed": [
+     false,
+     false,
+     false,
+     false
+    ],
+    "SUPPORTED": false
+   }
+  }
+ },
+ "S042": {
+  "EURUSD": {
+   "n": 516,
+   "own_asia": {
+    "b_asia": 0.356,
+    "ci95": [
+     0.265,
+     0.434
+    ],
+    "by_year": {
+     "2023": 0.359,
+     "2024": 0.327
+    },
+    "delta_r2_insample": 0.0966,
+    "har_coefs": [
+     1.685,
+     0.057,
+     0.67
+    ],
+    "r2_har": 0.264,
+    "SUPPORTED_criteria": true
+   },
+   "cross_asia(AUD+NZD)": {
+    "b_asia": 0.235,
+    "ci95": [
+     0.141,
+     0.318
+    ],
+    "by_year": {
+     "2023": 0.295,
+     "2024": 0.149
+    },
+    "delta_r2_insample": 0.0414,
+    "har_coefs": [
+     1.685,
+     0.057,
+     0.67
+    ],
+    "r2_har": 0.264,
+    "SUPPORTED_criteria": null
+   }
+  },
+  "GBPUSD": {
+   "n": 516,
+   "own_asia": {
+    "b_asia": 0.33,
+    "ci95": [
+     0.239,
+     0.397
+    ],
+    "by_year": {
+     "2023": 0.27,
+     "2024": 0.349
+    },
+    "delta_r2_insample": 0.0769,
+    "har_coefs": [
+     1.997,
+     0.103,
+     0.605
+    ],
+    "r2_har": 0.244,
+    "SUPPORTED_criteria": true
+   },
+   "cross_asia(AUD+NZD)": {
+    "b_asia": 0.306,
+    "ci95": [
+     0.201,
+     0.387
+    ],
+    "by_year": {
+     "2023": 0.269,
+     "2024": 0.306
+    },
+    "delta_r2_insample": 0.0665,
+    "har_coefs": [
+     1.997,
+     0.103,
+     0.605
+    ],
+    "r2_har": 0.244,
+    "SUPPORTED_criteria": null
+   }
+  }
+ }
+}

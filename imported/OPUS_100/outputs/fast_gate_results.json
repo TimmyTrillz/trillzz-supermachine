@@ -1,0 +1,178 @@
+{
+ "M": 129,
+ "K": 4.203,
+ "years_used": [
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2023,
+  2024
+ ],
+ "A_M14_leadlag": {
+  "per_pair": {
+   "EURUSD": {
+    "leader": "USDCHF",
+    "events": 819,
+    "events_per_month": 9.8,
+    "rms_1h_pips": 21.34,
+    "cost_pips": 3.0,
+    "cost_over_rms": 0.141
+   },
+   "GBPUSD": {
+    "leader": "EURUSD",
+    "events": 999,
+    "events_per_month": 11.9,
+    "rms_1h_pips": 24.02,
+    "cost_pips": 3.4,
+    "cost_over_rms": 0.142
+   },
+   "AUDUSD": {
+    "leader": "NZDUSD",
+    "events": 523,
+    "events_per_month": 6.2,
+    "rms_1h_pips": 17.52,
+    "cost_pips": 3.1999999999999997,
+    "cost_over_rms": 0.183
+   },
+   "NZDUSD": {
+    "leader": "AUDUSD",
+    "events": 326,
+    "events_per_month": 3.9,
+    "rms_1h_pips": 17.19,
+    "cost_pips": 3.6,
+    "cost_over_rms": 0.209
+   },
+   "USDJPY": {
+    "leader": "USDCHF",
+    "events": 2936,
+    "events_per_month": 35.0,
+    "rms_1h_pips": 12.51,
+    "cost_pips": 3.0,
+    "cost_over_rms": 0.24
+   },
+   "USDCHF": {
+    "leader": "EURUSD",
+    "events": 833,
+    "events_per_month": 9.9,
+    "rms_1h_pips": 16.64,
+    "cost_pips": 3.5,
+    "cost_over_rms": 0.21
+   },
+   "USDCAD": {
+    "leader": "AUDUSD",
+    "events": 952,
+    "events_per_month": 11.3,
+    "rms_1h_pips": 14.13,
+    "cost_pips": 3.5,
+    "cost_over_rms": 0.248
+   },
+   "EURGBP": {
+    "leader": "EURUSD",
+    "events": 1232,
+    "events_per_month": 14.7,
+    "rms_1h_pips": 11.9,
+    "cost_pips": 3.5,
+    "cost_over_rms": 0.294
+   }
+  },
+  "events_per_month_all": 102.7,
+  "median_cost_over_rms": 0.21,
+  "N_eff": 4310,
+  "S_req": 0.064,
+  "gate_P1": false,
+  "cost_rule_horizon_too_short": false
+ },
+ "B_M27_weekend_gap": {
+  "per_pair": {
+   "EURUSD": {
+    "weekends": 364,
+    "median_abs_gap_pips": 7.0,
+    "top25pct_threshold_pips": 15.4,
+    "big_gaps": 91,
+    "big_per_month": 1.08,
+    "rms_hold_pips_big": 124.0,
+    "cost_pips": 3.0,
+    "cost_over_rms": 0.024
+   },
+   "GBPUSD": {
+    "weekends": 364,
+    "median_abs_gap_pips": 7.9,
+    "top25pct_threshold_pips": 17.2,
+    "big_gaps": 91,
+    "big_per_month": 1.08,
+    "rms_hold_pips_big": 103.5,
+    "cost_pips": 3.4,
+    "cost_over_rms": 0.033
+   },
+   "AUDUSD": {
+    "weekends": 364,
+    "median_abs_gap_pips": 8.1,
+    "top25pct_threshold_pips": 16.5,
+    "big_gaps": 92,
+    "big_per_month": 1.1,
+    "rms_hold_pips_big": 90.2,
+    "cost_pips": 3.1999999999999997,
+    "cost_over_rms": 0.035
+   },
+   "NZDUSD": {
+    "weekends": 364,
+    "median_abs_gap_pips": 9.0,
+    "top25pct_threshold_pips": 16.9,
+    "big_gaps": 93,
+    "big_per_month": 1.11,
+    "rms_hold_pips_big": 76.8,
+    "cost_pips": 3.6,
+    "cost_over_rms": 0.047
+   },
+   "USDJPY": {
+    "weekends": 364,
+    "median_abs_gap_pips": 7.0,
+    "top25pct_threshold_pips": 13.7,
+    "big_gaps": 91,
+    "big_per_month": 1.08,
+    "rms_hold_pips_big": 79.9,
+    "cost_pips": 3.0,
+    "cost_over_rms": 0.038
+   },
+   "USDCHF": {
+    "weekends": 364,
+    "median_abs_gap_pips": 8.3,
+    "top25pct_threshold_pips": 15.7,
+    "big_gaps": 91,
+    "big_per_month": 1.08,
+    "rms_hold_pips_big": 118.1,
+    "cost_pips": 3.5,
+    "cost_over_rms": 0.03
+   },
+   "USDCAD": {
+    "weekends": 364,
+    "median_abs_gap_pips": 6.6,
+    "top25pct_threshold_pips": 11.9,
+    "big_gaps": 91,
+    "big_per_month": 1.08,
+    "rms_hold_pips_big": 69.1,
+    "cost_pips": 3.5,
+    "cost_over_rms": 0.051
+   },
+   "EURGBP": {
+    "weekends": 364,
+    "median_abs_gap_pips": 5.3,
+    "top25pct_threshold_pips": 10.8,
+    "big_gaps": 91,
+    "big_per_month": 1.08,
+    "rms_hold_pips_big": 67.0,
+    "cost_pips": 3.5,
+    "cost_over_rms": 0.052
+   }
+  },
+  "big_gap_events_per_month_all": 8.7,
+  "m_eff_same_weekend": 3.5,
+  "median_cost_over_rms": 0.038,
+  "N_eff": 318,
+  "S_req": 0.2356,
+  "gate_P1": false,
+  "meets_20_per_month": false
+ }
+}

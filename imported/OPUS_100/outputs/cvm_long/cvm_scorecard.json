@@ -1,0 +1,86 @@
+{
+ "1976_2009|strict": {
+  "starts": 407,
+  "shares": {
+   "PASS": 0.022,
+   "RUNNING_P1": 0.919,
+   "RUNNING_P2": 0.059
+  },
+  "median_months_to_pass_both": 48,
+  "p90_months_to_pass_both": 69,
+  "median_months_phase1": 24
+ },
+ "1976_2009|net": {
+  "starts": 407,
+  "shares": {
+   "PASS": 0.332,
+   "RUNNING_P1": 0.391,
+   "RUNNING_P2": 0.278
+  },
+  "median_months_to_pass_both": 97,
+  "p90_months_to_pass_both": 125,
+  "median_months_phase1": 58
+ },
+ "1976_2009|challenge": {
+  "starts": 407,
+  "shares": {
+   "HALT_OWN_300": 0.005,
+   "PASS": 0.644,
+   "RUNNING_P1": 0.201,
+   "RUNNING_P2": 0.15
+  },
+  "median_months_to_pass_both": 106,
+  "p90_months_to_pass_both": 144,
+  "median_months_phase1": 61
+ },
+ "1976_2009|v5_challenge": {
+  "starts": 407,
+  "shares": {
+   "HALT_OWN_300": 0.005,
+   "PASS": 0.644,
+   "RUNNING_P1": 0.201,
+   "RUNNING_P2": 0.15
+  },
+  "median_months_to_pass_both": 106,
+  "p90_months_to_pass_both": 144,
+  "median_months_phase1": 61
+ },
+ "2010_2024|strict": {
+  "starts": 179,
+  "shares": {
+   "RUNNING_P1": 1.0
+  },
+  "median_months_to_pass_both": null,
+  "p90_months_to_pass_both": null,
+  "median_months_phase1": null
+ },
+ "2010_2024|net": {
+  "starts": 179,
+  "shares": {
+   "RUNNING_P1": 1.0
+  },
+  "median_months_to_pass_both": null,
+  "p90_months_to_pass_both": null,
+  "median_months_phase1": null
+ },
+ "2010_2024|challenge": {
+  "starts": 179,
+  "shares": {
+   "HALT_OWN_300": 0.067,
+   "RUNNING_P1": 0.933
+  },
+  "median_months_to_pass_both": null,
+  "p90_months_to_pass_both": null,
+  "median_months_phase1": null
+ },
+ "2010_2024|v5_challenge": {
+  "starts": 179,
+  "shares": {
+   "HALT_OWN_300": 0.067,
+   "RUNNING_P1": 0.933
+  },
+  "median_months_to_pass_both": null,
+  "p90_months_to_pass_both": null,
+  "median_months_phase1": null
+ }
+}

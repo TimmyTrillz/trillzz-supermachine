@@ -1,0 +1,97 @@
+{
+ "decisive": {
+  "1976_2009": {
+   "months": 408,
+   "net": 3482.74,
+   "per_year": 102.43,
+   "sharpe_annual": 0.57,
+   "worst_month": -144.85,
+   "worst_12m": -378.36,
+   "pos_years": 24,
+   "years": 34
+  },
+  "2010_2024": {
+   "months": 179,
+   "net": 916.88,
+   "per_year": 61.47,
+   "sharpe_annual": 0.428,
+   "worst_month": -154.38,
+   "worst_12m": -188.83,
+   "pos_years": 10,
+   "years": 15
+  },
+  "1976_2024": {
+   "months": 587,
+   "net": 4399.63,
+   "per_year": 89.94,
+   "sharpe_annual": 0.53,
+   "worst_month": -154.38,
+   "worst_12m": -378.36,
+   "pos_years": 34,
+   "years": 49
+  }
+ },
+ "twin": {
+  "twin_mean": -867.02,
+  "twin_sd": 1264.73,
+  "z": 4.164,
+  "p_empirical": 4.999750012499375e-05,
+  "p_normal": 1.5619215308433643e-05,
+  "p_used": 4.999750012499375e-05,
+  "p_RC": 0.0050997450127493625
+ },
+ "decision": {
+  "replication_positive": true,
+  "post_publication_positive": true,
+  "twin_ok": true,
+  "verdict": "PASS"
+ },
+ "trades": {
+  "n": 520,
+  "segments": 1761,
+  "stopped": 154
+ },
+ "by_currency": {
+  "AUD": 92.5,
+  "NZD": 464.41,
+  "GBP": 2780.03,
+  "JPY": 735.29,
+  "CHF": 23.64,
+  "CAD": -76.46,
+  "EUR": 380.22
+ },
+ "crashes": {
+  "2008-08_2009-02": 49.54,
+  "2020-02_2020-04": -98.21,
+  "1992-09_1992-10": -45.37
+ },
+ "no_costs_diagnostic": {
+  "1976_2009": 4019.66,
+  "2010_2024": 1164.74
+ },
+ "single_signal_diagnostic": {
+  "carry": {
+   "1976_2009": 3013.9,
+   "2010_2024": -50.42
+  },
+  "mom": {
+   "1976_2009": 1712.58,
+   "2010_2024": -724.38
+  },
+  "value": {
+   "1976_2009": 2998.35,
+   "2010_2024": 657.37
+  }
+ },
+ "markup_pips_per_night": {
+  "EURUSD": 0.085,
+  "AUDUSD": 0.425,
+  "GBPUSD": 0.12,
+  "NZDUSD": 0.195,
+  "USDJPY": 0.035,
+  "USDCHF": 0.045,
+  "USDCAD": 0.06
+ }
+}
+stress {"1976_2009": {"months": 408, "net": 2892.66, "per_year": 85.08, "sharpe_annual": 0.473, "worst_month": -146.74, "worst_12m": -392.51, "pos_years": 22, "years": 34}, "2010_2024": {"months": 179, "net": 605.77, "per_year": 40.61, "sharpe_annual": 0.283, "worst_month": -155.31, "worst_12m": -202.78, "pos_years": 9, "years": 15}}
+boot {"1976_2009": {"ci95": [1739.77, 5577.07], "p_le0": 0.0002}, "2010_2024": {"ci95": [-150.41, 1787.42], "p_le0": 0.0462}}

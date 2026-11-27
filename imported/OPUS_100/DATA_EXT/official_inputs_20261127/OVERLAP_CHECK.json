@@ -1,0 +1,54 @@
+{
+ "overlap": {
+  "GBP_cpi": {
+   "overlap_points": 446,
+   "share_within_0_15pp": 0.8408,
+   "max_diff": 1.367,
+   "PASS": false,
+   "last_common": "2025-03",
+   "splice_ratio": 0.99707,
+   "extension": "2025-04..2026-10",
+   "new_first": "1988-01",
+   "new_last": "2026-10"
+  },
+  "AUD_cpi": {
+   "overlap_points": 306,
+   "share_within_0_15pp": 0.6928,
+   "max_diff": 1.757,
+   "PASS": false,
+   "last_common": "2025-01",
+   "splice_ratio": 1.337472,
+   "extension": "2025-04..2026-07",
+   "new_first": "1948-07",
+   "new_last": "2026-07"
+  },
+  "CAD_cpi": {
+   "overlap_points": 1334,
+   "share_within_0_15pp": 1.0,
+   "max_diff": 0.0,
+   "PASS": true,
+   "last_common": "2025-03",
+   "splice_ratio": 0.790097,
+   "extension": "2025-04..2026-10",
+   "new_first": "1914-01",
+   "new_last": "2026-10"
+  },
+  "GBP_rate": {
+   "overlap_points": 132,
+   "share_within_0_15pp": 0.9167,
+   "max_diff": 0.544,
+   "PASS": true,
+   "last_common": "2026-01",
+   "splice_ratio": 1.0,
+   "extension": "2026-02..2026-10",
+   "new_first": "2015-01",
+   "new_last": "2026-10"
+  }
+ },
+ "abs_series": {
+  "sheet": "Data1",
+  "column": "J",
+  "title": "Index Numbers ;  All groups CPI ;  Australia ;",
+  "unit": "Index Numbers"
+ }
+}

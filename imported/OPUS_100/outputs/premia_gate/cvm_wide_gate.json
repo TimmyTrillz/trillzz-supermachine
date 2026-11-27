@@ -1,0 +1,62 @@
+{
+ "K": 4.14,
+ "S_req": {
+  "14y_MT5_current(2.84)": 0.1896,
+  "14y_MT5_wide(capped 3)": 0.1844,
+  "49y_FRED_current(2.84)": 0.1013,
+  "49y_FRED_wide(capped 3)": 0.0986,
+  "49y_FRED_wide_if_uncapped(m_eff 4.5)": 0.0805
+ },
+ "pairs": {
+  "NOK": {
+   "markup_usd_per_month": 0.54,
+   "rms_usd_month": 30.0,
+   "markup_over_rms": 0.018,
+   "p_stop_touch_month": 0.182,
+   "spread": "unknown (not exported)"
+  },
+  "SEK": {
+   "markup_usd_per_month": 0.14,
+   "rms_usd_month": 30.0,
+   "markup_over_rms": 0.005,
+   "p_stop_touch_month": 0.182,
+   "spread": "unknown (not exported)"
+  },
+  "ZAR": {
+   "markup_usd_per_month": 0.86,
+   "rms_usd_month": 45.0,
+   "markup_over_rms": 0.019,
+   "p_stop_touch_month": 0.374,
+   "spread": "unknown (not exported)"
+  },
+  "SGD": {
+   "markup_usd_per_month": 0.83,
+   "rms_usd_month": 15.0,
+   "markup_over_rms": 0.055,
+   "p_stop_touch_month": 0.008,
+   "spread": "unknown (not exported)"
+  },
+  "INR": {
+   "markup_usd_per_month": 0.13,
+   "rms_usd_month": 15.0,
+   "markup_over_rms": 0.009,
+   "p_stop_touch_month": 0.008,
+   "spread": "unknown (not exported)"
+  },
+  "BRL": {
+   "markup_usd_per_month": 0.51,
+   "rms_usd_month": 45.0,
+   "markup_over_rms": 0.011,
+   "p_stop_touch_month": 0.374,
+   "spread": "unknown (not exported)"
+  }
+ },
+ "excluded": {
+  "HKD": "pegged to USD",
+  "DKK": "pegged to EUR (duplicate)",
+  "CNH": "managed; demo swap 0 (unreliable)",
+  "KRW": "demo swap 0 (unreliable)",
+  "MXN": "demo pays swap both ways (anomaly)",
+  "THB": "swap markup 72.5 pips/night (~$6.5/month, about 30% of a monthly move)"
+ }
+}

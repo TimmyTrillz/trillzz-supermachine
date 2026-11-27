@@ -1,0 +1,65 @@
+{
+ "seal": "2b100cbbd3ef99f160561bcb385bcb51ea4d50df4fd09226533ffce5e6912a69",
+ "trades_2010_2024": 1026,
+ "trades_per_year": 68.4,
+ "M": 98,
+ "z_alpha": 3.714,
+ "K": 4.556,
+ "cases": {
+  "decisive C14 + SW1": {
+   "mean_usd_per_trade": -0.056,
+   "sd_usd_per_trade": 23.98,
+   "total_usd_2010_2024": -57.58,
+   "design_effect": 1.49,
+   "t_in_sample": -0.06,
+   "full_trades_needed": null,
+   "full_years_needed": null,
+   "half_trades_needed": null,
+   "half_years_needed": null
+  },
+  "C14, zero swap": {
+   "mean_usd_per_trade": 1.286,
+   "sd_usd_per_trade": 23.07,
+   "total_usd_2010_2024": 1319.25,
+   "design_effect": 1.48,
+   "t_in_sample": 1.47,
+   "full_trades_needed": 9897,
+   "full_years_needed": 144.7,
+   "half_trades_needed": 39587,
+   "half_years_needed": 578.8
+  },
+  "spread only (no commission, no swap)": {
+   "mean_usd_per_trade": 1.426,
+   "sd_usd_per_trade": 23.07,
+   "total_usd_2010_2024": 1462.89,
+   "design_effect": 1.48,
+   "t_in_sample": 1.63,
+   "full_trades_needed": 8048,
+   "full_years_needed": 117.7,
+   "half_trades_needed": 32192,
+   "half_years_needed": 470.6
+  }
+ },
+ "holdout": {
+  "max_years": 1.99,
+  "expected_trades": 136,
+  "MDE_usd_per_trade": 11.43,
+  "expected_P0_admitted": 11.1
+ },
+ "gate_step3": {
+  "RMS_pips": 233.5,
+  "cost_pips": 15.58,
+  "spread_pips": 1.08,
+  "commission_pips": 1.39,
+  "swap_pips_SW1": 13.11,
+  "cost_over_RMS": 0.067,
+  "K_gate": 4.126,
+  "N_eff_2010_2024": 689,
+  "MDE_pips_2010_2024": 36.7,
+  "N_eff_holdout": 91,
+  "MDE_pips_holdout": 100.8,
+  "ceiling_0_15_RMS": 35.0,
+  "pass_2010_2024": false,
+  "pass_holdout": false
+ }
+}

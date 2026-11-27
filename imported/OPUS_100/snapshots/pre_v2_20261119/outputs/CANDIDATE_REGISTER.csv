@@ -1,0 +1,35 @@
+id,status,idea
+S001,implemented_and_tested,Time-series momentum (multi-day trend persistence)
+S002,implemented_and_tested,Range-regime mean reversion (z-score fade when efficiency ratio low)
+S003,implemented_and_tested,Session-open liquidity breakout of Asian range
+S004,implemented_and_tested,Volatility compression -> expansion breakout
+S005,implemented_and_tested,Cross-pair relative value (USD-basket residual convergence)
+S006,implemented_and_tested,Rolling time-of-day seasonality (causal t-stat gate)
+S007,implemented_and_tested,Volatility-shock overreaction fade
+S008,implemented_and_tested,Fixing-window (London 16:00 fix) pre-fix drift
+S009,implemented_and_tested,Failed breakout / liquidity-sweep of prior-day extreme
+S010,implemented_and_tested,Trend-pullback continuation (EMA stack)
+S011,implemented_and_tested,NY-open hour range breakout
+S012,implemented_and_tested,Weekend-gap fade (Monday open)
+S013,implemented_and_tested,Friday late-session position-squaring drift
+S014,implemented_and_tested,EURUSD->GBPUSD lead-lag catch-up
+S015,implemented_and_tested,AUD/NZD implied-cross spread reversion (2 legs)
+S016,implemented_and_tested,Efficiency-ratio regime switch (trend vs fade channel breaks)
+S017,implemented_and_tested,NR7 inside-bar breakout
+S018,implemented_and_tested,RSI(2) exhaustion reversal
+S019,implemented_and_tested,Round-number level rejection
+S020,implemented_and_tested,First-London-hour direction predicts next hours
+S021,implemented_and_tested,US-afternoon -> Asian-session overnight drift
+S022,implemented_and_tested,Tick-volume surge confirmed breakout
+S023,implemented_and_tested,Donchian multi-day channel trend
+S024,implemented_and_tested,Bollinger-inside-Keltner squeeze release (overlaps S004 family)
+S025,implemented_and_tested,Realized-skewness reversal
+S026,implemented_and_tested,Variance-ratio autocorrelation regime switch
+S027,implemented_and_tested,NY-open reversal of London-session move
+S028,implemented_and_tested,Asian AUD/NZD move leads EUR/GBP London morning
+S029,implemented_and_tested,Prior-week high/low breakout continuation
+S030,implemented_and_tested,Month-end rebalancing window drift
+S031,blocked_data_unavailable,Carry/interest-rate differential (no rates data)
+S032,blocked_data_unavailable,Macro news reaction (no point-in-time calendar)
+S033,blocked_data_unavailable,Order-flow/spread-widening microstructure (no bid+ask ticks; spread_points unreliable)
+S034-S100,not_yet_originated,no honest distinct mechanism specified yet

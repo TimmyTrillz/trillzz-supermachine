@@ -1,0 +1,44 @@
+{
+ "days": 3895,
+ "M": 130,
+ "K": 4.204,
+ "daily_rms_pips": {
+  "EURUSD": 63.8,
+  "AUDUSD": 54.6,
+  "GBPUSD": 77.4,
+  "NZDUSD": 49.1,
+  "USDJPY": 65.9,
+  "USDCAD": 58.1,
+  "USDCHF": 56.1,
+  "EURGBP": 40.2
+ },
+ "cost_pips": {
+  "EURUSD": 3.0,
+  "AUDUSD": 3.2,
+  "GBPUSD": 3.4,
+  "NZDUSD": 3.6,
+  "USDJPY": 3.8,
+  "USDCAD": 4.01,
+  "USDCHF": 3.27,
+  "EURGBP": 3.1
+ },
+ "avg_cost_over_rms_per_leg": 0.061,
+ "avg_abs_leg_corr": 0.38,
+ "literature_sd_per_day_gross": 0.115,
+ "designs": {
+  "2_legs_per_day": {
+   "N_eff": 5632,
+   "mde": 0.056,
+   "mde_plus_cost": 0.117,
+   "power_pass": true,
+   "literature_pass": false
+  },
+  "4_legs_per_day": {
+   "N_eff": 7248,
+   "mde": 0.049,
+   "mde_plus_cost": 0.11,
+   "power_pass": true,
+   "literature_pass": true
+  }
+ }
+}
