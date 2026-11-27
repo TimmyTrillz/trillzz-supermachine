@@ -25,8 +25,40 @@
     "phase2_target_usd": 200
   },
   "on_size_infeasible": "skip_and_log",
-  "retired_policies": ["P0", "SLEEVE_C", "ACCOUNT_C_V1", "ACCOUNT_C_V2", "ACCOUNT_C_V3", "ACCOUNT_C_V4", "ACCOUNT_C_V5", "ACCOUNT_C_V6", "CODEX_4900_FLOOR_OR_NOTIONAL", "NASDAQ_ROUTER_50_PER_TRADE"],
+  "retired_policies": [
+    "P0",
+    "SLEEVE_C",
+    "ACCOUNT_C_V1",
+    "ACCOUNT_C_V2",
+    "ACCOUNT_C_V3",
+    "ACCOUNT_C_V4",
+    "ACCOUNT_C_V5",
+    "ACCOUNT_C_V6",
+    "CODEX_4900_FLOOR_OR_NOTIONAL",
+    "NASDAQ_ROUTER_50_PER_TRADE"
+  ],
   "demo_only_exceptions": [
-    {"strategy": "CVM", "policy": "ACCOUNT_C_V5", "scope": "demo forward test started 2026-11-27 only", "status": "OWNER_DECISION_NEEDED_BEFORE_ANY_REAL_OR_CHALLENGE_ACCOUNT"}
-  ]
+    {
+      "strategy": "CVM",
+      "policy": "ACCOUNT_C_V5",
+      "scope": "demo forward test started 2026-11-27 only",
+      "status": "OWNER_DECISION_NEEDED_BEFORE_ANY_REAL_OR_CHALLENGE_ACCOUNT"
+    }
+  ],
+  "sizing_bases": {
+    "default": {
+      "account_size_usd": 5000
+    },
+    "monthly_fx_bot3": {
+      "account_size_usd": 10000,
+      "approved_by_owner": "2026-11-27",
+      "risk_per_trade_usd": 50,
+      "aggregate_open_risk_usd": 100,
+      "daily_loss_usd": 200,
+      "equity_floor_usd": 9400,
+      "gross_notional_usd": 20000,
+      "margin_usd": 2500
+    }
+  },
+  "no_paid_data_until_profitable": true
 }

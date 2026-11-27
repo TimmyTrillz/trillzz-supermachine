@@ -35,3 +35,10 @@ P0 ($12.50/trade, $1,000 notional, $4,850 floor), Sleeve C ($50/trade), ACCOUNT_
   - (a) a written CVM exception;
   - (b) a larger account where it fits;
   - (c) drop it.
+
+## Owner decisions 2026-11-27 (later)
+1. **$10k sizing basis for monthly FX strategies (BOT-3).** Monthly FX tests are sized as if the account were $10,000. Percentages are unchanged; dollar limits double: $50 per trade, $100 aggregate open risk, $200 daily, $9,400 floor (−$600), $20,000 notional, $2,500 margin. Target: 1–2%/month = $100–200/month.
+   - **Why:** the 0.01-lot minimum doesn't scale down. A monthly FX stop of 400–500 pips risks $40–50 at 0.01 lot, which fits 0.5% of $10k but not of $5k.
+   - **What it means later:** a passing monthly FX strategy would run on a $10k Stellar Lite account (EAs are allowed; higher challenge fee). Nothing is bought now.
+   - Other bots stay on the $5k basis unless they hit the same minimum-lot problem, and must then ask the owner.
+2. **No paid data or services until the bot is making money.** M36 (consensus news surprise) and M37 (CLS order flow) stay PARKED.
