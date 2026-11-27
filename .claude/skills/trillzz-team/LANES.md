@@ -54,3 +54,4 @@ Independent reviewer = cloud Claude session "Bot direction and progress review".
 research). Codex Chats 2-4 parked; Chat 4 generator off. New IDs come from research/combined_attempt_register.csv
 (next free M82), not from this file.
 - 2026-11-27 Reviewer: roles locked in by owner ("yes lock in").
+- 2026-11-27 Chat 2 BOT-2: M82 IDX-OVERNIGHT closed at idea screen (no returns opened). Next free ID: M83. Record: outputs/idea_screens/M82_IDX_OVERNIGHT_SCREEN_20261127.md.
