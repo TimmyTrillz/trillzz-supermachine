@@ -1,8 +1,24 @@
 # TRILLZZ roles and workflow (from 2026-11-27)
 
-> **Codex phase (owner, 2026-11-27 evening):** OPUS 1 and True Opus are paused until the owner's Claude usage resets.
-> Codex Chats 1–4 each run ONE avenue from `org/QUEUE.md` (items A–D), same target, different mechanism. The
-> independent reviewer approves each preregistration before its single test and checks each result after.
+> **Codex phase: four bots (owner, 2026-11-27 evening).** OPUS 1 and True Opus are paused until the owner's Claude usage resets.
+> Each Codex chat owns ONE bot with its own lane. It works through its lane's pipeline one mechanism at a time.
+> A killed mechanism goes to the register and the chat moves to the next one. A passing mechanism becomes a
+> "sleeve" of that chat's bot, and the chat keeps adding uncorrelated sleeves until the bot reaches `TARGET.md`.
+> The independent reviewer approves each preregistration before its single test and checks each result after.
+>
+> | Chat | Bot / lane | Pipeline, in order (each item must pass the idea screen and DO_NOT_RETEST check first) |
+> |---|---|---|
+> | 1 | **BOT-1 INDEX-TREND**: equity risk premium, multi-day | (1) NDX-TREND-VOL-V1; (2) same frozen rule on other index CFDs for breadth, only after (1) passes; (3) volatility-managed always-long index exposure (Moreira & Muir 2017) |
+> | 2 | **BOT-2 INDEX-CALENDAR**: when in the day or year index returns arrive | (1) overnight premium (close→open); (2) pre-holiday drift; (3) next from the idea screen. Market intraday momentum (Gao et al. 2018) only if not the same mechanism as closed M02 |
+> | 3 | **BOT-3 FX-PREMIA**: slow FX risk premia (CVM family) | (1) CVM-OOS on new currencies; (2) CVM breadth, only if (1) confirms; (3) a stand-alone value sleeve (M38), tested only on currencies never used for CVM |
+> | 4 | **BOT-4 EVENTS**: scheduled-event premia | (1) pre-central-bank index drift; (2) pre-FOMC short-USD in FX (M12, open); (3) next from the idea screen |
+>
+> **Bot rules:**
+> - A bot's MQL5 EA is built only after its first sleeve gets a reviewer PASS.
+> - All sleeves in one bot share the `risk/RISK_POLICY.md` budget ($50 aggregate on $5k).
+> - A new sleeve must have dev-period correlation < 0.3 with the sleeves already in the bot.
+> - Each bot runs on its own demo, then later on its own account.
+> - Bots must never place identical or copied trades on other accounts (FundedNext rule).
 
 **Owner-approved 2026-11-27** ("yes lock in"). This replaces the six parallel workstreams. The owner can reassign a role by editing this file.
 
