@@ -16,7 +16,9 @@ Copied read-only from the owner's PC on 2026-11-27. Originals untouched.
 - `C:\Users\joshp\.claude\skills\trillzz-status` -> `imported/skills/trillzz-status/` (2 files)
 - `C:\Users\joshp\.claude\skills\trillzz-team` -> `imported/skills/trillzz-team/` (2 files)
 
-Included: **956 files, 71.3 MB**. Excluded: **367 files, 1083.2 MB**.
+Included: **936 files, 43.1 MB**. Excluded: **387 files** (sizes in table).
+
+Cleanup 2026-11-27: 20 raw-data archives removed from the branch in a follow-up commit (no history rewrite; they stay in the first commit's history).
 
 Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no caches/venvs/.git.
 
@@ -24,6 +26,26 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 
 | File | Size (KB) | Reason |
 |---|---:|---|
+| `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_MULTI_CURRENCY_20261126.zip` | 1034 | archive contains external_data/ (MT5 exports incl. account/server lines) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2017.zip` | 1670 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2018.zip` | 1856 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2019.zip` | 1859 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2020.zip` | 1795 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2021.zip` | 1838 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2022.zip` | 1937 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2023.zip` | 2066 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2024.zip` | 2248 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fin_fut_txt_2006_2016.zip` | 3092 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2017.zip` | 386 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2018.zip` | 447 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2019.zip` | 444 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2020.zip` | 420 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2021.zip` | 455 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2022.zip` | 482 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2023.zip` | 495 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2024.zip` | 550 | raw market data archive (CFTC positioning zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/external_data/raw_ticks/histdata/NZDUSD/NZDUSD_201803_T.zip` | 4745 | raw market data archive (HistData tick zip) (removed in cleanup commit) |
+| `TRILLZZ_TRUE_OPUS_100/outputs.zip` | 1003 | archive (outputs.zip) removed per cleanup brief; loose outputs/ files remain (removed in cleanup commit) |
 | `TRILLZZ_TRUE_OPUS_100/.claude/settings.local.json` | 0 | local Claude settings (may hold private paths/permissions) |
 | `TRILLZZ_TRUE_OPUS_100/DATA/AUDUSD_M15_BID_DEV_ONLY.csv` | 4346 | raw market data |
 | `TRILLZZ_TRUE_OPUS_100/DATA/EURUSD_M15_BID_DEV_ONLY.csv` | 4349 | raw market data |
@@ -407,7 +429,6 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_DEMO_IMPORT_20261124.zip.sha256` | 118 | `d42e229594fa4e1c342bae2c815254bf0235c89938d9157cd17d879b63a734b9` |
 | `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_EXECUTION_READINESS_20261121.zip.sha256` | 126 | `62e2a0e4cc3005c30ab8c94a1d2e2b9d0b7d847871ee667afe13ebb055fd1daa` |
 | `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_MT5_HISTORY_20261124.zip.sha256` | 118 | `42c0f8e77da6d8e055de405a2b5dd96a5b205e4e6232531370b26d756c6896cf` |
-| `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_MULTI_CURRENCY_20261126.zip` | 1059282 | `c1ae3620cda6728dff159d4654a9fccfda5b118319c845258c0b12a899496e66` |
 | `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_MULTI_CURRENCY_20261126.zip.sha256` | 120 | `e4e978a0d71664290705a305ca3ec203bfef6fb5bd39b619437bda5dba3cc1f0` |
 | `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_V11_EXECUTION_DATA_20261120.zip.sha256` | 125 | `5294cffbe1d43e70a648821203edd3d7c9c326d9234cafccb6b54e51199cf9ad` |
 | `TRILLZZ_TRUE_OPUS_100/HANDOFF_TRILLZZ_TRUE_OPUS_V12_WEEKEND_GATE_20261120.zip.sha256` | 123 | `6c3807b322f4816a7d83a71088344fe342c5dc450c745f6a8701d55cf11c8db7` |
@@ -458,28 +479,10 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `TRILLZZ_TRUE_OPUS_100/external_data/mt5_demo/hist_new4_SHA256SUMS.txt` | 5160 | `1d13fc0b45dad6b7954d688d0976e3f9a9f007bf77080a475743d129b26263c1` |
 | `TRILLZZ_TRUE_OPUS_100/external_data/raw/calendar/MANIFEST.jsonl` | 357 | `4ee6629e47796cc0559b3a13279e2f57fb305603246c384e65cebf9c0ba42eae` |
 | `TRILLZZ_TRUE_OPUS_100/external_data/raw/calendar/govuk_bank_holidays.json` | 22207 | `538b3482c28b85ecd2db606a0d5ae6ad17248900b6498700ce0a48d26a3ecde6` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2017.zip` | 1711091 | `5e910b93b5af5e1c8f4006eaeee10109754ee5dd2c7f9d04520bd9770c8ece2b` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2018.zip` | 1900546 | `adaecbfadf54f117308cc8a135cd9ba827deac3eb1489a5febc642c403728527` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2019.zip` | 1904592 | `3f2707b5fcab1491329684c82cc03759ab66899839f533e09ff0a5dcf517b0c5` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2020.zip` | 1838852 | `8c83c820e5f6fd193a0923aa02cfe520d20dbe74bba571a576c92baf7a186317` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2021.zip` | 1882568 | `423d20412ec3fb629500fcbfbaa7b6973c5868965000d13963e9b63700c90952` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2022.zip` | 1983765 | `206364f467eb0013b0a5f8e9526426cc6fcfc5bad4e4f91b25e00311a0184cfa` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2023.zip` | 2116244 | `fd17a44cb7c9acb068515380f5c9ff450052d4a89f45d6b97f0d71ca2d69425c` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_legacy/zips/deacot2024.zip` | 2302771 | `3a33564a5677a4dad90b2513b07a81d8d55308318f9dcd6c8e80690a25c6b768` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fin_fut_txt_2006_2016.zip` | 3166765 | `c3a8d01765133a24ce9c082de88933816497d06f1b03eec8c53750bdd818f14b` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2017.zip` | 395830 | `e6e2dd537efcc57cdd6cdcc4e45e567fd47e65d8afc8369d8383bf09195ae7f5` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2018.zip` | 458570 | `6843d130a25a17c6248df67463810f02077ef4eeafdd629299d21c18f5125e40` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2019.zip` | 454803 | `631b31880d513072aa50d63117c896184dd35db3cc8fcdd6debd80197ee7a661` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2020.zip` | 430721 | `c90d98d94db708772d669f263fb8061c75f8a7f681ba231fb21247e5c9798e6b` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2021.zip` | 466549 | `5c929991038c70ae2501661b6d442b9e784d3c29d3166ceac2e21b45ac93d56a` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2022.zip` | 494559 | `94c9c1fdee9dfbe377a09923ddfe26b88d3460605dd076081f221ad367d88601` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2023.zip` | 506931 | `43c3dbdd4d01fceefad5e457003751cdc0974c7cf46097b322e26e9e2fe44d7a` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw/cftc_tff/zips/fut_fin_txt_2024.zip` | 563591 | `3f00585741a7cf76c207df640951d644dd91ff22a1106b38ca37a2469c765637` |
 | `TRILLZZ_TRUE_OPUS_100/external_data/raw/equity/EQUITY_MANIFEST.jsonl` | 4517 | `f78fe01b8af0c97be540422ac3f02b4f01c82034227a1c90b207c4a9d6275951` |
 | `TRILLZZ_TRUE_OPUS_100/external_data/raw/value/VALUE_MANIFEST.jsonl` | 3441 | `ffa8dce7f323301cfc458db30d8a81a96c26e5b84da42e3b87b64cea0f5cabe0` |
 | `TRILLZZ_TRUE_OPUS_100/external_data/raw_ticks/HISTDATA_MANIFEST.jsonl` | 29666 | `1b98c46e8d2bb4775512a7c192b8d19daf519b540b29ddef4ae3e53d915141d7` |
 | `TRILLZZ_TRUE_OPUS_100/external_data/raw_ticks/download_log.txt` | 2068 | `2bc4b3369ec078c5c50ffb4c1ba8c9211f802b0df82d92c0dac6bd6f0b8a122d` |
-| `TRILLZZ_TRUE_OPUS_100/external_data/raw_ticks/histdata/NZDUSD/NZDUSD_201803_T.zip` | 4859800 | `404ad3b5c02f64b31aac446f8d95928193bf04d8ac17e07985fd9ee823963509` |
 | `TRILLZZ_TRUE_OPUS_100/mql5/MT5_DEMO_INSTRUCTIONS.md` | 3657 | `33b9665d9a8192f88a380130827aab9390bb05746943e42589097c6ad4b9550e` |
 | `TRILLZZ_TRUE_OPUS_100/mql5/TRILLZZ_AccountReport.compile.log` | 3230 | `110c71013c353c716d774a10fa6bd2e4f10b5d83996682b4a8e107c4b5c49df2` |
 | `TRILLZZ_TRUE_OPUS_100/mql5/TRILLZZ_AccountReport.ex5` | 19456 | `05782b3228f424d15dc1270c082bf1207619ee9a2fb752ec0231a44c5625241e` |
@@ -513,7 +516,6 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `TRILLZZ_TRUE_OPUS_100/mql5_ea/TRILLZZ_FN_SafeBody.compile.log` | 6282 | `23109969019f22b9733b4faeb6538551e4bd91bd7bb07a16e8188c56833e5a28` |
 | `TRILLZZ_TRUE_OPUS_100/mql5_ea/TRILLZZ_FN_SafeBody.ex5` | 39504 | `8c1ad1953818bd5a0bc6cb5ed8e25d02ec43fab822d42c575ceae737237a1670` |
 | `TRILLZZ_TRUE_OPUS_100/mql5_ea/TRILLZZ_FN_SafeBody.mq5` | 8998 | `116ad1ede03792129e1f74706e98d558f2dca48501917622ad9ecfc04711f98c` |
-| `TRILLZZ_TRUE_OPUS_100/outputs.zip` | 1027112 | `238cc470c97d1005a2d8412401bd000f02276fe4c15faf32568e3ef7ceedf1c8` |
 | `TRILLZZ_TRUE_OPUS_100/outputs/ACCOUNT_RULES_EVIDENCE.md` | 5860 | `44926a0abdd1ce3d78b9ae5e2875f9a989eba2b3ebf15967c9cc9645b0a97db4` |
 | `TRILLZZ_TRUE_OPUS_100/outputs/BATCH2_COMPLETE_RESULTS.csv` | 2920 | `855bb9861b874a486e0e273aa173d2ea64abd8302535b6c5f01d85c45e1edf2f` |
 | `TRILLZZ_TRUE_OPUS_100/outputs/BATCH2_EQUITY_CURVES.html` | 123240 | `0a79f4ec4ed819b9df87c40b98beb20f283bfb986154b4993fdc0bc1f98d2468` |
