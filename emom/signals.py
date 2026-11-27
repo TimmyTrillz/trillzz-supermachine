@@ -37,7 +37,9 @@ def _released_value(series: Mapping, decision_date: date) -> float | None:
         if raw_value is None:
             continue
         if frequency in {"quarterly", "q"}:
-            available_date = _add_months(observation_date, 3)
+            # FRED timestamps quarterly observations at quarter start.
+            # Quarter-end + 3 months is quarter-start + 6 months - 1 day.
+            available_date = _add_months(observation_date, 6) - date.resolution
         elif frequency in {"monthly", "m"}:
             available_date = _add_months(observation_date, 3)
         else:
@@ -98,39 +100,31 @@ def build_scores(macro_by_country: Mapping[str, Mapping],
 
     ``macro_by_country`` maps country to component to a series mapping with
     ``frequency`` (monthly or quarterly) and ``values`` (observation date to
-    value). Both frequencies become usable three calendar months after the
-    observation/quarter-end date, without interpolation.
+    value). Monthly observations become usable after three calendar months.
+    FRED quarterly dates are quarter starts, so they become usable at
+    quarter-end plus three months. USD is excluded from the cross-section.
     """
     output = {}
     for raw_month_end in month_ends:
         month_end = _as_date(raw_month_end)
-        component_growth = {
-            component: {
-                country: growth
-                for country, country_data in macro_by_country.items()
-                if (growth := _component_growth(country_data, component,
-                                                month_end, lookback)) is not None
-            }
-            for component in (*ACTIVITY_COMPONENTS, *INFLATION_COMPONENTS)
-            for lookback in ()
-        }
+        countries = [country for country in macro_by_country
+                     if country.upper() not in {"US", "USD"}]
         sub_strategies = {}
         for index_name, components in (("activity", ACTIVITY_COMPONENTS),
                                        ("inflation", INFLATION_COMPONENTS)):
             for lookback in LOOKBACKS:
-                raw_by_component = {
-                    component: {
-                        country: growth
-                        for country, country_data in macro_by_country.items()
-                        if (growth := _component_growth(country_data, component,
-                                                        month_end, lookback)) is not None
-                    }
-                    for component in components
-                }
+                raw_by_component = {}
+                for component in components:
+                    raw_by_component[component] = {}
+                    for country in countries:
+                        growth = _component_growth(
+                            macro_by_country[country], component, month_end, lookback)
+                        if growth is not None:
+                            raw_by_component[component][country] = growth
                 standardized = {component: _standardize(values)
                                 for component, values in raw_by_component.items()}
                 country_scores = {}
-                for country in macro_by_country:
+                for country in countries:
                     available = [values[country] for values in standardized.values()
                                  if country in values]
                     if available:
@@ -138,3 +132,50 @@ def build_scores(macro_by_country: Mapping[str, Mapping],
                 sub_strategies[f"{index_name}_{lookback}"] = _rank_weights(country_scores)
         output[month_end] = sub_strategies
     return output
+
+
+def aggregate_scores(sub_strategy_weights: Mapping[str, Mapping[str, float]],
+                     daily_substrategy_returns: Mapping[str, Sequence[float]],
+                     burn_in_days: int = 756,
+                     decay: float = 0.94) -> tuple[dict[str, float], dict[str, float]]:
+    """Inverse-EWMA-vol aggregate sub-strategy weights and return Score_c.
+
+    During the first ``burn_in_days`` observations, sub-strategies receive
+    equal weights. Thereafter, each strategy's daily return variance is
+    estimated recursively with RiskMetrics lambda ``decay``. Each input return
+    series is the daily return of that sub-strategy. The function returns
+    (strategy aggregation weights, currency Score_c).
+    """
+    strategies = sorted(sub_strategy_weights)
+    if not strategies:
+        return {}, {}
+    if set(strategies) != set(daily_substrategy_returns):
+        raise ValueError("Daily return series must match sub-strategy weights")
+    lengths = {len(daily_substrategy_returns[name]) for name in strategies}
+    if len(lengths) != 1:
+        raise ValueError("Daily sub-strategy return series must be aligned")
+    observations = lengths.pop()
+    variances = {}
+    for name in strategies:
+        values = daily_substrategy_returns[name]
+        if observations == 0:
+            variances[name] = 0.0
+            continue
+        initial_count = min(observations, burn_in_days)
+        variance = sum(float(value) ** 2 for value in values[:initial_count]) / initial_count
+        for value in values[initial_count:]:
+            variance = decay * variance + (1.0 - decay) * float(value) ** 2
+        variances[name] = variance
+    if observations < burn_in_days:
+        aggregation = {name: 1.0 / len(strategies) for name in strategies}
+    else:
+        inverse_vol = {name: (1.0 / math.sqrt(variance) if variance > 0 else 0.0)
+                       for name, variance in variances.items()}
+        total = sum(inverse_vol.values())
+        aggregation = ({name: value / total for name, value in inverse_vol.items()}
+                       if total else {name: 1.0 / len(strategies) for name in strategies})
+    score = {}
+    for name, weight in aggregation.items():
+        for country, country_weight in sub_strategy_weights[name].items():
+            score[country] = score.get(country, 0.0) + weight * country_weight
+    return aggregation, score
