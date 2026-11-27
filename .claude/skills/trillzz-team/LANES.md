@@ -55,3 +55,4 @@ research). Codex Chats 2-4 parked; Chat 4 generator off. New IDs come from resea
 (next free M82), not from this file.
 - 2026-11-27 Reviewer: roles locked in by owner ("yes lock in").
 - 2026-11-27 Chat 2 BOT-2: M82 IDX-OVERNIGHT closed at idea screen (no returns opened). Next free ID: M83. Record: outputs/idea_screens/M82_IDX_OVERNIGHT_SCREEN_20261127.md.
+- 2026-11-27 Chat 2 BOT-2: M83 post-European-holiday VIX intraday momentum closed at instrument/cost preflight (no VIX FundedNext symbol/cost specification verified; no return data inspected). Record: outputs/idea_screens/M83_POST_EUROPE_HOLIDAY_VIX_SCREEN_20261127.md. Next free ID: M84.
