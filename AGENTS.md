@@ -11,3 +11,10 @@ You are engineering TRILLZZ SUPERMACHINE, a broker-neutral **research-first** FX
 - No shared funded-account copier, cross-account hedging, Telegram/WhatsApp trading integration or superficial strategy-ID randomization.
 - On new branch; avoid simultaneous commits to main; do not delete original files. Maintain `docs/EVIDENCE_LOG.md`.
 - `risk_offline.py` is an *illustrative offline guard only*. Its verified boolean fixtures are synthetic; never connect it directly to a broker without independently implementing and validating the actual provider daily-equity and contract calculations.
+
+## From 2026-11-27 (owner-approved): roles and shared files
+- Read `TARGET.md`, `risk/RISK_POLICY.md` and `org/ROLES.md` first. One Codex chat is the **BUILDER**; other Codex chats are parked unless `org/QUEUE.md` names them for one task.
+- The builder implements only `APPROVED` + `OWNER-YES` items from `org/QUEUE.md`, exactly as sealed. It does not pick ideas, change sealed rules or write its own next prompt. Instead it ends with "Waiting for: …".
+- Use the costs in `.claude/skills/trillzz-costs/SKILL.md` and the limits in `risk/risk_policy.json`. Older limits ($4,900 floor/cap, $50/trade, P0, Sleeve C, ACCOUNT_C) are historical labels only.
+- Take new strategy IDs from `research/combined_attempt_register.csv` in the same commit, and append every attempt (pass or fail) there.
+- Push code, ledgers and results to a branch. The independent reviewer reproduces headline numbers from the ledger before anything counts (`docs/REVIEWER_PROTOCOL.md`).

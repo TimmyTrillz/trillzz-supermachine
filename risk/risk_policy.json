@@ -1,0 +1,32 @@
+{
+  "name": "OWNER_2026_11_27",
+  "approved_by_owner": "2026-11-27",
+  "account_size_usd": 5000,
+  "scale_dollar_limits_with_account_size": true,
+  "internal": {
+    "equity_floor_usd": 4700,
+    "daily_loss_usd": 100,
+    "daily_loss_includes_floating": true,
+    "daily_reset": "broker_server_midnight",
+    "risk_per_trade_usd": 25,
+    "risk_per_trade_includes_stressed_costs": true,
+    "aggregate_open_risk_usd": 50,
+    "gross_notional_usd": 10000,
+    "margin_usd": 1250,
+    "lot_min": 0.01,
+    "lot_step": 0.01,
+    "lot_min_step_status": "ASSUMPTION_UNTIL_ACCOUNT_SPEC_READ"
+  },
+  "firm_fundednext_stellar_lite": {
+    "equity_floor_usd": 4600,
+    "daily_loss_usd": 200,
+    "funded_max_at_risk_pct": 3.0,
+    "phase1_target_usd": 400,
+    "phase2_target_usd": 200
+  },
+  "on_size_infeasible": "skip_and_log",
+  "retired_policies": ["P0", "SLEEVE_C", "ACCOUNT_C_V1", "ACCOUNT_C_V2", "ACCOUNT_C_V3", "ACCOUNT_C_V4", "ACCOUNT_C_V5", "ACCOUNT_C_V6", "CODEX_4900_FLOOR_OR_NOTIONAL", "NASDAQ_ROUTER_50_PER_TRADE"],
+  "demo_only_exceptions": [
+    {"strategy": "CVM", "policy": "ACCOUNT_C_V5", "scope": "demo forward test started 2026-11-27 only", "status": "OWNER_DECISION_NEEDED_BEFORE_ANY_REAL_OR_CHALLENGE_ACCOUNT"}
+  ]
+}
