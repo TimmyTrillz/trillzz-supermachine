@@ -60,3 +60,5 @@ Output gap: no extra FRED series is strictly required to reproduce the paper’s
 ## Verdic
 
 **DRAFT FOR REVIEW; NOT READY TO SEAL.** The mechanism is distinct from M20 rate-differential drift and the paper reports short-horizon forecast predictability, but the authors do not report a trading Sharpe, stop, portfolio rule or after-cost trading results. The approved data pack lacks rate inputs and is revised rather than point-in-time. Under the risk cap, the natural nine-pair stream also cannot be traded as nine $50-risk positions simultaneously. Do not run a return test or build an EA until the reviewer resolves those exact missing design/data fields and approves a sealed preregistration.
+
+Exact short quote from §4.2: “the specification that produced the most evidence of exchange rate predictability was a symmetric model with heterogeneous coefficients, smoothing, and a constant.” (Molodtsova & Papell, 2009.)
