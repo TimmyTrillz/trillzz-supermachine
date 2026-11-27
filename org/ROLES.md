@@ -20,6 +20,7 @@
 > - **Chat 4** builds the point-in-time macro data pack (only numbers known at each date, no later revisions) into `C:\Users\joshp\trillzz-shared\data\emom (git: data/emom on claude/vibrant-keller-u7v0e5)\` (inside Chat 4's workspace; Chat 3 reads it there), and the CVM + EMOM combination/correlation code.
 > - Chat 4 does not design EMOM's signal and does not run the counted test.
 > Owner priority: a winning FX strategy first, crypto only after.
+> **Update (owner, 2026-11-27 late):** Chat 2's timing direction is **exhausted** (M82, M83 and M84 killed). Chat 2 now researches a **second FX strategy for BOT-3**, uncorrelated with EMOM/CVM (e.g. yield-curve slope, Taylor-rule fundamentals), on the $10k monthly-FX basis with the balanced-basket risk rule. It works in its own worktree and writes register rows to `research/register_additions/chat2.csv`.
 >
 > **Bot rules:**
 > - A bot's MQL5 EA is built only after its first sleeve gets a reviewer PASS.
