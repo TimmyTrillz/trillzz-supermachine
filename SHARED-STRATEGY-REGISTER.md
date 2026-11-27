@@ -49,7 +49,7 @@ FundedNext limits apply on top: $4,600 floor, $200 daily loss, and 3% risk at an
 - Preflight only. No signed or directional candidate return scoring. Required report: minimum-lot $/point, stop distance, size-infeasible share, trade frequency projected from eligible fills, per-hold swap, the registered preflight-ceiling net per trade, buy-and-hold feasibility and whether $400 is reachable within the floor.
 - Account lot minimum/step, current symbol-specific swap and the exact frozen preflight-ceiling computation must be sourced or marked assumptions. Do not infer target-server specifications from MetaQuotes-Demo.
 
-The candidate is recorded with the user-supplied Claude freeze. Its preflight has not yet been run. Do not open directional results until all declared gates and the hold benchmark have been frozen and the user asks to move from preflight to scoring.
+**Closed 2026-11-27: KILLED at preflight.** Daily BID/ASK candles cover 2014–2020 for a labeled timing approximation, but not 16:00 New York session bars. Under the $25 risk cap and stipulated stressed costs, block B sized only 5 of 281 signal days. The optimistic cost-adjusted ceiling failed both required bars: block A $6.90/fill vs $50 for the $400 pace and $16.05 for the $16.50/month strategy bar; block B $16.56/fill vs $400 and $118.80, respectively. No directional strategy returns, challenge simulation or 2021+ prices were accessed. Keep the freeze and all source files archived; do not retest this candidate on the same data. [Preflight results](multiasset400/ndx-trend-vol-v1/RESULTS.md) · [Monthly coverage and hashes](multiasset400/ndx-trend-vol-v1/DATA-COVERAGE.csv) · [Protocol](multiasset400/ndx-trend-vol-v1/PROTOCOL.md).
 
 ## EUR/USD and multi-pair FX
 

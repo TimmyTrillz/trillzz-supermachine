@@ -3,9 +3,10 @@
 ## Frozen data rules
 
 - Instrument: Dukascopy USA 100 Technical Index, expected datafeed symbol `USATECHIDXUSD`; do not substitute another broker or instrument silently.
-- Required history: M1 or hourly bid and ask candles for 2015-01-01 through 2020-12-31. Retain provider files, record each SHA256 and the full expected-versus-observed coverage (missing hours/days). Never forward-fill, interpolate, or synthesize bars.
+- Required scored-test history: hourly bid and ask candles for 2015-01-01 through 2020-12-31. Request one UTC month at a time, separately for BID and ASK. Retain provider files, record each SHA256 and the complete 72-month expected-versus-observed coverage, including missing hours. Never forward-fill, interpolate, or synthesize bars. If first available history begins after 2015-01-01 but before 2021, split that pre-2021 history into two equal chronological blocks and report the shifted dates.
 - Build session daily bars ending at 16:00 America/New_York, with DST applied using the IANA timezone database. Only completed source candles may contribute.
-- Before bulk retrieval, fetch a small sample and validate format, quote side, timestamp unit, timezone, price scaling, and bid/ask availability. On HTTP 429 or transient failures, back off exponentially with jitter and persist a resumable manifest. Limit concurrency; never retry 404s as rate limits.
+- Before bulk retrieval, fetch a small sample and validate format, quote side, timestamp unit, timezone, price scaling, and bid/ask availability. On HTTP 429 or transient failures, retry after exactly 30, 60, 120 and 240 seconds (maximum four retries per request/month), and persist a resumable manifest. Limit concurrency; never retry 404s as rate limits.
+- If hourly retrieval still fails, daily BID/ASK candles may be used for the preflight approximation only. Label every result `preflight approximation: daily candles, not 16:00 New York bars`. Daily bars can inform approximate signal timing, ATR stop distance, sizing and frequency, but cannot support outcome scoring or a later scored test. A scored test still requires valid hourly or finer bid/ask data to build the correct 16:00 New York bars.
 - Keep 2021 onward sealed and untouched.
 
 ## Frozen signal and risk rules
@@ -20,6 +21,8 @@ For blocks A (2015–2017) and B (2018–2020), and each lot assumption, report 
 
 The ceiling is a feasibility bound, not a strategy result: subject to executable fills, sizing and account limits, take the best risk-eligible outcome available at each eligible date under the frozen ceiling definition or zero, then apply the common projected count floor(180 × slower executable-date-per-weekday frequency). Do not report actual candidate P&L, directional returns, or performance claims in this preflight.
 
-## Current stop condition
+## Current status
 
-Do not build bars or calculate preflight metrics until a valid bid and ask candle sample has been retrieved and validated. The first single-file M1 bid probe returned HTTP 429 after a 30-second backoff. Resume acquisition conservatively, honoring provider rate limits and recording each response. No sealed period may be queried.
+The bounded hourly retrieval is incomplete (Jan–Jun 2015 complete on both sides; July has BID only; later months not attempted). The daily BID/ASK fallback covers all dates in 2014–2020 and supports only the explicitly labelled daily-bar research approximation. The preflight was run under the owner-set risk limits and the user's stressed-cost assumptions; the candidate was **KILLED** because the optimistic cost-adjusted ceiling fails the recalculated $400 pace hurdle in both development blocks and block B has 97.9% size-infeasible entry-qualified signals. Do not score directional candidate returns, run a challenge simulation, or promote this candidate.
+
+No 2021+ prices were accessed. A future materially different idea still requires rules/pass-fail/unseen period frozen and SHA-256 sealed, pushed and reviewed before opening its unseen data. For this candidate, 2021–2022 was only proposed as a possible confirmation block; exact dates of the shared M01 three-attempt momentum family are absent from the combined register, so that period cannot yet be certified unseen.

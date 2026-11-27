@@ -9,7 +9,6 @@ import argparse
 import hashlib
 import json
 import lzma
-import random
 import struct
 import time
 from datetime import date
@@ -68,8 +67,7 @@ def get_file(year: int, month: int, side: str) -> dict:
                 "errors": attempts,
             }
         delay = RETRY_DELAYS[retry]
-        jitter = random.uniform(0, min(5, delay * 0.1))
-        time.sleep(delay + jitter)
+        time.sleep(delay)
     raise AssertionError("unreachable")
 
 

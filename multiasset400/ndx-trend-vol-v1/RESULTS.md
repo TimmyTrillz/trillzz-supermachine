@@ -1,41 +1,49 @@
-# NDX-TREND-VOL-V1 data preflight — blocked
+# NDX-TREND-VOL-V1 — daily-bar research approximation and preflight
 
-**Status:** STOPPED before price analysis. This is a source-access preflight only. No signal returns, trade outcomes, or directional performance were computed.
+**Verdict: KILLED at the $400 pace / feasibility preflight.** No directional strategy returns were scored, no 2021+ market prices were loaded, and no EA deployment claim is made. The development-only price ceiling described below uses favorable excursion solely as the already-frozen impossibility screen; it is not realized strategy P&L or evidence of an edge.
 
-## Frozen candidate and scope
+## What data was used
 
-The strategy parameters are frozen in the parent shared register and the earlier conversation: long only; 16:00 New York daily bars from completed bid/ask bars; close above SMA(100) and 20-day realized volatility below its trailing 252-day median; enter at first ask at/after 09:35 New York next session; fixed stop at entry minus 2 × signal-day Wilder ATR(20), checked against bid; exit on stop, next session at/after 09:35 bid after a false filter at 16:00, or the 20-trading-day time stop. One position at a time. User-specified risk cap is $20 per trade including stressed stop costs. Preflight lot cases are 0.01/0.01 and 0.10/0.10 minimum/step, both labelled assumptions. Contract size 10 is the supplied verified value. Financing is an assumption: 8% and 16% annualized, charged nightly, with Friday triple swap. Neither a local broker symbol specification nor broker-specific financing was found in this preflight.
+Selected route: Dukascopy daily BID/ASK candles for `USATECHIDXUSD`, 2014 warmup and 2015–2020 development. Label: **daily-bar research approximation: daily candles, not 16:00 New York bars**. Daily candle timing cannot reproduce the frozen 16:00 New York signal close or 09:35 entry, so these numbers are diagnostic only. The correct scored test still needs hourly or finer BID/ASK data aggregated in New York time.
 
-Requested development blocks are A: 2015-01-01–2017-12-31 and B: 2018-01-01–2020-12-31. 2021 onward was not accessed. The $4,900 equity floor ($100 drawdown allowance), $8.89 per-trade screen, and $400/180-weekday feasibility screen remain unchanged.
+Both sides were obtained for every calendar date in 2014–2020 (365/366 records/year, zero missing calendar dates). Calendar dates with zero-volume/flat bars and weekends were excluded from active sessions. The year/month counts and the incomplete hourly archive are in [`DATA-COVERAGE.csv`](DATA-COVERAGE.csv); source hashes, URLs, retry counts and byte counts are in `data/daily_approximation/coverage.jsonl`. Year-level SHA256 hashes are also in [`PREFLIGHT-DAILY.json`](PREFLIGHT-DAILY.json).
 
-## Symbol and downloader
+The hourly path is incomplete: Jan–Jun 2015 have full expected counts on both sides (744, 672, 744, 720, 744, 720); July has 744 BID and 0 ASK; Aug 2015–Dec 2020 were not attempted. The daily path recovered both sides for all 72 months, with expected 28–31 calendar records per month; see CSV for each month. No missing calendar dates were found in the daily files.
 
-The Dukascopy instrument identifier found in an external Dukascopy instrument-catalog mirror is `USATECHIDXUSD`, displayed as `USATECH.IDX/USD` / “USA 100 Technical Index”. The mirror lists historical availability beginning before 2015. This is corroborating catalog evidence, not a direct response from Dukascopy's own instrument list; direct confirmation remains pending.
+No MT5 index specification export was available in the supplied history folder. A read-only local-history inventory found no NAS100/US100/Nasdaq bars; it had only DE40, US30 and US500 files. The requested demo-spread field is therefore unavailable and the fallback assumption was used.
 
-Copied `gold-ny-rejection/download_dukascopy.py` to this folder and changed only the symbol/archive directory. The copied code requests `{date}_ticks.bi5` daily tick files, not the requested M1/hourly bid and ask candles, so it was deliberately not run for this study. This mismatch is documented rather than silently treating ticks as candles.
+## Frozen rules and assumptions applied
 
-## Access probe and gate
+The candidate remains the exact long-only rule frozen in the shared register: completed daily close above SMA(100), 20-day standard deviation of log returns below its trailing 252-observation median; next session ask entry; fixed stop 2× Wilder ATR(20); exit at stop, next open after filter failure, or after 20 trading days. Daily OHLC is a proxy for the required New York bars.
 
-Attempted a single public M1 bid-candle file at:
+Owner limits used: $4,700 equity floor, $100 daily loss, $25 per-trade stressed stop risk, $50 aggregate risk, $10,000 gross notional, $1,250 margin; 0.01 minimum/step; contract multiplier 10 (owner-provided verified input). A 1:25 challenge leverage was used for the margin check. Costs are assumptions as instructed: 2 index points spread per side, 1 point slippage per side, 0.004% notional commission per side, 8% annual financing / 16% stress with triple charge Friday. The 20-session financing sizing stress uses 28 charge-days. Spread, lot step, leverage and financing were not verified on a FundedNext account.
 
-`https://datafeed.dukascopy.com/datafeed/USATECHIDXUSD/2015/00/05/BID_candles_min_1.bi5`
+## Preflight results
 
-The first attempt timed out. After a 30-second backoff, the request returned HTTP 429 with a 109-byte response. After a further 60-second cooldown, the connection was reset before a response. No candle payload was received; temporary sample and header files were removed. No data archive, dataset SHA256 manifest, hourly coverage report, 16:00 New York bars, signal count, or preflight metrics can therefore be produced. The exact blocker is the provider refusing or resetting even a single sample candle request from this environment.
+| Block | Signal days | Size-infeasible | Infeasible share | Scheduled fills (upper bound) | Fills / 180 weekdays | $400 hurdle per projected fill | $16.50/month strategy hurdle per fill | Median stop points / $ at 0.01 | Median scheduled hold | Swap / max 20-day hold at 0.01 (8% / 16%) | Mean optimistic net ceiling / trade | Ceiling clears both bars? |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| A: 2015–2017 | 341 | 0 | 0.0% | 37 | 8.52 | $50 (floor of 8.52 projected fills) | $16.50 ÷ 1.03 = **$16.05** | 110.91 / $11.09 | 5 days | $2.85 / $5.69 | $6.90 | No |
+| B: 2018–2020 | 281 | 275 | 97.9% | 5 | 1.15 | $400 (floor of 1.15 projected fills) | $16.50 ÷ 0.139 = **$118.80** | 117.10 / $11.71 | 1 day | $4.15 / $8.29 | $16.56 | No |
 
-## Results
+The ceiling selects the best favorable high within the 20-session window, assumes it was captured, ignores adverse path and stop ordering, then subtracts stressed spread/slippage, commission and maximum-hold financing. It is intentionally generous and is not a strategy return. Even under that ceiling, the mean is far below the block-specific required dollars. At 0.10 minimum/step, the $25 risk cap makes all signals size-infeasible. A 0.01 lot represents $0.10 per index point under the 10-unit contract assumption.
 
-| Required item | 0.01 min/step assumption | 0.10 min/step assumption |
-|---|---:|---:|
-| Signal days / size-infeasible share | Not measured | Not measured |
-| Median stop distance | Not measured | Not measured |
-| Executable trades per 180 weekdays | Not measured | Not measured |
-| Median hold / financing cost at 8% and 16% | Not measured | Not measured |
-| Preflight ceiling net/trade | Not measured | Not measured |
-| $8.89/trade and $400-within-$100-floor screens | Not evaluated | Not evaluated |
-| Smallest risk cap making 90% of signals sizeable | Not measured | Not measured |
+The slower block implies only about **1 booked fill per 180 weekdays**, so the common $400 hurdle is $400 per fill. Under the reviewer’s per-strategy hurdle of $16.50/month, the slower block needs $118.80 net per fill. For context, the full account's 1%/2% targets ($50/$100 per month) would need about $360/$720 per fill at block B's 0.139 fills/month. The size-infeasible rate also rises to 97.9% in block B because higher Nasdaq notional incurs materially larger stressed financing and commission costs when sizing the max 20-day exposure.
 
-**Verdict:** preflight blocked; no pass/fail verdict on strategy economics. Do not treat this as evidence for or against the candidate. Resume only when Dukascopy candle files can be retrieved with a documented retry/backoff policy, both bid and ask series, timestamped coverage, and reproducible hashes.
+The $300 equity drawdown allowance equals twelve $25 initial-risk units in arithmetic, but actual path drawdown and daily loss were not simulated because this was a no-outcome preflight. The optimistic ceiling and fill rate already fail the $400 hurdle, so no sequential challenge simulation, hold benchmark, account combination or return test was run.
 
-## Owner-limit update (2026-11-27)
+Detailed machine-readable outputs: [`PREFLIGHT-DAILY.json`](PREFLIGHT-DAILY.json), [`PREFLIGHT-TRADES-CEILING.csv`](PREFLIGHT-TRADES-CEILING.csv). Reproduce with:
 
-The $20 risk, $4,900 floor, and $8.89/trade hurdle stated above preserve the original preflight request and are historical only. They do not qualify the candidate. Any resumed preflight must use the current owner-set $25 per-trade risk, $50 aggregate open risk, $10,000 gross notional cap, $1,250 margin cap, $100 daily loss and $4,700 floating-equity floor from `SHARED-STRATEGY-REGISTER.md`. Recompute the $400/180-weekday minimum $/trade from the executable fill projection under those limits. This update does not change the data-access blocker or create a test result.
+```powershell
+python multiasset400/ndx-trend-vol-v1/ndx_daily_preflight.py
+python multiasset400/ndx-trend-vol-v1/summarize_coverage.py
+```
+
+## Prior exposure, differentiation and confirmation proposal
+
+True Opus S-MT1/S-MT2 used weekly multi-market trend on US500, US30 and DE40 during 2011–2024 and failed. Those markets and years are already seen for trend concepts. NDX-TREND-VOL-V1 changes instrument to Nasdaq and adds a low-volatility regime filter before taking long exposure. It is structurally distinct, but the shared register also records Nasdaq router/drive/fade history in 2015–2020 and Nasdaq N2/opening-drive research in 2023–2024. A project-wide M01 multi-week momentum family has three attempts, but the combined register does not identify its exact dates/symbols; that must be reconciled before claiming a period fully unseen.
+
+If this candidate had cleared preflight, a possible confirmation block would be **2021–2022 Nasdaq only**, subject to the reviewer confirming M01 did not use it. It is not opened here. Other earlier use of those dates in the available register: S-MT1/S-MT2 used US500/US30/DE40 (2011–2024), not Nasdaq; identified Nasdaq router (2015–2020) and N2 (2023–2024) do not overlap. Because M01 dates are unspecified, 2021–2022 is proposed, not certified, as unseen.
+
+## Decision and reopening condition
+
+**KILLED:** the optimistic preflight ceiling cannot reach $400 at the projected fill rate in either block, and block B sizes only 5 of 281 entry-qualified signal dates under the $25 cap. Do not seal a preregistration for this exact candidate. Reopen only with a materially different, predeclared index hypothesis that passes the same cost and frequency screen, or with verifiable account contract/cost terms that change the sizing feasibility; do not loosen owner limits. Preserve this candidate as closed and all earlier work unchanged.
