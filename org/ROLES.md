@@ -6,12 +6,14 @@
 > "sleeve" of that chat's bot, and the chat keeps adding uncorrelated sleeves until the bot reaches `TARGET.md`.
 > The independent reviewer approves each preregistration before its single test and checks each result after.
 >
-> | Chat | Bot / lane | Pipeline, in order (each item must pass the idea screen and DO_NOT_RETEST check first) |
+> **Owner, 2026-11-27 (later):** the directions and pipelines below are **starting suggestions, not limits**. Each chat designs its own strategies. Only the honesty rules are fixed: costs, risk limits, register check, sealed rules and pass/fail lines before the test that counts, an unseen test period, every failure logged, and reviewer review. A chat tells the reviewer before building outside its direction. Chat names stay **Chat 1, 2, 3, 4**.
+>
+> | Chat | Bot / direction | Example starting ideas (optional) |
 > |---|---|---|
-> | 1 | **BOT-1 INDEX-TREND**: equity risk premium, multi-day | (1) NDX-TREND-VOL-V1; (2) same frozen rule on other index CFDs for breadth, only after (1) passes; (3) volatility-managed always-long index exposure (Moreira & Muir 2017) |
-> | 2 | **BOT-2 INDEX-CALENDAR**: when in the day or year index returns arrive | (1) overnight premium (close→open); (2) pre-holiday drift; (3) next from the idea screen. Market intraday momentum (Gao et al. 2018) only if not the same mechanism as closed M02 |
-> | 3 | **BOT-3 FX-PREMIA**: slow FX risk premia (CVM family) | (1) CVM-OOS on new currencies; (2) CVM breadth, only if (1) confirms; (3) a stand-alone value sleeve (M38), tested only on currencies never used for CVM |
-> | 4 | **BOT-4 EVENTS**: scheduled-event premia | (1) pre-central-bank index drift; (2) pre-FOMC short-USD in FX (M12, open); (3) next from the idea screen |
+> | 1 | **BOT-1 INDICES**: stock indices, any holding period | (1) NDX-TREND-VOL-V1; (2) same frozen rule on other index CFDs for breadth, only after (1) passes; (3) volatility-managed always-long index exposure (Moreira & Muir 2017) |
+> | 2 | **BOT-2 TIMING**: when returns arrive (overnight, holidays, sessions, calendar), any market | (1) overnight premium (close→open); (2) pre-holiday drift; (3) next from the idea screen. Market intraday momentum (Gao et al. 2018) only if not the same mechanism as closed M02 |
+> | 3 | **BOT-3 FX-MACRO**: forex driven by economic forces (rates, value, carry, momentum, macro) | (1) CVM-OOS on new currencies; (2) CVM breadth, only if (1) confirms; (3) a stand-alone value sleeve (M38), tested only on currencies never used for CVM |
+> | 4 | **BOT-4 EVENTS**: scheduled events (central banks, data, auctions, rebalances, expiries), any market | (1) pre-central-bank index drift; (2) pre-FOMC short-USD in FX (M12, open); (3) next from the idea screen |
 >
 > **Bot rules:**
 > - A bot's MQL5 EA is built only after its first sleeve gets a reviewer PASS.
