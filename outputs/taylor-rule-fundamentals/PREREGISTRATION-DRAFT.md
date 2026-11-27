@@ -1,9 +1,9 @@
-# DRAFT preregistration — Taylor-rule fundamentals FX forecast
+# DRAFT preregistration — Taylor-rule fundamentals FX forecas
 
-**Status:** Draft only. Not sealed; no outcome data inspected.  
-**Date:** 2026-11-27  
-**Lane:** BOT-3 FX fundamentals (Chat 1 supporting BOT-3).  
-**Mechanism:** A central bank reacting systematically to inflation and real activity creates relative monetary-policy expectations; the Taylor-rule fundamentals regression uses those macro inputs and smoothed interest rates to forecast the next month’s currency change. This differs from M20’s direct rate-differential drift.  
+**Status:** Draft only. Not sealed; no outcome data inspected.
+**Date:** 2026-11-27
+**Lane:** BOT-3 FX fundamentals (Chat 1 supporting BOT-3).
+**Mechanism:** A central bank reacting systematically to inflation and real activity creates relative monetary-policy expectations; the Taylor-rule fundamentals regression uses those macro inputs and smoothed interest rates to forecast the next month’s currency change. This differs from M20’s direct rate-differential drift.
 **Primary source:** Molodtsova & Papell (2009), “Out-of-sample exchange rate predictability with Taylor rule fundamentals,” §§2.1 and 4.2.
 
 ## Proposed rule pending reviewer decisions
@@ -20,7 +20,7 @@ The 120-month window is based on the paper’s reported initial estimation lengt
 - Candidate cost reference at 0.01 EURUSD: $0.31 base / $0.48 stress round trip, plus roughly $0.21 long / $0.30 short financing for a 30-day hold based on the project demo snapshot. Other currencies require their own spread, commission conversion and swap assumptions before a portfolio test.
 - Risk policy: monthly FX $10,000 basis; $50 per position; $200 daily; $9,400 floor; $20,000 gross notional; $2,500 margin. Balanced long/short exception allows $300 aggregate risk only when equal numbers of long and short positions are rebalanced together.
 
-## Pass/fail items to freeze before a counted test
+## Pass/fail items to freeze before a counted tes
 
 1. Reviewer approves one output-gap measure, vintage/release-lag treatment, rate series, FX orientation and rolling estimation details.
 2. Freeze a portfolio mapping that fits risk. Nine simultaneous $50 positions do not fit the $300 balanced basket limit; selecting six as three long and three short is a new rule, not the authors’ paper.
