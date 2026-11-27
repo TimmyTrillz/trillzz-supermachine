@@ -6,7 +6,9 @@ Copied read-only from the owner's PC on 2026-11-27. Originals untouched.
 
 - `C:\Users\joshp\OneDrive\Documents\ChatGPT\bot` -> `imported/codex-bot/` (612 files)
 
-Included: **612 files, 38.9 MB**. Excluded: **24 files, 0.0 MB**.
+Included: **608 files, 36.3 MB**. Excluded: **28 files** (sizes in table).
+
+Cleanup 2026-11-27: 4 raw-data archives removed from the branch in a follow-up commit (no history rewrite; they stay in the first commit's history).
 
 Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no caches/venvs/.git.
 
@@ -14,6 +16,10 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 
 | File | Size (KB) | Reason |
 |---|---:|---|
+| `codex-bot/distinct200/AUDUSD-WINDOWS.jsonl.gz` | 915 | raw market data (per-day price frames) (removed in cleanup commit) |
+| `codex-bot/distinct200/EURUSD-WINDOWS.jsonl.gz` | 664 | raw market data (per-day price frames) (removed in cleanup commit) |
+| `codex-bot/distinct200/GBPUSD-WINDOWS.jsonl.gz` | 532 | raw market data (per-day price frames) (removed in cleanup commit) |
+| `codex-bot/distinct200/NZDUSD-WINDOWS.jsonl.gz` | 509 | raw market data (per-day price frames) (removed in cleanup commit) |
 | `codex-bot/execution-recovery-test/minimum-cache-only-native.log` | 0 | possible secret: mt5_account_line (value redacted) |
 | `codex-bot/execution-recovery-test/minimum.ini` | 0 | MT5 terminal/tester .ini |
 | `codex-bot/execution-recovery-test/restart-cache-only-native.log` | 0 | possible secret: mt5_account_line (value redacted) |
@@ -197,11 +203,7 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `codex-bot/cross-market-study/collect.py` | 11400 | `b6469900ccf678f28aa8ab233594a01e9de967b430bc7c0d9d6cc7b255064509` |
 | `codex-bot/cross-market-study/frozen-inputs.sha256` | 492 | `dfd6af0d906416422e1c776bfbed2e82598706ba8f6679876091e70626d34af3` |
 | `codex-bot/cross-market-study/summarize.py` | 639 | `92b6d7394a848b7c8378c04282f030b3677b19cca83e801873792c5fd9ac08a2` |
-| `codex-bot/distinct200/AUDUSD-WINDOWS.jsonl.gz` | 937813 | `8b0e0c795cb701e82e9905b55ebe64e05eab1ed3439e7677dfe64863814a9d5f` |
 | `codex-bot/distinct200/CATALOG.txt` | 22241 | `e156d5cddf8b706d9204433e36679c493814b8e9c77496cb88cd15109f8245cc` |
-| `codex-bot/distinct200/EURUSD-WINDOWS.jsonl.gz` | 680112 | `37726467fab1e1e0339ab1eb59382c418db3506aaf229cd86695bd03f0be9f02` |
-| `codex-bot/distinct200/GBPUSD-WINDOWS.jsonl.gz` | 545433 | `ca825721166fe6d85a22bcf9367b057c3e211ac672eeac57ead2d0f63883594b` |
-| `codex-bot/distinct200/NZDUSD-WINDOWS.jsonl.gz` | 521486 | `1734d6c2e9f2e6820db83f2bd92f15dae9ccbe801a8a1f0ab2d0056aac3a4554` |
 | `codex-bot/distinct200/PROTOCOL.md` | 4255 | `971e037405e3e4d71b594849b794cc7a8f7bbdb0db99ef78172b6dd6213ac840` |
 | `codex-bot/distinct200/RESULTS.json` | 2102051 | `0ffe7002c186c3f318d4a8031db647f2d80023e0bd05f3c5edb0810f27d1aec4` |
 | `codex-bot/distinct200/RESULTS.md` | 4025 | `000d5facdd2c600b5a3acdd3a7eb2890e280fbe6ddd161b11ccd94f2036c1cc8` |
