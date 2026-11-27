@@ -11,13 +11,16 @@
 | `import/codex-bot` | 286aec2 (cleanup since: 64f8280) | Codex `bot` workspace (Codex Chats 1–4), `SHARED-STRATEGY-REGISTER.md` |
 | GitHub research branches | up to `research/issue29-oil-cad-lagged-macro-20261125` | Codex Nov 19–25 work, `research/strategy_registry.json` |
 
-**Not yet audited:** OPUS 1's own folder `OPUS_100` (CVM, live demo EA magic 61001, GOLDTREND / portfolio EA). Export as `import/opus-100` is waiting for the owner's OK. Codex Chat 4's STRUCT-FX list has not been supplied.
+| `import/opus-100` | b2a4e0d | OPUS 1 workspace `OPUS_100` (duel starter): CVM, forward-test EA sources and logs, GOLDTREND, portfolio backtest, its own `TRIAL_LEDGER.csv` |
+
+**Not yet audited:** Codex Chat 4's STRUCT-FX list has not been supplied.
 
 Raw market data and broker account files are excluded from every branch, so **no backtest was re-run from prices**. Everything below is verified from saved ledgers, code and hashes.
 
 ## 1. Integrity — PASS
 
-- Every included file matches its branch `imported/MANIFEST.md` SHA-256: true-opus-100 956/956, codex-bot 612/612, 0 mismatches, 0 unlisted files.
+- Every included file matches its branch `imported/MANIFEST.md` SHA-256: true-opus-100 956/956, codex-bot 612/612, opus-100 1,105/1,105, 0 mismatches, 0 unlisted files.
+- CVM seals: long-history prereg `99d60a5a` and forward-test prereg `31f796ed` both match.
 - 25 preregistration seals checked (`*_SEAL_SHA256.txt` vs the sealed document): all match, including the M63 and M30-LONG RA1 amendments. The v10 carry multi-file seal matches on every non-data file; its four `DATA/*_M15_BID_DEV_ONLY.csv` entries could not be checked because raw data is excluded.
 - **Limitation:** a seal file sitting beside its document proves the document is unchanged since the hash was written, **not when** it was written. The exports carry no git history from before 2026-11-27, so seal timing rests on the sessions' own logs.
 
@@ -40,7 +43,8 @@ Raw market data and broker account files are excluded from every branch, so **no
 | **M80** risk-FX reversal (True Opus) | Real gross edge, net −$702 | Seal matches; cost code reviewed | **CLOSED correctly.** Real before costs (twin z 2.31, p 0.01) but $0.46 gross per four-leg trade vs ≈$0.85 cost. The idea was a disclosed mirror of a failed 2012–17 result. 2018–24 for those four pairs is now used |
 | **N2** Nasdaq opening drive (Codex) | +$702.32 stressed | Ledger **exists** (142 base + 142 stress rows, 2023-01 → 2026-10, `TRADE-LEDGER.jsonl.gz`); `N2-REPEAT-AUDIT.json` marks it `retrospectively_selected: true` | **Not a lead.** A fixed-$50-risk approximation from the ledger gives ≈ +$214 stressed over ~3.8 years, not $702. The $702 depended on sizes above the cap (LEADS-AUDIT: 98.4%). Codex's "UNVERIFIED" label should change to "ledger found; headline not reproducible at capped size" |
 | **S2** S&P setup (Codex) | +$280.62 | Ledger exists (180 + 180 rows, 2023-01 → 2026-10) | **Not a lead.** ≈ +$778 at fixed $50 risk, ≈ +$389 at $25: about **0.17%/month**. Uses 2025–26 data, so no clean exam data is left for it |
-| **CVM** (OPUS 1) | Only sealed PASS, ≈1–2%/year | **Not yet** — OPUS_100 not exported | Pending. Even if verified, 1–2%/year is ~10× below the 1%/month target: a base layer, not the engine |
+| **CVM** (OPUS 1) | Only sealed PASS, ≈1–2%/year | **Yes.** Seal `99d60a5a` matches; result file `cvm_long/CVM_LONG_RESULT.md` reviewed; disclosed bug fix RA1 (missing rates treated as 0%) moved the result −$94, verdict unchanged | **Genuine but slow.** 1976–2009 +$3,483 (CI +$1,740 to +$5,577); **2010–2024 +$917 = $61/yr on $5k, CI −$150 to +$1,787 (includes zero)**; random-twin p_RC 0.0051 after 102 configs; positive under stress (+$606 post-2010). Since 2010 only the value leg worked (carry −$50, momentum −$724). Big 1980s GBP concentration. FundedNext challenge pass 2010–2024: **0%**. Historical swaps unknown. **Demo forward test started 2026-11-27** (3 positions, 0 replay mismatches, deviation D1 disclosed): no completed month yet, so no forward evidence. **Conflict:** its ~430–520-pip stops risk ≈ $40–50 per 0.01-lot position, three at once, so it **does not fit the owner's 2026-11-27 limits** ($25 per trade, $50 aggregate). It runs under OPUS 1's own ACCOUNT_C v5 ($40/trade, $120 danger total) |
+| **GOLDTREND / portfolio** (OPUS 1) | CVM + gold 2.17%/yr (1976–2024) | Backtest docs reviewed (`PORTFOLIO_CVM_GOLD_V6.md`, `forward/GOLDTREND/BOT2_BACKTEST_RESULT.md`) | **Not validated.** Descriptive backtest, not a sealed test. Gold leg: $340/yr on $100k 2005–24, $113/yr 2010–24, **loses under stress**. Needs ≈$50k+ per 1 oz at 0.8% risk, so it can't run on $5–25k. EA built, not attached |
 | XAU-DONCHIAN-V1, NDX-TREND-VOL-V1 (Codex) | Preflight | XAU closed by Codex as structurally infeasible at 0.01 lot (95.6% / 71.1% of signals un-sizable at $25) | XAU **closed correctly**. NDX still blocked on data |
 
 All N2/S2 figures marked ≈ are this reviewer's approximation (continuous lots, no lot rounding or caps); a chronological replay is needed for exact capped P&L.
@@ -50,7 +54,8 @@ All N2/S2 figures marked ≈ are this reviewer's approximation (continuous lots,
 `research/combined_attempt_register.csv` (115 rows) merges:
 - Claude shared registry: **59 mechanisms** (Sonnet, True Opus, Arena), 68 executed tests, 40 on `DO_NOT_RETEST.csv`; True Opus `TRIAL_LEDGER.csv` alone has **714 rows / 249 trial IDs**.
 - Codex: 32 registry entries (Nov 19–25) + 22 register families (Nov 27), which themselves include catalogs of **20, 200 and 200 rules** (760 rule/market combinations).
-- Pending: OPUS 1 (CVM, M64, M65, M67, M81, GOLDTREND) and Codex Chat 4 STRUCT-FX (80+).
+- OPUS 1: `TRIAL_LEDGER.csv` **276 trials / 50 strategy IDs** (Duel S-series plus CVM), plus gates M64, M65, M67, M81 and GOLDTREND.
+- Pending: Codex Chat 4 STRUCT-FX (80+).
 
 **Well over 1,000 rule configurations across roughly 70–80 distinct mechanisms.** Exactly one (CVM) passed a sealed test, and it is slow. At this scale, an isolated "positive" result is expected by chance, so any future candidate needs either a large unseen sample or a demo forward test before it counts.
 
@@ -62,7 +67,7 @@ Target: **1–2% a month** ($50–100/month on $5k; $400 phase 1 in ~4–8 month
 |---|---|
 | Nasdaq router (fresh) | ≈ 0.1%/month, not significant |
 | S2 | ≈ 0.17%/month, data exhausted |
-| CVM (claimed) | ≈ 0.1–0.15%/month |
+| CVM (verified backtest, 2010–24) | ≈ 0.1%/month ($61/yr on $5k), CI includes zero |
 | M80 | negative after costs |
 
 **No strategy in any workstream is within reach of 1%/month.** The binding constraints, in order:
@@ -73,7 +78,7 @@ Target: **1–2% a month** ($50–100/month on $5k; $400 phase 1 in ~4–8 month
 ## 6. Recommendations (ranked)
 
 1. **Stop generating new intraday FX ideas** in all six workstreams. The registry shows this family is exhausted at FundedNext cost. Pause Codex Chat 4's autonomous generator.
-2. **Finish the OPUS_100 export** and verify CVM. It is the only sealed pass; it defines the realistic base rate.
+2. **Keep CVM's demo forward test running untouched** (first real check: the 1 Dec 2026 rebalance). It is the only sealed pass and defines the realistic base rate, about 1%/year. **Decide which limits apply to it:** it cannot run under the $25/trade owner table. Also correct OPUS 1's `CURRENT_STATUS.md`, which records the target as "1–2% a year"; the owner's target is 1–2% a **month**.
 3. **Use the one paid-data route the registry still shows as open**: M37 dealer order flow (CLS quote) or M36 consensus news surprise (≈$69 data check). Both are owner spending decisions; neither is pre-approved here.
 4. **Hold the 2025+ "final exam"** for a candidate that has already passed on data it was never fitted to. Do not open it for the AUDJPY M80 variant: M80 failed on cost, and a one-leg version does not change the edge per unit of risk enough.
 5. **One register.** Make `research/combined_attempt_register.csv` the single list. Every workstream appends to it before testing, and checks `DO_NOT_RETEST.csv`.
