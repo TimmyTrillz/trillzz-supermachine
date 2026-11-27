@@ -1,0 +1,22 @@
+# Frozen EUR/USD London closing fix reversal study
+
+Benchmark-linked order flow can push EUR/USD in one direction near the 16:00 London WMR closing fix. Once the calculation window ends, the directional pressure may subside and part of the move may reverse. Test one fade of the move into the end of that window. The broker midpoint is a proxy for the move around the fix. The study cannot observe benchmark orders or identify causality. [LSEG WMR methodology](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/ground-rules/wmr-fx-methodology.pdf) · [FCA order-book study](https://www.fca.org.uk/publications/occasional-papers/occasional-paper-no-46-fixing-fix-assessing-effectiveness-4pm-fix)
+
+## Calendar and signal
+
+- Use the same 961 NYSE-session dates pinned by the cash-open study, from 3 January 2023 to 30 October 2026. This restricts the comparison to US cash-session days and supplies a fixed calendar independent of returns. Use Europe/London civil time and the existing MetaQuotes-Demo broker clock mapping. Keep 1 November 2026 onward sealed.
+- Event formation runs from 15:47:30 to 16:02:30 London, the end of the five-minute closing benchmark window. The fixed comparison slot runs from 14:07:30 to 14:22:30 London and its observation finishes before the 15:00 intraday fix. At each boundary use the last valid two-sided quote strictly before it, at most ten seconds old.
+- A rise of at least **3.0 pips** in midpoint forecasts a short and a fall of at least **3.0 pips** forecasts a long. The identical rule applies to the comparison slot. Skip zero and smaller moves. The threshold is a single three-pip displacement screen chosen before measuring opportunity counts. There are no variants and no stops or targets.
+- Exclude the slot when the existing calendar proxy lacks coverage or lists a high-impact EUR or USD event between formation start minus 15 minutes and decision plus 45 minutes 35 seconds, inclusive. This covers the observation and news embargo. No WMR rate or order flow is used as an input.
+
+## Entry and costs
+
+Enter at the first valid spread-eligible quote from the decision through the first 30 seconds, excluding the right endpoint. A long pays ask and a short receives bid. Baseline spread cap is 1.2 pips. Stress cap is 0.8 pip. The sole horizon is **30 minutes from the actual entry** with the first valid opposite-side quote from the horizon through five seconds later. Both costs deduct 1.4 pips round trip ($14 per standard lot) in addition to executable bid/ask. Stress deducts 0.5 pip per side plus half the observed entry spread. Record signed midpoint return, executable gross, net, favorable and adverse executable excursion anchored to zero. Research only and no orders.
+
+## Preflight and advancement
+
+Read only the formation and entry windows before the preflight. Match chronologically within each scenario without replacement, with exact calendar quarter and direction and at most 3.0 pips difference in absolute formation move. Rank by smallest gap, same weekday, nearest calendar date, then earliest date. Same-day matches are permitted because holding windows are disjoint. Preserve all statuses and hash the preflight and matched records before any holding-window reads. Stop unless stress has at least **50 eligible event dates in every observed calendar year**, including January to October 2026, and at least 60% of eligible events are matched in both scenarios. Report annualized pace and implied time for 100 opportunities.
+
+If preflight passes, measure the all-event mean plus matched event and control means, the paired net increment and its uncertainty. Report by year and direction, overlapping windows, and concentration after removing the five largest stressed event outcomes. Keep broken pairs without rematching. Use 2,000 calendar-quarter bootstrap resamples and seed 20261126, keeping within-quarter pairs together. Event-control differences can include clock-time and liquidity differences.
+
+Advance to EA design only with at least 50 stressed outcomes in each observed year, at least 60% intact matching in both scenarios, positive all-event net and paired increment under both costs, at least eight stressed matched quarters, positive lower 95% bounds for stressed all-event net and stressed paired increment, and positive stressed event means in at least three calendar years. Any later EA keeps the $12.50 planned risk and original Stellar Lite development, validation and phase gates. No result opens the sealed interval.

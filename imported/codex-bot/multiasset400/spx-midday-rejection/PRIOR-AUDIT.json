@@ -1,0 +1,46 @@
+{
+  "overlap": {
+    "2025": {
+      "total": {
+        "original": 6,
+        "wider_midday": 10,
+        "afternoon_pullback": 19
+      },
+      "shared_with_wider": 6,
+      "shared_with_impulse": 0
+    },
+    "2026": {
+      "total": {
+        "original": 4,
+        "wider_midday": 5,
+        "afternoon_pullback": 12
+      },
+      "shared_with_wider": 4,
+      "shared_with_impulse": 0
+    }
+  },
+  "prior_risk_overshoot": {
+    "date": "2026-03-26",
+    "lot": 0.29,
+    "planned_risk": 49.16,
+    "marked_intraday": -80.794,
+    "booked": -80.794
+  },
+  "late_gap_fixture": {
+    "complete": {
+      "pnl": 44.0,
+      "low": -1.7000000000098225,
+      "risk": 23.8000000000051,
+      "margin_per_lot": 5000.170000000001,
+      "fee": 0.0,
+      "spread": 0.1000000000003638,
+      "side": 1,
+      "entry_ms": 1735849801000,
+      "exit_ms": 1735849804000,
+      "quick": true,
+      "reason": "target"
+    },
+    "gapped": null,
+    "removed_after_ms": 600000
+  }
+}

@@ -1,0 +1,1268 @@
+{
+  "year": 2023,
+  "source_files": [
+    {
+      "file": "WTIUSD_202301.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202301.csv",
+      "raw_records": 2082387,
+      "sha256": "98edbe702f3c9679b49b97b7e5bc152d72858381c62569c57fbe31009fff1ae8"
+    },
+    {
+      "file": "WTIUSD_202302.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202302.csv",
+      "raw_records": 1575858,
+      "sha256": "8959b67904dab6a2f1c921b8992abd6dedbb0e725d0c82596dbddbe3b61df5af"
+    },
+    {
+      "file": "WTIUSD_202303.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202303.csv",
+      "raw_records": 1113000,
+      "sha256": "23db596b68fde6a19c1a790689542bc357fdabb66ffd295071698d32d18b36fa"
+    },
+    {
+      "file": "WTIUSD_202304.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202304.csv",
+      "raw_records": 682229,
+      "sha256": "15e75d536691b87a962f73a4a999864e0926fb34255db73a5bf54c35dcc1cf66"
+    },
+    {
+      "file": "WTIUSD_202305.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202305.csv",
+      "raw_records": 1002951,
+      "sha256": "ffe94f80310956b992dedce7eef3825f7ac958d942f95dc1ae1a3495c2df93f6"
+    },
+    {
+      "file": "WTIUSD_202306.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202306.csv",
+      "raw_records": 943910,
+      "sha256": "709d269eeafd60c29e7c51cfbf6a9d3ca7862b46d2884bf4476461975ffb67bf"
+    },
+    {
+      "file": "WTIUSD_202307.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202307.csv",
+      "raw_records": 717366,
+      "sha256": "54ab61954cbefea369f008bdb9252d0e80e06d6ce3244233dc08b1d82bb48fe2"
+    },
+    {
+      "file": "WTIUSD_202308.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202308.csv",
+      "raw_records": 1246795,
+      "sha256": "e09f103295fe61766aa1fdc69ad582a807cac2ad071ee00dec72fbecbe528e4d"
+    },
+    {
+      "file": "WTIUSD_202309.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202309.csv",
+      "raw_records": 1149813,
+      "sha256": "a6db504dfb148fd5bc1141f096afa14e40f845eebfe1e9c1e752c23b062095f2"
+    },
+    {
+      "file": "WTIUSD_202310.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202310.csv",
+      "raw_records": 1765694,
+      "sha256": "a59c7844be86adee5cf439e3cc808515fb95c35f841c3c3819255f87377a148b"
+    },
+    {
+      "file": "WTIUSD_202311.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202311.csv",
+      "raw_records": 1534589,
+      "sha256": "f1cdf5a45f0a913e6aeba25060a7f4a8bc3440935e2c862698bae359bdfa69c4"
+    },
+    {
+      "file": "WTIUSD_202312.zip",
+      "member": "DAT_ASCII_WTIUSD_T_202312.csv",
+      "raw_records": 74033,
+      "sha256": "68526d67a750f42a5c9bb984a44553d5b07edf1d96c6654eb0621fe6767baba5"
+    }
+  ],
+  "provenance": {
+    "replay.py": "182125af85a351f60b3d27ee8c89176e84b73dbc70ac63b38384f534409a0703",
+    "PROTOCOL.md": "2122f903e2de840c579e42d05782e89c00e61b5fcfef74a7660176f3f0d938b2",
+    "DATA-FALLBACK.md": "f840adca9dc5958043d5705ea760a34bb73ea7628c2e3d615ffe377347b18cde",
+    "eia-archive.html": "7dd20bbf10284bd81f5ff1c2bf2841426d4b73ef7a2df024737c956eb4596122",
+    "confirmed.py": "0f56e12d28b7e7962b01e20131e64c4ca81b787dd812204ddc2e33a69ab05ac0",
+    "portfolio_score.py": "c2c8228d2d775be0d54cbd5a092237dd1e35b97794869cd7c1fd033f73daa9a2",
+    "score.py": "2a2a026f41e573263bc893cbb203edc593c95e4b57624fd4e3e57c4d844cdb58"
+  },
+  "regular_events": 41,
+  "covered_regular": 20,
+  "covered_controls": 46,
+  "scheduled_controls": 95,
+  "release_coverage_gate": false,
+  "publications": [
+    {
+      "date": "2023-01-05",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_01_05/wpsr_2023_01_05.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-01-11",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_01_11/wpsr_2023_01_11.php",
+      "excluded": null,
+      "scheduled_et": "2023-01-11 10:30 America/New_York",
+      "scheduled_utc": "2023-01-11T15:30:00+00:00"
+    },
+    {
+      "date": "2023-01-19",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_01_19/wpsr_2023_01_19.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-01-25",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_01_25/wpsr_2023_01_25.php",
+      "excluded": null,
+      "scheduled_et": "2023-01-25 10:30 America/New_York",
+      "scheduled_utc": "2023-01-25T15:30:00+00:00"
+    },
+    {
+      "date": "2023-02-01",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_02_01/wpsr_2023_02_01.php",
+      "excluded": null,
+      "scheduled_et": "2023-02-01 10:30 America/New_York",
+      "scheduled_utc": "2023-02-01T15:30:00+00:00"
+    },
+    {
+      "date": "2023-02-08",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_02_08/wpsr_2023_02_08.php",
+      "excluded": null,
+      "scheduled_et": "2023-02-08 10:30 America/New_York",
+      "scheduled_utc": "2023-02-08T15:30:00+00:00"
+    },
+    {
+      "date": "2023-02-15",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_02_15/wpsr_2023_02_15.php",
+      "excluded": null,
+      "scheduled_et": "2023-02-15 10:30 America/New_York",
+      "scheduled_utc": "2023-02-15T15:30:00+00:00"
+    },
+    {
+      "date": "2023-02-23",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_02_23/wpsr_2023_02_23.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-03-01",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_03_01/wpsr_2023_03_01.php",
+      "excluded": null,
+      "scheduled_et": "2023-03-01 10:30 America/New_York",
+      "scheduled_utc": "2023-03-01T15:30:00+00:00"
+    },
+    {
+      "date": "2023-03-08",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_03_08/wpsr_2023_03_08.php",
+      "excluded": null,
+      "scheduled_et": "2023-03-08 10:30 America/New_York",
+      "scheduled_utc": "2023-03-08T15:30:00+00:00"
+    },
+    {
+      "date": "2023-03-15",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_03_15/wpsr_2023_03_15.php",
+      "excluded": null,
+      "scheduled_et": "2023-03-15 10:30 America/New_York",
+      "scheduled_utc": "2023-03-15T14:30:00+00:00"
+    },
+    {
+      "date": "2023-03-22",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_03_22/wpsr_2023_03_22.php",
+      "excluded": null,
+      "scheduled_et": "2023-03-22 10:30 America/New_York",
+      "scheduled_utc": "2023-03-22T14:30:00+00:00"
+    },
+    {
+      "date": "2023-03-29",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_03_29/wpsr_2023_03_29.php",
+      "excluded": null,
+      "scheduled_et": "2023-03-29 10:30 America/New_York",
+      "scheduled_utc": "2023-03-29T14:30:00+00:00"
+    },
+    {
+      "date": "2023-04-05",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_04_05/wpsr_2023_04_05.php",
+      "excluded": null,
+      "scheduled_et": "2023-04-05 10:30 America/New_York",
+      "scheduled_utc": "2023-04-05T14:30:00+00:00"
+    },
+    {
+      "date": "2023-04-12",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_04_12/wpsr_2023_04_12.php",
+      "excluded": null,
+      "scheduled_et": "2023-04-12 10:30 America/New_York",
+      "scheduled_utc": "2023-04-12T14:30:00+00:00"
+    },
+    {
+      "date": "2023-04-19",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_04_19/wpsr_2023_04_19.php",
+      "excluded": null,
+      "scheduled_et": "2023-04-19 10:30 America/New_York",
+      "scheduled_utc": "2023-04-19T14:30:00+00:00"
+    },
+    {
+      "date": "2023-04-26",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_04_26/wpsr_2023_04_26.php",
+      "excluded": null,
+      "scheduled_et": "2023-04-26 10:30 America/New_York",
+      "scheduled_utc": "2023-04-26T14:30:00+00:00"
+    },
+    {
+      "date": "2023-05-03",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_05_03/wpsr_2023_05_03.php",
+      "excluded": null,
+      "scheduled_et": "2023-05-03 10:30 America/New_York",
+      "scheduled_utc": "2023-05-03T14:30:00+00:00"
+    },
+    {
+      "date": "2023-05-10",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_05_10/wpsr_2023_05_10.php",
+      "excluded": null,
+      "scheduled_et": "2023-05-10 10:30 America/New_York",
+      "scheduled_utc": "2023-05-10T14:30:00+00:00"
+    },
+    {
+      "date": "2023-05-17",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_05_17/wpsr_2023_05_17.php",
+      "excluded": null,
+      "scheduled_et": "2023-05-17 10:30 America/New_York",
+      "scheduled_utc": "2023-05-17T14:30:00+00:00"
+    },
+    {
+      "date": "2023-05-24",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_05_24/wpsr_2023_05_24.php",
+      "excluded": null,
+      "scheduled_et": "2023-05-24 10:30 America/New_York",
+      "scheduled_utc": "2023-05-24T14:30:00+00:00"
+    },
+    {
+      "date": "2023-06-01",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_06_01/wpsr_2023_06_01.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-06-07",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_06_07/wpsr_2023_06_07.php",
+      "excluded": null,
+      "scheduled_et": "2023-06-07 10:30 America/New_York",
+      "scheduled_utc": "2023-06-07T14:30:00+00:00"
+    },
+    {
+      "date": "2023-06-14",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_06_14/wpsr_2023_06_14.php",
+      "excluded": null,
+      "scheduled_et": "2023-06-14 10:30 America/New_York",
+      "scheduled_utc": "2023-06-14T14:30:00+00:00"
+    },
+    {
+      "date": "2023-06-22",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_06_22/wpsr_2023_06_22.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-06-28",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_06_28/wpsr_2023_06_28.php",
+      "excluded": null,
+      "scheduled_et": "2023-06-28 10:30 America/New_York",
+      "scheduled_utc": "2023-06-28T14:30:00+00:00"
+    },
+    {
+      "date": "2023-07-06",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_07_06/wpsr_2023_07_06.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-07-12",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_07_12/wpsr_2023_07_12.php",
+      "excluded": null,
+      "scheduled_et": "2023-07-12 10:30 America/New_York",
+      "scheduled_utc": "2023-07-12T14:30:00+00:00"
+    },
+    {
+      "date": "2023-07-19",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_07_19/wpsr_2023_07_19.php",
+      "excluded": null,
+      "scheduled_et": "2023-07-19 10:30 America/New_York",
+      "scheduled_utc": "2023-07-19T14:30:00+00:00"
+    },
+    {
+      "date": "2023-07-26",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_07_26/wpsr_2023_07_26.php",
+      "excluded": null,
+      "scheduled_et": "2023-07-26 10:30 America/New_York",
+      "scheduled_utc": "2023-07-26T14:30:00+00:00"
+    },
+    {
+      "date": "2023-08-02",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_08_02/wpsr_2023_08_02.php",
+      "excluded": null,
+      "scheduled_et": "2023-08-02 10:30 America/New_York",
+      "scheduled_utc": "2023-08-02T14:30:00+00:00"
+    },
+    {
+      "date": "2023-08-09",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_08_09/wpsr_2023_08_09.php",
+      "excluded": null,
+      "scheduled_et": "2023-08-09 10:30 America/New_York",
+      "scheduled_utc": "2023-08-09T14:30:00+00:00"
+    },
+    {
+      "date": "2023-08-16",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_08_16/wpsr_2023_08_16.php",
+      "excluded": null,
+      "scheduled_et": "2023-08-16 10:30 America/New_York",
+      "scheduled_utc": "2023-08-16T14:30:00+00:00"
+    },
+    {
+      "date": "2023-08-23",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_08_23/wpsr_2023_08_23.php",
+      "excluded": null,
+      "scheduled_et": "2023-08-23 10:30 America/New_York",
+      "scheduled_utc": "2023-08-23T14:30:00+00:00"
+    },
+    {
+      "date": "2023-08-30",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_08_30/wpsr_2023_08_30.php",
+      "excluded": null,
+      "scheduled_et": "2023-08-30 10:30 America/New_York",
+      "scheduled_utc": "2023-08-30T14:30:00+00:00"
+    },
+    {
+      "date": "2023-09-07",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_09_07/wpsr_2023_09_07.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-09-13",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_09_13/wpsr_2023_09_13.php",
+      "excluded": null,
+      "scheduled_et": "2023-09-13 10:30 America/New_York",
+      "scheduled_utc": "2023-09-13T14:30:00+00:00"
+    },
+    {
+      "date": "2023-09-20",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_09_20/wpsr_2023_09_20.php",
+      "excluded": null,
+      "scheduled_et": "2023-09-20 10:30 America/New_York",
+      "scheduled_utc": "2023-09-20T14:30:00+00:00"
+    },
+    {
+      "date": "2023-09-27",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_09_27/wpsr_2023_09_27.php",
+      "excluded": null,
+      "scheduled_et": "2023-09-27 10:30 America/New_York",
+      "scheduled_utc": "2023-09-27T14:30:00+00:00"
+    },
+    {
+      "date": "2023-10-04",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_10_04/wpsr_2023_10_04.php",
+      "excluded": null,
+      "scheduled_et": "2023-10-04 10:30 America/New_York",
+      "scheduled_utc": "2023-10-04T14:30:00+00:00"
+    },
+    {
+      "date": "2023-10-12",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_10_12/wpsr_2023_10_12.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-10-18",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_10_18/wpsr_2023_10_18.php",
+      "excluded": null,
+      "scheduled_et": "2023-10-18 10:30 America/New_York",
+      "scheduled_utc": "2023-10-18T14:30:00+00:00"
+    },
+    {
+      "date": "2023-10-25",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_10_25/wpsr_2023_10_25.php",
+      "excluded": null,
+      "scheduled_et": "2023-10-25 10:30 America/New_York",
+      "scheduled_utc": "2023-10-25T14:30:00+00:00"
+    },
+    {
+      "date": "2023-11-01",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_11_01/wpsr_2023_11_01.php",
+      "excluded": null,
+      "scheduled_et": "2023-11-01 10:30 America/New_York",
+      "scheduled_utc": "2023-11-01T14:30:00+00:00"
+    },
+    {
+      "date": "2023-11-15",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_11_15/wpsr_2023_11_15.php",
+      "excluded": "publication of delayed weekly data",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    },
+    {
+      "date": "2023-11-22",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_11_22/wpsr_2023_11_22.php",
+      "excluded": null,
+      "scheduled_et": "2023-11-22 10:30 America/New_York",
+      "scheduled_utc": "2023-11-22T15:30:00+00:00"
+    },
+    {
+      "date": "2023-11-29",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_11_29/wpsr_2023_11_29.php",
+      "excluded": null,
+      "scheduled_et": "2023-11-29 10:30 America/New_York",
+      "scheduled_utc": "2023-11-29T15:30:00+00:00"
+    },
+    {
+      "date": "2023-12-06",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_12_06/wpsr_2023_12_06.php",
+      "excluded": null,
+      "scheduled_et": "2023-12-06 10:30 America/New_York",
+      "scheduled_utc": "2023-12-06T15:30:00+00:00"
+    },
+    {
+      "date": "2023-12-13",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_12_13/wpsr_2023_12_13.php",
+      "excluded": null,
+      "scheduled_et": "2023-12-13 10:30 America/New_York",
+      "scheduled_utc": "2023-12-13T15:30:00+00:00"
+    },
+    {
+      "date": "2023-12-20",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_12_20/wpsr_2023_12_20.php",
+      "excluded": null,
+      "scheduled_et": "2023-12-20 10:30 America/New_York",
+      "scheduled_utc": "2023-12-20T15:30:00+00:00"
+    },
+    {
+      "date": "2023-12-28",
+      "archive_issue": "https://www.eia.gov/petroleum/supply/weekly/archive/2023/2023_12_28/wpsr_2023_12_28.php",
+      "excluded": "off-Wednesday publication",
+      "scheduled_et": null,
+      "scheduled_utc": null
+    }
+  ],
+  "day_log": [
+    {
+      "date": "2023-01-03",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-01-10",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-01-11",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-01-12",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-01-17",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-01-24",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-01-25",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-01-26",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-01-31",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-02-01",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-02-02",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-02-07",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-02-08",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-02-09",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-02-14",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-02-15",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-02-16",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-02-21",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-02-28",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-01",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-02",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-07",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-08",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-03-09",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-14",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-15",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-16",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-21",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-22",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-23",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-28",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-29",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-03-30",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-04",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-05",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-06",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-04-11",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-12",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-13",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-18",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-19",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-20",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-25",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-26",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-04-27",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-02",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-03",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-04",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-09",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-10",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-11",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-16",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-17",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-18",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-23",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-24",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-25",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-05-30",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-06",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-07",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-08",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-13",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-14",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-15",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-20",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-27",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-28",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-06-29",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-04",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-11",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-12",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-13",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-18",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-19",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-20",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-25",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-26",
+      "role": "release",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-07-27",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-01",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-02",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-08-03",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-08",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-09",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-08-10",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-15",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-08-16",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-17",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-22",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-23",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-08-24",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-08-29",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-08-30",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-08-31",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-09-05",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-09-12",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-09-13",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-09-14",
+      "role": "control",
+      "status": "anchor_outside_15_seconds",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-09-19",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-09-20",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-09-21",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-09-26",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-09-27",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-09-28",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-03",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-04",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-10-05",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-10",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-17",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-10-18",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-19",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-10-24",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-25",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-26",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-10-31",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-01",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-02",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-07",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-09",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-14",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-16",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-21",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-22",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-23",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-28",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-11-29",
+      "role": "release",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-11-30",
+      "role": "control",
+      "status": "covered",
+      "quote_signal": true
+    },
+    {
+      "date": "2023-12-05",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-06",
+      "role": "release",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-07",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-12",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-13",
+      "role": "release",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-14",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-19",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-20",
+      "role": "release",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-21",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    },
+    {
+      "date": "2023-12-26",
+      "role": "control",
+      "status": "no_bid_ask_quotes",
+      "quote_signal": false
+    }
+  ]
+}

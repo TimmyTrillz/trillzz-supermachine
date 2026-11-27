@@ -1,0 +1,47 @@
+{
+  "hashes": {
+    "preflight.csv": "74522ded1b66b68588c230ebbda1e1f547ca0127611336bee4d2c1549eec9b9a",
+    "frozen-matches.csv": "03be0f25b6f6020c8f2becd825fef1cdfabcd0aa1705f34ce32839ef7017079f"
+  },
+  "calendar_dates": 961,
+  "scenarios": {
+    "baseline": {
+      "event_entries": 587,
+      "control_entries": 448,
+      "pairs": 389,
+      "match_rate": 0.6626916524701874,
+      "annualized_event_entries": 153.2504270907791,
+      "events_by_year": {
+        "2023": 151,
+        "2024": 141,
+        "2025": 169,
+        "2026": 126
+      },
+      "event_status_counts": {
+        "eligible": 587,
+        "below_three_pips": 367,
+        "formation_quote_missing": 6,
+        "entry_quote_missing": 1
+      }
+    },
+    "stress": {
+      "event_entries": 537,
+      "control_entries": 409,
+      "pairs": 351,
+      "match_rate": 0.6536312849162011,
+      "annualized_event_entries": 140.1967280200143,
+      "events_by_year": {
+        "2023": 151,
+        "2024": 141,
+        "2025": 119,
+        "2026": 126
+      },
+      "event_status_counts": {
+        "eligible": 537,
+        "below_three_pips": 367,
+        "formation_quote_missing": 6,
+        "entry_quote_missing": 51
+      }
+    }
+  }
+}

@@ -1,0 +1,1067 @@
+{
+  "label": "2021",
+  "feed": "metaquotes",
+  "first": "2021-01-04",
+  "end": "2021-09-20",
+  "scheduled": 180,
+  "complete": 174,
+  "ticks": 5077737,
+  "sources": [
+    {
+      "file": "202101.tkc",
+      "symbol": "US500",
+      "sha256": "bdf770565a6650416535eec488b6bfcf4f81a3f13302839d1997d695c1663f44",
+      "blocks": 20,
+      "raw_records": 1586481,
+      "sessions": 19
+    },
+    {
+      "file": "202102.tkc",
+      "symbol": "US500",
+      "sha256": "79c729afdffb122f1666c63772c27ee51e1fb495261362e659d74e4c96dcec15",
+      "blocks": 20,
+      "raw_records": 1511127,
+      "sessions": 19
+    },
+    {
+      "file": "202103.tkc",
+      "symbol": "US500",
+      "sha256": "d725bb3be6df6558d134244a7c32a2ebdaad206ff846db6bd777a13fb2587d05",
+      "blocks": 23,
+      "raw_records": 2227344,
+      "sessions": 23
+    },
+    {
+      "file": "202104.tkc",
+      "symbol": "US500",
+      "sha256": "18c66ffd4942e0e59d6a518fcaea9f5e24f28dbba2d5c3c188ba37dc3e9c99fb",
+      "blocks": 22,
+      "raw_records": 841966,
+      "sessions": 21
+    },
+    {
+      "file": "202105.tkc",
+      "symbol": "US500",
+      "sha256": "1c06f68f0ce274f1c9149eb80551614c8c98bee6373c6ee009168aef704afbfb",
+      "blocks": 21,
+      "raw_records": 1192174,
+      "sessions": 20
+    },
+    {
+      "file": "202106.tkc",
+      "symbol": "US500",
+      "sha256": "74e3e176e399879847b701f17cfc255af40d6b7866f03b37e1267c5fc161d94b",
+      "blocks": 22,
+      "raw_records": 826721,
+      "sessions": 22
+    },
+    {
+      "file": "202107.tkc",
+      "symbol": "US500",
+      "sha256": "98a8e5efd13d4dad789d23aec94d62ba203fe219939d98661ab18d5c4320e384",
+      "blocks": 22,
+      "raw_records": 1039374,
+      "sessions": 21
+    },
+    {
+      "file": "202108.tkc",
+      "symbol": "US500",
+      "sha256": "4234d8396be1a7a50addbd91dd408abb3c5e5ea9eb06055eaceba6b87b9e0451",
+      "blocks": 22,
+      "raw_records": 832760,
+      "sessions": 22
+    },
+    {
+      "file": "202109.tkc",
+      "symbol": "US500",
+      "sha256": "56f43da7c535200dfb69c0a99ebaadce9b71dd30eb31cd2af2e08edbbb8ffeb3",
+      "blocks": 22,
+      "raw_records": 1207851,
+      "sessions": 13
+    }
+  ],
+  "defects": {
+    "missing_m15_bars": 6,
+    "intraday_tick_gap": 6
+  },
+  "sessions": [
+    {
+      "date": "2021-01-04",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-06",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-07",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-14",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-15",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-20",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        885,
+        1,
+        7.442499999999882
+      ]
+    },
+    {
+      "date": "2021-01-21",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-22",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-25",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-27",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-28",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-01-29",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-01",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-02",
+      "defects": [
+        "missing_m15_bars",
+        "intraday_tick_gap"
+      ],
+      "state": "missing_signal_bars"
+    },
+    {
+      "date": "2021-02-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-04",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-09",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-10",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-18",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-22",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-24",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-25",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-02-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-01",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        855,
+        1,
+        12.12250000000006
+      ]
+    },
+    {
+      "date": "2021-03-02",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-04",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-09",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-10",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-15",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-18",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-22",
+      "defects": [
+        "missing_m15_bars",
+        "intraday_tick_gap"
+      ],
+      "state": "missing_signal_bars"
+    },
+    {
+      "date": "2021-03-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-24",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-25",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-29",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-30",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-03-31",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-01",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-06",
+      "defects": [
+        "missing_m15_bars",
+        "intraday_tick_gap"
+      ],
+      "state": "missing_signal_bars"
+    },
+    {
+      "date": "2021-04-07",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-09",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-14",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-15",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-20",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-21",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        855,
+        1,
+        7.962499999999409
+      ]
+    },
+    {
+      "date": "2021-04-22",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-27",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-28",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-29",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-04-30",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-04",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-06",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-07",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-10",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-14",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        855,
+        1,
+        10.887500000000001
+      ]
+    },
+    {
+      "date": "2021-05-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-18",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-20",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-21",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-24",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-25",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-27",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-05-28",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-01",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-02",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-04",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        825,
+        1,
+        5.297499999999764
+      ]
+    },
+    {
+      "date": "2021-06-07",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-09",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-10",
+      "defects": [
+        "missing_m15_bars",
+        "intraday_tick_gap"
+      ],
+      "state": "missing_signal_bars"
+    },
+    {
+      "date": "2021-06-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-14",
+      "defects": [
+        "missing_m15_bars",
+        "intraday_tick_gap"
+      ],
+      "state": "missing_signal_bars"
+    },
+    {
+      "date": "2021-06-15",
+      "defects": [
+        "missing_m15_bars",
+        "intraday_tick_gap"
+      ],
+      "state": "missing_signal_bars"
+    },
+    {
+      "date": "2021-06-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-18",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-21",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        825,
+        1,
+        10.204999999999291
+      ]
+    },
+    {
+      "date": "2021-06-22",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        885,
+        1,
+        7.8650000000002365
+      ]
+    },
+    {
+      "date": "2021-06-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-24",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-25",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-28",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-29",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-06-30",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-01",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-02",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-06",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-07",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-09",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        885,
+        1,
+        6.857499999999527
+      ]
+    },
+    {
+      "date": "2021-07-12",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        870,
+        1,
+        4.354999999999291
+      ]
+    },
+    {
+      "date": "2021-07-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-14",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-15",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-16",
+      "defects": [],
+      "state": "clear",
+      "signal": [
+        855,
+        -1,
+        10.757500000000709
+      ]
+    },
+    {
+      "date": "2021-07-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-20",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-21",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-22",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-27",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-28",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-29",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-07-30",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-02",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-04",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-05",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-06",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-09",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-10",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-11",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-12",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-18",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-19",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-20",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-23",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-24",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-25",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-26",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-27",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-30",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-08-31",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-01",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-02",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-03",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-07",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-08",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-09",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-10",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-13",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-14",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-15",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-16",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-17",
+      "defects": [],
+      "state": "no_setup"
+    },
+    {
+      "date": "2021-09-20",
+      "defects": [],
+      "state": "no_setup"
+    }
+  ],
+  "inputs": {
+    "SP500-RETEST-PROTOCOL.md": "11d0dcc85666c78365bc7ffe46625c96ad9b2d342ba2e53bc835fae796d0feb1",
+    "PORTFOLIO-PROTOCOL.md": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+    "portfolio_tape.py": "f2abf666f8b308f2ec433e0602f8c76fceb41f9311e9644aab2e7a63c1a30197",
+    "portfolio_score.py": "c2c8228d2d775be0d54cbd5a092237dd1e35b97794869cd7c1fd033f73daa9a2",
+    "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+    "confirmed.py": "15ed8aeb7104709badb524950747971ec8ca118a1f6ae0fe89a38dc22ff1685e",
+    "run.py": "fc956cdceb38758a77fa6c05dda182e669a71fa30be8930dec53f9ce29c0be4d",
+    "NEWS-2020-2021.csv": "4e46959aea8b87004533fcfa5fb3468f7eaba789552940e25aafead9925ba093"
+  }
+}

@@ -1,0 +1,2747 @@
+{
+  "year": "2026",
+  "scheduled": 180,
+  "sources": [
+    {
+      "file": "SPXUSD_202601.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202601.csv",
+      "raw_records": 1113484,
+      "sha256": "cd84e9257fb30649177f382d3ce6a9cf499c58097f5b22c4823197dc8fa6a099"
+    },
+    {
+      "file": "SPXUSD_202602.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202602.csv",
+      "raw_records": 1758378,
+      "sha256": "86ef7560f3839e664bad4d7659a832ecc7b21a7a288631c4aeaf5f55e9eb9cba"
+    },
+    {
+      "file": "SPXUSD_202603.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202603.csv",
+      "raw_records": 3184673,
+      "sha256": "62b5c501d6492aab9a87d84097d397f8e6cc3853620db8f0bcef26c311d035cf"
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "US500",
+      "sha256": "9f608a03a3754cd0ff8fd50871f726cdb5f57ba5bd6f09595c5253e735c8b184",
+      "blocks": 22,
+      "raw_records": 3267536,
+      "sessions": 1
+    },
+    {
+      "file": "SPXUSD_202604.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202604.csv",
+      "raw_records": 1767254,
+      "sha256": "925bde607270e85e954c1be8265c1ca2f0195781f9b84071e9760f9ba8fdb8c8"
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "US500",
+      "sha256": "e6c552b249af4bc7ddc172d5485766b8dcb0dfadc0d748eff68da936560982ec",
+      "blocks": 22,
+      "raw_records": 1754013,
+      "sessions": 1
+    },
+    {
+      "file": "SPXUSD_202605.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202605.csv",
+      "raw_records": 1556010,
+      "sha256": "c2c6cc8370d0c6704cc7582e0066ea397c9f083c5f1edf9b0331b5fe0ab1f18d"
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "US500",
+      "sha256": "46a9dfd7dd3d8e2e0b4db753053657bc857f40e275251e72e42f6ac5ecd68814",
+      "blocks": 21,
+      "raw_records": 1632600,
+      "sessions": 1
+    },
+    {
+      "file": "SPXUSD_202606.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202606.csv",
+      "raw_records": 3050561,
+      "sha256": "d1f924bc2fd0b6ecd6991fae719bf56cd8211a4144ebd8eb350fd53d4ae27ca6"
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "US500",
+      "sha256": "4fa9d298093043c7f38da74ad0c4f02516febd025b68faace4adf73cef38c2fc",
+      "blocks": 22,
+      "raw_records": 2581124,
+      "sessions": 1
+    },
+    {
+      "file": "SPXUSD_202607.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202607.csv",
+      "raw_records": 3064593,
+      "sha256": "c952e89cad37a3f2ef3c09e7c4c5574504ed9986c6d65c79c476b927196091ff"
+    },
+    {
+      "file": "SPXUSD_202608.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202608.csv",
+      "raw_records": 1537094,
+      "sha256": "7b6d862c46d055e63783bd432ae406d81c5e1faddba2c0d14a86d126437a6bbd"
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "US500",
+      "sha256": "ad50f2fcb95cbc3b9588395db5f643c11b00c21b9c5b1e91d4476ed9d405bbbb",
+      "blocks": 21,
+      "raw_records": 1268907,
+      "sessions": 4
+    },
+    {
+      "file": "SPXUSD_202609.zip",
+      "member": "DAT_ASCII_SPXUSD_T_202609.csv",
+      "raw_records": 1505530,
+      "sha256": "6b2042f0f0cadff0bb4078a2a18cead2905328784048f4a48d2bcdbd32c11abc"
+    }
+  ],
+  "provenance": {
+    "PROTOCOL.md": "e0816115af8f569c34928825ce4629b7842b2a175bcb50100689b56793ea9fc0",
+    "run.py": "5532fc584815a4c5e4350bf4309b5ffaed394e449e1ab2ddaf26e0cc226bd61b",
+    "stellar-news.csv": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f"
+  },
+  "statuses": {
+    "midpoint_under_1r": 22,
+    "no_buffered_break": 78,
+    "break_no_rejection": 54,
+    "executable": 22,
+    "missing_watch_bar": 1,
+    "blocked": 3
+  },
+  "events": [
+    {
+      "date": "2026-01-02",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 845,
+        "side": 1,
+        "stop_level": 6822.671175,
+        "midpoint": 6843.340249999999,
+        "breakout_minute": 830
+      }
+    },
+    {
+      "date": "2026-01-05",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-01-06",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-07",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-08",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 860,
+        "side": 1,
+        "stop_level": 6907.837762499999,
+        "midpoint": 6922.544,
+        "breakout_minute": 855
+      }
+    },
+    {
+      "date": "2026-01-09",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-12",
+      "status": "executable",
+      "setup": {
+        "minute": 835,
+        "side": -1,
+        "stop_level": 6979.9145874999995,
+        "midpoint": 6971.7835000000005,
+        "breakout_minute": 830
+      }
+    },
+    {
+      "date": "2026-01-13",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-01-14",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-15",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-16",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 855,
+        "side": -1,
+        "stop_level": 6962.157200000001,
+        "midpoint": 6949.46125,
+        "breakout_minute": 845
+      }
+    },
+    {
+      "date": "2026-01-20",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-21",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-22",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-01-23",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-01-26",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 820,
+        "side": -1,
+        "stop_level": 6965.095275,
+        "midpoint": 6957.04775,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-01-27",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-01-28",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 875,
+        "side": 1,
+        "stop_level": 6962.164949999999,
+        "midpoint": 6973.80975,
+        "breakout_minute": 870
+      }
+    },
+    {
+      "date": "2026-01-29",
+      "status": "executable",
+      "setup": {
+        "minute": 875,
+        "side": -1,
+        "stop_level": 6946.7476750000005,
+        "midpoint": 6924.7485,
+        "breakout_minute": 860
+      }
+    },
+    {
+      "date": "2026-01-30",
+      "status": "executable",
+      "setup": {
+        "minute": 885,
+        "side": -1,
+        "stop_level": 6944.5878999999995,
+        "midpoint": 6915.4485,
+        "breakout_minute": 875
+      }
+    },
+    {
+      "date": "2026-02-02",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-03",
+      "status": "executable",
+      "setup": {
+        "minute": 820,
+        "side": 1,
+        "stop_level": 6878.124812499999,
+        "midpoint": 6907.29025,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-02-04",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-05",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-02-06",
+      "status": "executable",
+      "setup": {
+        "minute": 900,
+        "side": -1,
+        "stop_level": 6920.797175000001,
+        "midpoint": 6905.400750000001,
+        "breakout_minute": 890
+      }
+    },
+    {
+      "date": "2026-02-09",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-10",
+      "status": "executable",
+      "setup": {
+        "minute": 820,
+        "side": 1,
+        "stop_level": 6949.978325,
+        "midpoint": 6966.79625,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-02-11",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-12",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-13",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-17",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-18",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-02-19",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-20",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-02-23",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-24",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-02-25",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-02-26",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-02-27",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-02",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-03",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-04",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-05",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-06",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-09",
+      "status": "executable",
+      "setup": {
+        "minute": 835,
+        "side": 1,
+        "stop_level": 6691.7044875,
+        "midpoint": 6717.39025,
+        "breakout_minute": 820
+      }
+    },
+    {
+      "date": "2026-03-10",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-11",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-12",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-13",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 870,
+        "side": 1,
+        "stop_level": 6632.454675,
+        "midpoint": 6651.7029999999995,
+        "breakout_minute": 860
+      }
+    },
+    {
+      "date": "2026-03-16",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-17",
+      "status": "executable",
+      "setup": {
+        "minute": 860,
+        "side": -1,
+        "stop_level": 6733.98005,
+        "midpoint": 6719.265,
+        "breakout_minute": 850
+      }
+    },
+    {
+      "date": "2026-03-18",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-19",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-20",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-03-23",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 825,
+        "side": -1,
+        "stop_level": 6610.1395625000005,
+        "midpoint": 6583.63725,
+        "breakout_minute": 820
+      }
+    },
+    {
+      "date": "2026-03-24",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 830,
+        "side": -1,
+        "stop_level": 6595.1825,
+        "midpoint": 6566.049999999999,
+        "breakout_minute": 820
+      }
+    },
+    {
+      "date": "2026-03-25",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 830,
+        "side": -1,
+        "stop_level": 6621.0779,
+        "midpoint": 6597.1007500000005,
+        "breakout_minute": 820
+      }
+    },
+    {
+      "date": "2026-03-26",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-27",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-03-30",
+      "status": "executable",
+      "setup": {
+        "minute": 850,
+        "side": 1,
+        "stop_level": 6370.2907125,
+        "midpoint": 6393.6515,
+        "breakout_minute": 845
+      }
+    },
+    {
+      "date": "2026-03-31",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-04-01",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-04-02",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-04-06",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 860,
+        "side": 1,
+        "stop_level": 6577.7375,
+        "midpoint": 6595.45525,
+        "breakout_minute": 855
+      }
+    },
+    {
+      "date": "2026-04-07",
+      "status": "executable",
+      "setup": {
+        "minute": 885,
+        "side": -1,
+        "stop_level": 6608.3951375,
+        "midpoint": 6564.0805,
+        "breakout_minute": 880
+      }
+    },
+    {
+      "date": "2026-04-08",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-04-09",
+      "status": "executable",
+      "setup": {
+        "minute": 885,
+        "side": -1,
+        "stop_level": 6837.0037250000005,
+        "midpoint": 6800.715,
+        "breakout_minute": 880
+      }
+    },
+    {
+      "date": "2026-04-10",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-04-13",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-04-14",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-04-15",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 840,
+        "side": 1,
+        "stop_level": 6980.805974999999,
+        "midpoint": 6995.303,
+        "breakout_minute": 835
+      }
+    },
+    {
+      "date": "2026-04-16",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-04-17",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 880,
+        "side": 1,
+        "stop_level": 7113.46975,
+        "midpoint": 7131.728999999999,
+        "breakout_minute": 865
+      }
+    },
+    {
+      "date": "2026-04-20",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-04-21",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 830,
+        "side": 1,
+        "stop_level": 7078.277925,
+        "midpoint": 7094.420749999999,
+        "breakout_minute": 825
+      }
+    },
+    {
+      "date": "2026-04-22",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 845,
+        "side": 1,
+        "stop_level": 7110.5878,
+        "midpoint": 7121.4865,
+        "breakout_minute": 840
+      }
+    },
+    {
+      "date": "2026-04-23",
+      "status": "missing_watch_bar",
+      "setup": null
+    },
+    {
+      "date": "2026-04-24",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-04-27",
+      "status": "executable",
+      "setup": {
+        "minute": 835,
+        "side": -1,
+        "stop_level": 7166.67925,
+        "midpoint": 7154.9985,
+        "breakout_minute": 830
+      }
+    },
+    {
+      "date": "2026-04-28",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-04-29",
+      "status": "blocked",
+      "setup": {
+        "minute": 820,
+        "side": 1,
+        "stop_level": 7111.4266,
+        "midpoint": 7127.072249999999,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-04-30",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-05-01",
+      "status": "executable",
+      "setup": {
+        "minute": 835,
+        "side": 1,
+        "stop_level": 7237.4813875,
+        "midpoint": 7255.25075,
+        "breakout_minute": 825
+      }
+    },
+    {
+      "date": "2026-05-04",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-05",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-06",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-07",
+      "status": "executable",
+      "setup": {
+        "minute": 865,
+        "side": 1,
+        "stop_level": 7333.120437500001,
+        "midpoint": 7362.44175,
+        "breakout_minute": 860
+      }
+    },
+    {
+      "date": "2026-05-08",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-11",
+      "status": "executable",
+      "setup": {
+        "minute": 890,
+        "side": -1,
+        "stop_level": 7431.4305,
+        "midpoint": 7419.24175,
+        "breakout_minute": 885
+      }
+    },
+    {
+      "date": "2026-05-12",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-13",
+      "status": "executable",
+      "setup": {
+        "minute": 900,
+        "side": -1,
+        "stop_level": 7461.815,
+        "midpoint": 7439.5,
+        "breakout_minute": 890
+      }
+    },
+    {
+      "date": "2026-05-14",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-15",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-05-18",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-19",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-20",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-21",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-05-22",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 875,
+        "side": -1,
+        "stop_level": 7508.024,
+        "midpoint": 7490.31575,
+        "breakout_minute": 870
+      }
+    },
+    {
+      "date": "2026-05-26",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-27",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-28",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-05-29",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 830,
+        "side": -1,
+        "stop_level": 7596.685137500001,
+        "midpoint": 7583.30525,
+        "breakout_minute": 820
+      }
+    },
+    {
+      "date": "2026-06-01",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 850,
+        "side": -1,
+        "stop_level": 7597.8899125,
+        "midpoint": 7580.768,
+        "breakout_minute": 835
+      }
+    },
+    {
+      "date": "2026-06-02",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-06-03",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-04",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-05",
+      "status": "executable",
+      "setup": {
+        "minute": 900,
+        "side": 1,
+        "stop_level": 7448.47905,
+        "midpoint": 7487.832,
+        "breakout_minute": 885
+      }
+    },
+    {
+      "date": "2026-06-08",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-09",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-06-10",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 890,
+        "side": 1,
+        "stop_level": 7288.5614,
+        "midpoint": 7327.15075,
+        "breakout_minute": 880
+      }
+    },
+    {
+      "date": "2026-06-11",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-06-12",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-15",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-16",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-17",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-18",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-22",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-23",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-06-24",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-25",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-26",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-29",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-06-30",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-01",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-02",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-06",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 865,
+        "side": -1,
+        "stop_level": 7543.6840625,
+        "midpoint": 7530.85775,
+        "breakout_minute": 850
+      }
+    },
+    {
+      "date": "2026-07-07",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-08",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-09",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-10",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-13",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 825,
+        "side": 1,
+        "stop_level": 7513.9515,
+        "midpoint": 7541.012500000001,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-07-14",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-15",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-16",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-17",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-20",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-21",
+      "status": "executable",
+      "setup": {
+        "minute": 845,
+        "side": -1,
+        "stop_level": 7516.632124999999,
+        "midpoint": 7497.873750000001,
+        "breakout_minute": 835
+      }
+    },
+    {
+      "date": "2026-07-22",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-23",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-24",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-27",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-07-28",
+      "status": "executable",
+      "setup": {
+        "minute": 845,
+        "side": -1,
+        "stop_level": 7453.1326375,
+        "midpoint": 7425.887,
+        "breakout_minute": 835
+      }
+    },
+    {
+      "date": "2026-07-29",
+      "status": "blocked",
+      "setup": {
+        "minute": 850,
+        "side": -1,
+        "stop_level": 7384.5684125,
+        "midpoint": 7360.11425,
+        "breakout_minute": 845
+      }
+    },
+    {
+      "date": "2026-07-30",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-07-31",
+      "status": "executable",
+      "setup": {
+        "minute": 825,
+        "side": -1,
+        "stop_level": 7474.4497,
+        "midpoint": 7444.41375,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-08-03",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-04",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-05",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-06",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-07",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-10",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-11",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-12",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-13",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-14",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 835,
+        "side": 1,
+        "stop_level": 7775.25,
+        "midpoint": 7783.5,
+        "breakout_minute": 820
+      }
+    },
+    {
+      "date": "2026-08-17",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-18",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-19",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-20",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-21",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-24",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-25",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-26",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-08-27",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-28",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-08-31",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-09-01",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-09-02",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-09-03",
+      "status": "executable",
+      "setup": {
+        "minute": 900,
+        "side": -1,
+        "stop_level": 7752.37905,
+        "midpoint": 7729.20225,
+        "breakout_minute": 895
+      }
+    },
+    {
+      "date": "2026-09-04",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-08",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-09",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-10",
+      "status": "midpoint_under_1r",
+      "setup": {
+        "minute": 820,
+        "side": 1,
+        "stop_level": 7584.578175,
+        "midpoint": 7602.08375,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-09-11",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-14",
+      "status": "break_no_rejection",
+      "setup": null
+    },
+    {
+      "date": "2026-09-15",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-16",
+      "status": "blocked",
+      "setup": {
+        "minute": 830,
+        "side": 1,
+        "stop_level": 7607.0351,
+        "midpoint": 7618.2429999999995,
+        "breakout_minute": 815
+      }
+    },
+    {
+      "date": "2026-09-17",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-18",
+      "status": "no_buffered_break",
+      "setup": null
+    },
+    {
+      "date": "2026-09-21",
+      "status": "executable",
+      "setup": {
+        "minute": 820,
+        "side": -1,
+        "stop_level": 7757.9515375,
+        "midpoint": 7736.275,
+        "breakout_minute": 815
+      }
+    }
+  ],
+  "ledger": [
+    {
+      "date": "2026-01-12",
+      "leg": "sp500",
+      "minute": 835,
+      "side": -1,
+      "stop_level": 6979.9145874999995,
+      "midpoint": 6971.7835000000005,
+      "breakout_minute": 830,
+      "stop_distance": 3.220587499998146,
+      "reward_distance": 4.910500000000866,
+      "spread": 0.5099999999993088,
+      "side_mid_30": -1.7269999999989523,
+      "midpoint_pnl": -24.924999999993815,
+      "pnl": -37.1199999999817,
+      "low": -37.1199999999817,
+      "margin_per_lot": 6976.694000000001,
+      "risk": 43.21057999996956,
+      "entry_ms": 1768251303203,
+      "exit_ms": 1768252706208,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-01-29",
+      "leg": "sp500",
+      "minute": 875,
+      "side": -1,
+      "stop_level": 6946.7476750000005,
+      "midpoint": 6924.7485,
+      "breakout_minute": 860,
+      "stop_distance": 10.455775000000358,
+      "reward_distance": 11.543400000000474,
+      "spread": 0.51299999999992,
+      "side_mid_30": 0.0059999999994033715,
+      "midpoint_pnl": -103.00000000001091,
+      "pnl": -115.34199999999419,
+      "low": -115.34199999999419,
+      "margin_per_lot": 6936.291899999999,
+      "risk": 124.28668000000289,
+      "entry_ms": 1769722502682,
+      "exit_ms": 1769726300803,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-01-30",
+      "leg": "sp500",
+      "minute": 885,
+      "side": -1,
+      "stop_level": 6944.5878999999995,
+      "midpoint": 6915.4485,
+      "breakout_minute": 875,
+      "stop_distance": 10.319399999998495,
+      "reward_distance": 18.82000000000062,
+      "spread": 0.5249999999996362,
+      "side_mid_30": 14.20300000000043,
+      "midpoint_pnl": -94.07500000000255,
+      "pnl": -106.56999999998698,
+      "low": -106.98499999998603,
+      "margin_per_lot": 6934.268500000001,
+      "risk": 122.92727999997807,
+      "entry_ms": 1769809501355,
+      "exit_ms": 1769810135953,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-02-03",
+      "leg": "sp500",
+      "minute": 820,
+      "side": 1,
+      "stop_level": 6878.124812499999,
+      "midpoint": 6907.29025,
+      "breakout_minute": 815,
+      "stop_distance": 7.664687500000582,
+      "reward_distance": 21.500750000000153,
+      "spread": 0.4650000000001455,
+      "side_mid_30": -20.837499999999636,
+      "midpoint_pnl": -68.02999999999884,
+      "pnl": -79.16000000000349,
+      "low": -79.16000000000349,
+      "margin_per_lot": 6885.789500000001,
+      "risk": 92.35450000000856,
+      "entry_ms": 1770151202142,
+      "exit_ms": 1770151518708,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-02-06",
+      "leg": "sp500",
+      "minute": 900,
+      "side": -1,
+      "stop_level": 6920.797175000001,
+      "midpoint": 6905.400750000001,
+      "breakout_minute": 890,
+      "stop_distance": 6.61527500000102,
+      "reward_distance": 8.781149999998888,
+      "spread": 0.4530000000004293,
+      "side_mid_30": -3.474500000000262,
+      "midpoint_pnl": -64.69999999999345,
+      "pnl": -75.84200000000328,
+      "low": -75.84200000000328,
+      "margin_per_lot": 6914.181899999999,
+      "risk": 80.43308000001744,
+      "entry_ms": 1770415201063,
+      "exit_ms": 1770416408572,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-02-10",
+      "leg": "sp500",
+      "minute": 820,
+      "side": 1,
+      "stop_level": 6949.978325,
+      "midpoint": 6966.79625,
+      "breakout_minute": 815,
+      "stop_distance": 8.006075000000237,
+      "reward_distance": 8.81185000000005,
+      "spread": 0.46200000000044383,
+      "side_mid_30": -1.7345000000004802,
+      "midpoint_pnl": -67.30000000000473,
+      "pnl": -78.6280000000088,
+      "low": -80.39400000000569,
+      "margin_per_lot": 6957.984399999999,
+      "risk": 96.13604000000888,
+      "entry_ms": 1770756001141,
+      "exit_ms": 1770756722467,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-03-09",
+      "leg": "sp500",
+      "minute": 835,
+      "side": 1,
+      "stop_level": 6691.7044875,
+      "midpoint": 6717.39025,
+      "breakout_minute": 820,
+      "stop_distance": 12.654412500000035,
+      "reward_distance": 13.031350000000202,
+      "spread": 0.4470000000001164,
+      "side_mid_30": 10.01050000000032,
+      "midpoint_pnl": 144.80499999999665,
+      "pnl": 130.31350000000202,
+      "low": -58.19900000000416,
+      "margin_per_lot": 6704.358900000001,
+      "risk": 147.98742000000203,
+      "entry_ms": 1773089701758,
+      "exit_ms": 1773091282220,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-03-17",
+      "leg": "sp500",
+      "minute": 860,
+      "side": -1,
+      "stop_level": 6733.98005,
+      "midpoint": 6719.265,
+      "breakout_minute": 850,
+      "stop_distance": 6.749150000000554,
+      "reward_distance": 7.9658999999992375,
+      "spread": 0.4530000000004293,
+      "side_mid_30": 7.471499999999651,
+      "midpoint_pnl": 87.81999999999243,
+      "pnl": 79.65899999999237,
+      "low": -9.33100000000195,
+      "margin_per_lot": 6727.2309,
+      "risk": 81.93248000001222,
+      "entry_ms": 1773782401000,
+      "exit_ms": 1773782698284,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-03-30",
+      "leg": "sp500",
+      "minute": 850,
+      "side": 1,
+      "stop_level": 6370.2907125,
+      "midpoint": 6393.6515,
+      "breakout_minute": 845,
+      "stop_distance": 8.350087499999063,
+      "reward_distance": 15.010700000000725,
+      "spread": 0.5339999999996508,
+      "side_mid_30": -18.50300000000061,
+      "midpoint_pnl": -77.33000000000175,
+      "pnl": -89.81599999998616,
+      "low": -96.01799999999457,
+      "margin_per_lot": 6378.640799999999,
+      "risk": 100.99697999998463,
+      "entry_ms": 1774905001161,
+      "exit_ms": 1774905190387,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-04-07",
+      "leg": "sp500",
+      "minute": 885,
+      "side": -1,
+      "stop_level": 6608.3951375,
+      "midpoint": 6564.0805,
+      "breakout_minute": 880,
+      "stop_distance": 17.697837499999878,
+      "reward_distance": 26.616799999999785,
+      "spread": 0.5010000000002037,
+      "side_mid_30": 3.001499999999396,
+      "midpoint_pnl": 135.0749999999971,
+      "pnl": 122.97599999999693,
+      "low": -61.48699999999735,
+      "margin_per_lot": 6590.6973,
+      "risk": 205.22978000000148,
+      "entry_ms": 1775598302057,
+      "exit_ms": 1775601902256,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-04-09",
+      "leg": "sp500",
+      "minute": 885,
+      "side": -1,
+      "stop_level": 6837.0037250000005,
+      "midpoint": 6800.715,
+      "breakout_minute": 880,
+      "stop_distance": 6.901324999999815,
+      "reward_distance": 29.387400000000525,
+      "spread": 0.49799999999959255,
+      "side_mid_30": 14.531500000000051,
+      "midpoint_pnl": 172.6850000000013,
+      "pnl": 160.89800000001196,
+      "low": -35.585999999993874,
+      "margin_per_lot": 6830.102400000001,
+      "risk": 84.26683999999224,
+      "entry_ms": 1775771101094,
+      "exit_ms": 1775774701271,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-04-27",
+      "leg": "sp500",
+      "minute": 835,
+      "side": -1,
+      "stop_level": 7166.67925,
+      "midpoint": 7154.9985,
+      "breakout_minute": 830,
+      "stop_distance": 3.8993499999996857,
+      "reward_distance": 7.781400000000758,
+      "spread": 0.51299999999992,
+      "side_mid_30": -3.407499999999345,
+      "midpoint_pnl": -30.059999999994034,
+      "pnl": -42.461999999998625,
+      "low": -42.461999999998625,
+      "margin_per_lot": 7162.7798999999995,
+      "risk": 50.85471999999535,
+      "entry_ms": 1777323301872,
+      "exit_ms": 1777323633895,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-01",
+      "leg": "sp500",
+      "minute": 835,
+      "side": 1,
+      "stop_level": 7237.4813875,
+      "midpoint": 7255.25075,
+      "breakout_minute": 825,
+      "stop_distance": 8.62941249999949,
+      "reward_distance": 9.139950000000681,
+      "spread": 0.5039999999999054,
+      "side_mid_30": 5.892499999999927,
+      "midpoint_pnl": 103.19500000000517,
+      "pnl": 91.39950000000681,
+      "low": -40.77799999999115,
+      "margin_per_lot": 7246.1107999999995,
+      "risk": 103.70541999999297,
+      "entry_ms": 1777668901193,
+      "exit_ms": 1777672420815,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-05-07",
+      "leg": "sp500",
+      "minute": 865,
+      "side": 1,
+      "stop_level": 7333.120437500001,
+      "midpoint": 7362.44175,
+      "breakout_minute": 860,
+      "stop_distance": 12.690662499999235,
+      "reward_distance": 16.63065000000006,
+      "spread": 0.51299999999992,
+      "side_mid_30": -16.596999999999753,
+      "midpoint_pnl": -129.01499999999942,
+      "pnl": -141.37199999999484,
+      "low": -141.37199999999484,
+      "margin_per_lot": 7345.811100000001,
+      "risk": 149.3174199999903,
+      "entry_ms": 1778189101571,
+      "exit_ms": 1778189164563,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-11",
+      "leg": "sp500",
+      "minute": 890,
+      "side": -1,
+      "stop_level": 7431.4305,
+      "midpoint": 7419.24175,
+      "breakout_minute": 885,
+      "stop_distance": 6.054800000000796,
+      "reward_distance": 6.133949999999459,
+      "spread": 0.5190000000002328,
+      "side_mid_30": -0.03300000000035652,
+      "midpoint_pnl": 75.25499999999738,
+      "pnl": 61.33949999999459,
+      "low": -35.913000000000466,
+      "margin_per_lot": 7425.3757,
+      "risk": 75.07976000001219,
+      "entry_ms": 1778536201539,
+      "exit_ms": 1778539243148,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-05-13",
+      "leg": "sp500",
+      "minute": 900,
+      "side": -1,
+      "stop_level": 7461.815,
+      "midpoint": 7439.5,
+      "breakout_minute": 890,
+      "stop_distance": 7.794999999999163,
+      "reward_distance": 14.520000000000437,
+      "spread": 0.3999999999996362,
+      "side_mid_30": -8.199999999999818,
+      "midpoint_pnl": -66.99999999999818,
+      "pnl": -76.59999999998945,
+      "low": -78.799999999992,
+      "margin_per_lot": 7454.020000000001,
+      "risk": 92.90399999998554,
+      "entry_ms": 1778709601500,
+      "exit_ms": 1778710214592,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-06-05",
+      "leg": "sp500",
+      "minute": 900,
+      "side": 1,
+      "stop_level": 7448.47905,
+      "midpoint": 7487.832,
+      "breakout_minute": 885,
+      "stop_distance": 12.611050000000432,
+      "reward_distance": 26.741899999999987,
+      "spread": 0.6130000000002838,
+      "side_mid_30": -37.40899999999965,
+      "midpoint_pnl": -120.04499999999098,
+      "pnl": -134.83200000000488,
+      "low": -134.83200000000488,
+      "margin_per_lot": 7461.090099999999,
+      "risk": 149.8257600000088,
+      "entry_ms": 1780696801016,
+      "exit_ms": 1780697087489,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-07-21",
+      "leg": "sp500",
+      "minute": 845,
+      "side": -1,
+      "stop_level": 7516.632124999999,
+      "midpoint": 7497.873750000001,
+      "breakout_minute": 835,
+      "stop_distance": 6.110124999999243,
+      "reward_distance": 12.64824999999928,
+      "spread": 0.5100000000002183,
+      "side_mid_30": 1.9769999999998618,
+      "midpoint_pnl": 2.8700000000026193,
+      "pnl": -9.340000000003783,
+      "low": -43.599999999996726,
+      "margin_per_lot": 7510.522,
+      "risk": 75.57339999999458,
+      "entry_ms": 1784667905000,
+      "exit_ms": 1784673902000,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-07-28",
+      "leg": "sp500",
+      "minute": 845,
+      "side": -1,
+      "stop_level": 7453.1326375,
+      "midpoint": 7425.887,
+      "breakout_minute": 835,
+      "stop_distance": 8.290837499998815,
+      "reward_distance": 18.95480000000134,
+      "spread": 0.5159999999996217,
+      "side_mid_30": 4.418000000000575,
+      "midpoint_pnl": 138.50999999999658,
+      "pnl": 126.39600000000974,
+      "low": -28.59199999998964,
+      "margin_per_lot": 7444.8418,
+      "risk": 100.08137999998144,
+      "entry_ms": 1785272701000,
+      "exit_ms": 1785278701000,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-07-31",
+      "leg": "sp500",
+      "minute": 825,
+      "side": -1,
+      "stop_level": 7474.4497,
+      "midpoint": 7444.41375,
+      "breakout_minute": 815,
+      "stop_distance": 10.39429999999902,
+      "reward_distance": 19.64165000000139,
+      "spread": 0.49799999999959255,
+      "side_mid_30": -11.406999999999243,
+      "midpoint_pnl": -82.09499999999025,
+      "pnl": -94.12199999998302,
+      "low": -107.79599999998936,
+      "margin_per_lot": 7464.0554,
+      "risk": 123.38815999998334,
+      "entry_ms": 1785530701000,
+      "exit_ms": 1785531112000,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-09-03",
+      "leg": "sp500",
+      "minute": 900,
+      "side": -1,
+      "stop_level": 7752.37905,
+      "midpoint": 7729.20225,
+      "breakout_minute": 895,
+      "stop_distance": 2.1626499999983935,
+      "reward_distance": 21.014150000000882,
+      "spread": 0.5279999999993379,
+      "side_mid_30": -3.202499999999418,
+      "midpoint_pnl": -12.44499999999789,
+      "pnl": -24.98199999998633,
+      "low": -24.98199999998633,
+      "margin_per_lot": 7750.216400000002,
+      "risk": 31.613679999972742,
+      "entry_ms": 1788472801000,
+      "exit_ms": 1788472820000,
+      "quick": true,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-09-21",
+      "leg": "sp500",
+      "minute": 820,
+      "side": -1,
+      "stop_level": 7757.9515375,
+      "midpoint": 7736.275,
+      "breakout_minute": 815,
+      "stop_distance": 9.048237500000141,
+      "reward_distance": 12.628300000000309,
+      "spread": 0.5010000000002037,
+      "side_mid_30": -4.72150000000056,
+      "midpoint_pnl": -80.024999999996,
+      "pnl": -92.15400000000227,
+      "low": -92.15400000000227,
+      "margin_per_lot": 7748.9033,
+      "risk": 108.35426000000444,
+      "entry_ms": 1790023202000,
+      "exit_ms": 1790025187000,
+      "quick": false,
+      "reason": "stop"
+    }
+  ],
+  "accounts": {
+    "0.01": {
+      "strict": {
+        "status": "inactivity",
+        "start": "2026-01-02",
+        "end": "2026-09-21",
+        "outcome_date": "2026-07-05",
+        "stopped_leg": null,
+        "net": -146.74,
+        "lowest_equity": 4771.35,
+        "worst_intraday": -46.65,
+        "peak": 0.0,
+        "peak_date": "2026-01-02",
+        "maximum_gap": {
+          "start": "2026-06-05",
+          "end": "2026-07-05",
+          "days": 30
+        },
+        "last_fill": "2026-06-05",
+        "trade_days": 17,
+        "trades": [
+          {
+            "date": "2026-01-12",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -16.3328,
+            "balance": 4983.6672,
+            "entry_ms": 1768251303203,
+            "exit_ms": 1768252706208,
+            "day_low": -16.3328,
+            "equity_low": 4983.6672
+          },
+          {
+            "date": "2026-01-29",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -46.1368,
+            "balance": 4937.5304,
+            "entry_ms": 1769722502682,
+            "exit_ms": 1769726300803,
+            "day_low": -46.1368,
+            "equity_low": 4937.5304
+          },
+          {
+            "date": "2026-01-30",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -42.628,
+            "balance": 4894.9024,
+            "entry_ms": 1769809501355,
+            "exit_ms": 1769810135953,
+            "day_low": -42.794,
+            "equity_low": 4894.7364
+          },
+          {
+            "date": "2026-02-03",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -35.622,
+            "balance": 4859.2804,
+            "entry_ms": 1770151202142,
+            "exit_ms": 1770151518708,
+            "day_low": -35.622,
+            "equity_low": 4859.2804
+          },
+          {
+            "date": "2026-02-06",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -34.1289,
+            "balance": 4825.1515,
+            "entry_ms": 1770415201063,
+            "exit_ms": 1770416408572,
+            "day_low": -34.1289,
+            "equity_low": 4825.1515
+          },
+          {
+            "date": "2026-02-10",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -34.5963,
+            "balance": 4790.5552,
+            "entry_ms": 1770756001141,
+            "exit_ms": 1770756722467,
+            "day_low": -35.3734,
+            "equity_low": 4789.7781
+          },
+          {
+            "date": "2026-03-09",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": 43.0035,
+            "balance": 4833.5586,
+            "entry_ms": 1773089701758,
+            "exit_ms": 1773091282220,
+            "day_low": -19.2057,
+            "equity_low": 4771.3495
+          },
+          {
+            "date": "2026-03-17",
+            "leg": "sp500",
+            "lot": 0.46,
+            "pnl": 36.6431,
+            "balance": 4870.2018,
+            "entry_ms": 1773782401000,
+            "exit_ms": 1773782698284,
+            "day_low": -4.2923,
+            "equity_low": 4829.2664
+          },
+          {
+            "date": "2026-03-30",
+            "leg": "sp500",
+            "lot": 0.48,
+            "pnl": -43.1117,
+            "balance": 4827.0901,
+            "entry_ms": 1774905001161,
+            "exit_ms": 1774905190387,
+            "day_low": -46.0886,
+            "equity_low": 4824.1131
+          },
+          {
+            "date": "2026-04-07",
+            "leg": "sp500",
+            "lot": 0.24,
+            "pnl": 29.5142,
+            "balance": 4856.6043,
+            "entry_ms": 1775598302057,
+            "exit_ms": 1775601902256,
+            "day_low": -14.7569,
+            "equity_low": 4812.3332
+          },
+          {
+            "date": "2026-04-09",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": 72.4041,
+            "balance": 4929.0084,
+            "entry_ms": 1775771101094,
+            "exit_ms": 1775774701271,
+            "day_low": -16.0137,
+            "equity_low": 4840.5906
+          },
+          {
+            "date": "2026-04-27",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": -18.2587,
+            "balance": 4910.7498,
+            "entry_ms": 1777323301872,
+            "exit_ms": 1777323633895,
+            "day_low": -18.2587,
+            "equity_low": 4910.7498
+          },
+          {
+            "date": "2026-05-01",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": 39.3018,
+            "balance": 4950.0516,
+            "entry_ms": 1777668901193,
+            "exit_ms": 1777672420815,
+            "day_low": -17.5345,
+            "equity_low": 4893.2152
+          },
+          {
+            "date": "2026-05-07",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -46.6528,
+            "balance": 4903.3988,
+            "entry_ms": 1778189101571,
+            "exit_ms": 1778189164563,
+            "day_low": -46.6528,
+            "equity_low": 4903.3988
+          },
+          {
+            "date": "2026-05-11",
+            "leg": "sp500",
+            "lot": 0.42,
+            "pnl": 25.7626,
+            "balance": 4929.1614,
+            "entry_ms": 1778536201539,
+            "exit_ms": 1778539243148,
+            "day_low": -15.0835,
+            "equity_low": 4888.3153
+          },
+          {
+            "date": "2026-05-13",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -31.406,
+            "balance": 4897.7554,
+            "entry_ms": 1778709601500,
+            "exit_ms": 1778710214592,
+            "day_low": -32.308,
+            "equity_low": 4896.8534
+          },
+          {
+            "date": "2026-06-05",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -44.4946,
+            "balance": 4853.2608,
+            "entry_ms": 1780696801016,
+            "exit_ms": 1780697087489,
+            "day_low": -44.4946,
+            "equity_low": 4853.2608
+          }
+        ],
+        "skipped": []
+      },
+      "diagnostic": {
+        "status": "sample_ended",
+        "start": "2026-01-02",
+        "end": "2026-09-21",
+        "outcome_date": "2026-09-21",
+        "stopped_leg": null,
+        "net": -183.25,
+        "lowest_equity": 4771.35,
+        "worst_intraday": -46.65,
+        "peak": 0.0,
+        "peak_date": "2026-01-02",
+        "maximum_gap": {
+          "start": "2026-06-05",
+          "end": "2026-07-21",
+          "days": 46
+        },
+        "last_fill": "2026-09-21",
+        "trade_days": 22,
+        "trades": [
+          {
+            "date": "2026-01-12",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -16.3328,
+            "balance": 4983.6672,
+            "entry_ms": 1768251303203,
+            "exit_ms": 1768252706208,
+            "day_low": -16.3328,
+            "equity_low": 4983.6672
+          },
+          {
+            "date": "2026-01-29",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -46.1368,
+            "balance": 4937.5304,
+            "entry_ms": 1769722502682,
+            "exit_ms": 1769726300803,
+            "day_low": -46.1368,
+            "equity_low": 4937.5304
+          },
+          {
+            "date": "2026-01-30",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -42.628,
+            "balance": 4894.9024,
+            "entry_ms": 1769809501355,
+            "exit_ms": 1769810135953,
+            "day_low": -42.794,
+            "equity_low": 4894.7364
+          },
+          {
+            "date": "2026-02-03",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -35.622,
+            "balance": 4859.2804,
+            "entry_ms": 1770151202142,
+            "exit_ms": 1770151518708,
+            "day_low": -35.622,
+            "equity_low": 4859.2804
+          },
+          {
+            "date": "2026-02-06",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -34.1289,
+            "balance": 4825.1515,
+            "entry_ms": 1770415201063,
+            "exit_ms": 1770416408572,
+            "day_low": -34.1289,
+            "equity_low": 4825.1515
+          },
+          {
+            "date": "2026-02-10",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -34.5963,
+            "balance": 4790.5552,
+            "entry_ms": 1770756001141,
+            "exit_ms": 1770756722467,
+            "day_low": -35.3734,
+            "equity_low": 4789.7781
+          },
+          {
+            "date": "2026-03-09",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": 43.0035,
+            "balance": 4833.5586,
+            "entry_ms": 1773089701758,
+            "exit_ms": 1773091282220,
+            "day_low": -19.2057,
+            "equity_low": 4771.3495
+          },
+          {
+            "date": "2026-03-17",
+            "leg": "sp500",
+            "lot": 0.46,
+            "pnl": 36.6431,
+            "balance": 4870.2018,
+            "entry_ms": 1773782401000,
+            "exit_ms": 1773782698284,
+            "day_low": -4.2923,
+            "equity_low": 4829.2664
+          },
+          {
+            "date": "2026-03-30",
+            "leg": "sp500",
+            "lot": 0.48,
+            "pnl": -43.1117,
+            "balance": 4827.0901,
+            "entry_ms": 1774905001161,
+            "exit_ms": 1774905190387,
+            "day_low": -46.0886,
+            "equity_low": 4824.1131
+          },
+          {
+            "date": "2026-04-07",
+            "leg": "sp500",
+            "lot": 0.24,
+            "pnl": 29.5142,
+            "balance": 4856.6043,
+            "entry_ms": 1775598302057,
+            "exit_ms": 1775601902256,
+            "day_low": -14.7569,
+            "equity_low": 4812.3332
+          },
+          {
+            "date": "2026-04-09",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": 72.4041,
+            "balance": 4929.0084,
+            "entry_ms": 1775771101094,
+            "exit_ms": 1775774701271,
+            "day_low": -16.0137,
+            "equity_low": 4840.5906
+          },
+          {
+            "date": "2026-04-27",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": -18.2587,
+            "balance": 4910.7498,
+            "entry_ms": 1777323301872,
+            "exit_ms": 1777323633895,
+            "day_low": -18.2587,
+            "equity_low": 4910.7498
+          },
+          {
+            "date": "2026-05-01",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": 39.3018,
+            "balance": 4950.0516,
+            "entry_ms": 1777668901193,
+            "exit_ms": 1777672420815,
+            "day_low": -17.5345,
+            "equity_low": 4893.2152
+          },
+          {
+            "date": "2026-05-07",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -46.6528,
+            "balance": 4903.3988,
+            "entry_ms": 1778189101571,
+            "exit_ms": 1778189164563,
+            "day_low": -46.6528,
+            "equity_low": 4903.3988
+          },
+          {
+            "date": "2026-05-11",
+            "leg": "sp500",
+            "lot": 0.42,
+            "pnl": 25.7626,
+            "balance": 4929.1614,
+            "entry_ms": 1778536201539,
+            "exit_ms": 1778539243148,
+            "day_low": -15.0835,
+            "equity_low": 4888.3153
+          },
+          {
+            "date": "2026-05-13",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -31.406,
+            "balance": 4897.7554,
+            "entry_ms": 1778709601500,
+            "exit_ms": 1778710214592,
+            "day_low": -32.308,
+            "equity_low": 4896.8534
+          },
+          {
+            "date": "2026-06-05",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -44.4946,
+            "balance": 4853.2608,
+            "entry_ms": 1780696801016,
+            "exit_ms": 1780697087489,
+            "day_low": -44.4946,
+            "equity_low": 4853.2608
+          },
+          {
+            "date": "2026-07-21",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -3.8294,
+            "balance": 4849.4314,
+            "entry_ms": 1784667905000,
+            "exit_ms": 1784673902000,
+            "day_low": -17.876,
+            "equity_low": 4835.3848
+          },
+          {
+            "date": "2026-07-28",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": 51.8224,
+            "balance": 4901.2538,
+            "entry_ms": 1785272701000,
+            "exit_ms": 1785278701000,
+            "day_low": -11.7227,
+            "equity_low": 4837.7087
+          },
+          {
+            "date": "2026-07-31",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -37.6488,
+            "balance": 4863.605,
+            "entry_ms": 1785530701000,
+            "exit_ms": 1785531112000,
+            "day_low": -43.1184,
+            "equity_low": 4858.1354
+          },
+          {
+            "date": "2026-09-03",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -9.9928,
+            "balance": 4853.6122,
+            "entry_ms": 1788472801000,
+            "exit_ms": 1788472820000,
+            "day_low": -9.9928,
+            "equity_low": 4853.6122
+          },
+          {
+            "date": "2026-09-21",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -36.8616,
+            "balance": 4816.7506,
+            "entry_ms": 1790023202000,
+            "exit_ms": 1790025187000,
+            "day_low": -36.8616,
+            "equity_low": 4816.7506
+          }
+        ],
+        "skipped": []
+      },
+      "fills_at_fixed_risk": 22,
+      "wins": 7,
+      "fixed_risk_net": -183.25,
+      "fixed_risk_matched_mid": -76.41,
+      "fixed_risk_winners_only": 298.45,
+      "signed_mid_30_average": -3.1701
+    },
+    "0.10": {
+      "strict": {
+        "status": "inactivity",
+        "start": "2026-01-02",
+        "end": "2026-09-21",
+        "outcome_date": "2026-07-05",
+        "stopped_leg": null,
+        "net": -146.74,
+        "lowest_equity": 4771.35,
+        "worst_intraday": -46.65,
+        "peak": 0.0,
+        "peak_date": "2026-01-02",
+        "maximum_gap": {
+          "start": "2026-06-05",
+          "end": "2026-07-05",
+          "days": 30
+        },
+        "last_fill": "2026-06-05",
+        "trade_days": 17,
+        "trades": [
+          {
+            "date": "2026-01-12",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -16.3328,
+            "balance": 4983.6672,
+            "entry_ms": 1768251303203,
+            "exit_ms": 1768252706208,
+            "day_low": -16.3328,
+            "equity_low": 4983.6672
+          },
+          {
+            "date": "2026-01-29",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -46.1368,
+            "balance": 4937.5304,
+            "entry_ms": 1769722502682,
+            "exit_ms": 1769726300803,
+            "day_low": -46.1368,
+            "equity_low": 4937.5304
+          },
+          {
+            "date": "2026-01-30",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -42.628,
+            "balance": 4894.9024,
+            "entry_ms": 1769809501355,
+            "exit_ms": 1769810135953,
+            "day_low": -42.794,
+            "equity_low": 4894.7364
+          },
+          {
+            "date": "2026-02-03",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -35.622,
+            "balance": 4859.2804,
+            "entry_ms": 1770151202142,
+            "exit_ms": 1770151518708,
+            "day_low": -35.622,
+            "equity_low": 4859.2804
+          },
+          {
+            "date": "2026-02-06",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -34.1289,
+            "balance": 4825.1515,
+            "entry_ms": 1770415201063,
+            "exit_ms": 1770416408572,
+            "day_low": -34.1289,
+            "equity_low": 4825.1515
+          },
+          {
+            "date": "2026-02-10",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -34.5963,
+            "balance": 4790.5552,
+            "entry_ms": 1770756001141,
+            "exit_ms": 1770756722467,
+            "day_low": -35.3734,
+            "equity_low": 4789.7781
+          },
+          {
+            "date": "2026-03-09",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": 43.0035,
+            "balance": 4833.5586,
+            "entry_ms": 1773089701758,
+            "exit_ms": 1773091282220,
+            "day_low": -19.2057,
+            "equity_low": 4771.3495
+          },
+          {
+            "date": "2026-03-17",
+            "leg": "sp500",
+            "lot": 0.46,
+            "pnl": 36.6431,
+            "balance": 4870.2018,
+            "entry_ms": 1773782401000,
+            "exit_ms": 1773782698284,
+            "day_low": -4.2923,
+            "equity_low": 4829.2664
+          },
+          {
+            "date": "2026-03-30",
+            "leg": "sp500",
+            "lot": 0.48,
+            "pnl": -43.1117,
+            "balance": 4827.0901,
+            "entry_ms": 1774905001161,
+            "exit_ms": 1774905190387,
+            "day_low": -46.0886,
+            "equity_low": 4824.1131
+          },
+          {
+            "date": "2026-04-07",
+            "leg": "sp500",
+            "lot": 0.24,
+            "pnl": 29.5142,
+            "balance": 4856.6043,
+            "entry_ms": 1775598302057,
+            "exit_ms": 1775601902256,
+            "day_low": -14.7569,
+            "equity_low": 4812.3332
+          },
+          {
+            "date": "2026-04-09",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": 72.4041,
+            "balance": 4929.0084,
+            "entry_ms": 1775771101094,
+            "exit_ms": 1775774701271,
+            "day_low": -16.0137,
+            "equity_low": 4840.5906
+          },
+          {
+            "date": "2026-04-27",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": -18.2587,
+            "balance": 4910.7498,
+            "entry_ms": 1777323301872,
+            "exit_ms": 1777323633895,
+            "day_low": -18.2587,
+            "equity_low": 4910.7498
+          },
+          {
+            "date": "2026-05-01",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": 39.3018,
+            "balance": 4950.0516,
+            "entry_ms": 1777668901193,
+            "exit_ms": 1777672420815,
+            "day_low": -17.5345,
+            "equity_low": 4893.2152
+          },
+          {
+            "date": "2026-05-07",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -46.6528,
+            "balance": 4903.3988,
+            "entry_ms": 1778189101571,
+            "exit_ms": 1778189164563,
+            "day_low": -46.6528,
+            "equity_low": 4903.3988
+          },
+          {
+            "date": "2026-05-11",
+            "leg": "sp500",
+            "lot": 0.42,
+            "pnl": 25.7626,
+            "balance": 4929.1614,
+            "entry_ms": 1778536201539,
+            "exit_ms": 1778539243148,
+            "day_low": -15.0835,
+            "equity_low": 4888.3153
+          },
+          {
+            "date": "2026-05-13",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -31.406,
+            "balance": 4897.7554,
+            "entry_ms": 1778709601500,
+            "exit_ms": 1778710214592,
+            "day_low": -32.308,
+            "equity_low": 4896.8534
+          },
+          {
+            "date": "2026-06-05",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -44.4946,
+            "balance": 4853.2608,
+            "entry_ms": 1780696801016,
+            "exit_ms": 1780697087489,
+            "day_low": -44.4946,
+            "equity_low": 4853.2608
+          }
+        ],
+        "skipped": []
+      },
+      "diagnostic": {
+        "status": "sample_ended",
+        "start": "2026-01-02",
+        "end": "2026-09-21",
+        "outcome_date": "2026-09-21",
+        "stopped_leg": null,
+        "net": -183.25,
+        "lowest_equity": 4771.35,
+        "worst_intraday": -46.65,
+        "peak": 0.0,
+        "peak_date": "2026-01-02",
+        "maximum_gap": {
+          "start": "2026-06-05",
+          "end": "2026-07-21",
+          "days": 46
+        },
+        "last_fill": "2026-09-21",
+        "trade_days": 22,
+        "trades": [
+          {
+            "date": "2026-01-12",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -16.3328,
+            "balance": 4983.6672,
+            "entry_ms": 1768251303203,
+            "exit_ms": 1768252706208,
+            "day_low": -16.3328,
+            "equity_low": 4983.6672
+          },
+          {
+            "date": "2026-01-29",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -46.1368,
+            "balance": 4937.5304,
+            "entry_ms": 1769722502682,
+            "exit_ms": 1769726300803,
+            "day_low": -46.1368,
+            "equity_low": 4937.5304
+          },
+          {
+            "date": "2026-01-30",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -42.628,
+            "balance": 4894.9024,
+            "entry_ms": 1769809501355,
+            "exit_ms": 1769810135953,
+            "day_low": -42.794,
+            "equity_low": 4894.7364
+          },
+          {
+            "date": "2026-02-03",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -35.622,
+            "balance": 4859.2804,
+            "entry_ms": 1770151202142,
+            "exit_ms": 1770151518708,
+            "day_low": -35.622,
+            "equity_low": 4859.2804
+          },
+          {
+            "date": "2026-02-06",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": -34.1289,
+            "balance": 4825.1515,
+            "entry_ms": 1770415201063,
+            "exit_ms": 1770416408572,
+            "day_low": -34.1289,
+            "equity_low": 4825.1515
+          },
+          {
+            "date": "2026-02-10",
+            "leg": "sp500",
+            "lot": 0.44,
+            "pnl": -34.5963,
+            "balance": 4790.5552,
+            "entry_ms": 1770756001141,
+            "exit_ms": 1770756722467,
+            "day_low": -35.3734,
+            "equity_low": 4789.7781
+          },
+          {
+            "date": "2026-03-09",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": 43.0035,
+            "balance": 4833.5586,
+            "entry_ms": 1773089701758,
+            "exit_ms": 1773091282220,
+            "day_low": -19.2057,
+            "equity_low": 4771.3495
+          },
+          {
+            "date": "2026-03-17",
+            "leg": "sp500",
+            "lot": 0.46,
+            "pnl": 36.6431,
+            "balance": 4870.2018,
+            "entry_ms": 1773782401000,
+            "exit_ms": 1773782698284,
+            "day_low": -4.2923,
+            "equity_low": 4829.2664
+          },
+          {
+            "date": "2026-03-30",
+            "leg": "sp500",
+            "lot": 0.48,
+            "pnl": -43.1117,
+            "balance": 4827.0901,
+            "entry_ms": 1774905001161,
+            "exit_ms": 1774905190387,
+            "day_low": -46.0886,
+            "equity_low": 4824.1131
+          },
+          {
+            "date": "2026-04-07",
+            "leg": "sp500",
+            "lot": 0.24,
+            "pnl": 29.5142,
+            "balance": 4856.6043,
+            "entry_ms": 1775598302057,
+            "exit_ms": 1775601902256,
+            "day_low": -14.7569,
+            "equity_low": 4812.3332
+          },
+          {
+            "date": "2026-04-09",
+            "leg": "sp500",
+            "lot": 0.45,
+            "pnl": 72.4041,
+            "balance": 4929.0084,
+            "entry_ms": 1775771101094,
+            "exit_ms": 1775774701271,
+            "day_low": -16.0137,
+            "equity_low": 4840.5906
+          },
+          {
+            "date": "2026-04-27",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": -18.2587,
+            "balance": 4910.7498,
+            "entry_ms": 1777323301872,
+            "exit_ms": 1777323633895,
+            "day_low": -18.2587,
+            "equity_low": 4910.7498
+          },
+          {
+            "date": "2026-05-01",
+            "leg": "sp500",
+            "lot": 0.43,
+            "pnl": 39.3018,
+            "balance": 4950.0516,
+            "entry_ms": 1777668901193,
+            "exit_ms": 1777672420815,
+            "day_low": -17.5345,
+            "equity_low": 4893.2152
+          },
+          {
+            "date": "2026-05-07",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -46.6528,
+            "balance": 4903.3988,
+            "entry_ms": 1778189101571,
+            "exit_ms": 1778189164563,
+            "day_low": -46.6528,
+            "equity_low": 4903.3988
+          },
+          {
+            "date": "2026-05-11",
+            "leg": "sp500",
+            "lot": 0.42,
+            "pnl": 25.7626,
+            "balance": 4929.1614,
+            "entry_ms": 1778536201539,
+            "exit_ms": 1778539243148,
+            "day_low": -15.0835,
+            "equity_low": 4888.3153
+          },
+          {
+            "date": "2026-05-13",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -31.406,
+            "balance": 4897.7554,
+            "entry_ms": 1778709601500,
+            "exit_ms": 1778710214592,
+            "day_low": -32.308,
+            "equity_low": 4896.8534
+          },
+          {
+            "date": "2026-06-05",
+            "leg": "sp500",
+            "lot": 0.33,
+            "pnl": -44.4946,
+            "balance": 4853.2608,
+            "entry_ms": 1780696801016,
+            "exit_ms": 1780697087489,
+            "day_low": -44.4946,
+            "equity_low": 4853.2608
+          },
+          {
+            "date": "2026-07-21",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": -3.8294,
+            "balance": 4849.4314,
+            "entry_ms": 1784667905000,
+            "exit_ms": 1784673902000,
+            "day_low": -17.876,
+            "equity_low": 4835.3848
+          },
+          {
+            "date": "2026-07-28",
+            "leg": "sp500",
+            "lot": 0.41,
+            "pnl": 51.8224,
+            "balance": 4901.2538,
+            "entry_ms": 1785272701000,
+            "exit_ms": 1785278701000,
+            "day_low": -11.7227,
+            "equity_low": 4837.7087
+          },
+          {
+            "date": "2026-07-31",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -37.6488,
+            "balance": 4863.605,
+            "entry_ms": 1785530701000,
+            "exit_ms": 1785531112000,
+            "day_low": -43.1184,
+            "equity_low": 4858.1354
+          },
+          {
+            "date": "2026-09-03",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -9.9928,
+            "balance": 4853.6122,
+            "entry_ms": 1788472801000,
+            "exit_ms": 1788472820000,
+            "day_low": -9.9928,
+            "equity_low": 4853.6122
+          },
+          {
+            "date": "2026-09-21",
+            "leg": "sp500",
+            "lot": 0.4,
+            "pnl": -36.8616,
+            "balance": 4816.7506,
+            "entry_ms": 1790023202000,
+            "exit_ms": 1790025187000,
+            "day_low": -36.8616,
+            "equity_low": 4816.7506
+          }
+        ],
+        "skipped": []
+      },
+      "fills_at_fixed_risk": 22,
+      "wins": 7,
+      "fixed_risk_net": -183.25,
+      "fixed_risk_matched_mid": -76.41,
+      "fixed_risk_winners_only": 298.45,
+      "signed_mid_30_average": -3.1701
+    }
+  }
+}

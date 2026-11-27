@@ -1,0 +1,18 @@
+{
+  "checked_on": "2026-11-27",
+  "broker": "Dukascopy Bank",
+  "contract": "USA500.IDX/USD",
+  "legacy_key": "USA500IDXUSD",
+  "archive_guide": "https://wiki.dukascopy.com/en/development/data-export/",
+  "samples": [
+    {"url": "https://datafeed.dukascopy.com/datafeed/USA500IDXUSD/2023/00/03/14h_ticks.bi5", "http_status": 429},
+    {"url": "https://datafeed.dukascopy.com/datafeed/USA500IDXUSD/2024/00/16/14h_ticks.bi5", "http_status": 429},
+    {"url": "https://datafeed.dukascopy.com/datafeed/USA500IDXUSD/2025/07/04/13h_ticks.bi5", "http_status": 429},
+    {"url": "https://datafeed.dukascopy.com/datafeed/USA500IDXUSD/2026/09/30/13h_ticks.bi5", "http_status": 429},
+    {"url": "https://www.dukascopy.com/datafeed/USA500IDXUSD/2024/00/16/14h_ticks.bi5", "http_status": 301, "redirect": "http://datafeed.dukascopy.com/datafeed/USA500IDXUSD/2024/00/16/14h_ticks.bi5"},
+    {"url": "https://freeserv.dukascopy.com/datafeed/USA500IDXUSD/2024/00/16/14h_ticks.bi5", "http_status": 429}
+  ],
+  "direct_feed_error": "Too Many Requests. For instructions, see: https://wiki.dukascopy.com/en/development/data-export/",
+  "paid_requests_made": false,
+  "index_tick_payloads_received": 0
+}

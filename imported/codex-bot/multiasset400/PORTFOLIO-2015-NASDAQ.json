@@ -1,0 +1,1445 @@
+{
+  "cohort": "2015",
+  "leg": "nasdaq",
+  "ticks": 3625145,
+  "sources": [
+    {
+      "file": "NSXUSD_201501.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201501.csv",
+      "raw_records": 1014177,
+      "sha256": "7cf1420e6865759c659ddc7e8f22f3e4c9f9b1e48ae496de524f35c59a450c0f"
+    },
+    {
+      "file": "NSXUSD_201502.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201502.csv",
+      "raw_records": 645219,
+      "sha256": "71da5a1540cd63e2edc67fe96161d21c1be01ac0ebc4e46d85eb2092e3f2310d"
+    },
+    {
+      "file": "NSXUSD_201503.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201503.csv",
+      "raw_records": 642788,
+      "sha256": "ee96239ad444bec724b3efa40c265601e784635773adc75dec0f81fb61eb7ee9"
+    },
+    {
+      "file": "NSXUSD_201504.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201504.csv",
+      "raw_records": 632246,
+      "sha256": "fee3ec0affba71ad305fc7a10685608214aa3d49d9ccca6a3a242de518295c28"
+    },
+    {
+      "file": "NSXUSD_201505.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201505.csv",
+      "raw_records": 571679,
+      "sha256": "9eb62a70240876f91199a759138bfc13d1462381787943ac1ae1b5d56caac727"
+    },
+    {
+      "file": "NSXUSD_201506.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201506.csv",
+      "raw_records": 664243,
+      "sha256": "a8f70372d9ccd02e4493876eddb069c2d2259043dee4536d3e15dc7025f37311"
+    },
+    {
+      "file": "NSXUSD_201507.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201507.csv",
+      "raw_records": 722166,
+      "sha256": "486d3e832fca8b0045a5bc2862021a1f7f478550aa3bb5708bb95b3cb1c5486d"
+    },
+    {
+      "file": "NSXUSD_201508.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201508.csv",
+      "raw_records": 1156458,
+      "sha256": "c6c25aec26e1a9c237a207268262bd39d671c7cfe17744e98f10f250eb6782d2"
+    },
+    {
+      "file": "NSXUSD_201509.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201509.csv",
+      "raw_records": 1298233,
+      "sha256": "b161bba17ec675964968a7d6d36fc29a26e0bd8da3388535443546e319e7622c"
+    }
+  ],
+  "calendar": "73f97a35127df585b4a1ded09abd76a24473cdc527a2b428d8ce5819d5f1b1a8",
+  "protocol": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+  "days": [
+    "2015-01-02",
+    "2015-01-05",
+    "2015-01-06",
+    "2015-01-07",
+    "2015-01-08",
+    "2015-01-09",
+    "2015-01-12",
+    "2015-01-13",
+    "2015-01-14",
+    "2015-01-15",
+    "2015-01-16",
+    "2015-01-19",
+    "2015-01-20",
+    "2015-01-21",
+    "2015-01-22",
+    "2015-01-23",
+    "2015-01-26",
+    "2015-01-27",
+    "2015-01-28",
+    "2015-01-29",
+    "2015-01-30",
+    "2015-02-02",
+    "2015-02-03",
+    "2015-02-04",
+    "2015-02-05",
+    "2015-02-06",
+    "2015-02-09",
+    "2015-02-10",
+    "2015-02-11",
+    "2015-02-12",
+    "2015-02-13",
+    "2015-02-16",
+    "2015-02-17",
+    "2015-02-18",
+    "2015-02-19",
+    "2015-02-20",
+    "2015-02-23",
+    "2015-02-24",
+    "2015-02-25",
+    "2015-02-26",
+    "2015-02-27",
+    "2015-03-02",
+    "2015-03-03",
+    "2015-03-04",
+    "2015-03-05",
+    "2015-03-06",
+    "2015-03-09",
+    "2015-03-10",
+    "2015-03-11",
+    "2015-03-12",
+    "2015-03-13",
+    "2015-03-16",
+    "2015-03-17",
+    "2015-03-18",
+    "2015-03-19",
+    "2015-03-20",
+    "2015-03-23",
+    "2015-03-24",
+    "2015-03-25",
+    "2015-03-26",
+    "2015-03-27",
+    "2015-03-30",
+    "2015-03-31",
+    "2015-04-01",
+    "2015-04-02",
+    "2015-04-03",
+    "2015-04-06",
+    "2015-04-07",
+    "2015-04-08",
+    "2015-04-09",
+    "2015-04-10",
+    "2015-04-13",
+    "2015-04-14",
+    "2015-04-15",
+    "2015-04-16",
+    "2015-04-17",
+    "2015-04-20",
+    "2015-04-21",
+    "2015-04-22",
+    "2015-04-23",
+    "2015-04-24",
+    "2015-04-27",
+    "2015-04-28",
+    "2015-04-29",
+    "2015-04-30",
+    "2015-05-01",
+    "2015-05-04",
+    "2015-05-05",
+    "2015-05-06",
+    "2015-05-07",
+    "2015-05-08",
+    "2015-05-11",
+    "2015-05-12",
+    "2015-05-13",
+    "2015-05-14",
+    "2015-05-15",
+    "2015-05-18",
+    "2015-05-19",
+    "2015-05-20",
+    "2015-05-21",
+    "2015-05-22",
+    "2015-05-25",
+    "2015-05-26",
+    "2015-05-27",
+    "2015-05-28",
+    "2015-05-29",
+    "2015-06-01",
+    "2015-06-02",
+    "2015-06-03",
+    "2015-06-04",
+    "2015-06-05",
+    "2015-06-08",
+    "2015-06-09",
+    "2015-06-10",
+    "2015-06-11",
+    "2015-06-12",
+    "2015-06-15",
+    "2015-06-16",
+    "2015-06-17",
+    "2015-06-18",
+    "2015-06-19",
+    "2015-06-22",
+    "2015-06-23",
+    "2015-06-24",
+    "2015-06-25",
+    "2015-06-26",
+    "2015-06-29",
+    "2015-06-30",
+    "2015-07-01",
+    "2015-07-02",
+    "2015-07-03",
+    "2015-07-06",
+    "2015-07-07",
+    "2015-07-08",
+    "2015-07-09",
+    "2015-07-10",
+    "2015-07-13",
+    "2015-07-14",
+    "2015-07-15",
+    "2015-07-16",
+    "2015-07-17",
+    "2015-07-20",
+    "2015-07-21",
+    "2015-07-22",
+    "2015-07-23",
+    "2015-07-24",
+    "2015-07-27",
+    "2015-07-28",
+    "2015-07-29",
+    "2015-07-30",
+    "2015-07-31",
+    "2015-08-03",
+    "2015-08-04",
+    "2015-08-05",
+    "2015-08-06",
+    "2015-08-07",
+    "2015-08-10",
+    "2015-08-11",
+    "2015-08-12",
+    "2015-08-13",
+    "2015-08-14",
+    "2015-08-17",
+    "2015-08-18",
+    "2015-08-19",
+    "2015-08-20",
+    "2015-08-21",
+    "2015-08-24",
+    "2015-08-25",
+    "2015-08-26",
+    "2015-08-27",
+    "2015-08-28",
+    "2015-08-31",
+    "2015-09-01",
+    "2015-09-02",
+    "2015-09-03",
+    "2015-09-04",
+    "2015-09-07",
+    "2015-09-08",
+    "2015-09-09",
+    "2015-09-10",
+    "2015-09-11",
+    "2015-09-14",
+    "2015-09-15",
+    "2015-09-16",
+    "2015-09-17",
+    "2015-09-18"
+  ],
+  "status": {
+    "market_closed": 6,
+    "no_original_break": 109,
+    "held_break_or_no_reversal_candle": 21,
+    "blocked": 4,
+    "missing_signal_bars": 12,
+    "executable": 24,
+    "closed_through_opposite_edge": 9,
+    "missing_exit_quotes": 1
+  },
+  "day_log": [
+    {
+      "date": "2015-01-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-05",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-01-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-07",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-09",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-01-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-19",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-01-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-21",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-22",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-23",
+      "status": "blocked",
+      "minute": 615
+    },
+    {
+      "date": "2015-01-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-27",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-01-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-29",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-01-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-05",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-02-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-16",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-02-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-18",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-19",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-02-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-02-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-02-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-03",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-03-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-05",
+      "status": "executable",
+      "minute": 665
+    },
+    {
+      "date": "2015-03-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-11",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-03-12",
+      "status": "executable",
+      "minute": 645
+    },
+    {
+      "date": "2015-03-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-16",
+      "status": "executable",
+      "minute": 630
+    },
+    {
+      "date": "2015-03-17",
+      "status": "executable",
+      "minute": 610
+    },
+    {
+      "date": "2015-03-18",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-19",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-20",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-03-23",
+      "status": "executable",
+      "minute": 630
+    },
+    {
+      "date": "2015-03-24",
+      "status": "executable",
+      "minute": 655
+    },
+    {
+      "date": "2015-03-25",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-26",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-03-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-03-30",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-03-31",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2015-04-01",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-04-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-04-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-07",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-04-08",
+      "status": "executable",
+      "minute": 625
+    },
+    {
+      "date": "2015-04-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-10",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-04-13",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-04-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-15",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-04-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-21",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-04-22",
+      "status": "executable",
+      "minute": 645
+    },
+    {
+      "date": "2015-04-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-04-29",
+      "status": "blocked",
+      "minute": 635
+    },
+    {
+      "date": "2015-04-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-01",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-05-04",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-05-05",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-07",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-18",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-21",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-05-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-25",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-05-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-05-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-05-29",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-01",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-03",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-06-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-05",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-08",
+      "status": "executable",
+      "minute": 625
+    },
+    {
+      "date": "2015-06-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-15",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-06-16",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-06-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-18",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-06-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-06-22",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-06-23",
+      "status": "executable",
+      "minute": 630
+    },
+    {
+      "date": "2015-06-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-25",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2015-06-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-29",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-06-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-01",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-07-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-07-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-07",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-10",
+      "status": "executable",
+      "minute": 615
+    },
+    {
+      "date": "2015-07-13",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-07-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-20",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-07-21",
+      "status": "executable",
+      "minute": 660
+    },
+    {
+      "date": "2015-07-22",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-07-23",
+      "status": "executable",
+      "minute": 625
+    },
+    {
+      "date": "2015-07-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-28",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-07-29",
+      "status": "blocked",
+      "minute": 605
+    },
+    {
+      "date": "2015-07-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-07-31",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-04",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2015-08-05",
+      "status": "executable",
+      "minute": 640
+    },
+    {
+      "date": "2015-08-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-07",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-11",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-08-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-13",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2015-08-14",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-08-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-18",
+      "status": "executable",
+      "minute": 605
+    },
+    {
+      "date": "2015-08-19",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2015-08-20",
+      "status": "executable",
+      "minute": 640
+    },
+    {
+      "date": "2015-08-21",
+      "status": "missing_exit_quotes"
+    },
+    {
+      "date": "2015-08-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2015-08-25",
+      "status": "executable",
+      "minute": 640
+    },
+    {
+      "date": "2015-08-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-27",
+      "status": "executable",
+      "minute": 665
+    },
+    {
+      "date": "2015-08-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-08-31",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-01",
+      "status": "blocked",
+      "minute": 605
+    },
+    {
+      "date": "2015-09-02",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2015-09-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-07",
+      "status": "market_closed"
+    },
+    {
+      "date": "2015-09-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-09",
+      "status": "closed_through_opposite_edge"
+    },
+    {
+      "date": "2015-09-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-15",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2015-09-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2015-09-18",
+      "status": "missing_signal_bars"
+    }
+  ],
+  "stressed_fills": [
+    {
+      "date": "2015-03-05",
+      "leg": "nasdaq",
+      "minute": 665,
+      "stop": 11.166125000000921,
+      "pnl": 30.999999999996362,
+      "low": -31.000000000003638,
+      "risk": 131.0606000000103,
+      "margin_per_lot": 4453.679999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1425578703330,
+      "exit_ms": 1425591003037,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-03-12",
+      "leg": "nasdaq",
+      "minute": 645,
+      "stop": 18.720000000000802,
+      "pnl": 95.99999999999636,
+      "low": -13.500000000003638,
+      "risk": 215.664000000009,
+      "margin_per_lot": 4317.58,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1426182301227,
+      "exit_ms": 1426195806200,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-03-16",
+      "leg": "nasdaq",
+      "minute": 630,
+      "stop": 8.0,
+      "pnl": -101.50000000000364,
+      "low": -101.50000000000364,
+      "risk": 95.6,
+      "margin_per_lot": 4331.929999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1426527001393,
+      "exit_ms": 1426528217657,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-03-17",
+      "leg": "nasdaq",
+      "minute": 610,
+      "stop": 8.0,
+      "pnl": -84.00000000000364,
+      "low": -88.50000000000364,
+      "risk": 95.6,
+      "margin_per_lot": 4358.679999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1426612205520,
+      "exit_ms": 1426613840287,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-03-23",
+      "leg": "nasdaq",
+      "minute": 630,
+      "stop": 8.0,
+      "pnl": 0.49999999999636224,
+      "low": -76.200000000008,
+      "risk": 96.6,
+      "margin_per_lot": 4447.85,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": 1,
+      "entry_ms": 1427131801057,
+      "exit_ms": 1427146201823,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-03-24",
+      "leg": "nasdaq",
+      "minute": 655,
+      "stop": 12.76525000000006,
+      "pnl": -91.29999999999927,
+      "low": -101.00000000000364,
+      "risk": 148.97080000000068,
+      "margin_per_lot": 4445.08,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1427219702230,
+      "exit_ms": 1427232601890,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-03-31",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 8.0,
+      "pnl": -84.50000000000364,
+      "low": -86.30000000000109,
+      "risk": 96.6,
+      "margin_per_lot": 4358.4,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": -1,
+      "entry_ms": 1427823301020,
+      "exit_ms": 1427829029220,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-04-08",
+      "leg": "nasdaq",
+      "minute": 625,
+      "stop": 8.0,
+      "pnl": -86.20000000000618,
+      "low": -86.20000000000618,
+      "risk": 95.6,
+      "margin_per_lot": 4337.179999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1428513902047,
+      "exit_ms": 1428514331547,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-04-22",
+      "leg": "nasdaq",
+      "minute": 645,
+      "stop": 14.8125,
+      "pnl": -94.00000000000364,
+      "low": -136.00000000000364,
+      "risk": 171.89999999999998,
+      "margin_per_lot": 4428.679999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1429724701053,
+      "exit_ms": 1429738201163,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-06-08",
+      "leg": "nasdaq",
+      "minute": 625,
+      "stop": 8.0,
+      "pnl": -89.00000000000364,
+      "low": -89.00000000000364,
+      "risk": 95.6,
+      "margin_per_lot": 4474.58,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1433784301337,
+      "exit_ms": 1433785392580,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-06-23",
+      "leg": "nasdaq",
+      "minute": 630,
+      "stop": 8.0,
+      "pnl": -79.00000000000364,
+      "low": -81.00000000000364,
+      "risk": 95.6,
+      "margin_per_lot": 4543.08,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1435080601437,
+      "exit_ms": 1435081208417,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-06-25",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 8.0,
+      "pnl": -79.00000000000364,
+      "low": -80.70000000000618,
+      "risk": 95.6,
+      "margin_per_lot": 4528.429999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1435253701713,
+      "exit_ms": 1435259383177,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-07-10",
+      "leg": "nasdaq",
+      "minute": 615,
+      "stop": 8.0,
+      "pnl": -79.50000000000364,
+      "low": -83.50000000000364,
+      "risk": 96.6,
+      "margin_per_lot": 4394.15,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": -1,
+      "entry_ms": 1436548502173,
+      "exit_ms": 1436549442667,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-07-21",
+      "leg": "nasdaq",
+      "minute": 660,
+      "stop": 16.11525000000006,
+      "pnl": -169.700000000008,
+      "low": -169.700000000008,
+      "risk": 187.49080000000066,
+      "margin_per_lot": 4676.6,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": 1,
+      "entry_ms": 1437501601143,
+      "exit_ms": 1437504272393,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-07-23",
+      "leg": "nasdaq",
+      "minute": 625,
+      "stop": 8.0,
+      "pnl": -84.700000000008,
+      "low": -84.700000000008,
+      "risk": 96.6,
+      "margin_per_lot": 4622.6,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": 1,
+      "entry_ms": 1437672304097,
+      "exit_ms": 1437672655597,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-08-04",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 13.67275000000086,
+      "pnl": -144.00000000000364,
+      "low": -144.00000000000364,
+      "risk": 159.13480000000962,
+      "margin_per_lot": 4562.179999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1438709703617,
+      "exit_ms": 1438712829600,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-08-05",
+      "leg": "nasdaq",
+      "minute": 640,
+      "stop": 14.32275000000086,
+      "pnl": -8.799999999999272,
+      "low": -78.50000000000364,
+      "risk": 166.41480000000965,
+      "margin_per_lot": 4599.33,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1438796401030,
+      "exit_ms": 1438810202213,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-08-13",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 17.063750000000802,
+      "pnl": -181.29999999999927,
+      "low": -181.29999999999927,
+      "risk": 197.114000000009,
+      "margin_per_lot": 4542.58,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1439487301617,
+      "exit_ms": 1439487602883,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-08-18",
+      "leg": "nasdaq",
+      "minute": 605,
+      "stop": 8.0,
+      "pnl": 71.29999999999382,
+      "low": -70.70000000000618,
+      "risk": 95.6,
+      "margin_per_lot": 4554.429999999999,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": -1,
+      "entry_ms": 1439917502803,
+      "exit_ms": 1439933401030,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2015-08-20",
+      "leg": "nasdaq",
+      "minute": 640,
+      "stop": 17.15275000000006,
+      "pnl": -179.00000000000364,
+      "low": -180.79999999999927,
+      "risk": 198.11080000000072,
+      "margin_per_lot": 4477.33,
+      "fee": 0.0,
+      "spread": 0.3000000000001819,
+      "side": 1,
+      "entry_ms": 1440092401693,
+      "exit_ms": 1440093507900,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-08-25",
+      "leg": "nasdaq",
+      "minute": 640,
+      "stop": 26.2293750000008,
+      "pnl": -264.50000000000364,
+      "low": -264.50000000000364,
+      "risk": 300.769000000009,
+      "margin_per_lot": 4158.65,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": -1,
+      "entry_ms": 1440524401227,
+      "exit_ms": 1440529788203,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-08-27",
+      "leg": "nasdaq",
+      "minute": 665,
+      "stop": 32.55400000000086,
+      "pnl": -342.00000000000364,
+      "low": -342.00000000000364,
+      "risk": 371.6048000000097,
+      "margin_per_lot": 4267.15,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": -1,
+      "entry_ms": 1440698701067,
+      "exit_ms": 1440701382080,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-09-02",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 17.91525000000006,
+      "pnl": -189.8000000000011,
+      "low": -189.8000000000011,
+      "risk": 207.6508000000007,
+      "margin_per_lot": 4194.15,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": -1,
+      "entry_ms": 1441215301213,
+      "exit_ms": 1441228862433,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2015-09-15",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 14.1125,
+      "pnl": -147.00000000000364,
+      "low": -147.00000000000364,
+      "risk": 165.06,
+      "margin_per_lot": 4312.65,
+      "fee": 0.0,
+      "spread": 0.5,
+      "side": -1,
+      "entry_ms": 1442338501160,
+      "exit_ms": 1442341257647,
+      "quick": false,
+      "reason": "stop"
+    }
+  ]
+}

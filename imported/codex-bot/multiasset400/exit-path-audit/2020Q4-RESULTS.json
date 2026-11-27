@@ -1,0 +1,2135 @@
+{
+  "cohort": "2020Q4",
+  "days": [
+    "2020-10-01",
+    "2020-10-02",
+    "2020-10-05",
+    "2020-10-06",
+    "2020-10-07",
+    "2020-10-08",
+    "2020-10-09",
+    "2020-10-12",
+    "2020-10-13",
+    "2020-10-14",
+    "2020-10-15",
+    "2020-10-16",
+    "2020-10-19",
+    "2020-10-20",
+    "2020-10-21",
+    "2020-10-22",
+    "2020-10-23",
+    "2020-10-26",
+    "2020-10-27",
+    "2020-10-28",
+    "2020-10-29",
+    "2020-10-30",
+    "2020-11-02",
+    "2020-11-03",
+    "2020-11-04",
+    "2020-11-05",
+    "2020-11-06",
+    "2020-11-09",
+    "2020-11-10",
+    "2020-11-11",
+    "2020-11-12",
+    "2020-11-13",
+    "2020-11-16",
+    "2020-11-17",
+    "2020-11-18",
+    "2020-11-19",
+    "2020-11-20",
+    "2020-11-23",
+    "2020-11-24",
+    "2020-11-25",
+    "2020-11-30",
+    "2020-12-01",
+    "2020-12-02",
+    "2020-12-03",
+    "2020-12-04",
+    "2020-12-07",
+    "2020-12-08",
+    "2020-12-09",
+    "2020-12-10",
+    "2020-12-11",
+    "2020-12-14",
+    "2020-12-15",
+    "2020-12-16",
+    "2020-12-17",
+    "2020-12-18",
+    "2020-12-21",
+    "2020-12-22",
+    "2020-12-23",
+    "2020-12-28",
+    "2020-12-29",
+    "2020-12-30",
+    "2020-12-31"
+  ],
+  "coverage": {
+    "observed": 61,
+    "no_quotes": 1
+  },
+  "sources": [
+    {
+      "file": "NSXUSD_202010.zip",
+      "member": "DAT_ASCII_NSXUSD_T_202010.csv",
+      "raw_records": 6494702,
+      "sha256": "75f3c4b434ce48a875ecb81ca730fe75730f81f9e0759906dee58284508b41de"
+    },
+    {
+      "file": "NSXUSD_202011.zip",
+      "member": "DAT_ASCII_NSXUSD_T_202011.csv",
+      "raw_records": 5761279,
+      "sha256": "7a1bc0f2446688c5c1dd6ac3b90ccc0704d6257df08b4806631a9ddb9bfa952d"
+    },
+    {
+      "file": "NSXUSD_202012.zip",
+      "member": "DAT_ASCII_NSXUSD_T_202012.csv",
+      "raw_records": 5178639,
+      "sha256": "83a8f2b60060fc6b6ccf67fc3c1ffdf2e6dd6f3af459abf6ea1bc55e063539c0"
+    }
+  ],
+  "calendar_sha": "4e46959aea8b87004533fcfa5fb3468f7eaba789552940e25aafead9925ba093",
+  "protocol_sha": "ec960e4be2b133a96e2d24f17759f42bb6c62e811eddbed80b6e98441c3f084e",
+  "replay_sha": "58a036f0119d07bc631a636b6a7ebe4f5010272485dfffd01ccc5a6f0439bc19",
+  "logs": [
+    {
+      "date": "2020-10-01",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-02",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-05",
+      "state": "observed",
+      "legs": {
+        "drive": "blocked",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-10-06",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-07",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-08",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-09",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-10-12",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-13",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-10-14",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-15",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-16",
+      "state": "observed",
+      "legs": {
+        "drive": "blocked",
+        "fade": "blocked"
+      }
+    },
+    {
+      "date": "2020-10-19",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-20",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-21",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-22",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-23",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-10-26",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-27",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-28",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-10-29",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-10-30",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-02",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-03",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-11-04",
+      "state": "observed",
+      "legs": {
+        "drive": "blocked",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-11-05",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-06",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-09",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-10",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-11-11",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-12",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-13",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-16",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-11-17",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-18",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-11-19",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-20",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-23",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "held_break_or_no_reversal_candle"
+      }
+    },
+    {
+      "date": "2020-11-24",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-25",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-11-30",
+      "state": "no_quotes",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-01",
+      "state": "observed",
+      "legs": {
+        "drive": "blocked",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-12-02",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-03",
+      "state": "observed",
+      "legs": {
+        "drive": "blocked",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-12-04",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-12-07",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-08",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-09",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-10",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-11",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-14",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-15",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-16",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-17",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-12-18",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-21",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-22",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-23",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-28",
+      "state": "observed",
+      "legs": {
+        "drive": "clear",
+        "fade": "clear"
+      }
+    },
+    {
+      "date": "2020-12-29",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-30",
+      "state": "observed",
+      "legs": {}
+    },
+    {
+      "date": "2020-12-31",
+      "state": "observed",
+      "legs": {}
+    }
+  ],
+  "restored": {
+    "drive": [],
+    "fade": []
+  },
+  "legacy": {
+    "drive": [
+      {
+        "date": "2020-10-09",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 18.0,
+        "pnl": -209.31999999998334,
+        "low": -209.31999999998334,
+        "risk": 248.91999999998882,
+        "margin_per_lot": 11630.186,
+        "fee": 0.0,
+        "spread": 3.3799999999991996,
+        "side": 1,
+        "entry_ms": 1602262801308,
+        "exit_ms": 1602264653001,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-10-13",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 39.1871250000002,
+        "pnl": 862.1167500000046,
+        "low": -275.52999999998065,
+        "risk": 463.95579999998904,
+        "margin_per_lot": 12155.867000000002,
+        "fee": 0.0,
+        "spread": 1.7899999999990541,
+        "side": -1,
+        "entry_ms": 1602608401208,
+        "exit_ms": 1602610768847,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-10-23",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 18.154125000000295,
+        "pnl": 399.39075000000656,
+        "low": -141.283999999996,
+        "risk": 253.05419999999884,
+        "margin_per_lot": 11682.4326,
+        "fee": 0.0,
+        "spread": 3.55199999999968,
+        "side": -1,
+        "entry_ms": 1603473301028,
+        "exit_ms": 1603474499627,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-10-29",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 35.26571249999938,
+        "pnl": 775.8456749999864,
+        "low": -164.24399999999878,
+        "risk": 416.00397999999876,
+        "margin_per_lot": 11274.3024,
+        "fee": 0.0,
+        "spread": 1.5020000000004075,
+        "side": 1,
+        "entry_ms": 1603990801110,
+        "exit_ms": 1604002977076,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-11-03",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 25.98750000000123,
+        "pnl": 571.7250000000272,
+        "low": -66.56800000002477,
+        "risk": 308.33600000001906,
+        "margin_per_lot": 11216.385800000002,
+        "fee": 0.0,
+        "spread": 1.2340000000003783,
+        "side": 1,
+        "entry_ms": 1604422801148,
+        "exit_ms": 1604423682098,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-11-10",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 630,
+        "stop": 74.4288749999996,
+        "pnl": -730.3480000000163,
+        "low": -751.4840000000004,
+        "risk": 853.9314000000115,
+        "margin_per_lot": 11568.8926,
+        "fee": 0.0,
+        "spread": 1.452000000001135,
+        "side": -1,
+        "entry_ms": 1605029401047,
+        "exit_ms": 1605032802927,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-11-16",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 630,
+        "stop": 45.12982499999903,
+        "pnl": -456.7559999999703,
+        "low": -456.7559999999703,
+        "risk": 516.990039999971,
+        "margin_per_lot": 12005.377799999998,
+        "fee": 0.0,
+        "spread": 0.8239999999987049,
+        "side": 1,
+        "entry_ms": 1605547801031,
+        "exit_ms": 1605556570020,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-11-18",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 21.61079999999852,
+        "pnl": -222.24799999997958,
+        "low": -222.24799999997958,
+        "risk": 263.3489599999698,
+        "margin_per_lot": 11926.893600000001,
+        "fee": 0.0,
+        "spread": 1.521999999999025,
+        "side": -1,
+        "entry_ms": 1605718801048,
+        "exit_ms": 1605719713406,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-11-23",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 28.900124999999118,
+        "pnl": 635.8027499999807,
+        "low": -147.63199999997596,
+        "risk": 345.46539999997157,
+        "margin_per_lot": 11910.627800000002,
+        "fee": 0.0,
+        "spread": 1.5559999999986758,
+        "side": -1,
+        "entry_ms": 1606151701095,
+        "exit_ms": 1606155029541,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-12-04",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 20.736000000000786,
+        "pnl": -217.98800000000483,
+        "low": -217.98800000000483,
+        "risk": 249.4912000000084,
+        "margin_per_lot": 12508.0934,
+        "fee": 0.0,
+        "spread": 1.231999999999971,
+        "side": 1,
+        "entry_ms": 1607101201335,
+        "exit_ms": 1607102835768,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-17",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 18.0,
+        "pnl": -194.05599999999686,
+        "low": -194.05599999999686,
+        "risk": 221.81599999999307,
+        "margin_per_lot": 12711.1182,
+        "fee": 0.0,
+        "spread": 1.4439999999995052,
+        "side": -1,
+        "entry_ms": 1608225301088,
+        "exit_ms": 1608226085980,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-28",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 18.0,
+        "pnl": -185.5479999999825,
+        "low": -185.5479999999825,
+        "risk": 218.42799999999042,
+        "margin_per_lot": 12766.6676,
+        "fee": 0.0,
+        "spread": 1.201999999999316,
+        "side": -1,
+        "entry_ms": 1609175701074,
+        "exit_ms": 1609176792116,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "fade": [
+      {
+        "date": "2020-11-10",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 690,
+        "stop": 159.7398749999993,
+        "pnl": -661.0760000000046,
+        "low": -822.1080000000075,
+        "risk": 1807.6225999999997,
+        "margin_per_lot": 11663.979800000001,
+        "fee": 0.0,
+        "spread": 1.3240000000005239,
+        "side": 1,
+        "entry_ms": 1605033001063,
+        "exit_ms": 1605043801021,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2020-11-18",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 620,
+        "stop": 36.92119999999845,
+        "pnl": 65.65200000002551,
+        "low": -125.7339999999931,
+        "risk": 430.34543999997305,
+        "margin_per_lot": 11951.642399999999,
+        "fee": 0.0,
+        "spread": 1.201999999999316,
+        "side": 1,
+        "entry_ms": 1605720001113,
+        "exit_ms": 1605735001005,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2020-12-01",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 640,
+        "stop": 80.96709999999958,
+        "pnl": -825.035999999971,
+        "low": -825.035999999971,
+        "risk": 923.5475199999883,
+        "margin_per_lot": 12347.953200000002,
+        "fee": 0.0,
+        "spread": 1.1939999999995052,
+        "side": -1,
+        "entry_ms": 1606844401052,
+        "exit_ms": 1606846282314,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-03",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 645,
+        "stop": 44.40549999999921,
+        "pnl": 186.12399999999434,
+        "low": -258.64800000001196,
+        "risk": 516.9975999999975,
+        "margin_per_lot": 12496.7362,
+        "fee": 0.0,
+        "spread": 1.404000000000451,
+        "side": -1,
+        "entry_ms": 1607017501410,
+        "exit_ms": 1607031001153,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2020-12-04",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 630,
+        "stop": 44.79399999999805,
+        "pnl": -460.4959999999701,
+        "low": -460.4959999999701,
+        "risk": 520.368799999963,
+        "margin_per_lot": 12473.935200000002,
+        "fee": 0.0,
+        "spread": 1.3339999999989232,
+        "side": -1,
+        "entry_ms": 1607103001037,
+        "exit_ms": 1607104142145,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-17",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 630,
+        "stop": 32.16912500000026,
+        "pnl": -335.5079999999998,
+        "low": -335.5079999999998,
+        "risk": 381.88219999999535,
+        "margin_per_lot": 12738.6404,
+        "fee": 0.0,
+        "spread": 1.5419999999994616,
+        "side": 1,
+        "entry_ms": 1608226201064,
+        "exit_ms": 1608227855318,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-28",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 640,
+        "stop": 52.12974999999856,
+        "pnl": 510.4440000000177,
+        "low": -56.73799999998664,
+        "risk": 603.089199999981,
+        "margin_per_lot": 12798.762799999999,
+        "fee": 0.0,
+        "spread": 1.3739999999997963,
+        "side": 1,
+        "entry_ms": 1609177201049,
+        "exit_ms": 1609191001024,
+        "quick": false,
+        "reason": "time"
+      }
+    ]
+  },
+  "repaired": {
+    "drive": [
+      {
+        "date": "2020-10-09",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 18.0,
+        "pnl": -209.31999999998334,
+        "low": -209.31999999998334,
+        "risk": 248.91999999998882,
+        "margin_per_lot": 11630.186,
+        "fee": 0.0,
+        "spread": 3.3799999999991996,
+        "side": 1,
+        "entry_ms": 1602262801308,
+        "exit_ms": 1602264653001,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-10-13",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 39.1871250000002,
+        "pnl": 862.1167500000046,
+        "low": -275.52999999998065,
+        "risk": 463.95579999998904,
+        "margin_per_lot": 12155.867000000002,
+        "fee": 0.0,
+        "spread": 1.7899999999990541,
+        "side": -1,
+        "entry_ms": 1602608401208,
+        "exit_ms": 1602610768847,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-10-23",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 18.154125000000295,
+        "pnl": 399.39075000000656,
+        "low": -141.283999999996,
+        "risk": 253.05419999999884,
+        "margin_per_lot": 11682.4326,
+        "fee": 0.0,
+        "spread": 3.55199999999968,
+        "side": -1,
+        "entry_ms": 1603473301028,
+        "exit_ms": 1603474499627,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-10-29",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 35.26571249999938,
+        "pnl": 775.8456749999864,
+        "low": -164.24399999999878,
+        "risk": 416.00397999999876,
+        "margin_per_lot": 11274.3024,
+        "fee": 0.0,
+        "spread": 1.5020000000004075,
+        "side": 1,
+        "entry_ms": 1603990801110,
+        "exit_ms": 1604002977076,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-11-03",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 25.98750000000123,
+        "pnl": 571.7250000000272,
+        "low": -66.56800000002477,
+        "risk": 308.33600000001906,
+        "margin_per_lot": 11216.385800000002,
+        "fee": 0.0,
+        "spread": 1.2340000000003783,
+        "side": 1,
+        "entry_ms": 1604422801148,
+        "exit_ms": 1604423682098,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-11-10",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 630,
+        "stop": 74.4288749999996,
+        "pnl": -730.3480000000163,
+        "low": -751.4840000000004,
+        "risk": 853.9314000000115,
+        "margin_per_lot": 11568.8926,
+        "fee": 0.0,
+        "spread": 1.452000000001135,
+        "side": -1,
+        "entry_ms": 1605029401047,
+        "exit_ms": 1605032802927,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-11-16",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 630,
+        "stop": 45.12982499999903,
+        "pnl": -456.7559999999703,
+        "low": -456.7559999999703,
+        "risk": 516.990039999971,
+        "margin_per_lot": 12005.377799999998,
+        "fee": 0.0,
+        "spread": 0.8239999999987049,
+        "side": 1,
+        "entry_ms": 1605547801031,
+        "exit_ms": 1605556570020,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-11-18",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 21.61079999999852,
+        "pnl": -222.24799999997958,
+        "low": -222.24799999997958,
+        "risk": 263.3489599999698,
+        "margin_per_lot": 11926.893600000001,
+        "fee": 0.0,
+        "spread": 1.521999999999025,
+        "side": -1,
+        "entry_ms": 1605718801048,
+        "exit_ms": 1605719713406,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-11-23",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 28.900124999999118,
+        "pnl": 635.8027499999807,
+        "low": -147.63199999997596,
+        "risk": 345.46539999997157,
+        "margin_per_lot": 11910.627800000002,
+        "fee": 0.0,
+        "spread": 1.5559999999986758,
+        "side": -1,
+        "entry_ms": 1606151701095,
+        "exit_ms": 1606155029541,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2020-12-04",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 600,
+        "stop": 20.736000000000786,
+        "pnl": -217.98800000000483,
+        "low": -217.98800000000483,
+        "risk": 249.4912000000084,
+        "margin_per_lot": 12508.0934,
+        "fee": 0.0,
+        "spread": 1.231999999999971,
+        "side": 1,
+        "entry_ms": 1607101201335,
+        "exit_ms": 1607102835768,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-17",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 18.0,
+        "pnl": -194.05599999999686,
+        "low": -194.05599999999686,
+        "risk": 221.81599999999307,
+        "margin_per_lot": 12711.1182,
+        "fee": 0.0,
+        "spread": 1.4439999999995052,
+        "side": -1,
+        "entry_ms": 1608225301088,
+        "exit_ms": 1608226085980,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-28",
+        "mode": "stress",
+        "leg": "drive",
+        "time": 615,
+        "stop": 18.0,
+        "pnl": -185.5479999999825,
+        "low": -185.5479999999825,
+        "risk": 218.42799999999042,
+        "margin_per_lot": 12766.6676,
+        "fee": 0.0,
+        "spread": 1.201999999999316,
+        "side": -1,
+        "entry_ms": 1609175701074,
+        "exit_ms": 1609176792116,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "fade": [
+      {
+        "date": "2020-11-10",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 690,
+        "stop": 159.7398749999993,
+        "pnl": -661.0760000000046,
+        "low": -822.1080000000075,
+        "risk": 1807.6225999999997,
+        "margin_per_lot": 11663.979800000001,
+        "fee": 0.0,
+        "spread": 1.3240000000005239,
+        "side": 1,
+        "entry_ms": 1605033001063,
+        "exit_ms": 1605043801021,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2020-11-18",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 620,
+        "stop": 36.92119999999845,
+        "pnl": 65.65200000002551,
+        "low": -125.7339999999931,
+        "risk": 430.34543999997305,
+        "margin_per_lot": 11951.642399999999,
+        "fee": 0.0,
+        "spread": 1.201999999999316,
+        "side": 1,
+        "entry_ms": 1605720001113,
+        "exit_ms": 1605735001005,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2020-12-01",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 640,
+        "stop": 80.96709999999958,
+        "pnl": -825.035999999971,
+        "low": -825.035999999971,
+        "risk": 923.5475199999883,
+        "margin_per_lot": 12347.953200000002,
+        "fee": 0.0,
+        "spread": 1.1939999999995052,
+        "side": -1,
+        "entry_ms": 1606844401052,
+        "exit_ms": 1606846282314,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-03",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 645,
+        "stop": 44.40549999999921,
+        "pnl": 186.12399999999434,
+        "low": -258.64800000001196,
+        "risk": 516.9975999999975,
+        "margin_per_lot": 12496.7362,
+        "fee": 0.0,
+        "spread": 1.404000000000451,
+        "side": -1,
+        "entry_ms": 1607017501410,
+        "exit_ms": 1607031001153,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2020-12-04",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 630,
+        "stop": 44.79399999999805,
+        "pnl": -460.4959999999701,
+        "low": -460.4959999999701,
+        "risk": 520.368799999963,
+        "margin_per_lot": 12473.935200000002,
+        "fee": 0.0,
+        "spread": 1.3339999999989232,
+        "side": -1,
+        "entry_ms": 1607103001037,
+        "exit_ms": 1607104142145,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-17",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 630,
+        "stop": 32.16912500000026,
+        "pnl": -335.5079999999998,
+        "low": -335.5079999999998,
+        "risk": 381.88219999999535,
+        "margin_per_lot": 12738.6404,
+        "fee": 0.0,
+        "spread": 1.5419999999994616,
+        "side": 1,
+        "entry_ms": 1608226201064,
+        "exit_ms": 1608227855318,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2020-12-28",
+        "mode": "stress",
+        "leg": "fade",
+        "time": 640,
+        "stop": 52.12974999999856,
+        "pnl": 510.4440000000177,
+        "low": -56.73799999998664,
+        "risk": 603.089199999981,
+        "margin_per_lot": 12798.762799999999,
+        "fee": 0.0,
+        "spread": 1.3739999999997963,
+        "side": 1,
+        "entry_ms": 1609177201049,
+        "exit_ms": 1609191001024,
+        "quick": false,
+        "reason": "time"
+      }
+    ]
+  },
+  "accounts": {
+    "drive": {
+      "0.01": {
+        "before": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": 149.08,
+          "lowest_equity": 4930.58,
+          "worst_intraday": -43.6,
+          "peak": 304.81,
+          "peak_date": "2020-11-03",
+          "maximum_gap": {
+            "start": "2020-12-04",
+            "end": "2020-12-17",
+            "days": 13
+          },
+          "last_fill": "2020-12-28",
+          "trade_days": 12,
+          "trades": [
+            {
+              "date": "2020-10-09",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -41.864,
+              "balance": 4958.136,
+              "entry_ms": 1602262801308,
+              "exit_ms": 1602264653001,
+              "day_low": -41.864,
+              "equity_low": 4958.136
+            },
+            {
+              "date": "2020-10-13",
+              "leg": "drive",
+              "lot": 0.1,
+              "pnl": 86.2117,
+              "balance": 5044.3477,
+              "entry_ms": 1602608401208,
+              "exit_ms": 1602610768847,
+              "day_low": -27.553,
+              "equity_low": 4930.583
+            },
+            {
+              "date": "2020-10-23",
+              "leg": "drive",
+              "lot": 0.19,
+              "pnl": 75.8842,
+              "balance": 5120.2319,
+              "entry_ms": 1603473301028,
+              "exit_ms": 1603474499627,
+              "day_low": -26.844,
+              "equity_low": 5017.5037
+            },
+            {
+              "date": "2020-10-29",
+              "leg": "drive",
+              "lot": 0.12,
+              "pnl": 93.1015,
+              "balance": 5213.3334,
+              "entry_ms": 1603990801110,
+              "exit_ms": 1604002977076,
+              "day_low": -19.7093,
+              "equity_low": 5100.5226
+            },
+            {
+              "date": "2020-11-03",
+              "leg": "drive",
+              "lot": 0.16,
+              "pnl": 91.476,
+              "balance": 5304.8094,
+              "entry_ms": 1604422801148,
+              "exit_ms": 1604423682098,
+              "day_low": -10.6509,
+              "equity_low": 5202.6825
+            },
+            {
+              "date": "2020-11-10",
+              "leg": "drive",
+              "lot": 0.05,
+              "pnl": -36.5174,
+              "balance": 5268.292,
+              "entry_ms": 1605029401047,
+              "exit_ms": 1605032802927,
+              "day_low": -37.5742,
+              "equity_low": 5267.2352
+            },
+            {
+              "date": "2020-11-16",
+              "leg": "drive",
+              "lot": 0.09,
+              "pnl": -41.108,
+              "balance": 5227.184,
+              "entry_ms": 1605547801031,
+              "exit_ms": 1605556570020,
+              "day_low": -41.108,
+              "equity_low": 5227.184
+            },
+            {
+              "date": "2020-11-18",
+              "leg": "drive",
+              "lot": 0.18,
+              "pnl": -40.0046,
+              "balance": 5187.1793,
+              "entry_ms": 1605718801048,
+              "exit_ms": 1605719713406,
+              "day_low": -40.0046,
+              "equity_low": 5187.1793
+            },
+            {
+              "date": "2020-11-23",
+              "leg": "drive",
+              "lot": 0.14,
+              "pnl": 89.0124,
+              "balance": 5276.1917,
+              "entry_ms": 1606151701095,
+              "exit_ms": 1606155029541,
+              "day_low": -20.6685,
+              "equity_low": 5166.5108
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -43.5976,
+              "balance": 5232.5941,
+              "entry_ms": 1607101201335,
+              "exit_ms": 1607102835768,
+              "day_low": -43.5976,
+              "equity_low": 5232.5941
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -42.6923,
+              "balance": 5189.9018,
+              "entry_ms": 1608225301088,
+              "exit_ms": 1608226085980,
+              "day_low": -42.6923,
+              "equity_low": 5189.9018
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -40.8206,
+              "balance": 5149.0812,
+              "entry_ms": 1609175701074,
+              "exit_ms": 1609176792116,
+              "day_low": -40.8206,
+              "equity_low": 5149.0812
+            }
+          ],
+          "skipped": []
+        },
+        "after": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": 149.08,
+          "lowest_equity": 4930.58,
+          "worst_intraday": -43.6,
+          "peak": 304.81,
+          "peak_date": "2020-11-03",
+          "maximum_gap": {
+            "start": "2020-12-04",
+            "end": "2020-12-17",
+            "days": 13
+          },
+          "last_fill": "2020-12-28",
+          "trade_days": 12,
+          "trades": [
+            {
+              "date": "2020-10-09",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -41.864,
+              "balance": 4958.136,
+              "entry_ms": 1602262801308,
+              "exit_ms": 1602264653001,
+              "day_low": -41.864,
+              "equity_low": 4958.136
+            },
+            {
+              "date": "2020-10-13",
+              "leg": "drive",
+              "lot": 0.1,
+              "pnl": 86.2117,
+              "balance": 5044.3477,
+              "entry_ms": 1602608401208,
+              "exit_ms": 1602610768847,
+              "day_low": -27.553,
+              "equity_low": 4930.583
+            },
+            {
+              "date": "2020-10-23",
+              "leg": "drive",
+              "lot": 0.19,
+              "pnl": 75.8842,
+              "balance": 5120.2319,
+              "entry_ms": 1603473301028,
+              "exit_ms": 1603474499627,
+              "day_low": -26.844,
+              "equity_low": 5017.5037
+            },
+            {
+              "date": "2020-10-29",
+              "leg": "drive",
+              "lot": 0.12,
+              "pnl": 93.1015,
+              "balance": 5213.3334,
+              "entry_ms": 1603990801110,
+              "exit_ms": 1604002977076,
+              "day_low": -19.7093,
+              "equity_low": 5100.5226
+            },
+            {
+              "date": "2020-11-03",
+              "leg": "drive",
+              "lot": 0.16,
+              "pnl": 91.476,
+              "balance": 5304.8094,
+              "entry_ms": 1604422801148,
+              "exit_ms": 1604423682098,
+              "day_low": -10.6509,
+              "equity_low": 5202.6825
+            },
+            {
+              "date": "2020-11-10",
+              "leg": "drive",
+              "lot": 0.05,
+              "pnl": -36.5174,
+              "balance": 5268.292,
+              "entry_ms": 1605029401047,
+              "exit_ms": 1605032802927,
+              "day_low": -37.5742,
+              "equity_low": 5267.2352
+            },
+            {
+              "date": "2020-11-16",
+              "leg": "drive",
+              "lot": 0.09,
+              "pnl": -41.108,
+              "balance": 5227.184,
+              "entry_ms": 1605547801031,
+              "exit_ms": 1605556570020,
+              "day_low": -41.108,
+              "equity_low": 5227.184
+            },
+            {
+              "date": "2020-11-18",
+              "leg": "drive",
+              "lot": 0.18,
+              "pnl": -40.0046,
+              "balance": 5187.1793,
+              "entry_ms": 1605718801048,
+              "exit_ms": 1605719713406,
+              "day_low": -40.0046,
+              "equity_low": 5187.1793
+            },
+            {
+              "date": "2020-11-23",
+              "leg": "drive",
+              "lot": 0.14,
+              "pnl": 89.0124,
+              "balance": 5276.1917,
+              "entry_ms": 1606151701095,
+              "exit_ms": 1606155029541,
+              "day_low": -20.6685,
+              "equity_low": 5166.5108
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -43.5976,
+              "balance": 5232.5941,
+              "entry_ms": 1607101201335,
+              "exit_ms": 1607102835768,
+              "day_low": -43.5976,
+              "equity_low": 5232.5941
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -42.6923,
+              "balance": 5189.9018,
+              "entry_ms": 1608225301088,
+              "exit_ms": 1608226085980,
+              "day_low": -42.6923,
+              "equity_low": 5189.9018
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -40.8206,
+              "balance": 5149.0812,
+              "entry_ms": 1609175701074,
+              "exit_ms": 1609176792116,
+              "day_low": -40.8206,
+              "equity_low": 5149.0812
+            }
+          ],
+          "skipped": []
+        },
+        "qualifies": true
+      },
+      "0.10": {
+        "before": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": 226.71,
+          "lowest_equity": 4930.58,
+          "worst_intraday": -43.6,
+          "peak": 353.82,
+          "peak_date": "2020-11-23",
+          "maximum_gap": {
+            "start": "2020-11-03",
+            "end": "2020-11-18",
+            "days": 15
+          },
+          "last_fill": "2020-12-28",
+          "trade_days": 10,
+          "trades": [
+            {
+              "date": "2020-10-09",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -41.864,
+              "balance": 4958.136,
+              "entry_ms": 1602262801308,
+              "exit_ms": 1602264653001,
+              "day_low": -41.864,
+              "equity_low": 4958.136
+            },
+            {
+              "date": "2020-10-13",
+              "leg": "drive",
+              "lot": 0.1,
+              "pnl": 86.2117,
+              "balance": 5044.3477,
+              "entry_ms": 1602608401208,
+              "exit_ms": 1602610768847,
+              "day_low": -27.553,
+              "equity_low": 4930.583
+            },
+            {
+              "date": "2020-10-23",
+              "leg": "drive",
+              "lot": 0.19,
+              "pnl": 75.8842,
+              "balance": 5120.2319,
+              "entry_ms": 1603473301028,
+              "exit_ms": 1603474499627,
+              "day_low": -26.844,
+              "equity_low": 5017.5037
+            },
+            {
+              "date": "2020-10-29",
+              "leg": "drive",
+              "lot": 0.12,
+              "pnl": 93.1015,
+              "balance": 5213.3334,
+              "entry_ms": 1603990801110,
+              "exit_ms": 1604002977076,
+              "day_low": -19.7093,
+              "equity_low": 5100.5226
+            },
+            {
+              "date": "2020-11-03",
+              "leg": "drive",
+              "lot": 0.16,
+              "pnl": 91.476,
+              "balance": 5304.8094,
+              "entry_ms": 1604422801148,
+              "exit_ms": 1604423682098,
+              "day_low": -10.6509,
+              "equity_low": 5202.6825
+            },
+            {
+              "date": "2020-11-18",
+              "leg": "drive",
+              "lot": 0.18,
+              "pnl": -40.0046,
+              "balance": 5264.8048,
+              "entry_ms": 1605718801048,
+              "exit_ms": 1605719713406,
+              "day_low": -40.0046,
+              "equity_low": 5264.8048
+            },
+            {
+              "date": "2020-11-23",
+              "leg": "drive",
+              "lot": 0.14,
+              "pnl": 89.0124,
+              "balance": 5353.8171,
+              "entry_ms": 1606151701095,
+              "exit_ms": 1606155029541,
+              "day_low": -20.6685,
+              "equity_low": 5244.1363
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -43.5976,
+              "balance": 5310.2195,
+              "entry_ms": 1607101201335,
+              "exit_ms": 1607102835768,
+              "day_low": -43.5976,
+              "equity_low": 5310.2195
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -42.6923,
+              "balance": 5267.5272,
+              "entry_ms": 1608225301088,
+              "exit_ms": 1608226085980,
+              "day_low": -42.6923,
+              "equity_low": 5267.5272
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -40.8206,
+              "balance": 5226.7067,
+              "entry_ms": 1609175701074,
+              "exit_ms": 1609176792116,
+              "day_low": -40.8206,
+              "equity_low": 5226.7067
+            }
+          ],
+          "skipped": [
+            {
+              "date": "2020-11-10",
+              "leg": "drive",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 85.3931
+            },
+            {
+              "date": "2020-11-16",
+              "leg": "drive",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 51.699
+            }
+          ]
+        },
+        "after": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": 226.71,
+          "lowest_equity": 4930.58,
+          "worst_intraday": -43.6,
+          "peak": 353.82,
+          "peak_date": "2020-11-23",
+          "maximum_gap": {
+            "start": "2020-11-03",
+            "end": "2020-11-18",
+            "days": 15
+          },
+          "last_fill": "2020-12-28",
+          "trade_days": 10,
+          "trades": [
+            {
+              "date": "2020-10-09",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -41.864,
+              "balance": 4958.136,
+              "entry_ms": 1602262801308,
+              "exit_ms": 1602264653001,
+              "day_low": -41.864,
+              "equity_low": 4958.136
+            },
+            {
+              "date": "2020-10-13",
+              "leg": "drive",
+              "lot": 0.1,
+              "pnl": 86.2117,
+              "balance": 5044.3477,
+              "entry_ms": 1602608401208,
+              "exit_ms": 1602610768847,
+              "day_low": -27.553,
+              "equity_low": 4930.583
+            },
+            {
+              "date": "2020-10-23",
+              "leg": "drive",
+              "lot": 0.19,
+              "pnl": 75.8842,
+              "balance": 5120.2319,
+              "entry_ms": 1603473301028,
+              "exit_ms": 1603474499627,
+              "day_low": -26.844,
+              "equity_low": 5017.5037
+            },
+            {
+              "date": "2020-10-29",
+              "leg": "drive",
+              "lot": 0.12,
+              "pnl": 93.1015,
+              "balance": 5213.3334,
+              "entry_ms": 1603990801110,
+              "exit_ms": 1604002977076,
+              "day_low": -19.7093,
+              "equity_low": 5100.5226
+            },
+            {
+              "date": "2020-11-03",
+              "leg": "drive",
+              "lot": 0.16,
+              "pnl": 91.476,
+              "balance": 5304.8094,
+              "entry_ms": 1604422801148,
+              "exit_ms": 1604423682098,
+              "day_low": -10.6509,
+              "equity_low": 5202.6825
+            },
+            {
+              "date": "2020-11-18",
+              "leg": "drive",
+              "lot": 0.18,
+              "pnl": -40.0046,
+              "balance": 5264.8048,
+              "entry_ms": 1605718801048,
+              "exit_ms": 1605719713406,
+              "day_low": -40.0046,
+              "equity_low": 5264.8048
+            },
+            {
+              "date": "2020-11-23",
+              "leg": "drive",
+              "lot": 0.14,
+              "pnl": 89.0124,
+              "balance": 5353.8171,
+              "entry_ms": 1606151701095,
+              "exit_ms": 1606155029541,
+              "day_low": -20.6685,
+              "equity_low": 5244.1363
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "drive",
+              "lot": 0.2,
+              "pnl": -43.5976,
+              "balance": 5310.2195,
+              "entry_ms": 1607101201335,
+              "exit_ms": 1607102835768,
+              "day_low": -43.5976,
+              "equity_low": 5310.2195
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -42.6923,
+              "balance": 5267.5272,
+              "entry_ms": 1608225301088,
+              "exit_ms": 1608226085980,
+              "day_low": -42.6923,
+              "equity_low": 5267.5272
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "drive",
+              "lot": 0.22,
+              "pnl": -40.8206,
+              "balance": 5226.7067,
+              "entry_ms": 1609175701074,
+              "exit_ms": 1609176792116,
+              "day_low": -40.8206,
+              "equity_low": 5226.7067
+            }
+          ],
+          "skipped": [
+            {
+              "date": "2020-11-10",
+              "leg": "drive",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 85.3931
+            },
+            {
+              "date": "2020-11-16",
+              "leg": "drive",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 51.699
+            }
+          ]
+        },
+        "qualifies": true
+      }
+    },
+    "fade": {
+      "0.01": {
+        "before": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": -74.73,
+          "lowest_equity": 4879.9,
+          "worst_intraday": -43.62,
+          "peak": 0.0,
+          "peak_date": "2020-10-01",
+          "maximum_gap": {
+            "start": "2020-10-01",
+            "end": "2020-11-10",
+            "days": 40
+          },
+          "last_fill": "2020-12-28",
+          "trade_days": 7,
+          "trades": [
+            {
+              "date": "2020-11-10",
+              "leg": "fade",
+              "lot": 0.02,
+              "pnl": -13.2215,
+              "balance": 4986.7785,
+              "entry_ms": 1605033001063,
+              "exit_ms": 1605043801021,
+              "day_low": -16.4422,
+              "equity_low": 4983.5578
+            },
+            {
+              "date": "2020-11-18",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": 7.2217,
+              "balance": 4994.0002,
+              "entry_ms": 1605720001113,
+              "exit_ms": 1605735001005,
+              "day_low": -13.8307,
+              "equity_low": 4972.9477
+            },
+            {
+              "date": "2020-12-01",
+              "leg": "fade",
+              "lot": 0.05,
+              "pnl": -41.2518,
+              "balance": 4952.7484,
+              "entry_ms": 1606844401052,
+              "exit_ms": 1606846282314,
+              "day_low": -41.2518,
+              "equity_low": 4952.7484
+            },
+            {
+              "date": "2020-12-03",
+              "leg": "fade",
+              "lot": 0.09,
+              "pnl": 16.7512,
+              "balance": 4969.4996,
+              "entry_ms": 1607017501410,
+              "exit_ms": 1607031001153,
+              "day_low": -23.2783,
+              "equity_low": 4929.4701
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "fade",
+              "lot": 0.09,
+              "pnl": -41.4446,
+              "balance": 4928.0549,
+              "entry_ms": 1607103001037,
+              "exit_ms": 1607104142145,
+              "day_low": -41.4446,
+              "equity_low": 4928.0549
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "fade",
+              "lot": 0.13,
+              "pnl": -43.616,
+              "balance": 4884.4389,
+              "entry_ms": 1608226201064,
+              "exit_ms": 1608227855318,
+              "day_low": -43.616,
+              "equity_low": 4884.4389
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "fade",
+              "lot": 0.08,
+              "pnl": 40.8355,
+              "balance": 4925.2744,
+              "entry_ms": 1609177201049,
+              "exit_ms": 1609191001024,
+              "day_low": -4.539,
+              "equity_low": 4879.8998
+            }
+          ],
+          "skipped": []
+        },
+        "after": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": -74.73,
+          "lowest_equity": 4879.9,
+          "worst_intraday": -43.62,
+          "peak": 0.0,
+          "peak_date": "2020-10-01",
+          "maximum_gap": {
+            "start": "2020-10-01",
+            "end": "2020-11-10",
+            "days": 40
+          },
+          "last_fill": "2020-12-28",
+          "trade_days": 7,
+          "trades": [
+            {
+              "date": "2020-11-10",
+              "leg": "fade",
+              "lot": 0.02,
+              "pnl": -13.2215,
+              "balance": 4986.7785,
+              "entry_ms": 1605033001063,
+              "exit_ms": 1605043801021,
+              "day_low": -16.4422,
+              "equity_low": 4983.5578
+            },
+            {
+              "date": "2020-11-18",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": 7.2217,
+              "balance": 4994.0002,
+              "entry_ms": 1605720001113,
+              "exit_ms": 1605735001005,
+              "day_low": -13.8307,
+              "equity_low": 4972.9477
+            },
+            {
+              "date": "2020-12-01",
+              "leg": "fade",
+              "lot": 0.05,
+              "pnl": -41.2518,
+              "balance": 4952.7484,
+              "entry_ms": 1606844401052,
+              "exit_ms": 1606846282314,
+              "day_low": -41.2518,
+              "equity_low": 4952.7484
+            },
+            {
+              "date": "2020-12-03",
+              "leg": "fade",
+              "lot": 0.09,
+              "pnl": 16.7512,
+              "balance": 4969.4996,
+              "entry_ms": 1607017501410,
+              "exit_ms": 1607031001153,
+              "day_low": -23.2783,
+              "equity_low": 4929.4701
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "fade",
+              "lot": 0.09,
+              "pnl": -41.4446,
+              "balance": 4928.0549,
+              "entry_ms": 1607103001037,
+              "exit_ms": 1607104142145,
+              "day_low": -41.4446,
+              "equity_low": 4928.0549
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "fade",
+              "lot": 0.13,
+              "pnl": -43.616,
+              "balance": 4884.4389,
+              "entry_ms": 1608226201064,
+              "exit_ms": 1608227855318,
+              "day_low": -43.616,
+              "equity_low": 4884.4389
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "fade",
+              "lot": 0.08,
+              "pnl": 40.8355,
+              "balance": 4925.2744,
+              "entry_ms": 1609177201049,
+              "exit_ms": 1609191001024,
+              "day_low": -4.539,
+              "equity_low": 4879.8998
+            }
+          ],
+          "skipped": []
+        },
+        "qualifies": false
+      },
+      "0.10": {
+        "before": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": -36.39,
+          "lowest_equity": 4963.61,
+          "worst_intraday": -43.62,
+          "peak": 7.22,
+          "peak_date": "2020-11-18",
+          "maximum_gap": {
+            "start": "2020-10-01",
+            "end": "2020-11-18",
+            "days": 48
+          },
+          "last_fill": "2020-12-17",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2020-11-18",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": 7.2217,
+              "balance": 5007.2217,
+              "entry_ms": 1605720001113,
+              "exit_ms": 1605735001005,
+              "day_low": -13.8307,
+              "equity_low": 4986.1693
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "fade",
+              "lot": 0.13,
+              "pnl": -43.616,
+              "balance": 4963.6057,
+              "entry_ms": 1608226201064,
+              "exit_ms": 1608227855318,
+              "day_low": -43.616,
+              "equity_low": 4963.6057
+            }
+          ],
+          "skipped": [
+            {
+              "date": "2020-11-10",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 180.7623
+            },
+            {
+              "date": "2020-12-01",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 92.3548
+            },
+            {
+              "date": "2020-12-03",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 51.6998
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 52.0369
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 60.3089
+            }
+          ]
+        },
+        "after": {
+          "status": "sample_ended",
+          "start": "2020-10-01",
+          "end": "2020-12-31",
+          "outcome_date": "2020-12-31",
+          "stopped_leg": null,
+          "net": -36.39,
+          "lowest_equity": 4963.61,
+          "worst_intraday": -43.62,
+          "peak": 7.22,
+          "peak_date": "2020-11-18",
+          "maximum_gap": {
+            "start": "2020-10-01",
+            "end": "2020-11-18",
+            "days": 48
+          },
+          "last_fill": "2020-12-17",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2020-11-18",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": 7.2217,
+              "balance": 5007.2217,
+              "entry_ms": 1605720001113,
+              "exit_ms": 1605735001005,
+              "day_low": -13.8307,
+              "equity_low": 4986.1693
+            },
+            {
+              "date": "2020-12-17",
+              "leg": "fade",
+              "lot": 0.13,
+              "pnl": -43.616,
+              "balance": 4963.6057,
+              "entry_ms": 1608226201064,
+              "exit_ms": 1608227855318,
+              "day_low": -43.616,
+              "equity_low": 4963.6057
+            }
+          ],
+          "skipped": [
+            {
+              "date": "2020-11-10",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 180.7623
+            },
+            {
+              "date": "2020-12-01",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 92.3548
+            },
+            {
+              "date": "2020-12-03",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 51.6998
+            },
+            {
+              "date": "2020-12-04",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 52.0369
+            },
+            {
+              "date": "2020-12-28",
+              "leg": "fade",
+              "reason": "below_minimum_volume",
+              "budget": 50.0,
+              "minimum_risk": 60.3089
+            }
+          ]
+        },
+        "qualifies": false
+      }
+    }
+  }
+}

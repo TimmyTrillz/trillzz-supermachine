@@ -1,0 +1,1611 @@
+{
+  "eligible_to_propose": true,
+  "slower_block": "Feb–Oct 2026",
+  "projected_signal_dates_in_180_weekdays": 38,
+  "hurdle_usd_per_signal_date": "10.52631578947368421052631579",
+  "blocks": {
+    "May 2025–Jan 2026": {
+      "weekdays": 197,
+      "gold_executable": 124,
+      "signals": 55,
+      "longs": 24,
+      "shorts": 31,
+      "counts": {
+        "no_verified_archive": 29,
+        "within_band": 40,
+        "signal": 55
+      },
+      "best_case_at_slower_pace_usd": "614.6728783076363636363636364",
+      "passed": true
+    },
+    "Feb–Oct 2026": {
+      "weekdays": 195,
+      "gold_executable": 115,
+      "signals": 42,
+      "longs": 20,
+      "shorts": 22,
+      "counts": {
+        "within_band": 71,
+        "signal": 42,
+        "missing_fresh_anchor": 2
+      },
+      "best_case_at_slower_pace_usd": "728.1310937685714285714285714",
+      "passed": true
+    }
+  },
+  "rows": {
+    "May 2025–Jan 2026": [
+      {
+        "date": "2025-05-27",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-05-28",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-05-29",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-05-30",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-05",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-06",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-09",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-10",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-11",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-12",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-16",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-17",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-19",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-20",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-24",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-25",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-26",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-27",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-06-30",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2025-07-02",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-07",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-08",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002197250030872214581053402544",
+        "first_input_utc": "2025-07-08T10:59:56.203+00:00",
+        "last_input_utc": "2025-07-08T13:44:58.735+00:00",
+        "decision_utc": "2025-07-08T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-09",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-10",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002284554959317020360669851973",
+        "first_input_utc": "2025-07-10T10:59:59.224+00:00",
+        "last_input_utc": "2025-07-10T13:44:50.115+00:00",
+        "decision_utc": "2025-07-10T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-11",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-15",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001317923329382415993085181493",
+        "first_input_utc": "2025-07-15T10:59:59.091+00:00",
+        "last_input_utc": "2025-07-15T13:44:59.982+00:00",
+        "decision_utc": "2025-07-15T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-16",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-17",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-21",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001756126046054298215106118961",
+        "first_input_utc": "2025-07-21T10:59:59.958+00:00",
+        "last_input_utc": "2025-07-21T13:44:58.555+00:00",
+        "decision_utc": "2025-07-21T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-22",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001443771918209039379092644879",
+        "first_input_utc": "2025-07-22T10:59:57.206+00:00",
+        "last_input_utc": "2025-07-22T13:44:58.102+00:00",
+        "decision_utc": "2025-07-22T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-24",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001238050262287967938327228171",
+        "first_input_utc": "2025-07-24T10:59:57.990+00:00",
+        "last_input_utc": "2025-07-24T13:44:59.377+00:00",
+        "decision_utc": "2025-07-24T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-25",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001423081183799030259648405212",
+        "first_input_utc": "2025-07-25T10:59:52.958+00:00",
+        "last_input_utc": "2025-07-25T13:44:59.862+00:00",
+        "decision_utc": "2025-07-25T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-07-28",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-07-31",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-04",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001768342773141943015262224912",
+        "first_input_utc": "2025-08-04T10:59:59.876+00:00",
+        "last_input_utc": "2025-08-04T13:44:55.564+00:00",
+        "decision_utc": "2025-08-04T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-06",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002114803625377643504531722054",
+        "first_input_utc": "2025-08-06T10:59:59.905+00:00",
+        "last_input_utc": "2025-08-06T13:44:58.189+00:00",
+        "decision_utc": "2025-08-06T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-07",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001859357193655907529111364357",
+        "first_input_utc": "2025-08-07T10:59:58.735+00:00",
+        "last_input_utc": "2025-08-07T13:44:58.186+00:00",
+        "decision_utc": "2025-08-07T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-08",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-11",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001919905164416039583548087826",
+        "first_input_utc": "2025-08-11T10:59:58.090+00:00",
+        "last_input_utc": "2025-08-11T13:44:59.667+00:00",
+        "decision_utc": "2025-08-11T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-12",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.003562628159840090982716730136",
+        "first_input_utc": "2025-08-12T10:59:59.951+00:00",
+        "last_input_utc": "2025-08-12T13:44:59.803+00:00",
+        "decision_utc": "2025-08-12T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-13",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002033360757416225110513370306",
+        "first_input_utc": "2025-08-13T10:59:58.456+00:00",
+        "last_input_utc": "2025-08-13T13:44:59.747+00:00",
+        "decision_utc": "2025-08-13T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-18",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-19",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-20",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001708873259997767301268344626",
+        "first_input_utc": "2025-08-20T10:59:56.364+00:00",
+        "last_input_utc": "2025-08-20T13:44:54.450+00:00",
+        "decision_utc": "2025-08-20T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-22",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001000293189383095045099425694",
+        "first_input_utc": "2025-08-22T10:59:59.079+00:00",
+        "last_input_utc": "2025-08-22T13:44:59.047+00:00",
+        "decision_utc": "2025-08-22T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-25",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-08-28",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002923060414207532997102693422",
+        "first_input_utc": "2025-08-28T10:59:59.428+00:00",
+        "last_input_utc": "2025-08-28T13:44:58.819+00:00",
+        "decision_utc": "2025-08-28T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-08-29",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001456352265912790199605928210",
+        "first_input_utc": "2025-08-29T10:59:55.649+00:00",
+        "last_input_utc": "2025-08-29T13:44:50.468+00:00",
+        "decision_utc": "2025-08-29T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-01",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-09-05",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.003999828884325804243668720055",
+        "first_input_utc": "2025-09-05T10:59:55.230+00:00",
+        "last_input_utc": "2025-09-05T13:44:59.899+00:00",
+        "decision_utc": "2025-09-05T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-08",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-09-09",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.003195186824953049448915251069",
+        "first_input_utc": "2025-09-09T10:59:59.968+00:00",
+        "last_input_utc": "2025-09-09T13:44:58.647+00:00",
+        "decision_utc": "2025-09-09T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-10",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-09-11",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001655848740142993449342580985",
+        "first_input_utc": "2025-09-11T10:59:49.197+00:00",
+        "last_input_utc": "2025-09-11T13:44:59.507+00:00",
+        "decision_utc": "2025-09-11T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-15",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001757992908435386311492506183",
+        "first_input_utc": "2025-09-15T10:59:59.551+00:00",
+        "last_input_utc": "2025-09-15T13:44:56.104+00:00",
+        "decision_utc": "2025-09-15T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-16",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001341605864129606744426198981",
+        "first_input_utc": "2025-09-16T10:59:59.064+00:00",
+        "last_input_utc": "2025-09-16T13:44:58.348+00:00",
+        "decision_utc": "2025-09-16T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-18",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002715795964741112420437314952",
+        "first_input_utc": "2025-09-18T10:59:58.932+00:00",
+        "last_input_utc": "2025-09-18T13:44:55.301+00:00",
+        "decision_utc": "2025-09-18T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-19",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002062109899828228371230803245",
+        "first_input_utc": "2025-09-19T10:59:59.956+00:00",
+        "last_input_utc": "2025-09-19T13:44:59.269+00:00",
+        "decision_utc": "2025-09-19T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-23",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-09-24",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002035223385948885725818444477",
+        "first_input_utc": "2025-09-24T10:59:58.388+00:00",
+        "last_input_utc": "2025-09-24T13:44:59.229+00:00",
+        "decision_utc": "2025-09-24T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-09-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-09-29",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001574534360265409314928207207",
+        "first_input_utc": "2025-09-29T10:59:56.986+00:00",
+        "last_input_utc": "2025-09-29T13:44:58.529+00:00",
+        "decision_utc": "2025-09-29T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-02",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001216513964389318496967222180",
+        "first_input_utc": "2025-10-02T10:59:56.040+00:00",
+        "last_input_utc": "2025-10-02T13:44:59.349+00:00",
+        "decision_utc": "2025-10-02T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-06",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001418616013646143164499455697",
+        "first_input_utc": "2025-10-06T10:59:56.620+00:00",
+        "last_input_utc": "2025-10-06T13:44:58.581+00:00",
+        "decision_utc": "2025-10-06T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-07",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-10-08",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002049727420702246949092694186",
+        "first_input_utc": "2025-10-08T10:59:59.706+00:00",
+        "last_input_utc": "2025-10-08T13:44:58.060+00:00",
+        "decision_utc": "2025-10-08T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-09",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001049390149495088510038018889",
+        "first_input_utc": "2025-10-09T10:59:52.563+00:00",
+        "last_input_utc": "2025-10-09T13:44:59.716+00:00",
+        "decision_utc": "2025-10-09T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-13",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002082920055544534814520928387",
+        "first_input_utc": "2025-10-13T10:59:59.758+00:00",
+        "last_input_utc": "2025-10-13T13:44:56.567+00:00",
+        "decision_utc": "2025-10-13T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-10-15",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001250564043060658802294849481",
+        "first_input_utc": "2025-10-15T10:59:58.869+00:00",
+        "last_input_utc": "2025-10-15T13:44:59.084+00:00",
+        "decision_utc": "2025-10-15T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-16",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-10-17",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002550998606992385461444454890",
+        "first_input_utc": "2025-10-17T10:59:55.205+00:00",
+        "last_input_utc": "2025-10-17T13:44:56.610+00:00",
+        "decision_utc": "2025-10-17T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-20",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-10-21",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001252081424016728840469336913",
+        "first_input_utc": "2025-10-21T10:59:46.090+00:00",
+        "last_input_utc": "2025-10-21T13:44:57.625+00:00",
+        "decision_utc": "2025-10-21T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-22",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001259174292145684740704965114",
+        "first_input_utc": "2025-10-22T10:59:55.140+00:00",
+        "last_input_utc": "2025-10-22T13:44:59.126+00:00",
+        "decision_utc": "2025-10-22T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-24",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002618026490294355741573227234",
+        "first_input_utc": "2025-10-24T10:59:56.766+00:00",
+        "last_input_utc": "2025-10-24T13:44:59.571+00:00",
+        "decision_utc": "2025-10-24T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-10-28",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002503386430273829323914199002",
+        "first_input_utc": "2025-10-28T10:59:59.174+00:00",
+        "last_input_utc": "2025-10-28T13:44:59.882+00:00",
+        "decision_utc": "2025-10-28T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-30",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002696695040838129372436847365",
+        "first_input_utc": "2025-10-30T10:59:59.645+00:00",
+        "last_input_utc": "2025-10-30T13:44:57.214+00:00",
+        "decision_utc": "2025-10-30T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-10-31",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.003284072249589490968801313629",
+        "first_input_utc": "2025-10-31T10:59:46.219+00:00",
+        "last_input_utc": "2025-10-31T13:44:59.149+00:00",
+        "decision_utc": "2025-10-31T14:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-04",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-06",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-10",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-11",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002583800693046205960888689175",
+        "first_input_utc": "2025-11-11T11:59:58.690+00:00",
+        "last_input_utc": "2025-11-11T14:44:59.415+00:00",
+        "decision_utc": "2025-11-11T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-12",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-13",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001878274055693410532120209540",
+        "first_input_utc": "2025-11-13T11:59:58.975+00:00",
+        "last_input_utc": "2025-11-13T14:44:55.977+00:00",
+        "decision_utc": "2025-11-13T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-17",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001344676889658917535103824571",
+        "first_input_utc": "2025-11-17T11:59:59.237+00:00",
+        "last_input_utc": "2025-11-17T14:44:59.500+00:00",
+        "decision_utc": "2025-11-17T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-18",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001040156066569988260479248671",
+        "first_input_utc": "2025-11-18T11:59:59.334+00:00",
+        "last_input_utc": "2025-11-18T14:44:59.957+00:00",
+        "decision_utc": "2025-11-18T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-19",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002209486984740730511634329904",
+        "first_input_utc": "2025-11-19T11:59:54.281+00:00",
+        "last_input_utc": "2025-11-19T14:44:58.169+00:00",
+        "decision_utc": "2025-11-19T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-21",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-24",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001437795841651906162167780381",
+        "first_input_utc": "2025-11-24T11:59:56.756+00:00",
+        "last_input_utc": "2025-11-24T14:44:58.415+00:00",
+        "decision_utc": "2025-11-24T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-25",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.003500553061357277636801353374",
+        "first_input_utc": "2025-11-25T11:59:59.767+00:00",
+        "last_input_utc": "2025-11-25T14:44:59.948+00:00",
+        "decision_utc": "2025-11-25T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-11-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-11-28",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-02",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-04",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001232845046788181810398705513",
+        "first_input_utc": "2025-12-04T11:59:57.532+00:00",
+        "last_input_utc": "2025-12-04T14:44:59.329+00:00",
+        "decision_utc": "2025-12-04T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-08",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-11",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002595384654788228564598611811",
+        "first_input_utc": "2025-12-11T11:59:55.124+00:00",
+        "last_input_utc": "2025-12-11T14:44:58.325+00:00",
+        "decision_utc": "2025-12-11T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-12",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-16",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001780985535337048324640933763",
+        "first_input_utc": "2025-12-16T11:59:58.023+00:00",
+        "last_input_utc": "2025-12-16T14:44:59.987+00:00",
+        "decision_utc": "2025-12-16T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-17",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002523656611894920233662419294",
+        "first_input_utc": "2025-12-17T11:59:59.266+00:00",
+        "last_input_utc": "2025-12-17T14:44:59.545+00:00",
+        "decision_utc": "2025-12-17T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-18",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001104882814166389379473922206",
+        "first_input_utc": "2025-12-18T11:59:57.210+00:00",
+        "last_input_utc": "2025-12-18T14:44:59.996+00:00",
+        "decision_utc": "2025-12-18T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-22",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002612178804278348318915924490",
+        "first_input_utc": "2025-12-22T11:59:58.201+00:00",
+        "last_input_utc": "2025-12-22T14:44:53.785+00:00",
+        "decision_utc": "2025-12-22T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-23",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001729436449568700591314668419",
+        "first_input_utc": "2025-12-23T11:59:58.968+00:00",
+        "last_input_utc": "2025-12-23T14:44:59.230+00:00",
+        "decision_utc": "2025-12-23T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-29",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001589352190246307093440310051",
+        "first_input_utc": "2025-12-29T11:59:59.901+00:00",
+        "last_input_utc": "2025-12-29T14:44:58.789+00:00",
+        "decision_utc": "2025-12-29T15:00:00.000+00:00"
+      },
+      {
+        "date": "2025-12-30",
+        "status": "within_band"
+      },
+      {
+        "date": "2025-12-31",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001093868378265644020328075388",
+        "first_input_utc": "2025-12-31T11:59:58.242+00:00",
+        "last_input_utc": "2025-12-31T14:44:59.946+00:00",
+        "decision_utc": "2025-12-31T15:00:00.000+00:00"
+      },
+      {
+        "date": "2026-01-02",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-06",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-08",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-12",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-13",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-15",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-16",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-19",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-20",
+        "status": "no_verified_archive"
+      },
+      {
+        "date": "2026-01-21",
+        "status": "no_verified_archive"
+      }
+    ],
+    "Feb–Oct 2026": [
+      {
+        "date": "2026-02-17",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-03-19",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-03-20",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-03-23",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.009176668277372199222508086177",
+        "first_input_utc": "2026-03-23T10:59:59.412+00:00",
+        "last_input_utc": "2026-03-23T13:44:59.961+00:00",
+        "decision_utc": "2026-03-23T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-03-24",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001971144514654187064633699239",
+        "first_input_utc": "2026-03-24T10:59:59.487+00:00",
+        "last_input_utc": "2026-03-24T13:44:59.967+00:00",
+        "decision_utc": "2026-03-24T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-03-25",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002072498675065815836302765773",
+        "first_input_utc": "2026-03-25T10:59:59.087+00:00",
+        "last_input_utc": "2026-03-25T13:44:59.565+00:00",
+        "decision_utc": "2026-03-25T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-03-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-03-27",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001694024437388422428883551023",
+        "first_input_utc": "2026-03-27T10:59:59.995+00:00",
+        "last_input_utc": "2026-03-27T13:44:59.908+00:00",
+        "decision_utc": "2026-03-27T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-03-30",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001113580902087529198874239307",
+        "first_input_utc": "2026-03-30T10:59:56.729+00:00",
+        "last_input_utc": "2026-03-30T13:44:59.901+00:00",
+        "decision_utc": "2026-03-30T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-04-02",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-07",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-08",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.003005239905476214938867769444",
+        "first_input_utc": "2026-04-08T10:59:59.194+00:00",
+        "last_input_utc": "2026-04-08T13:44:59.924+00:00",
+        "decision_utc": "2026-04-08T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-04-09",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-16",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-17",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001123504996417502935951735921",
+        "first_input_utc": "2026-04-17T10:59:58.308+00:00",
+        "last_input_utc": "2026-04-17T13:44:54.860+00:00",
+        "decision_utc": "2026-04-17T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-04-20",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-21",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-22",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001813136300180462392318430999",
+        "first_input_utc": "2026-04-22T10:59:59.879+00:00",
+        "last_input_utc": "2026-04-22T13:44:59.863+00:00",
+        "decision_utc": "2026-04-22T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-04-23",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-24",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001801223634107731142771574038",
+        "first_input_utc": "2026-04-24T10:59:57.276+00:00",
+        "last_input_utc": "2026-04-24T13:44:59.551+00:00",
+        "decision_utc": "2026-04-24T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-04-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-28",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-04-30",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-04",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-06",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001193185678374889598478157484",
+        "first_input_utc": "2026-05-06T10:59:59.896+00:00",
+        "last_input_utc": "2026-05-06T13:44:59.040+00:00",
+        "decision_utc": "2026-05-06T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-05-07",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-12",
+        "status": "missing_fresh_anchor"
+      },
+      {
+        "date": "2026-05-13",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-18",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001581408140814081408140814081",
+        "first_input_utc": "2026-05-18T10:59:58.496+00:00",
+        "last_input_utc": "2026-05-18T13:44:59.944+00:00",
+        "decision_utc": "2026-05-18T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-05-19",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-20",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-21",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001797478370056934482343430174",
+        "first_input_utc": "2026-05-21T10:59:56.199+00:00",
+        "last_input_utc": "2026-05-21T13:44:59.880+00:00",
+        "decision_utc": "2026-05-21T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-05-22",
+        "status": "missing_fresh_anchor"
+      },
+      {
+        "date": "2026-05-25",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-05-28",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001670527249399385177084499402",
+        "first_input_utc": "2026-05-28T10:59:54.146+00:00",
+        "last_input_utc": "2026-05-28T13:44:59.538+00:00",
+        "decision_utc": "2026-05-28T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-05-29",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-04",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001221421321543463675618021986",
+        "first_input_utc": "2026-06-04T10:59:58.291+00:00",
+        "last_input_utc": "2026-06-04T13:44:59.643+00:00",
+        "decision_utc": "2026-06-04T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-06-05",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002719352510568099804103515826",
+        "first_input_utc": "2026-06-05T10:59:59.428+00:00",
+        "last_input_utc": "2026-06-05T13:44:59.618+00:00",
+        "decision_utc": "2026-06-05T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-06-08",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.002484256243213897937024972856",
+        "first_input_utc": "2026-06-08T10:59:58.452+00:00",
+        "last_input_utc": "2026-06-08T13:44:59.671+00:00",
+        "decision_utc": "2026-06-08T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-06-10",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-11",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-16",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-18",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001041235541420698368440542837",
+        "first_input_utc": "2026-06-18T10:59:59.741+00:00",
+        "last_input_utc": "2026-06-18T13:44:59.856+00:00",
+        "decision_utc": "2026-06-18T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-06-22",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-23",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002129533474425880404348454774",
+        "first_input_utc": "2026-06-23T10:59:58.004+00:00",
+        "last_input_utc": "2026-06-23T13:44:59.814+00:00",
+        "decision_utc": "2026-06-23T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-06-24",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001383747576238321875550854927",
+        "first_input_utc": "2026-06-24T10:59:58.383+00:00",
+        "last_input_utc": "2026-06-24T13:44:59.658+00:00",
+        "decision_utc": "2026-06-24T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-06-25",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-06-29",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-02",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.005407632035618503391821066101",
+        "first_input_utc": "2026-07-02T10:59:54.000+00:00",
+        "last_input_utc": "2026-07-02T13:44:59.000+00:00",
+        "decision_utc": "2026-07-02T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-07-07",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-08",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-10",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-13",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-14",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.004986404701341987544952197176",
+        "first_input_utc": "2026-07-14T10:59:56.000+00:00",
+        "last_input_utc": "2026-07-14T13:44:59.000+00:00",
+        "decision_utc": "2026-07-14T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-07-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-16",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001186084438746587826936326452",
+        "first_input_utc": "2026-07-16T10:59:59.000+00:00",
+        "last_input_utc": "2026-07-16T13:44:59.000+00:00",
+        "decision_utc": "2026-07-16T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-07-20",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-21",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-22",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-23",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.003040365895330804076017909245",
+        "first_input_utc": "2026-07-23T10:59:56.000+00:00",
+        "last_input_utc": "2026-07-23T13:44:58.000+00:00",
+        "decision_utc": "2026-07-23T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-07-27",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001395171303344462529998376687",
+        "first_input_utc": "2026-07-27T10:59:59.000+00:00",
+        "last_input_utc": "2026-07-27T13:44:59.000+00:00",
+        "decision_utc": "2026-07-27T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-07-28",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-07-30",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001426116688618106012368400394",
+        "first_input_utc": "2026-07-30T10:59:58.000+00:00",
+        "last_input_utc": "2026-07-30T13:44:59.000+00:00",
+        "decision_utc": "2026-07-30T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-08-06",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-07",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.003868488730641293081390053821",
+        "first_input_utc": "2026-08-07T10:59:56.000+00:00",
+        "last_input_utc": "2026-08-07T13:44:59.000+00:00",
+        "decision_utc": "2026-08-07T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-08-10",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-12",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001898372080927861860924741249",
+        "first_input_utc": "2026-08-12T10:59:59.000+00:00",
+        "last_input_utc": "2026-08-12T13:44:59.000+00:00",
+        "decision_utc": "2026-08-12T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-08-13",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-17",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-18",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-19",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001929953043553181406970232197",
+        "first_input_utc": "2026-08-19T10:59:59.000+00:00",
+        "last_input_utc": "2026-08-19T13:44:59.000+00:00",
+        "decision_utc": "2026-08-19T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-08-20",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001593063978816092935850345947",
+        "first_input_utc": "2026-08-20T10:59:59.000+00:00",
+        "last_input_utc": "2026-08-20T13:44:59.000+00:00",
+        "decision_utc": "2026-08-20T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-08-21",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-24",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-26",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-08-31",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-02",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-04",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001545136049444353582219314631",
+        "first_input_utc": "2026-09-04T10:59:59.000+00:00",
+        "last_input_utc": "2026-09-04T13:44:59.000+00:00",
+        "decision_utc": "2026-09-04T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-09-07",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-08",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-09",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001952906561593984703665786281",
+        "first_input_utc": "2026-09-09T10:59:59.000+00:00",
+        "last_input_utc": "2026-09-09T13:44:58.000+00:00",
+        "decision_utc": "2026-09-09T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-09-14",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-17",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001037253979045726339277931768",
+        "first_input_utc": "2026-09-17T10:59:59.000+00:00",
+        "last_input_utc": "2026-09-17T13:44:58.000+00:00",
+        "decision_utc": "2026-09-17T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-09-18",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001711158232064405731726963587",
+        "first_input_utc": "2026-09-18T10:59:59.000+00:00",
+        "last_input_utc": "2026-09-18T13:44:58.000+00:00",
+        "decision_utc": "2026-09-18T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-09-21",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-22",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-23",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-28",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-09-30",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001430678141439042105958224198",
+        "first_input_utc": "2026-09-30T10:59:57.000+00:00",
+        "last_input_utc": "2026-09-30T13:44:59.000+00:00",
+        "decision_utc": "2026-09-30T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-06",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001752380613511121390162651165",
+        "first_input_utc": "2026-10-06T10:59:59.000+00:00",
+        "last_input_utc": "2026-10-06T13:44:59.000+00:00",
+        "decision_utc": "2026-10-06T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-07",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002313036955007412435029560434",
+        "first_input_utc": "2026-10-07T10:59:58.000+00:00",
+        "last_input_utc": "2026-10-07T13:44:59.000+00:00",
+        "decision_utc": "2026-10-07T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-08",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-12",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-14",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.004877787307032590051457975986",
+        "first_input_utc": "2026-10-14T10:59:57.000+00:00",
+        "last_input_utc": "2026-10-14T13:44:59.000+00:00",
+        "decision_utc": "2026-10-14T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-15",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-16",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-19",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-20",
+        "status": "signal",
+        "gold_side": 1,
+        "eurusd_move_fraction": "0.001043236350991074533441520807",
+        "first_input_utc": "2026-10-20T10:59:59.000+00:00",
+        "last_input_utc": "2026-10-20T13:44:59.000+00:00",
+        "decision_utc": "2026-10-20T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-21",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-22",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001590774399672042028526996377",
+        "first_input_utc": "2026-10-22T10:59:59.000+00:00",
+        "last_input_utc": "2026-10-22T13:44:55.000+00:00",
+        "decision_utc": "2026-10-22T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-23",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-26",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.001357264041432270738458790963",
+        "first_input_utc": "2026-10-26T10:59:59.000+00:00",
+        "last_input_utc": "2026-10-26T13:44:59.000+00:00",
+        "decision_utc": "2026-10-26T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-27",
+        "status": "within_band"
+      },
+      {
+        "date": "2026-10-29",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.002592230484271708809098818696",
+        "first_input_utc": "2026-10-29T10:59:50.000+00:00",
+        "last_input_utc": "2026-10-29T13:44:59.000+00:00",
+        "decision_utc": "2026-10-29T14:00:00.000+00:00"
+      },
+      {
+        "date": "2026-10-30",
+        "status": "signal",
+        "gold_side": -1,
+        "eurusd_move_fraction": "-0.004093311430918115916151840874",
+        "first_input_utc": "2026-10-30T10:59:59.000+00:00",
+        "last_input_utc": "2026-10-30T13:44:59.000+00:00",
+        "decision_utc": "2026-10-30T14:00:00.000+00:00"
+      }
+    ]
+  },
+  "archives": [
+    {
+      "archive": "EURUSD_202507.zip",
+      "sha256": "c671c79da3955d7f97dcbe4386165ac059878d29019e7ca6453b286bad2a2a74",
+      "member": "DAT_ASCII_EURUSD_T_202507.csv",
+      "raw_rows": 1555775,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202508.zip",
+      "sha256": "c9b4869da23f24082614b8666159ce4a1f83573f5e687879634d7640f507a229",
+      "member": "DAT_ASCII_EURUSD_T_202508.csv",
+      "raw_rows": 1338471,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202509.zip",
+      "sha256": "d3a6310bd8427b6d9ea2d68c0edf5da2c469511a61b957b0a0d41c45dc9d9310",
+      "member": "DAT_ASCII_EURUSD_T_202509.csv",
+      "raw_rows": 1493622,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202510.zip",
+      "sha256": "80ff5b3bb0e172e30cf6003feb59bbb147629443041555d5e44ab54e40f7de5e",
+      "member": "DAT_ASCII_EURUSD_T_202510.csv",
+      "raw_rows": 1483175,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 1
+    },
+    {
+      "archive": "EURUSD_202511.zip",
+      "sha256": "3e2b099ea6e94657b27c03ae64f4238d13ece34748289148b3675c250b0e65ae",
+      "member": "DAT_ASCII_EURUSD_T_202511.csv",
+      "raw_rows": 1242212,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202512.zip",
+      "sha256": "05a79fad8637861c997e7ab5e9854aa8a5d6030aee4d6b448f9fa52b915911a5",
+      "member": "DAT_ASCII_EURUSD_T_202512.csv",
+      "raw_rows": 1283104,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202602.zip",
+      "sha256": "b5fc20a90f4ecc91d72671392710a152d9fd9e2bbd7f362a8ec0d8d36d6cac9d",
+      "member": "DAT_ASCII_EURUSD_T_202602.csv",
+      "raw_rows": 1330124,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202603.zip",
+      "sha256": "fd53760021a387149aec3c6b0debb961eafff066e9ee7ebcf494c913e6632968",
+      "member": "DAT_ASCII_EURUSD_T_202603.csv",
+      "raw_rows": 2639808,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202604.zip",
+      "sha256": "0d5652e4b8e335233be4f0c2cae93b34e78dd0d113851a5e73bb90757220f34e",
+      "member": "DAT_ASCII_EURUSD_T_202604.csv",
+      "raw_rows": 1913533,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202605.zip",
+      "sha256": "e07d491a3401e678bc9de37632a915d82fe57a82213f17cf7016303e68f30ac4",
+      "member": "DAT_ASCII_EURUSD_T_202605.csv",
+      "raw_rows": 1443885,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202606.zip",
+      "sha256": "5aab06309fe390d711a2b547258228b7c12fa0c5151a931ff3701a1792cab79d",
+      "member": "DAT_ASCII_EURUSD_T_202606.csv",
+      "raw_rows": 1420993,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 2
+    },
+    {
+      "archive": "EURUSD_202607.zip",
+      "sha256": "ba434e57730d953d2d434ed606cdd6f98d313aa58c50f80af8f52da00de3592d",
+      "member": "DAT_ASCII_EURUSD_T_202607.csv",
+      "raw_rows": 1380788,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 203
+    },
+    {
+      "archive": "EURUSD_202608.zip",
+      "sha256": "09f1c164d36433e4a73958d0dcf153f9654488122ac397e2350f6c48b9df7b7a",
+      "member": "DAT_ASCII_EURUSD_T_202608.csv",
+      "raw_rows": 1052845,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 58
+    },
+    {
+      "archive": "EURUSD_202609.zip",
+      "sha256": "8e78067d18012478815e9beff3a2c3caa68782b3416cc623113a629ce97045df",
+      "member": "DAT_ASCII_EURUSD_T_202609.csv",
+      "raw_rows": 1389506,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 81
+    },
+    {
+      "archive": "EURUSD_202610.zip",
+      "sha256": "27c2a6612ac230086ccbc40fe8127db036f93eed0831f84559463c63aa8268f0",
+      "member": "DAT_ASCII_EURUSD_T_202610.csv",
+      "raw_rows": 1805682,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 111
+    }
+  ],
+  "spec_sha256": "2b5b6c6dbf8bb762553d208c3851428a10c64006eba3045c02abde64d61b0446",
+  "gold_audit_sha256": "9954197beb87565a217326715357837db715907f5f0a10a9941cc37b57415adb",
+  "fx_manifest_sha256": "ae46cae331c6f8daf3e5b4d3d4551321c43633a21923ab602f885f34236ad839",
+  "directional_replay_run": false,
+  "holdout_opened": false,
+  "live_trading": false
+}

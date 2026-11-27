@@ -1,0 +1,23 @@
+{
+  "hashes": {
+    "preflight.csv": "eb4b571799e7dbeeb0f297b1c58a5237a89089f52b7662fdd1766c034faa08f0",
+    "frozen-matches.csv": "8cb5b1639f59e13dc663692ba67b16ec0873f9ef097851f33bf1db0dac2a51c0"
+  },
+  "calendar_dates": 961,
+  "scenarios": {
+    "baseline": {
+      "event_entries": 349,
+      "control_entries": 503,
+      "pairs": 305,
+      "match_rate": 0.8739255014326648,
+      "annualized_event_entries": 91.11481951393853
+    },
+    "stress": {
+      "event_entries": 331,
+      "control_entries": 464,
+      "pairs": 284,
+      "match_rate": 0.8580060422960725,
+      "annualized_event_entries": 86.41548784846319
+    }
+  }
+}

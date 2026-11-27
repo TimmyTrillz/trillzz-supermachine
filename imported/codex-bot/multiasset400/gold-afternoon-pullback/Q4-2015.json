@@ -1,0 +1,1691 @@
+{
+  "year": 2015,
+  "dates": [
+    "2015-10-01",
+    "2015-10-02",
+    "2015-10-05",
+    "2015-10-06",
+    "2015-10-07",
+    "2015-10-08",
+    "2015-10-09",
+    "2015-10-12",
+    "2015-10-13",
+    "2015-10-14",
+    "2015-10-15",
+    "2015-10-16",
+    "2015-10-19",
+    "2015-10-20",
+    "2015-10-21",
+    "2015-10-22",
+    "2015-10-23",
+    "2015-10-26",
+    "2015-10-27",
+    "2015-10-28",
+    "2015-10-29",
+    "2015-10-30",
+    "2015-11-02",
+    "2015-11-03",
+    "2015-11-04",
+    "2015-11-05",
+    "2015-11-06",
+    "2015-11-09",
+    "2015-11-10",
+    "2015-11-11",
+    "2015-11-12",
+    "2015-11-13",
+    "2015-11-16",
+    "2015-11-17",
+    "2015-11-18",
+    "2015-11-19",
+    "2015-11-20",
+    "2015-11-23",
+    "2015-11-24",
+    "2015-11-25",
+    "2015-11-30",
+    "2015-12-01",
+    "2015-12-02",
+    "2015-12-03",
+    "2015-12-04",
+    "2015-12-07",
+    "2015-12-08",
+    "2015-12-09",
+    "2015-12-10",
+    "2015-12-11",
+    "2015-12-14",
+    "2015-12-15",
+    "2015-12-16",
+    "2015-12-17",
+    "2015-12-18",
+    "2015-12-21",
+    "2015-12-22",
+    "2015-12-23",
+    "2015-12-28",
+    "2015-12-29",
+    "2015-12-30",
+    "2015-12-31"
+  ],
+  "coverage": {
+    "no_impulse": 51,
+    "signal": 3,
+    "pullback_too_deep": 6,
+    "no_resumption": 2
+  },
+  "executions": {
+    "clear": 2,
+    "unreconstructed": 1
+  },
+  "logs": [
+    {
+      "date": "2015-10-01",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-02",
+      "state": "signal",
+      "minute": 900,
+      "direction": -1,
+      "stop": 2.052999999999929,
+      "execution": "clear"
+    },
+    {
+      "date": "2015-10-05",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-06",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-07",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-08",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-09",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-12",
+      "state": "pullback_too_deep"
+    },
+    {
+      "date": "2015-10-13",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-14",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-15",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-16",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-19",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-20",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-21",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-22",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-23",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-26",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-27",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-28",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-29",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-10-30",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-02",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-03",
+      "state": "pullback_too_deep"
+    },
+    {
+      "date": "2015-11-04",
+      "state": "signal",
+      "minute": 930,
+      "direction": -1,
+      "stop": 1.5199999999999818,
+      "execution": "unreconstructed"
+    },
+    {
+      "date": "2015-11-05",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-06",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-09",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-10",
+      "state": "signal",
+      "minute": 900,
+      "direction": -1,
+      "stop": 1.7255000000001928,
+      "execution": "clear"
+    },
+    {
+      "date": "2015-11-11",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-12",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-13",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-16",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-17",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-18",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-19",
+      "state": "pullback_too_deep"
+    },
+    {
+      "date": "2015-11-20",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-23",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-24",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-25",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-11-30",
+      "state": "pullback_too_deep"
+    },
+    {
+      "date": "2015-12-01",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-02",
+      "state": "pullback_too_deep"
+    },
+    {
+      "date": "2015-12-03",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-04",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-07",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-08",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-09",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-10",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-11",
+      "state": "no_resumption"
+    },
+    {
+      "date": "2015-12-14",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-15",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-16",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-17",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-18",
+      "state": "pullback_too_deep"
+    },
+    {
+      "date": "2015-12-21",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-22",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-23",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-28",
+      "state": "no_resumption"
+    },
+    {
+      "date": "2015-12-29",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-30",
+      "state": "no_impulse"
+    },
+    {
+      "date": "2015-12-31",
+      "state": "no_impulse"
+    }
+  ],
+  "sources": [
+    {
+      "file": "XAUUSD_201510.zip",
+      "member": "DAT_ASCII_XAUUSD_T_201510.csv",
+      "raw_records": 1554240,
+      "sha256": "25c5c89d863942eecd16017cdb4e2be4fc6c96297637b2fa7bc8e68f25ae794f"
+    },
+    {
+      "file": "XAUUSD_201511.zip",
+      "member": "DAT_ASCII_XAUUSD_T_201511.csv",
+      "raw_records": 1518426,
+      "sha256": "dd50b8553f1c144f139409036ecdc7192a0b9d458c9ab3ed719202c6144f455f"
+    },
+    {
+      "file": "XAUUSD_201512.zip",
+      "member": "DAT_ASCII_XAUUSD_T_201512.csv",
+      "raw_records": 1549585,
+      "sha256": "9292f9caf14325dc57be0af258d343c1e71eefd7d54f72f5aa56410fd36d2a8f"
+    }
+  ],
+  "fills": {
+    "stellar_lite_per_side": [
+      {
+        "date": "2015-10-02",
+        "leg": "gold_afternoon_pullback",
+        "time": 900,
+        "pnl": -238.0907609999736,
+        "low": -238.0907609999736,
+        "risk": 283.0229899999793,
+        "margin_per_lot": 11352.750000000002,
+        "fee": 4.0907610000000005,
+        "spread": 0.34999999999990905,
+        "side": -1,
+        "entry_ms": 1443823201417,
+        "exit_ms": 1443826401627,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2015-11-10",
+        "leg": "gold_afternoon_pullback",
+        "time": 900,
+        "pnl": -219.92001299996724,
+        "low": -219.92001299996724,
+        "risk": 246.17256600000886,
+        "margin_per_lot": 10879.350000000002,
+        "fee": 3.920013,
+        "spread": 0.34999999999990905,
+        "side": -1,
+        "entry_ms": 1447192801023,
+        "exit_ms": 1447197922517,
+        "quick": false,
+        "reason": "stop"
+      }
+    ],
+    "opening_formula": [
+      {
+        "date": "2015-10-02",
+        "leg": "gold_afternoon_pullback",
+        "time": 900,
+        "pnl": -235.8164399999736,
+        "low": -235.8164399999736,
+        "risk": 280.7524399999793,
+        "margin_per_lot": 11352.750000000002,
+        "fee": 1.81644,
+        "spread": 0.34999999999990905,
+        "side": -1,
+        "entry_ms": 1443823201417,
+        "exit_ms": 1443826401627,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2015-11-10",
+        "leg": "gold_afternoon_pullback",
+        "time": 900,
+        "pnl": -217.74069599996724,
+        "low": -217.74069599996724,
+        "risk": 243.99669600000888,
+        "margin_per_lot": 10879.350000000002,
+        "fee": 1.7406960000000002,
+        "spread": 0.34999999999990905,
+        "side": -1,
+        "entry_ms": 1447192801023,
+        "exit_ms": 1447197922517,
+        "quick": false,
+        "reason": "stop"
+      }
+    ]
+  },
+  "accounts": {
+    "stellar_lite_per_side": {
+      "0.01": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -172.43,
+          "lowest_equity": 4786.58,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 9,
+          "trades": [
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4959.29,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4958.37
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4916.402,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4915.922
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4875.071,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4874.726
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4851.911,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4839.431
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4807.751,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4807.751
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4858.391,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4786.583
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4849.701,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4835.753
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4868.901,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4848.426
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4827.57,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4827.225
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -84.46,
+          "lowest_equity": 4915.54,
+          "worst_intraday": -43.98,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-11-10",
+            "end": "2015-12-31",
+            "days": 51
+          },
+          "last_fill": "2015-11-10",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.4754,
+              "balance": 4959.5246,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.4754,
+              "equity_low": 4959.5246
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.984,
+              "balance": 4915.5406,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.984,
+              "equity_low": 4915.5406
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -256.89,
+          "lowest_equity": 4742.77,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.4754,
+              "balance": 4959.5246,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.4754,
+              "equity_low": 4959.5246
+            },
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4918.8146,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4917.8946
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4875.9266,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4875.4466
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4834.5956,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4834.2506
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4811.4356,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4798.9556
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4767.2756,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4767.2756
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4817.9156,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4746.1076
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4809.2256,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4795.2776
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.984,
+              "balance": 4765.2416,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.984,
+              "equity_low": 4765.2416
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4784.4416,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4763.9666
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4743.1106,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4742.7656
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [],
+        "gold_commissions": 1.4794
+      },
+      "0.10": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -172.43,
+          "lowest_equity": 4786.58,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 9,
+          "trades": [
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4959.29,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4958.37
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4916.402,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4915.922
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4875.071,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4874.726
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4851.911,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4839.431
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4807.751,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4807.751
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4858.391,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4786.583
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4849.701,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4835.753
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4868.901,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4848.426
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4827.57,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4827.225
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -84.46,
+          "lowest_equity": 4915.54,
+          "worst_intraday": -43.98,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-11-10",
+            "end": "2015-12-31",
+            "days": 51
+          },
+          "last_fill": "2015-11-10",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.4754,
+              "balance": 4959.5246,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.4754,
+              "equity_low": 4959.5246
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.984,
+              "balance": 4915.5406,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.984,
+              "equity_low": 4915.5406
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -256.89,
+          "lowest_equity": 4742.77,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.4754,
+              "balance": 4959.5246,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.4754,
+              "equity_low": 4959.5246
+            },
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4918.8146,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4917.8946
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4875.9266,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4875.4466
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4834.5956,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4834.2506
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4811.4356,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4798.9556
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4767.2756,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4767.2756
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4817.9156,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4746.1076
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4809.2256,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4795.2776
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.984,
+              "balance": 4765.2416,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.984,
+              "equity_low": 4765.2416
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4784.4416,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4763.9666
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4743.1106,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4742.7656
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [],
+        "gold_commissions": 1.4794
+      }
+    },
+    "opening_formula": {
+      "0.01": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -172.43,
+          "lowest_equity": 4786.58,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 9,
+          "trades": [
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4959.29,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4958.37
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4916.402,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4915.922
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4875.071,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4874.726
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4851.911,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4839.431
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4807.751,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4807.751
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4858.391,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4786.583
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4849.701,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4835.753
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4868.901,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4848.426
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4827.57,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4827.225
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -83.64,
+          "lowest_equity": 4916.36,
+          "worst_intraday": -43.55,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-11-10",
+            "end": "2015-12-31",
+            "days": 51
+          },
+          "last_fill": "2015-11-10",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.0888,
+              "balance": 4959.9112,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.0888,
+              "equity_low": 4959.9112
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.5481,
+              "balance": 4916.3631,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.5481,
+              "equity_low": 4916.3631
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -256.07,
+          "lowest_equity": 4743.59,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.0888,
+              "balance": 4959.9112,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.0888,
+              "equity_low": 4959.9112
+            },
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4919.2012,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4918.2812
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4876.3132,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4875.8332
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4834.9822,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4834.6372
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4811.8222,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4799.3422
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4767.6622,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4767.6622
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4818.3022,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4746.4942
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4809.6122,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4795.6642
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.5481,
+              "balance": 4766.0641,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.5481,
+              "equity_low": 4766.0641
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4785.2641,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4764.7891
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4743.9331,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4743.5881
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [],
+        "gold_commissions": 0.6569
+      },
+      "0.10": {
+        "nasdaq": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -172.43,
+          "lowest_equity": 4786.58,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 9,
+          "trades": [
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4959.29,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4958.37
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4916.402,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4915.922
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4875.071,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4874.726
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4851.911,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4839.431
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4807.751,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4807.751
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4858.391,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4786.583
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4849.701,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4835.753
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4868.901,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4848.426
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4827.57,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4827.225
+            }
+          ],
+          "skipped": []
+        },
+        "gold": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -83.64,
+          "lowest_equity": 4916.36,
+          "worst_intraday": -43.55,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-11-10",
+            "end": "2015-12-31",
+            "days": 51
+          },
+          "last_fill": "2015-11-10",
+          "trade_days": 2,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.0888,
+              "balance": 4959.9112,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.0888,
+              "equity_low": 4959.9112
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.5481,
+              "balance": 4916.3631,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.5481,
+              "equity_low": 4916.3631
+            }
+          ],
+          "skipped": []
+        },
+        "combined": {
+          "status": "sample_ended",
+          "start": "2015-10-01",
+          "end": "2015-12-31",
+          "outcome_date": "2015-12-31",
+          "stopped_leg": null,
+          "net": -256.07,
+          "lowest_equity": 4743.59,
+          "worst_intraday": -44.16,
+          "peak": 0.0,
+          "peak_date": "2015-10-01",
+          "maximum_gap": {
+            "start": "2015-12-09",
+            "end": "2015-12-31",
+            "days": 22
+          },
+          "last_fill": "2015-12-09",
+          "trade_days": 11,
+          "trades": [
+            {
+              "date": "2015-10-02",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.17,
+              "pnl": -40.0888,
+              "balance": 4959.9112,
+              "entry_ms": 1443823201417,
+              "exit_ms": 1443826401627,
+              "day_low": -40.0888,
+              "equity_low": 4959.9112
+            },
+            {
+              "date": "2015-10-06",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -40.71,
+              "balance": 4919.2012,
+              "entry_ms": 1444150801743,
+              "exit_ms": 1444155846737,
+              "day_low": -41.63,
+              "equity_low": 4918.2812
+            },
+            {
+              "date": "2015-10-09",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -42.888,
+              "balance": 4876.3132,
+              "entry_ms": 1444411801083,
+              "exit_ms": 1444415856057,
+              "day_low": -43.368,
+              "equity_low": 4875.8332
+            },
+            {
+              "date": "2015-10-12",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4834.9822,
+              "entry_ms": 1444671001217,
+              "exit_ms": 1444674261967,
+              "day_low": -41.676,
+              "equity_low": 4834.6372
+            },
+            {
+              "date": "2015-10-16",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -23.16,
+              "balance": 4811.8222,
+              "entry_ms": 1445016601280,
+              "exit_ms": 1445031001250,
+              "day_low": -35.64,
+              "equity_low": 4799.3422
+            },
+            {
+              "date": "2015-10-19",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": -44.16,
+              "balance": 4767.6622,
+              "entry_ms": 1445274001617,
+              "exit_ms": 1445277455867,
+              "day_low": -44.16,
+              "equity_low": 4767.6622
+            },
+            {
+              "date": "2015-10-20",
+              "leg": "drive",
+              "lot": 0.24,
+              "pnl": 50.64,
+              "balance": 4818.3022,
+              "entry_ms": 1445361301153,
+              "exit_ms": 1445376601373,
+              "day_low": -21.168,
+              "equity_low": 4746.4942
+            },
+            {
+              "date": "2015-11-06",
+              "leg": "fade",
+              "lot": 0.11,
+              "pnl": -8.69,
+              "balance": 4809.6122,
+              "entry_ms": 1446831601077,
+              "exit_ms": 1446845401033,
+              "day_low": -22.638,
+              "equity_low": 4795.6642
+            },
+            {
+              "date": "2015-11-10",
+              "leg": "gold_afternoon_pullback",
+              "lot": 0.2,
+              "pnl": -43.5481,
+              "balance": 4766.0641,
+              "entry_ms": 1447192801023,
+              "exit_ms": 1447197922517,
+              "day_low": -43.5481,
+              "equity_low": 4766.0641
+            },
+            {
+              "date": "2015-11-24",
+              "leg": "fade",
+              "lot": 0.15,
+              "pnl": 19.2,
+              "balance": 4785.2641,
+              "entry_ms": 1448389801857,
+              "exit_ms": 1448400601307,
+              "day_low": -1.275,
+              "equity_low": 4764.7891
+            },
+            {
+              "date": "2015-12-09",
+              "leg": "drive",
+              "lot": 0.23,
+              "pnl": -41.331,
+              "balance": 4743.9331,
+              "entry_ms": 1449681301023,
+              "exit_ms": 1449685214747,
+              "day_low": -41.676,
+              "equity_low": 4743.5881
+            }
+          ],
+          "skipped": []
+        },
+        "fills_inside_nasdaq_gap": [],
+        "gold_commissions": 0.6569
+      }
+    }
+  },
+  "qualifies": false,
+  "provenance": {
+    "Q4-2015.json": "8114c2055da010ac06ba9a57bf05c67c046e3accd2aaa708b7a4ca225dccdba1",
+    "NEWS-2015Q4.csv": "27847cfa513c7b8bf22807468fce2fe64eb7c304384d35ce6a46ff77ef06be5f",
+    "PROTOCOL.md": "bf5810f816e8e0663b66dc0cee7f4497f614e0dcc0d92d31260e7e69db038aab",
+    "replay_pullback.py": "361495dbae1a2a0844ef1b53be150fc5aab956f48ff8f4ab9ef5d407ae996347",
+    "collect.py": "d7cabd0320440ac4deb3c7e5d62f8c2dc9b8519f488d5675782f02fbf1522ae1"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-27",
+  "symbol": "NDX100",
+  "account": "FundedNext Stellar Lite",
+  "status": "blocked_account_volume_specification",
+  "description": "FundedNext publishes an index contract multiplier of 10. The exact account's NDX100 minimum volume and volume step remain unverified.",
+  "published_contract_size": {
+    "units_per_lot": 10,
+    "source": "https://help.fundednext.com/en/articles/8020350-what-is-the-contract-size-of-the-instruments"
+  },
+  "account_minimum_lot": null,
+  "account_lot_step": null,
+  "verified_account_eligible_dates": null,
+  "verified_account_hurdle_usd": null,
+  "non_equivalent_export": {
+    "file": "TRILLZZ_OPUS100_spec_all_1795722238.csv",
+    "server": "MetaQuotes-Demo",
+    "symbol": "USTEC",
+    "units_per_lot": 1,
+    "minimum_lot": "0.10",
+    "lot_step": "0.10"
+  },
+  "signal_preflight": "ustec-yen-input-preflight.json",
+  "entry_evidence": "ustec-1030-1430-stop-payoff-audit.json",
+  "gross_entry_cap_usd": 4900,
+  "conditional_cases_only": [
+    {
+      "minimum_lot": "0.01",
+      "lot_step": "0.01",
+      "eligible_first_block": 79,
+      "eligible_second_block": 73,
+      "projected_opportunities_in_180_weekdays": 67,
+      "required_net_usd_per_opportunity": "5.970149253731343283582089552"
+    },
+    {
+      "minimum_lot": "0.10",
+      "eligible_first_block": 0,
+      "eligible_second_block": 0,
+      "projected_opportunities_in_180_weekdays": 0,
+      "required_net_usd_per_opportunity": null
+    }
+  ],
+  "needed_evidence": "Existing account-specific FundedNext NDX100 Specification or export showing contract size, minimum volume, volume step and server or account type. No account ID is needed.",
+  "directional_test_run": false,
+  "m80_touched": false,
+  "holdout_opened": false,
+  "live_trading": false
+}

@@ -1,0 +1,7 @@
+# Next copy-paste prompt
+
+Continue my EUR/USD MT5 research. Read cross-market-study/RESULTS.md and cross-market-study/PROTOCOL.md. Keep all earlier archives. The frozen US500 confirmation test stopped before outcomes at 83.2% paired coverage in 2025 and 42.56 stressed events per year, despite 68.7% matching.
+
+Before another cross-market return test, verify one documented historical S&P 500 source. Use a named broker CFD with complete bid/ask history or exchange-listed ES futures with explicit contract, roll and timestamp rules. Census all required formation windows and report source, provenance, missing periods and synchronized coverage by year. Require at least 90% overall and 85% in each year and keep November 2026 onward sealed. Do not splice sources within the test.
+
+If the data passes, preregister one distinct question: whether the index move alone predicts EUR/USD after matching on the prior EUR/USD move, including small moves. Freeze the direction, all thresholds, news and cost rules and the minimum 50 stressed eligible dates per year and 60% match rate. Run preflight before forward prices. If it fails, report the blocker and retain the outcomes sealed. If it passes, report gross/net returns, increment, excursions, clustered uncertainty and verdict. Preserve the original $12.50 planned risk and Stellar Lite gates for any later EA, and include the next copy-paste prompt.

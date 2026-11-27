@@ -1,0 +1,86 @@
+{
+  "trades": 194,
+  "win_rate": 0.28865979381443296,
+  "profitable_quick_strikes": 0,
+  "net_usd": -696.42,
+  "expectancy_usd": -3.5898,
+  "profit_factor": 0.4469,
+  "uninterrupted_equity_drawdown_usd": 698.94,
+  "worst_intraday_loss_usd": 12.54,
+  "challenge_weekday_starts_2_days": {
+    "starts": 299,
+    "phase1": {
+      "unfinished": 100,
+      "inactivity": 199
+    },
+    "phase2_conditional": {},
+    "phase2_standalone": {
+      "unfinished": 100,
+      "inactivity": 199
+    },
+    "joint": {
+      "unfinished": 100,
+      "inactivity": 199
+    },
+    "max_intraday_equity_drawdown_usd": 283.75,
+    "median_days_to_pass": null
+  },
+  "challenge_weekday_starts_5_days": {
+    "starts": 299,
+    "phase1": {
+      "unfinished": 100,
+      "inactivity": 199
+    },
+    "phase2_conditional": {},
+    "phase2_standalone": {
+      "unfinished": 100,
+      "inactivity": 199
+    },
+    "joint": {
+      "unfinished": 100,
+      "inactivity": 199
+    },
+    "max_intraday_equity_drawdown_usd": 283.75,
+    "median_days_to_pass": null
+  },
+  "challenge_block_bootstrap": {
+    "starts": 2000,
+    "phase1": {
+      "inactivity": 898,
+      "unfinished": 1100,
+      "internal_stop": 2
+    },
+    "phase2_conditional": {},
+    "phase2_standalone": {
+      "inactivity": 898,
+      "unfinished": 1100,
+      "internal_stop": 2
+    },
+    "joint": {
+      "inactivity": 898,
+      "unfinished": 1100,
+      "internal_stop": 2
+    },
+    "max_intraday_equity_drawdown_usd": 325.73,
+    "median_days_to_pass": null
+  },
+  "funded_130_weekday_starts": 349,
+  "funded_outcomes": {
+    "survived": 337,
+    "inactivity": 12
+  },
+  "funded_payout_median_usd": 0.0,
+  "funded_payout_p10_p90_usd": [
+    0.0,
+    0.71
+  ],
+  "funded_no_payout_count": 308,
+  "funded_median_profit_before_split_usd": -206.18,
+  "funded_max_drawdown_usd": 273.55,
+  "funded_scale_growth_screen_count": 0,
+  "start": "2025-01-01",
+  "end_exclusive": "2026-11-01",
+  "stress_proxy": true,
+  "round_trip_commission_usd_per_lot": 14,
+  "execution_disruptions": null
+}

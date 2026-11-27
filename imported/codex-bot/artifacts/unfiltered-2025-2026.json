@@ -1,0 +1,83 @@
+{
+  "trades": 267,
+  "win_rate": 0.33707865168539325,
+  "profitable_quick_strikes": 0,
+  "net_usd": -402.72,
+  "expectancy_usd": -1.5083,
+  "profit_factor": 0.7623,
+  "uninterrupted_equity_drawdown_usd": 502.08,
+  "worst_intraday_loss_usd": 12.54,
+  "challenge_weekday_starts_2_days": {
+    "starts": 299,
+    "phase1": {
+      "unfinished": 264,
+      "inactivity": 35
+    },
+    "phase2_conditional": {},
+    "phase2_standalone": {
+      "unfinished": 264,
+      "inactivity": 35
+    },
+    "joint": {
+      "unfinished": 264,
+      "inactivity": 35
+    },
+    "max_intraday_equity_drawdown_usd": 292.87,
+    "median_days_to_pass": null
+  },
+  "challenge_weekday_starts_5_days": {
+    "starts": 299,
+    "phase1": {
+      "unfinished": 264,
+      "inactivity": 35
+    },
+    "phase2_conditional": {},
+    "phase2_standalone": {
+      "unfinished": 264,
+      "inactivity": 35
+    },
+    "joint": {
+      "unfinished": 264,
+      "inactivity": 35
+    },
+    "max_intraday_equity_drawdown_usd": 292.87,
+    "median_days_to_pass": null
+  },
+  "challenge_block_bootstrap": {
+    "starts": 2000,
+    "phase1": {
+      "unfinished": 1627,
+      "inactivity": 373
+    },
+    "phase2_conditional": {},
+    "phase2_standalone": {
+      "unfinished": 1616,
+      "pass": 11,
+      "inactivity": 373
+    },
+    "joint": {
+      "unfinished": 1627,
+      "inactivity": 373
+    },
+    "max_intraday_equity_drawdown_usd": 364.23,
+    "median_days_to_pass": null
+  },
+  "funded_130_weekday_starts": 349,
+  "funded_outcomes": {
+    "survived": 349
+  },
+  "funded_payout_median_usd": 0.0,
+  "funded_payout_p10_p90_usd": [
+    0.0,
+    31.6
+  ],
+  "funded_no_payout_count": 176,
+  "funded_median_profit_before_split_usd": -135.46,
+  "funded_max_drawdown_usd": 263.51,
+  "funded_scale_growth_screen_count": 0,
+  "start": "2025-01-01",
+  "end_exclusive": "2026-11-01",
+  "stress_proxy": false,
+  "round_trip_commission_usd_per_lot": 7.0,
+  "execution_disruptions": null
+}

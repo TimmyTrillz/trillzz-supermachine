@@ -1,0 +1,2243 @@
+{
+  "cutoff": "1672441200000",
+  "prospective": false,
+  "primary_start": "2022-07-06",
+  "calendar_available": true,
+  "counts": {
+    "no_quotes": 2,
+    "incomplete_inputs": 2,
+    "signal": 25,
+    "no_signal": 97,
+    "exit_window_unobserved": 1
+  },
+  "checks": [
+    {
+      "date": "2022-07-01",
+      "status": "no_quotes"
+    },
+    {
+      "date": "2022-07-05",
+      "status": "no_quotes"
+    },
+    {
+      "date": "2022-07-06",
+      "status": "incomplete_inputs"
+    },
+    {
+      "date": "2022-07-07",
+      "status": "signal",
+      "side": 1,
+      "median_range": 34.400000000000546,
+      "previous_close": 11853.8,
+      "previous_session": "2022-07-06",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-07-08",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-11",
+      "status": "signal",
+      "side": -1,
+      "median_range": 38.600000000000364,
+      "previous_close": 12123.7,
+      "previous_session": "2022-07-08",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-07-12",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-13",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-14",
+      "status": "incomplete_inputs"
+    },
+    {
+      "date": "2022-07-15",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-18",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-19",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-20",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-21",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-22",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-25",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-07-26",
+      "status": "signal",
+      "side": -1,
+      "median_range": 44.599999999999454,
+      "previous_close": 12329.5,
+      "previous_session": "2022-07-25",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-07-27",
+      "status": "signal",
+      "side": 1,
+      "median_range": 27.849999999999454,
+      "previous_close": 12082.9,
+      "previous_session": "2022-07-26",
+      "news_blocked": true,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-07-28",
+      "status": "signal",
+      "side": -1,
+      "median_range": 59.94999999999982,
+      "previous_close": 12594.9,
+      "previous_session": "2022-07-27",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-07-29",
+      "status": "signal",
+      "side": 1,
+      "median_range": 46.70000000000073,
+      "previous_close": 12718.2,
+      "previous_session": "2022-07-28",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-08-01",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-02",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-03",
+      "status": "signal",
+      "side": 1,
+      "median_range": 39.75,
+      "previous_close": 12902.6,
+      "previous_session": "2022-08-02",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-08-04",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-05",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-08",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-09",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-10",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-11",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-12",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-15",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-16",
+      "status": "signal",
+      "side": -1,
+      "median_range": 31.100000000000364,
+      "previous_close": 13665.6,
+      "previous_session": "2022-08-15",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-08-17",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-18",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-19",
+      "status": "signal",
+      "side": -1,
+      "median_range": 30.800000000000182,
+      "previous_close": 13505.4,
+      "previous_session": "2022-08-18",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-08-22",
+      "status": "signal",
+      "side": -1,
+      "median_range": 29.0,
+      "previous_close": 13243.5,
+      "previous_session": "2022-08-19",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-08-23",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-24",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-25",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-26",
+      "status": "signal",
+      "side": -1,
+      "median_range": 61.99999999999909,
+      "previous_close": 13144.4,
+      "previous_session": "2022-08-25",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-08-29",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-30",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-08-31",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-01",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-02",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-06",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-07",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-08",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-09",
+      "status": "signal",
+      "side": 1,
+      "median_range": 44.149999999999636,
+      "previous_close": 12322.2,
+      "previous_session": "2022-09-08",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-09-12",
+      "status": "signal",
+      "side": 1,
+      "median_range": 22.850000000000364,
+      "previous_close": 12587.4,
+      "previous_session": "2022-09-09",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-09-13",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-14",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-15",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-16",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-19",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-20",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-21",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-22",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-23",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-26",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-27",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-28",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-09-29",
+      "status": "signal",
+      "side": -1,
+      "median_range": 47.400000000000546,
+      "previous_close": 11489.6,
+      "previous_session": "2022-09-28",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-09-30",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-03",
+      "status": "signal",
+      "side": 1,
+      "median_range": 47.600000000000364,
+      "previous_close": 10972.3,
+      "previous_session": "2022-09-30",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-10-04",
+      "status": "signal",
+      "side": 1,
+      "median_range": 37.599999999999454,
+      "previous_close": 11230.7,
+      "previous_session": "2022-10-03",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-10-05",
+      "status": "signal",
+      "side": -1,
+      "median_range": 45.149999999999636,
+      "previous_close": 11580.9,
+      "previous_session": "2022-10-04",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-10-06",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-07",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-10",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-11",
+      "status": "signal",
+      "side": -1,
+      "median_range": 35.350000000000364,
+      "previous_close": 10927.2,
+      "previous_session": "2022-10-10",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-10-12",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-13",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-14",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-17",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-18",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-19",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-20",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-21",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-24",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-25",
+      "status": "signal",
+      "side": 1,
+      "median_range": 40.0,
+      "previous_close": 11435.7,
+      "previous_session": "2022-10-24",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-10-26",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-27",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-28",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-10-31",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-01",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-02",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-03",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-04",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-07",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-08",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-09",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-10",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-11",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-14",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-15",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-16",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-17",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-18",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-21",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-22",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-23",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-25",
+      "status": "exit_window_unobserved"
+    },
+    {
+      "date": "2022-11-28",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-29",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-11-30",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-01",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-02",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-05",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-06",
+      "status": "signal",
+      "side": -1,
+      "median_range": 33.350000000000364,
+      "previous_close": 11788.1,
+      "previous_session": "2022-12-05",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-12-07",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-08",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-09",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-12",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-13",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-14",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-15",
+      "status": "signal",
+      "side": -1,
+      "median_range": 44.599999999999454,
+      "previous_close": 11739.3,
+      "previous_session": "2022-12-14",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-12-16",
+      "status": "signal",
+      "side": -1,
+      "median_range": 48.850000000000364,
+      "previous_close": 11357.7,
+      "previous_session": "2022-12-15",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-12-19",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-20",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-21",
+      "status": "signal",
+      "side": 1,
+      "median_range": 22.800000000000182,
+      "previous_close": 11074.2,
+      "previous_session": "2022-12-20",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-12-22",
+      "status": "signal",
+      "side": -1,
+      "median_range": 32.99999999999909,
+      "previous_close": 11234.4,
+      "previous_session": "2022-12-21",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-12-23",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-27",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-28",
+      "status": "no_signal"
+    },
+    {
+      "date": "2022-12-29",
+      "status": "signal",
+      "side": 1,
+      "median_range": 32.69999999999891,
+      "previous_close": 10679.7,
+      "previous_session": "2022-12-28",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2022-12-30",
+      "status": "no_signal"
+    }
+  ],
+  "quotes": 8910891,
+  "sources": [
+    {
+      "file": "202207.tkc",
+      "symbol": "USTEC",
+      "sha256": "f90a604f2e771d960f3699c804f75a6bbd38865da9b369120be18236dd5ff726",
+      "blocks": 18,
+      "raw_records": 2281645,
+      "sessions": 18
+    },
+    {
+      "file": "202208.tkc",
+      "symbol": "USTEC",
+      "sha256": "92b9e540c64c8641397b3131d4a84b2f0d85d891b194c016caf39e16d03ba82c",
+      "blocks": 23,
+      "raw_records": 2740139,
+      "sessions": 23
+    },
+    {
+      "file": "202209.tkc",
+      "symbol": "USTEC",
+      "sha256": "cc708e583007111a2634b758c1284f753102acf2b78c0429dc5c39e11ed85e44",
+      "blocks": 22,
+      "raw_records": 2993223,
+      "sessions": 21
+    },
+    {
+      "file": "202210.tkc",
+      "symbol": "USTEC",
+      "sha256": "e4b71520dc4a8d1eb3f2d911ef6e9a92455f53979479ec7c5012bcdc29cda54d",
+      "blocks": 21,
+      "raw_records": 3112760,
+      "sessions": 21
+    },
+    {
+      "file": "202211.tkc",
+      "symbol": "USTEC",
+      "sha256": "803c92a686786e5745b313d48539a8e1b66a845689b6174c0d4a5799cadfc958",
+      "blocks": 22,
+      "raw_records": 2743710,
+      "sessions": 21
+    },
+    {
+      "file": "202212.tkc",
+      "symbol": "USTEC",
+      "sha256": "2caf8c41759e451561c931e741d95df2e7de5707ee8fd683917030617cf64c4b",
+      "blocks": 21,
+      "raw_records": 2506797,
+      "sessions": 21
+    }
+  ],
+  "rules": {
+    "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+    "score.py": "2a2a026f41e573263bc893cbb203edc593c95e4b57624fd4e3e57c4d844cdb58",
+    "tkc.py": "66b4294051d4c766574b763e339cc75e798b104ed292952b2f3be8c1ed20e664"
+  },
+  "sensitivity": [
+    {
+      "variant": "without_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 906.93,
+      "eligible_at_50": 25,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5118.84,
+        "net": 118.84,
+        "lowest_equity": 4978.76,
+        "worst_intraday_pnl": -43.92,
+        "trades": [
+          {
+            "date": "2022-07-07",
+            "lot": 0.09,
+            "pnl": 91.9512,
+            "balance": 5091.9512,
+            "low": -21.24
+          },
+          {
+            "date": "2022-07-11",
+            "lot": 0.08,
+            "pnl": -42.56,
+            "balance": 5049.3912,
+            "low": -42.56
+          },
+          {
+            "date": "2022-07-26",
+            "lot": 0.07,
+            "pnl": 64.05,
+            "balance": 5113.4412,
+            "low": -13.23
+          },
+          {
+            "date": "2022-07-27",
+            "lot": 0.1,
+            "pnl": 44.6,
+            "balance": 5158.0412,
+            "low": -23.2
+          },
+          {
+            "date": "2022-07-28",
+            "lot": 0.05,
+            "pnl": -40.75,
+            "balance": 5117.2912,
+            "low": -40.75
+          },
+          {
+            "date": "2022-07-29",
+            "lot": 0.06,
+            "pnl": -38.04,
+            "balance": 5079.2512,
+            "low": -38.04
+          },
+          {
+            "date": "2022-08-03",
+            "lot": 0.08,
+            "pnl": -43.92,
+            "balance": 5035.3312,
+            "low": -43.92
+          },
+          {
+            "date": "2022-08-16",
+            "lot": 0.09,
+            "pnl": -37.26,
+            "balance": 4998.0712,
+            "low": -37.8
+          },
+          {
+            "date": "2022-08-19",
+            "lot": 0.09,
+            "pnl": 29.79,
+            "balance": 5027.8612,
+            "low": -15.48
+          },
+          {
+            "date": "2022-08-22",
+            "lot": 0.09,
+            "pnl": 51.39,
+            "balance": 5079.2512,
+            "low": -25.2
+          },
+          {
+            "date": "2022-08-26",
+            "lot": 0.05,
+            "pnl": 92.07,
+            "balance": 5171.3212,
+            "low": -0.6
+          },
+          {
+            "date": "2022-09-09",
+            "lot": 0.07,
+            "pnl": 47.88,
+            "balance": 5219.2012,
+            "low": -12.25
+          },
+          {
+            "date": "2022-09-12",
+            "lot": 0.09,
+            "pnl": -28.17,
+            "balance": 5191.0312,
+            "low": -28.17
+          },
+          {
+            "date": "2022-09-29",
+            "lot": 0.06,
+            "pnl": -39.18,
+            "balance": 5151.8512,
+            "low": -39.18
+          },
+          {
+            "date": "2022-10-03",
+            "lot": 0.06,
+            "pnl": 68.28,
+            "balance": 5220.1312,
+            "low": -29.7
+          },
+          {
+            "date": "2022-10-04",
+            "lot": 0.08,
+            "pnl": -42.16,
+            "balance": 5177.9712,
+            "low": -42.16
+          },
+          {
+            "date": "2022-10-05",
+            "lot": 0.07,
+            "pnl": -42.49,
+            "balance": 5135.4812,
+            "low": -42.84
+          },
+          {
+            "date": "2022-10-11",
+            "lot": 0.09,
+            "pnl": -43.92,
+            "balance": 5091.5612,
+            "low": -43.92
+          },
+          {
+            "date": "2022-10-25",
+            "lot": 0.08,
+            "pnl": 27.28,
+            "balance": 5118.8412,
+            "low": -35.76
+          }
+        ]
+      }
+    },
+    {
+      "variant": "without_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 119.09,
+      "eligible_at_50": 2,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5044.6,
+        "net": 44.6,
+        "lowest_equity": 4976.8,
+        "worst_intraday_pnl": -23.2,
+        "trades": [
+          {
+            "date": "2022-07-27",
+            "lot": 0.1,
+            "pnl": 44.6,
+            "balance": 5044.6,
+            "low": -23.2
+          }
+        ]
+      }
+    },
+    {
+      "variant": "without_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 895.53,
+      "eligible_at_50": 25,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5108.01,
+        "net": 108.01,
+        "lowest_equity": 4971.46,
+        "worst_intraday_pnl": -45.52,
+        "trades": [
+          {
+            "date": "2022-07-07",
+            "lot": 0.09,
+            "pnl": 91.9512,
+            "balance": 5091.9512,
+            "low": -23.31
+          },
+          {
+            "date": "2022-07-11",
+            "lot": 0.08,
+            "pnl": -45.52,
+            "balance": 5046.4312,
+            "low": -45.52
+          },
+          {
+            "date": "2022-07-26",
+            "lot": 0.07,
+            "pnl": 63.21,
+            "balance": 5109.6412,
+            "low": -14.14
+          },
+          {
+            "date": "2022-07-27",
+            "lot": 0.1,
+            "pnl": 41.5,
+            "balance": 5151.1412,
+            "low": -24.4
+          },
+          {
+            "date": "2022-07-28",
+            "lot": 0.05,
+            "pnl": -40.75,
+            "balance": 5110.3912,
+            "low": -40.75
+          },
+          {
+            "date": "2022-07-29",
+            "lot": 0.06,
+            "pnl": -37.68,
+            "balance": 5072.7112,
+            "low": -37.86
+          },
+          {
+            "date": "2022-08-03",
+            "lot": 0.08,
+            "pnl": -44.64,
+            "balance": 5028.0712,
+            "low": -44.64
+          },
+          {
+            "date": "2022-08-16",
+            "lot": 0.09,
+            "pnl": -39.06,
+            "balance": 4989.0112,
+            "low": -39.06
+          },
+          {
+            "date": "2022-08-19",
+            "lot": 0.09,
+            "pnl": 28.44,
+            "balance": 5017.4512,
+            "low": -17.55
+          },
+          {
+            "date": "2022-08-22",
+            "lot": 0.09,
+            "pnl": 50.67,
+            "balance": 5068.1212,
+            "low": -25.2
+          },
+          {
+            "date": "2022-08-26",
+            "lot": 0.05,
+            "pnl": 92.07,
+            "balance": 5160.1912,
+            "low": -1.85
+          },
+          {
+            "date": "2022-09-09",
+            "lot": 0.07,
+            "pnl": 46.9,
+            "balance": 5207.0912,
+            "low": -12.53
+          },
+          {
+            "date": "2022-09-12",
+            "lot": 0.09,
+            "pnl": -28.08,
+            "balance": 5179.0112,
+            "low": -28.08
+          },
+          {
+            "date": "2022-09-29",
+            "lot": 0.06,
+            "pnl": -38.58,
+            "balance": 5140.4312,
+            "low": -39.06
+          },
+          {
+            "date": "2022-10-03",
+            "lot": 0.06,
+            "pnl": 65.64,
+            "balance": 5206.0712,
+            "low": -32.52
+          },
+          {
+            "date": "2022-10-04",
+            "lot": 0.08,
+            "pnl": -40.64,
+            "balance": 5165.4312,
+            "low": -40.8
+          },
+          {
+            "date": "2022-10-05",
+            "lot": 0.07,
+            "pnl": -40.95,
+            "balance": 5124.4812,
+            "low": -42.84
+          },
+          {
+            "date": "2022-10-11",
+            "lot": 0.09,
+            "pnl": -43.83,
+            "balance": 5080.6512,
+            "low": -44.1
+          },
+          {
+            "date": "2022-10-25",
+            "lot": 0.08,
+            "pnl": 27.36,
+            "balance": 5108.0112,
+            "low": -35.36
+          }
+        ]
+      }
+    },
+    {
+      "variant": "without_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 115.99,
+      "eligible_at_50": 2,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5041.5,
+        "net": 41.5,
+        "lowest_equity": 4975.6,
+        "worst_intraday_pnl": -24.4,
+        "trades": [
+          {
+            "date": "2022-07-27",
+            "lot": 0.1,
+            "pnl": 41.5,
+            "balance": 5041.5,
+            "low": -24.4
+          }
+        ]
+      }
+    }
+  ],
+  "exact": [
+    {
+      "variant": "original_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 862.33,
+      "eligible_at_50": 24,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5074.24,
+        "net": 74.24,
+        "lowest_equity": 4937.99,
+        "worst_intraday_pnl": -43.92,
+        "trades": [
+          {
+            "date": "2022-07-07",
+            "lot": 0.09,
+            "pnl": 91.9512,
+            "balance": 5091.9512,
+            "low": -21.24
+          },
+          {
+            "date": "2022-07-11",
+            "lot": 0.08,
+            "pnl": -42.56,
+            "balance": 5049.3912,
+            "low": -42.56
+          },
+          {
+            "date": "2022-07-26",
+            "lot": 0.07,
+            "pnl": 64.05,
+            "balance": 5113.4412,
+            "low": -13.23
+          },
+          {
+            "date": "2022-07-28",
+            "lot": 0.05,
+            "pnl": -40.75,
+            "balance": 5072.6912,
+            "low": -40.75
+          },
+          {
+            "date": "2022-07-29",
+            "lot": 0.06,
+            "pnl": -38.04,
+            "balance": 5034.6512,
+            "low": -38.04
+          },
+          {
+            "date": "2022-08-03",
+            "lot": 0.08,
+            "pnl": -43.92,
+            "balance": 4990.7312,
+            "low": -43.92
+          },
+          {
+            "date": "2022-08-16",
+            "lot": 0.09,
+            "pnl": -37.26,
+            "balance": 4953.4712,
+            "low": -37.8
+          },
+          {
+            "date": "2022-08-19",
+            "lot": 0.09,
+            "pnl": 29.79,
+            "balance": 4983.2612,
+            "low": -15.48
+          },
+          {
+            "date": "2022-08-22",
+            "lot": 0.09,
+            "pnl": 51.39,
+            "balance": 5034.6512,
+            "low": -25.2
+          },
+          {
+            "date": "2022-08-26",
+            "lot": 0.05,
+            "pnl": 92.07,
+            "balance": 5126.7212,
+            "low": -0.6
+          },
+          {
+            "date": "2022-09-09",
+            "lot": 0.07,
+            "pnl": 47.88,
+            "balance": 5174.6012,
+            "low": -12.25
+          },
+          {
+            "date": "2022-09-12",
+            "lot": 0.09,
+            "pnl": -28.17,
+            "balance": 5146.4312,
+            "low": -28.17
+          },
+          {
+            "date": "2022-09-29",
+            "lot": 0.06,
+            "pnl": -39.18,
+            "balance": 5107.2512,
+            "low": -39.18
+          },
+          {
+            "date": "2022-10-03",
+            "lot": 0.06,
+            "pnl": 68.28,
+            "balance": 5175.5312,
+            "low": -29.7
+          },
+          {
+            "date": "2022-10-04",
+            "lot": 0.08,
+            "pnl": -42.16,
+            "balance": 5133.3712,
+            "low": -42.16
+          },
+          {
+            "date": "2022-10-05",
+            "lot": 0.07,
+            "pnl": -42.49,
+            "balance": 5090.8812,
+            "low": -42.84
+          },
+          {
+            "date": "2022-10-11",
+            "lot": 0.09,
+            "pnl": -43.92,
+            "balance": 5046.9612,
+            "low": -43.92
+          },
+          {
+            "date": "2022-10-25",
+            "lot": 0.08,
+            "pnl": 27.28,
+            "balance": 5074.2412,
+            "low": -35.76
+          }
+        ]
+      }
+    },
+    {
+      "variant": "original_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 74.49,
+      "eligible_at_50": 1,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5000.0,
+        "net": 0.0,
+        "lowest_equity": 5000.0,
+        "worst_intraday_pnl": 0.0,
+        "trades": []
+      }
+    },
+    {
+      "variant": "original_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 854.03,
+      "eligible_at_50": 24,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5066.51,
+        "net": 66.51,
+        "lowest_equity": 4929.96,
+        "worst_intraday_pnl": -45.52,
+        "trades": [
+          {
+            "date": "2022-07-07",
+            "lot": 0.09,
+            "pnl": 91.9512,
+            "balance": 5091.9512,
+            "low": -23.31
+          },
+          {
+            "date": "2022-07-11",
+            "lot": 0.08,
+            "pnl": -45.52,
+            "balance": 5046.4312,
+            "low": -45.52
+          },
+          {
+            "date": "2022-07-26",
+            "lot": 0.07,
+            "pnl": 63.21,
+            "balance": 5109.6412,
+            "low": -14.14
+          },
+          {
+            "date": "2022-07-28",
+            "lot": 0.05,
+            "pnl": -40.75,
+            "balance": 5068.8912,
+            "low": -40.75
+          },
+          {
+            "date": "2022-07-29",
+            "lot": 0.06,
+            "pnl": -37.68,
+            "balance": 5031.2112,
+            "low": -37.86
+          },
+          {
+            "date": "2022-08-03",
+            "lot": 0.08,
+            "pnl": -44.64,
+            "balance": 4986.5712,
+            "low": -44.64
+          },
+          {
+            "date": "2022-08-16",
+            "lot": 0.09,
+            "pnl": -39.06,
+            "balance": 4947.5112,
+            "low": -39.06
+          },
+          {
+            "date": "2022-08-19",
+            "lot": 0.09,
+            "pnl": 28.44,
+            "balance": 4975.9512,
+            "low": -17.55
+          },
+          {
+            "date": "2022-08-22",
+            "lot": 0.09,
+            "pnl": 50.67,
+            "balance": 5026.6212,
+            "low": -25.2
+          },
+          {
+            "date": "2022-08-26",
+            "lot": 0.05,
+            "pnl": 92.07,
+            "balance": 5118.6912,
+            "low": -1.85
+          },
+          {
+            "date": "2022-09-09",
+            "lot": 0.07,
+            "pnl": 46.9,
+            "balance": 5165.5912,
+            "low": -12.53
+          },
+          {
+            "date": "2022-09-12",
+            "lot": 0.09,
+            "pnl": -28.08,
+            "balance": 5137.5112,
+            "low": -28.08
+          },
+          {
+            "date": "2022-09-29",
+            "lot": 0.06,
+            "pnl": -38.58,
+            "balance": 5098.9312,
+            "low": -39.06
+          },
+          {
+            "date": "2022-10-03",
+            "lot": 0.06,
+            "pnl": 65.64,
+            "balance": 5164.5712,
+            "low": -32.52
+          },
+          {
+            "date": "2022-10-04",
+            "lot": 0.08,
+            "pnl": -40.64,
+            "balance": 5123.9312,
+            "low": -40.8
+          },
+          {
+            "date": "2022-10-05",
+            "lot": 0.07,
+            "pnl": -40.95,
+            "balance": 5082.9812,
+            "low": -42.84
+          },
+          {
+            "date": "2022-10-11",
+            "lot": 0.09,
+            "pnl": -43.83,
+            "balance": 5039.1512,
+            "low": -44.1
+          },
+          {
+            "date": "2022-10-25",
+            "lot": 0.08,
+            "pnl": 27.36,
+            "balance": 5066.5112,
+            "low": -35.36
+          }
+        ]
+      }
+    },
+    {
+      "variant": "original_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 74.49,
+      "eligible_at_50": 1,
+      "starts": 125,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "inactivity",
+        "end_balance": 5000.0,
+        "net": 0.0,
+        "lowest_equity": 5000.0,
+        "worst_intraday_pnl": 0.0,
+        "trades": []
+      }
+    }
+  ],
+  "trades_before_calendar": [
+    {
+      "date": "2022-07-07",
+      "mode": "base",
+      "pnl": 1021.6800000000162,
+      "low": -236.00000000000364,
+      "risk": 534.1280000000082,
+      "margin_per_lot": 12005.1,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1657215000407,
+      "exit_ms": 1657228389791,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-07-07",
+      "mode": "stress",
+      "pnl": 1021.6800000000162,
+      "low": -259.00000000001455,
+      "risk": 534.1280000000082,
+      "margin_per_lot": 12007.400000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1657215001012,
+      "exit_ms": 1657229091693,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-07-11",
+      "mode": "base",
+      "pnl": -532.0000000000182,
+      "low": -532.0000000000182,
+      "risk": 597.6320000000055,
+      "margin_per_lot": 11887.099999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1657560600286,
+      "exit_ms": 1657561265586,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-07-11",
+      "mode": "stress",
+      "pnl": -569.0000000000073,
+      "low": -569.0000000000073,
+      "risk": 597.6320000000055,
+      "margin_per_lot": 11884.8,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1657560601178,
+      "exit_ms": 1657561265880,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-07-26",
+      "mode": "base",
+      "pnl": 914.9999999999891,
+      "low": -189.00000000001455,
+      "risk": 688.3519999999918,
+      "margin_per_lot": 12160.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1658856600312,
+      "exit_ms": 1658871000800,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-07-26",
+      "mode": "stress",
+      "pnl": 903.0,
+      "low": -202.00000000000728,
+      "risk": 688.3519999999918,
+      "margin_per_lot": 12159.4,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1658856601308,
+      "exit_ms": 1658871001101,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-07-27",
+      "mode": "base",
+      "pnl": 445.9999999999927,
+      "low": -232.00000000000728,
+      "risk": 435.09199999999174,
+      "margin_per_lot": 12386.800000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1658943000327,
+      "exit_ms": 1658957400305,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-07-27",
+      "mode": "stress",
+      "pnl": 415.0000000000073,
+      "low": -243.99999999999636,
+      "risk": 435.09199999999174,
+      "margin_per_lot": 12388.0,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1658943001132,
+      "exit_ms": 1658957401210,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-07-28",
+      "mode": "base",
+      "pnl": -815.0000000000109,
+      "low": -815.0000000000109,
+      "risk": 920.4439999999975,
+      "margin_per_lot": 12451.3,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1659029400402,
+      "exit_ms": 1659030784179,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-07-28",
+      "mode": "stress",
+      "pnl": -815.0000000000109,
+      "low": -815.0000000000109,
+      "risk": 920.4439999999975,
+      "margin_per_lot": 12451.4,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1659029401107,
+      "exit_ms": 1659030784976,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-07-29",
+      "mode": "base",
+      "pnl": -634.0000000000073,
+      "low": -634.0000000000073,
+      "risk": 720.1040000000112,
+      "margin_per_lot": 12894.800000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1659115800407,
+      "exit_ms": 1659117776190,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-07-29",
+      "mode": "stress",
+      "pnl": -628.0000000000218,
+      "low": -631.0000000000218,
+      "risk": 720.1040000000112,
+      "margin_per_lot": 12896.400000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1659115801005,
+      "exit_ms": 1659117604689,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-08-03",
+      "mode": "base",
+      "pnl": -549.0000000000073,
+      "low": -549.0000000000073,
+      "risk": 615.02,
+      "margin_per_lot": 13111.3,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1659547800297,
+      "exit_ms": 1659548154802,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-08-03",
+      "mode": "stress",
+      "pnl": -558.0000000000036,
+      "low": -558.0000000000036,
+      "risk": 615.02,
+      "margin_per_lot": 13108.7,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1659547801301,
+      "exit_ms": 1659548156602,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-08-16",
+      "mode": "base",
+      "pnl": -414.0000000000073,
+      "low": -420.0000000000182,
+      "risk": 484.23200000000554,
+      "margin_per_lot": 13547.6,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1660671000473,
+      "exit_ms": 1660673752869,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-08-16",
+      "mode": "stress",
+      "pnl": -434.0000000000073,
+      "low": -434.0000000000073,
+      "risk": 484.23200000000554,
+      "margin_per_lot": 13546.2,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1660671001271,
+      "exit_ms": 1660673751465,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-08-19",
+      "mode": "base",
+      "pnl": 330.9999999999927,
+      "low": -172.00000000000728,
+      "risk": 479.69600000000275,
+      "margin_per_lot": 13276.6,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1660930200388,
+      "exit_ms": 1660944600376,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-08-19",
+      "mode": "stress",
+      "pnl": 315.9999999999927,
+      "low": -195.0,
+      "risk": 479.69600000000275,
+      "margin_per_lot": 13274.3,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1660930201179,
+      "exit_ms": 1660944601578,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-08-22",
+      "mode": "base",
+      "pnl": 570.9999999999927,
+      "low": -280.0000000000182,
+      "risk": 452.48,
+      "margin_per_lot": 12961.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1661189400395,
+      "exit_ms": 1661203800690,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-08-22",
+      "mode": "stress",
+      "pnl": 562.9999999999818,
+      "low": -280.0000000000182,
+      "risk": 452.48,
+      "margin_per_lot": 12961.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1661189401090,
+      "exit_ms": 1661203801287,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-08-26",
+      "mode": "base",
+      "pnl": 1841.3999999999735,
+      "low": -12.000000000007276,
+      "risk": 951.4399999999864,
+      "margin_per_lot": 12968.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1661535000392,
+      "exit_ms": 1661538019686,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-08-26",
+      "mode": "stress",
+      "pnl": 1841.3999999999735,
+      "low": -37.000000000007276,
+      "risk": 951.4399999999864,
+      "margin_per_lot": 12958.599999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1661535001290,
+      "exit_ms": 1661538082582,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-09-09",
+      "mode": "base",
+      "pnl": 683.9999999999854,
+      "low": -175.0000000000182,
+      "risk": 681.5479999999945,
+      "margin_per_lot": 12525.400000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1662744600360,
+      "exit_ms": 1662759000260,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-09-09",
+      "mode": "stress",
+      "pnl": 669.9999999999891,
+      "low": -179.00000000001455,
+      "risk": 681.5479999999945,
+      "margin_per_lot": 12525.800000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1662744601250,
+      "exit_ms": 1662759001759,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-09-12",
+      "mode": "base",
+      "pnl": -313.0000000000218,
+      "low": -313.0000000000218,
+      "risk": 359.49200000000553,
+      "margin_per_lot": 12738.900000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1663003800530,
+      "exit_ms": 1663004581133,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-09-12",
+      "mode": "stress",
+      "pnl": -312.0,
+      "low": -312.0,
+      "risk": 359.49200000000553,
+      "margin_per_lot": 12740.1,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1663003801032,
+      "exit_ms": 1663004558231,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-09-29",
+      "mode": "base",
+      "pnl": -653.0000000000218,
+      "low": -653.0000000000218,
+      "risk": 730.6880000000083,
+      "margin_per_lot": 11133.099999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1664472600358,
+      "exit_ms": 1664477553072,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-09-29",
+      "mode": "stress",
+      "pnl": -643.0000000000218,
+      "low": -651.0000000000218,
+      "risk": 730.6880000000083,
+      "margin_per_lot": 11129.099999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1664472601156,
+      "exit_ms": 1664477501975,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-03",
+      "mode": "base",
+      "pnl": 1137.9999999999818,
+      "low": -495.0000000000182,
+      "risk": 733.7120000000056,
+      "margin_per_lot": 11150.900000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1664818200324,
+      "exit_ms": 1664832600328,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-10-03",
+      "mode": "stress",
+      "pnl": 1094.0000000000036,
+      "low": -542.0000000000073,
+      "risk": 733.7120000000056,
+      "margin_per_lot": 11155.6,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1664818201331,
+      "exit_ms": 1664832601023,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-10-04",
+      "mode": "base",
+      "pnl": -527.0000000000182,
+      "low": -527.0000000000182,
+      "risk": 582.5119999999918,
+      "margin_per_lot": 11562.400000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1664904600431,
+      "exit_ms": 1664914017415,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-04",
+      "mode": "stress",
+      "pnl": -508.00000000000364,
+      "low": -510.0,
+      "risk": 582.5119999999918,
+      "margin_per_lot": 11564.7,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1664904601028,
+      "exit_ms": 1664914013012,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-05",
+      "mode": "base",
+      "pnl": -607.0,
+      "low": -612.0000000000073,
+      "risk": 696.6679999999945,
+      "margin_per_lot": 11319.4,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1664991000425,
+      "exit_ms": 1664994981330,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-05",
+      "mode": "stress",
+      "pnl": -585.0000000000109,
+      "low": -612.0000000000073,
+      "risk": 696.6679999999945,
+      "margin_per_lot": 11317.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1664991001125,
+      "exit_ms": 1664994969931,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-11",
+      "mode": "base",
+      "pnl": -488.00000000000364,
+      "low": -488.00000000000364,
+      "risk": 548.4920000000055,
+      "margin_per_lot": 10771.199999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1665509400326,
+      "exit_ms": 1665510012220,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-11",
+      "mode": "stress",
+      "pnl": -487.0,
+      "low": -490.0,
+      "risk": 548.4920000000055,
+      "margin_per_lot": 10770.8,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1665509401121,
+      "exit_ms": 1665510013222,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2022-10-25",
+      "mode": "base",
+      "pnl": 340.9999999999927,
+      "low": -447.0000000000073,
+      "risk": 618.8,
+      "margin_per_lot": 11604.2,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1666719000357,
+      "exit_ms": 1666733400530,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-10-25",
+      "mode": "stress",
+      "pnl": 341.99999999999636,
+      "low": -442.0000000000073,
+      "risk": 618.8,
+      "margin_per_lot": 11603.7,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1666719001558,
+      "exit_ms": 1666733401227,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-12-06",
+      "mode": "base",
+      "pnl": 990.4950000000109,
+      "low": -180.0,
+      "risk": 518.2520000000055,
+      "margin_per_lot": 11613.0,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1670347800645,
+      "exit_ms": 1670362040343,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-12-06",
+      "mode": "stress",
+      "pnl": 990.4950000000109,
+      "low": -168.0000000000109,
+      "risk": 518.2520000000055,
+      "margin_per_lot": 11614.199999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1670347801144,
+      "exit_ms": 1670361939548,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-12-15",
+      "mode": "base",
+      "pnl": 1110.9999999999927,
+      "low": -279.00000000001455,
+      "risk": 688.3519999999918,
+      "margin_per_lot": 11427.599999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1671125400294,
+      "exit_ms": 1671139800503,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-12-15",
+      "mode": "stress",
+      "pnl": 1070.0000000000073,
+      "low": -315.0,
+      "risk": 688.3519999999918,
+      "margin_per_lot": 11424.0,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1671125401301,
+      "exit_ms": 1671139801816,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-12-16",
+      "mode": "base",
+      "pnl": 386.99999999999636,
+      "low": -266.00000000000364,
+      "risk": 752.6120000000058,
+      "margin_per_lot": 11230.5,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1671211800344,
+      "exit_ms": 1671226200402,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-12-16",
+      "mode": "stress",
+      "pnl": 400.9999999999927,
+      "low": -264.00000000001455,
+      "risk": 752.6120000000058,
+      "margin_per_lot": 11230.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1671211801050,
+      "exit_ms": 1671226201402,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-12-21",
+      "mode": "base",
+      "pnl": 677.1600000000055,
+      "low": -99.00000000001455,
+      "risk": 358.73600000000283,
+      "margin_per_lot": 11190.400000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1671643800251,
+      "exit_ms": 1671645689437,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-12-21",
+      "mode": "stress",
+      "pnl": 677.1600000000055,
+      "low": -123.00000000001091,
+      "risk": 358.73600000000283,
+      "margin_per_lot": 11192.800000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1671643801059,
+      "exit_ms": 1671645705028,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-12-22",
+      "mode": "base",
+      "pnl": 980.0999999999732,
+      "low": -140.0,
+      "risk": 512.9599999999863,
+      "margin_per_lot": 10923.5,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1671730200329,
+      "exit_ms": 1671737850884,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-12-22",
+      "mode": "stress",
+      "pnl": 980.0999999999732,
+      "low": -138.0000000000109,
+      "risk": 512.9599999999863,
+      "margin_per_lot": 10923.699999999999,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": -1,
+      "entry_ms": 1671730201151,
+      "exit_ms": 1671737851083,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2022-12-29",
+      "mode": "base",
+      "pnl": 409.00000000000364,
+      "low": -18.000000000010914,
+      "risk": 508.42399999998355,
+      "margin_per_lot": 10906.6,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1672335000722,
+      "exit_ms": 1672349400286,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2022-12-29",
+      "mode": "stress",
+      "pnl": 410.9999999999927,
+      "low": -20.00000000001819,
+      "risk": 508.42399999998355,
+      "margin_per_lot": 10906.800000000001,
+      "fee": 0.0,
+      "spread": 1.0,
+      "side": 1,
+      "entry_ms": 1672335001017,
+      "exit_ms": 1672349401191,
+      "quick": false,
+      "reason": "time"
+    }
+  ],
+  "calendar_sha256": "c1e03798d3ce6575b1aaec014d60d60605347511ed623a83eca45397f85862f8"
+}

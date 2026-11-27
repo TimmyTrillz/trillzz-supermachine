@@ -1,0 +1,313 @@
+{
+  "calendar_opportunities": 961,
+  "dev_cutoff_exclusive": "2026-11-01",
+  "primary_horizon": 30,
+  "shared_event_dates": 239,
+  "scenarios": {
+    "baseline": {
+      "event_status_counts": {
+        "eligible": 261,
+        "entry_quote_missing": 2
+      },
+      "preflight": {
+        "event_entries": 261,
+        "control_entries": 486,
+        "pairs": 220,
+        "match_rate": 0.842911877394636,
+        "annualized_event_entries": 68.14030914939242,
+        "events_by_year": {
+          "2023": 62,
+          "2024": 77,
+          "2025": 72,
+          "2026": 50
+        },
+        "small_move_events": 50,
+        "small_move_pairs": 48
+      },
+      "all_eligible_events": {
+        "n": 261,
+        "signed_mid_pips": 0.20115,
+        "gross_pips": -0.11418,
+        "net_pips": -1.51418,
+        "mfe_pips": 4.0,
+        "mae_pips": 4.3
+      },
+      "eligible_controls": 219,
+      "all_event_quarters": 16,
+      "all_event_net_ci": [
+        -2.5396,
+        -0.4429
+      ],
+      "intact_pairs": 219,
+      "intact_match_rate": 0.8390804597701149,
+      "matched_event": {
+        "n": 219,
+        "signed_mid_pips": -0.37534,
+        "gross_pips": -0.7,
+        "net_pips": -2.1,
+        "mfe_pips": 3.8,
+        "mae_pips": 4.3
+      },
+      "matched_control": {
+        "n": 219,
+        "signed_mid_pips": 0.55251,
+        "gross_pips": 0.25114,
+        "net_pips": -1.14886,
+        "mfe_pips": 3.9,
+        "mae_pips": 4.8
+      },
+      "mean_paired_net_increment_pips": -0.95114,
+      "matched_quarter_clusters": 16,
+      "matched_ci": {
+        "event_net": [
+          -3.0856,
+          -1.1465
+        ],
+        "net_difference": [
+          -2.3429,
+          0.5321
+        ]
+      },
+      "same_date_pairs": 0,
+      "mean_absolute_formation_gap_pips": 0.39292237442922373,
+      "overlapping_hold_windows": 0,
+      "annualized_events": 68.14030914939242,
+      "years_for_100": 1.4675601160064835,
+      "by_year": {
+        "2023": {
+          "all_events": {
+            "n": 62,
+            "signed_mid_pips": 0.22419,
+            "gross_pips": 0.11613,
+            "net_pips": -1.28387,
+            "mfe_pips": 3.9,
+            "mae_pips": 5.1
+          },
+          "paired_net_increment": -2.91522
+        },
+        "2024": {
+          "all_events": {
+            "n": 77,
+            "signed_mid_pips": 0.11299,
+            "gross_pips": -0.15455,
+            "net_pips": -1.55455,
+            "mfe_pips": 4.0,
+            "mae_pips": 3.7
+          },
+          "paired_net_increment": -0.74286
+        },
+        "2025": {
+          "all_events": {
+            "n": 72,
+            "signed_mid_pips": 0.53472,
+            "gross_pips": -0.10278,
+            "net_pips": -1.50278,
+            "mfe_pips": 4.45,
+            "mae_pips": 4.9
+          },
+          "paired_net_increment": 0.0371
+        },
+        "2026": {
+          "all_events": {
+            "n": 50,
+            "signed_mid_pips": -0.172,
+            "gross_pips": -0.354,
+            "net_pips": -1.754,
+            "mfe_pips": 3.35,
+            "mae_pips": 4.6
+          },
+          "paired_net_increment": -0.59756
+        }
+      },
+      "mean_signed_event_minus_control_move_pips": 0.058219178082191785,
+      "by_direction": {
+        "long": {
+          "n": 123,
+          "signed_mid_pips": 0.32602,
+          "gross_pips": -0.03333,
+          "net_pips": -1.43333,
+          "mfe_pips": 4.1,
+          "mae_pips": 4.3
+        },
+        "short": {
+          "n": 138,
+          "signed_mid_pips": 0.08986,
+          "gross_pips": -0.18623,
+          "net_pips": -1.58623,
+          "mfe_pips": 3.8,
+          "mae_pips": 4.15
+        }
+      },
+      "small_move": {
+        "events": {
+          "n": 50,
+          "signed_mid_pips": -1.16,
+          "gross_pips": -1.412,
+          "net_pips": -2.812,
+          "mfe_pips": 3.0,
+          "mae_pips": 4.5
+        },
+        "pairs": 48,
+        "net_increment_pips": -2.3854166666666665
+      }
+    },
+    "stress": {
+      "event_status_counts": {
+        "eligible": 239,
+        "entry_quote_missing": 23,
+        "exit_quote_missing": 1
+      },
+      "preflight": {
+        "event_entries": 240,
+        "control_entries": 446,
+        "pairs": 199,
+        "match_rate": 0.8291666666666667,
+        "annualized_event_entries": 62.65775553967119,
+        "events_by_year": {
+          "2023": 62,
+          "2024": 77,
+          "2025": 51,
+          "2026": 50
+        },
+        "small_move_events": 47,
+        "small_move_pairs": 45
+      },
+      "all_eligible_events": {
+        "n": 239,
+        "signed_mid_pips": 0.0228,
+        "gross_pips": -0.19916,
+        "net_pips": -2.70711,
+        "mfe_pips": 3.9,
+        "mae_pips": 4.2
+      },
+      "eligible_controls": 198,
+      "all_event_quarters": 16,
+      "all_event_net_ci": [
+        -3.7266,
+        -1.6239
+      ],
+      "intact_pairs": 198,
+      "intact_match_rate": 0.8284518828451883,
+      "matched_event": {
+        "n": 198,
+        "signed_mid_pips": -0.44343,
+        "gross_pips": -0.67374,
+        "net_pips": -3.18813,
+        "mfe_pips": 3.75,
+        "mae_pips": 4.2
+      },
+      "matched_control": {
+        "n": 198,
+        "signed_mid_pips": 0.65126,
+        "gross_pips": 0.45,
+        "net_pips": -2.05,
+        "mfe_pips": 3.9,
+        "mae_pips": 4.6
+      },
+      "mean_paired_net_increment_pips": -1.13813,
+      "matched_quarter_clusters": 16,
+      "matched_ci": {
+        "event_net": [
+          -4.2052,
+          -2.2243
+        ],
+        "net_difference": [
+          -2.4195,
+          0.2082
+        ]
+      },
+      "same_date_pairs": 0,
+      "mean_absolute_formation_gap_pips": 0.3982323232323232,
+      "overlapping_hold_windows": 0,
+      "annualized_events": 62.3966815582559,
+      "years_for_100": 1.602649331705825,
+      "by_year": {
+        "2023": {
+          "all_events": {
+            "n": 62,
+            "signed_mid_pips": 0.22419,
+            "gross_pips": 0.11613,
+            "net_pips": -2.34677,
+            "mfe_pips": 3.9,
+            "mae_pips": 5.1
+          },
+          "paired_net_increment": -2.9413
+        },
+        "2024": {
+          "all_events": {
+            "n": 77,
+            "signed_mid_pips": 0.11169,
+            "gross_pips": -0.15455,
+            "net_pips": -2.69156,
+            "mfe_pips": 4.0,
+            "mae_pips": 3.7
+          },
+          "paired_net_increment": -0.76143
+        },
+        "2025": {
+          "all_events": {
+            "n": 50,
+            "signed_mid_pips": -0.169,
+            "gross_pips": -0.504,
+            "net_pips": -3.047,
+            "mfe_pips": 4.25,
+            "mae_pips": 4.9
+          },
+          "paired_net_increment": -0.29146
+        },
+        "2026": {
+          "all_events": {
+            "n": 50,
+            "signed_mid_pips": -0.172,
+            "gross_pips": -0.354,
+            "net_pips": -2.838,
+            "mfe_pips": 3.35,
+            "mae_pips": 4.6
+          },
+          "paired_net_increment": -0.60488
+        }
+      },
+      "mean_signed_event_minus_control_move_pips": 0.05580808080808081,
+      "by_direction": {
+        "long": {
+          "n": 110,
+          "signed_mid_pips": 0.12091,
+          "gross_pips": -0.12364,
+          "net_pips": -2.64364,
+          "mfe_pips": 4.0,
+          "mae_pips": 4.3
+        },
+        "short": {
+          "n": 129,
+          "signed_mid_pips": -0.06085,
+          "gross_pips": -0.26357,
+          "net_pips": -2.76124,
+          "mfe_pips": 3.8,
+          "mae_pips": 3.9
+        }
+      },
+      "small_move": {
+        "events": {
+          "n": 47,
+          "signed_mid_pips": -1.27447,
+          "gross_pips": -1.46383,
+          "net_pips": -3.96064,
+          "mfe_pips": 3.0,
+          "mae_pips": 4.3
+        },
+        "pairs": 45,
+        "net_increment_pips": -2.293333333333333
+      }
+    }
+  },
+  "gates": {
+    "annual_stress_events_at_least_50": true,
+    "both_intact_match_rates_at_least_60_percent": true,
+    "positive_net_and_paired_increment_both_scenarios": false,
+    "stress_has_at_least_eight_matched_quarters": true,
+    "stress_confidence_lower_bounds_positive": false,
+    "stress_profitable_in_at_least_three_years": false,
+    "at_least_50_stressed_outcomes_each_year": true
+  },
+  "advance_to_ea_design": false
+}

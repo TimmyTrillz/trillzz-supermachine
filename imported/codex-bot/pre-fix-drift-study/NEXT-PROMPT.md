@@ -1,0 +1,5 @@
+# Next copy-paste prompt
+
+Read pre-fix-drift-study/RESULTS.md and park the fixed pre-fix short. Keep 15:00 London and the 30-minute exit. Test one new hypothesis: does the sign of the 14:45–15:00 GBP/USD move predict the next 30 minutes of EUR/USD after controlling for EUR/USD’s own move over those same 15 minutes? Follow GBP/USD’s sign as a proxy for shared USD repricing. First verify this exact comparison is new and that the same broker has synchronized bid/ask quotes for both pairs. Use development only.
+
+Freeze one GBP/USD move threshold and same-clock neutral-GBP controls matched on signed EUR/USD formation movement, including small moves. Carry over the news and execution rules. Require at least 50 stressed eligible dates per year and 60% matched coverage before scoring returns. Stop if coverage or frequency fails. If those gates pass, report gross, net, paired increment, annual consistency and quarter-clustered uncertainty. Keep November 2026 onward sealed and preserve $12.50 planned risk and all original Stellar Lite gates.

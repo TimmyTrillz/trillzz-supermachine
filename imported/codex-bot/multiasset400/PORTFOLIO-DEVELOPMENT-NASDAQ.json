@@ -1,0 +1,1480 @@
+{
+  "cohort": "development",
+  "leg": "nasdaq",
+  "ticks": 21970795,
+  "sources": [
+    {
+      "file": "202601.tkc",
+      "symbol": "USTEC",
+      "sha256": "1827e3bf5be1325e223cdb976f23a1958d1dfcff3d0f809682d10f47d16207e7",
+      "blocks": 21,
+      "raw_records": 7419199,
+      "sessions": 20
+    },
+    {
+      "file": "202602.tkc",
+      "symbol": "USTEC",
+      "sha256": "4484b5276f2a43f2fd8e636cc289090a59bdd1d11959e2f3d556f3d57a1961d4",
+      "blocks": 20,
+      "raw_records": 8505763,
+      "sessions": 19
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "USTEC",
+      "sha256": "271e20813a67e2502937ae466698323ffc5dbec20f1f1c53c0f89eec9473fd6d",
+      "blocks": 22,
+      "raw_records": 10333010,
+      "sessions": 22
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "USTEC",
+      "sha256": "bb91e88867a105f58890c5b1227e45ca59563e79a237dfb65ca7a0a7a00557d6",
+      "blocks": 22,
+      "raw_records": 5280858,
+      "sessions": 21
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "USTEC",
+      "sha256": "f9b3e368bd4d8da9580717ec157db9eb8b38cf4febeae0db8870b47dbcf177f1",
+      "blocks": 21,
+      "raw_records": 5487181,
+      "sessions": 20
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "USTEC",
+      "sha256": "360c6144066ef92e30717ea66e60daad0c1c59239bc9223dacbe0bafd0ee74ae",
+      "blocks": 22,
+      "raw_records": 6242772,
+      "sessions": 21
+    },
+    {
+      "file": "202607.tkc",
+      "symbol": "USTEC",
+      "sha256": "e078072c4d3be46b789fe7daddd3f152a4857586ef4f0b79354fe7b2dcefaa7c",
+      "blocks": 23,
+      "raw_records": 6618334,
+      "sessions": 22
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "USTEC",
+      "sha256": "2e47377d5e1b8bcfbd47d27f98cda95ea1bb0099bc942cc9e887a4d2a81b0c2e",
+      "blocks": 21,
+      "raw_records": 5496035,
+      "sessions": 21
+    },
+    {
+      "file": "202609.tkc",
+      "symbol": "USTEC",
+      "sha256": "68d497b6ae43bea1a7661eb1fdc068c2861a894567a82a5cfc29064391461d04",
+      "blocks": 22,
+      "raw_records": 5636333,
+      "sessions": 21
+    }
+  ],
+  "calendar": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f",
+  "protocol": "987486605d253810a733cc888b1902171dac2986649a783e2ee1b3802904a1c4",
+  "days": [
+    "2026-01-02",
+    "2026-01-05",
+    "2026-01-06",
+    "2026-01-07",
+    "2026-01-08",
+    "2026-01-09",
+    "2026-01-12",
+    "2026-01-13",
+    "2026-01-14",
+    "2026-01-15",
+    "2026-01-16",
+    "2026-01-19",
+    "2026-01-20",
+    "2026-01-21",
+    "2026-01-22",
+    "2026-01-23",
+    "2026-01-26",
+    "2026-01-27",
+    "2026-01-28",
+    "2026-01-29",
+    "2026-01-30",
+    "2026-02-02",
+    "2026-02-03",
+    "2026-02-04",
+    "2026-02-05",
+    "2026-02-06",
+    "2026-02-09",
+    "2026-02-10",
+    "2026-02-11",
+    "2026-02-12",
+    "2026-02-13",
+    "2026-02-16",
+    "2026-02-17",
+    "2026-02-18",
+    "2026-02-19",
+    "2026-02-20",
+    "2026-02-23",
+    "2026-02-24",
+    "2026-02-25",
+    "2026-02-26",
+    "2026-02-27",
+    "2026-03-02",
+    "2026-03-03",
+    "2026-03-04",
+    "2026-03-05",
+    "2026-03-06",
+    "2026-03-09",
+    "2026-03-10",
+    "2026-03-11",
+    "2026-03-12",
+    "2026-03-13",
+    "2026-03-16",
+    "2026-03-17",
+    "2026-03-18",
+    "2026-03-19",
+    "2026-03-20",
+    "2026-03-23",
+    "2026-03-24",
+    "2026-03-25",
+    "2026-03-26",
+    "2026-03-27",
+    "2026-03-30",
+    "2026-03-31",
+    "2026-04-01",
+    "2026-04-02",
+    "2026-04-03",
+    "2026-04-06",
+    "2026-04-07",
+    "2026-04-08",
+    "2026-04-09",
+    "2026-04-10",
+    "2026-04-13",
+    "2026-04-14",
+    "2026-04-15",
+    "2026-04-16",
+    "2026-04-17",
+    "2026-04-20",
+    "2026-04-21",
+    "2026-04-22",
+    "2026-04-23",
+    "2026-04-24",
+    "2026-04-27",
+    "2026-04-28",
+    "2026-04-29",
+    "2026-04-30",
+    "2026-05-01",
+    "2026-05-04",
+    "2026-05-05",
+    "2026-05-06",
+    "2026-05-07",
+    "2026-05-08",
+    "2026-05-11",
+    "2026-05-12",
+    "2026-05-13",
+    "2026-05-14",
+    "2026-05-15",
+    "2026-05-18",
+    "2026-05-19",
+    "2026-05-20",
+    "2026-05-21",
+    "2026-05-22",
+    "2026-05-25",
+    "2026-05-26",
+    "2026-05-27",
+    "2026-05-28",
+    "2026-05-29",
+    "2026-06-01",
+    "2026-06-02",
+    "2026-06-03",
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08",
+    "2026-06-09",
+    "2026-06-10",
+    "2026-06-11",
+    "2026-06-12",
+    "2026-06-15",
+    "2026-06-16",
+    "2026-06-17",
+    "2026-06-18",
+    "2026-06-19",
+    "2026-06-22",
+    "2026-06-23",
+    "2026-06-24",
+    "2026-06-25",
+    "2026-06-26",
+    "2026-06-29",
+    "2026-06-30",
+    "2026-07-01",
+    "2026-07-02",
+    "2026-07-03",
+    "2026-07-06",
+    "2026-07-07",
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10",
+    "2026-07-13",
+    "2026-07-14",
+    "2026-07-15",
+    "2026-07-16",
+    "2026-07-17",
+    "2026-07-20",
+    "2026-07-21",
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24",
+    "2026-07-27",
+    "2026-07-28",
+    "2026-07-29",
+    "2026-07-30",
+    "2026-07-31",
+    "2026-08-03",
+    "2026-08-04",
+    "2026-08-05",
+    "2026-08-06",
+    "2026-08-07",
+    "2026-08-10",
+    "2026-08-11",
+    "2026-08-12",
+    "2026-08-13",
+    "2026-08-14",
+    "2026-08-17",
+    "2026-08-18",
+    "2026-08-19",
+    "2026-08-20",
+    "2026-08-21",
+    "2026-08-24",
+    "2026-08-25",
+    "2026-08-26",
+    "2026-08-27",
+    "2026-08-28",
+    "2026-08-31",
+    "2026-09-01",
+    "2026-09-02",
+    "2026-09-03",
+    "2026-09-04",
+    "2026-09-07",
+    "2026-09-08",
+    "2026-09-09",
+    "2026-09-10",
+    "2026-09-11",
+    "2026-09-14",
+    "2026-09-15",
+    "2026-09-16",
+    "2026-09-17",
+    "2026-09-18",
+    "2026-09-21",
+    "2026-09-22",
+    "2026-09-23",
+    "2026-09-24",
+    "2026-09-25",
+    "2026-09-28",
+    "2026-09-29",
+    "2026-09-30"
+  ],
+  "status": {
+    "market_closed": 7,
+    "held_break_or_no_reversal_candle": 44,
+    "no_original_break": 108,
+    "executable": 23,
+    "missing_signal_bars": 11,
+    "blocked": 1
+  },
+  "day_log": [
+    {
+      "date": "2026-01-02",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-01-05",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-06",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-01-07",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-09",
+      "status": "executable",
+      "minute": 645
+    },
+    {
+      "date": "2026-01-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-16",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-01-19",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-01-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-21",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-01-22",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-01-23",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-01-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-29",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-01-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-05",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-02-06",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-02-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-11",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-02-12",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-02-13",
+      "status": "executable",
+      "minute": 645
+    },
+    {
+      "date": "2026-02-16",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-02-17",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-02-18",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-02-19",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-02-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-24",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-02-25",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-02-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-02-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-04",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-05",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-03-06",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-09",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-10",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-11",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-13",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-17",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-03-18",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-19",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-24",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-03-25",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-03-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-27",
+      "status": "executable",
+      "minute": 690
+    },
+    {
+      "date": "2026-03-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-03-31",
+      "status": "executable",
+      "minute": 650
+    },
+    {
+      "date": "2026-04-01",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-04-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-07",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-04-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-13",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-04-14",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-04-15",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-04-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-17",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-04-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-21",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-22",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-04-29",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-04-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-01",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-04",
+      "status": "executable",
+      "minute": 605
+    },
+    {
+      "date": "2026-05-05",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-05-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-07",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-05-08",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-05-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-12",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-05-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-18",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-19",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-05-20",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-05-21",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-05-22",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-05-25",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-05-26",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-05-27",
+      "status": "executable",
+      "minute": 640
+    },
+    {
+      "date": "2026-05-28",
+      "status": "executable",
+      "minute": 625
+    },
+    {
+      "date": "2026-05-29",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-06-01",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-02",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-05",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-06-08",
+      "status": "executable",
+      "minute": 610
+    },
+    {
+      "date": "2026-06-09",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-06-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-16",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-06-17",
+      "status": "blocked",
+      "minute": 615
+    },
+    {
+      "date": "2026-06-18",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-19",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-06-22",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-23",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-06-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-25",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-26",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-06-29",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-06-30",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-01",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-02",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-07-03",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-07-06",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-07-07",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-07-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-09",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-14",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2026-07-15",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-16",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-21",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-22",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-07-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-07-27",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-07-29",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-07-30",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-07-31",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-04",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-05",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-06",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-07",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-08-10",
+      "status": "executable",
+      "minute": 655
+    },
+    {
+      "date": "2026-08-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-12",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-13",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-14",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-08-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-18",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-19",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-20",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-21",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-24",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-25",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-08-26",
+      "status": "executable",
+      "minute": 605
+    },
+    {
+      "date": "2026-08-27",
+      "status": "executable",
+      "minute": 635
+    },
+    {
+      "date": "2026-08-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-08-31",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-01",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-09-02",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-09-03",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-04",
+      "status": "executable",
+      "minute": 620
+    },
+    {
+      "date": "2026-09-07",
+      "status": "market_closed"
+    },
+    {
+      "date": "2026-09-08",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-09",
+      "status": "executable",
+      "minute": 625
+    },
+    {
+      "date": "2026-09-10",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-11",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-14",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-15",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-09-16",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-09-17",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-18",
+      "status": "held_break_or_no_reversal_candle"
+    },
+    {
+      "date": "2026-09-21",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-22",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-23",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-24",
+      "status": "missing_signal_bars"
+    },
+    {
+      "date": "2026-09-25",
+      "status": "executable",
+      "minute": 640
+    },
+    {
+      "date": "2026-09-28",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-29",
+      "status": "no_original_break"
+    },
+    {
+      "date": "2026-09-30",
+      "status": "executable",
+      "minute": 635
+    }
+  ],
+  "stressed_fills": [
+    {
+      "date": "2026-01-09",
+      "leg": "nasdaq",
+      "minute": 645,
+      "stop": 110.00999999999968,
+      "pnl": -1108.599999999944,
+      "low": -1114.2999999999665,
+      "risk": 1244.7119999999659,
+      "margin_per_lot": 25600.770000000004,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1767980701155,
+      "exit_ms": 1767982156351,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-02-13",
+      "leg": "nasdaq",
+      "minute": 645,
+      "stop": 168.29375000000073,
+      "pnl": -1690.5999999999585,
+      "low": -1690.5999999999585,
+      "risk": 1918.4899999999777,
+      "margin_per_lot": 24700.520000000004,
+      "fee": 0.0,
+      "spread": 2.399999999997817,
+      "side": -1,
+      "entry_ms": 1771004701135,
+      "exit_ms": 1771010005132,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-02-17",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 180.5174999999984,
+      "pnl": -1816.600000000035,
+      "low": -1838.3000000000175,
+      "risk": 2034.3960000000025,
+      "margin_per_lot": 24567.13,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1771348801027,
+      "exit_ms": 1771349614792,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-03-05",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 106.95999999999995,
+      "pnl": 2353.119999999999,
+      "low": -179.3000000000029,
+      "risk": 1210.5520000000197,
+      "margin_per_lot": 25071.87,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1772731201134,
+      "exit_ms": 1772739298743,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-03-27",
+      "leg": "nasdaq",
+      "minute": 690,
+      "stop": 139.0024999999986,
+      "pnl": 1455.4000000000342,
+      "low": -450.299999999952,
+      "risk": 1569.4279999999537,
+      "margin_per_lot": 23293.570000000003,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1774636201107,
+      "exit_ms": 1774647001241,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-03-31",
+      "leg": "nasdaq",
+      "minute": 650,
+      "stop": 149.20000000000147,
+      "pnl": -1614.5999999999658,
+      "low": -1629.2999999999665,
+      "risk": 1683.6399999999858,
+      "margin_per_lot": 23264.570000000003,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1774979401005,
+      "exit_ms": 1774985903946,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-04",
+      "leg": "nasdaq",
+      "minute": 605,
+      "stop": 43.5,
+      "pnl": -454.5999999999294,
+      "low": -458.2999999999447,
+      "risk": 499.79999999996943,
+      "margin_per_lot": 27745.770000000008,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1777914301049,
+      "exit_ms": 1777914763658,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-21",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 156.6774999999986,
+      "pnl": -1573.599999999944,
+      "low": -1597.2999999999593,
+      "risk": 1767.3879999999535,
+      "margin_per_lot": 29091.07,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1779384001166,
+      "exit_ms": 1779394230073,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-27",
+      "leg": "nasdaq",
+      "minute": 640,
+      "stop": 133.09249999999912,
+      "pnl": 561.3999999999578,
+      "low": -1153.3000000000175,
+      "risk": 1503.2360000000106,
+      "margin_per_lot": 29927.330000000005,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1779903601003,
+      "exit_ms": 1779917401155,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-05-28",
+      "leg": "nasdaq",
+      "minute": 625,
+      "stop": 104.49000000000078,
+      "pnl": -1084.6000000000276,
+      "low": -1084.6000000000276,
+      "risk": 1182.888000000029,
+      "margin_per_lot": 30021.669999999995,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1779989101129,
+      "exit_ms": 1779991228118,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-05-29",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 124.53499999999994,
+      "pnl": 227.39999999997963,
+      "low": -346.3000000000102,
+      "risk": 1407.3920000000198,
+      "margin_per_lot": 30340.870000000003,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1780075201224,
+      "exit_ms": 1780090201135,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-06-05",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 190.23749999999927,
+      "pnl": -1949.6000000000276,
+      "low": -1949.6000000000276,
+      "risk": 2143.260000000012,
+      "margin_per_lot": 29882.830000000005,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1780680001047,
+      "exit_ms": 1780683202915,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-06-08",
+      "leg": "nasdaq",
+      "minute": 610,
+      "stop": 135.2474999999985,
+      "pnl": 1359.3999999999505,
+      "low": -786.3000000000102,
+      "risk": 1527.3720000000035,
+      "margin_per_lot": 29412.030000000006,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1780938601009,
+      "exit_ms": 1780954201066,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-07-02",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 154.13499999999803,
+      "pnl": 3390.969999999957,
+      "low": -120.29999999995198,
+      "risk": 1738.9119999999475,
+      "margin_per_lot": 29896.770000000008,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1783012801004,
+      "exit_ms": 1783014133259,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-07-14",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 218.7649999999986,
+      "pnl": 875.3999999999724,
+      "low": -1074.300000000003,
+      "risk": 2462.7680000000046,
+      "margin_per_lot": 29561.330000000005,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1784050501062,
+      "exit_ms": 1784064601100,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-08-07",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 172.17999999999984,
+      "pnl": -176.60000000003492,
+      "low": -615.3000000000247,
+      "risk": 1941.0160000000183,
+      "margin_per_lot": 29609.629999999997,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1786123201307,
+      "exit_ms": 1786138201028,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-08-10",
+      "leg": "nasdaq",
+      "minute": 655,
+      "stop": 108.67250000000067,
+      "pnl": 424.3999999999869,
+      "low": -665.3000000000247,
+      "risk": 1229.7320000000277,
+      "margin_per_lot": 29679.870000000003,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1786384501145,
+      "exit_ms": 1786397401295,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-08-26",
+      "leg": "nasdaq",
+      "minute": 605,
+      "stop": 57.899999999999636,
+      "pnl": 1273.7999999999922,
+      "low": -70.29999999995198,
+      "risk": 661.0799999999654,
+      "margin_per_lot": 29236.57,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1787763901120,
+      "exit_ms": 1787765216505,
+      "quick": false,
+      "reason": "target"
+    },
+    {
+      "date": "2026-08-27",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 55.6375,
+      "pnl": -562.6000000000204,
+      "low": -572.2999999999956,
+      "risk": 635.7400000000204,
+      "margin_per_lot": 29508.870000000003,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1787852101162,
+      "exit_ms": 1787854501601,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-09-04",
+      "leg": "nasdaq",
+      "minute": 620,
+      "stop": 96.13250000000089,
+      "pnl": 730.4000000000706,
+      "low": -171.2999999999738,
+      "risk": 1089.2839999999794,
+      "margin_per_lot": 29554.270000000008,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1788542401019,
+      "exit_ms": 1788557401127,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-09-09",
+      "leg": "nasdaq",
+      "minute": 625,
+      "stop": 138.30250000000152,
+      "pnl": 59.3999999999869,
+      "low": -1019.3000000000029,
+      "risk": 1561.5880000000375,
+      "margin_per_lot": 29437.169999999995,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1788974701170,
+      "exit_ms": 1788989401115,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-09-25",
+      "leg": "nasdaq",
+      "minute": 640,
+      "stop": 119.61500000000152,
+      "pnl": 985.3999999999724,
+      "low": -615.3000000000247,
+      "risk": 1352.2880000000373,
+      "margin_per_lot": 30516.330000000005,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1790358001056,
+      "exit_ms": 1790371801122,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-09-30",
+      "leg": "nasdaq",
+      "minute": 635,
+      "stop": 110.32249999999776,
+      "pnl": -1090.5999999999513,
+      "low": -1113.299999999981,
+      "risk": 1248.2119999999443,
+      "margin_per_lot": 30516.57,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1790789701114,
+      "exit_ms": 1790794192004,
+      "quick": false,
+      "reason": "stop"
+    }
+  ]
+}

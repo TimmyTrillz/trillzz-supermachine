@@ -1,0 +1,4420 @@
+{
+  "both_blocks_can_reach_400": false,
+  "horizon_weekdays": 180,
+  "fixed_opportunity_pace": 38,
+  "hurdle_usd": "10.52631578947368421052631579",
+  "method": "Fresh flat account per date and side; best risk-eligible result or zero; no direction signal.",
+  "blocks": {
+    "May 2025–Jan 2026": {
+      "opportunities": 55,
+      "choices": {
+        "short": 10,
+        "long": 9,
+        "skip": 36
+      },
+      "selected_exits": {
+        "time": 19
+      },
+      "best_net_in_block_usd": "312.697921900",
+      "best_net_per_opportunity_usd": "5.685416761818181818181818182",
+      "best_net_at_38_opportunities_usd": "216.0458369490909090909090909",
+      "previous_scheduled_exit_ceiling_at_38_usd": "614.6728783076363636363636364",
+      "selected_late_stops": [],
+      "selected_stop_overruns": [],
+      "can_reach_400": false
+    },
+    "Feb–Oct 2026": {
+      "opportunities": 42,
+      "choices": {
+        "skip": 34,
+        "short": 6,
+        "long": 2
+      },
+      "selected_exits": {
+        "time": 8
+      },
+      "best_net_in_block_usd": "230.480848680",
+      "best_net_per_opportunity_usd": "5.487639254285714285714285714",
+      "best_net_at_38_opportunities_usd": "208.5302916628571428571428571",
+      "previous_scheduled_exit_ceiling_at_38_usd": "728.1310937685714285714285714",
+      "selected_late_stops": [],
+      "selected_stop_overruns": [],
+      "can_reach_400": false
+    }
+  },
+  "date_details": {
+    "May 2025–Jan 2026": [
+      {
+        "date": "2025-07-08",
+        "best_net_usd": "8.234813720",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-08",
+              "side": 1,
+              "pnl_usd": "-3.405293920",
+              "lots": "0.01",
+              "entry_utc": "2025-07-08T14:00:01.149+00:00",
+              "exit_utc": "2025-07-08T14:04:06.010+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3315.363",
+              "exit": "3312.077",
+              "protective_stop": "3312.363",
+              "stop_delay_ms": 1499,
+              "planned_loss_usd": "3.74535306800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-08",
+              "side": -1,
+              "pnl_usd": "8.234813720",
+              "lots": "0.01",
+              "entry_utc": "2025-07-08T14:00:01.149+00:00",
+              "exit_utc": "2025-07-08T18:00:01.080+00:00",
+              "exit_reason": "time",
+              "entry": "3314.907",
+              "exit": "3306.553",
+              "protective_stop": "3317.907",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.74533665200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-07-10",
+        "best_net_usd": "4.148656760",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-10",
+              "side": 1,
+              "pnl_usd": "4.148656760",
+              "lots": "0.01",
+              "entry_utc": "2025-07-10T14:00:01.254+00:00",
+              "exit_utc": "2025-07-10T18:00:01.761+00:00",
+              "exit_reason": "time",
+              "entry": "3312.956",
+              "exit": "3317.224",
+              "protective_stop": "3309.956",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.73126641600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-10",
+              "side": -1,
+              "pnl_usd": "-3.581313180",
+              "lots": "0.01",
+              "entry_utc": "2025-07-10T14:00:01.254+00:00",
+              "exit_utc": "2025-07-10T14:06:18.777+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3312.524",
+              "exit": "3315.986",
+              "protective_stop": "3315.524",
+              "stop_delay_ms": 1167,
+              "planned_loss_usd": "3.73125086400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-07-15",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-15",
+              "side": 1,
+              "pnl_usd": "-2.650474360",
+              "lots": "0.01",
+              "entry_utc": "2025-07-15T14:00:01.826+00:00",
+              "exit_utc": "2025-07-15T14:01:41.023+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3347.775",
+              "exit": "3345.245",
+              "protective_stop": "3344.775",
+              "stop_delay_ms": 1244,
+              "planned_loss_usd": "3.69051990000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-15",
+              "side": -1,
+              "pnl_usd": "-3.310564360",
+              "lots": "0.01",
+              "entry_utc": "2025-07-15T14:00:01.826+00:00",
+              "exit_utc": "2025-07-15T14:32:11.014+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3347.415",
+              "exit": "3350.605",
+              "protective_stop": "3350.415",
+              "stop_delay_ms": 1248,
+              "planned_loss_usd": "3.69050694000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-07-21",
+        "best_net_usd": "4.527921480",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-21",
+              "side": 1,
+              "pnl_usd": "4.527921480",
+              "lots": "0.01",
+              "entry_utc": "2025-07-21T14:00:01.769+00:00",
+              "exit_utc": "2025-07-21T18:00:01.148+00:00",
+              "exit_reason": "time",
+              "entry": "3388.745",
+              "exit": "3393.395",
+              "protective_stop": "3385.745",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.69199482000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-21",
+              "side": -1,
+              "pnl_usd": "-3.382040540",
+              "lots": "0.01",
+              "entry_utc": "2025-07-21T14:00:01.769+00:00",
+              "exit_utc": "2025-07-21T14:07:53.332+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3388.385",
+              "exit": "3391.645",
+              "protective_stop": "3391.385",
+              "stop_delay_ms": 1323,
+              "planned_loss_usd": "3.69198186000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-07-22",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-22",
+              "side": 1,
+              "pnl_usd": "-3.600790240",
+              "lots": "0.01",
+              "entry_utc": "2025-07-22T14:00:01.325+00:00",
+              "exit_utc": "2025-07-22T14:00:14.453+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3412.579",
+              "exit": "3409.101",
+              "protective_stop": "3409.579",
+              "stop_delay_ms": 1002,
+              "planned_loss_usd": "3.72085284400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-22",
+              "side": -1,
+              "pnl_usd": "-3.300895360",
+              "lots": "0.01",
+              "entry_utc": "2025-07-22T14:00:01.325+00:00",
+              "exit_utc": "2025-07-22T14:12:41.225+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3412.171",
+              "exit": "3415.349",
+              "protective_stop": "3415.171",
+              "stop_delay_ms": 1203,
+              "planned_loss_usd": "3.72083815600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-07-24",
+        "best_net_usd": "2.764734180",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-24",
+              "side": 1,
+              "pnl_usd": "2.764734180",
+              "lots": "0.01",
+              "entry_utc": "2025-07-24T14:00:01.730+00:00",
+              "exit_utc": "2025-07-24T18:00:01.715+00:00",
+              "exit_reason": "time",
+              "entry": "3367.052",
+              "exit": "3369.938",
+              "protective_stop": "3364.052",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.70521387200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-24",
+              "side": -1,
+              "pnl_usd": "-3.375258620",
+              "lots": "0.01",
+              "entry_utc": "2025-07-24T14:00:01.730+00:00",
+              "exit_utc": "2025-07-24T14:03:17.219+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3366.668",
+              "exit": "3369.922",
+              "protective_stop": "3369.668",
+              "stop_delay_ms": 1002,
+              "planned_loss_usd": "3.70520004800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-07-25",
+        "best_net_usd": "7.619751540",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-07-25",
+              "side": 1,
+              "pnl_usd": "-3.540339180",
+              "lots": "0.01",
+              "entry_utc": "2025-07-25T14:00:01.116+00:00",
+              "exit_utc": "2025-07-25T14:12:12.560+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3344.465",
+              "exit": "3341.045",
+              "protective_stop": "3341.465",
+              "stop_delay_ms": 1489,
+              "planned_loss_usd": "3.69040074000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-07-25",
+              "side": -1,
+              "pnl_usd": "7.619751540",
+              "lots": "0.01",
+              "entry_utc": "2025-07-25T14:00:01.116+00:00",
+              "exit_utc": "2025-07-25T18:00:04.435+00:00",
+              "exit_reason": "time",
+              "entry": "3344.105",
+              "exit": "3336.365",
+              "protective_stop": "3347.105",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.69038778000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-04",
+        "best_net_usd": "9.134357440",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-04",
+              "side": 1,
+              "pnl_usd": "-3.345764960",
+              "lots": "0.01",
+              "entry_utc": "2025-08-04T14:00:01.304+00:00",
+              "exit_utc": "2025-08-04T14:04:08.422+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3383.972",
+              "exit": "3380.748",
+              "protective_stop": "3380.972",
+              "stop_delay_ms": 1432,
+              "planned_loss_usd": "3.70582299200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-04",
+              "side": -1,
+              "pnl_usd": "9.134357440",
+              "lots": "0.01",
+              "entry_utc": "2025-08-04T14:00:01.304+00:00",
+              "exit_utc": "2025-08-04T18:00:01.788+00:00",
+              "exit_reason": "time",
+              "entry": "3383.588",
+              "exit": "3374.332",
+              "protective_stop": "3386.588",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.70580916800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-06",
+        "best_net_usd": "2.840573800",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-06",
+              "side": 1,
+              "pnl_usd": "2.840573800",
+              "lots": "0.01",
+              "entry_utc": "2025-08-06T14:00:01.347+00:00",
+              "exit_utc": "2025-08-06T18:00:02.457+00:00",
+              "exit_reason": "time",
+              "entry": "3371.469",
+              "exit": "3374.431",
+              "protective_stop": "3368.469",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.71937288400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-06",
+              "side": -1,
+              "pnl_usd": "-3.189413420",
+              "lots": "0.01",
+              "entry_utc": "2025-08-06T14:00:01.347+00:00",
+              "exit_utc": "2025-08-06T14:18:14.044+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3371.061",
+              "exit": "3374.129",
+              "protective_stop": "3374.061",
+              "stop_delay_ms": 1379,
+              "planned_loss_usd": "3.71935819600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-07",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-07",
+              "side": 1,
+              "pnl_usd": "-3.539796280",
+              "lots": "0.01",
+              "entry_utc": "2025-08-07T14:00:01.215+00:00",
+              "exit_utc": "2025-08-07T14:00:17.732+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3384.939",
+              "exit": "3381.521",
+              "protective_stop": "3381.939",
+              "stop_delay_ms": 1233,
+              "planned_loss_usd": "3.71985780400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-07",
+              "side": -1,
+              "pnl_usd": "-3.579905360",
+              "lots": "0.01",
+              "entry_utc": "2025-08-07T14:00:01.215+00:00",
+              "exit_utc": "2025-08-07T14:06:10.197+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3384.531",
+              "exit": "3387.989",
+              "protective_stop": "3387.531",
+              "stop_delay_ms": 1232,
+              "planned_loss_usd": "3.71984311600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-11",
+        "best_net_usd": "0.921089320",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-11",
+              "side": 1,
+              "pnl_usd": "-3.358885840",
+              "lots": "0.01",
+              "entry_utc": "2025-08-11T14:00:01.608+00:00",
+              "exit_utc": "2025-08-11T14:01:30.559+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3359.559",
+              "exit": "3356.321",
+              "protective_stop": "3356.559",
+              "stop_delay_ms": 1220,
+              "planned_loss_usd": "3.71894412400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-11",
+              "side": -1,
+              "pnl_usd": "0.921089320",
+              "lots": "0.01",
+              "entry_utc": "2025-08-11T14:00:01.608+00:00",
+              "exit_utc": "2025-08-11T18:00:01.329+00:00",
+              "exit_reason": "time",
+              "entry": "3359.151",
+              "exit": "3358.109",
+              "protective_stop": "3362.151",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.71892943600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-12",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-12",
+              "side": 1,
+              "pnl_usd": "-3.042411540",
+              "lots": "0.01",
+              "entry_utc": "2025-08-12T14:00:01.082+00:00",
+              "exit_utc": "2025-08-12T14:01:02.437+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3346.226",
+              "exit": "3343.304",
+              "protective_stop": "3343.226",
+              "stop_delay_ms": 1288,
+              "planned_loss_usd": "3.73246413600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-12",
+              "side": -1,
+              "pnl_usd": "-3.362506940",
+              "lots": "0.01",
+              "entry_utc": "2025-08-12T14:00:01.082+00:00",
+              "exit_utc": "2025-08-12T15:26:14.895+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3345.794",
+              "exit": "3349.036",
+              "protective_stop": "3348.794",
+              "stop_delay_ms": 1223,
+              "planned_loss_usd": "3.73244858400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-13",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-13",
+              "side": 1,
+              "pnl_usd": "-3.329109580",
+              "lots": "0.01",
+              "entry_utc": "2025-08-13T14:00:01.545+00:00",
+              "exit_utc": "2025-08-13T14:46:50.171+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3365.759",
+              "exit": "3362.551",
+              "protective_stop": "3362.759",
+              "stop_delay_ms": 1121,
+              "planned_loss_usd": "3.71916732400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-13",
+              "side": -1,
+              "pnl_usd": "-3.229208580",
+              "lots": "0.01",
+              "entry_utc": "2025-08-13T14:00:01.545+00:00",
+              "exit_utc": "2025-08-13T14:03:48.240+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3365.351",
+              "exit": "3368.459",
+              "protective_stop": "3368.351",
+              "stop_delay_ms": 1128,
+              "planned_loss_usd": "3.71915263600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-20",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-20",
+              "side": 1,
+              "pnl_usd": "-3.412358440",
+              "lots": "0.01",
+              "entry_utc": "2025-08-20T14:00:01.238+00:00",
+              "exit_utc": "2025-08-20T14:07:05.489+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3344.936",
+              "exit": "3341.644",
+              "protective_stop": "3341.936",
+              "stop_delay_ms": 1301,
+              "planned_loss_usd": "3.73241769600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-20",
+              "side": -1,
+              "pnl_usd": "-3.462462300",
+              "lots": "0.01",
+              "entry_utc": "2025-08-20T14:00:01.238+00:00",
+              "exit_utc": "2025-08-20T14:47:24.917+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3344.504",
+              "exit": "3347.846",
+              "protective_stop": "3347.504",
+              "stop_delay_ms": 1179,
+              "planned_loss_usd": "3.73240214400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-22",
+        "best_net_usd": "37.351200020",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-22",
+              "side": 1,
+              "pnl_usd": "37.351200020",
+              "lots": "0.01",
+              "entry_utc": "2025-08-22T14:00:01.187+00:00",
+              "exit_utc": "2025-08-22T18:00:01.535+00:00",
+              "exit_reason": "time",
+              "entry": "3336.819",
+              "exit": "3374.291",
+              "protective_stop": "3333.819",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.71812548400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-22",
+              "side": -1,
+              "pnl_usd": "-6.158219480",
+              "lots": "0.01",
+              "entry_utc": "2025-08-22T14:00:01.187+00:00",
+              "exit_utc": "2025-08-22T14:00:03.918+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3336.411",
+              "exit": "3342.449",
+              "protective_stop": "3339.411",
+              "stop_delay_ms": 1112,
+              "planned_loss_usd": "3.71811079600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-28",
+        "best_net_usd": "10.217142620",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-28",
+              "side": 1,
+              "pnl_usd": "10.217142620",
+              "lots": "0.01",
+              "entry_utc": "2025-08-28T14:00:01.104+00:00",
+              "exit_utc": "2025-08-28T18:00:01.250+00:00",
+              "exit_reason": "time",
+              "entry": "3407.535",
+              "exit": "3417.875",
+              "protective_stop": "3404.535",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.69267126000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-28",
+              "side": -1,
+              "pnl_usd": "-3.292715360",
+              "lots": "0.01",
+              "entry_utc": "2025-08-28T14:00:01.104+00:00",
+              "exit_utc": "2025-08-28T14:03:10.349+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3407.175",
+              "exit": "3410.345",
+              "protective_stop": "3410.175",
+              "stop_delay_ms": 1500,
+              "planned_loss_usd": "3.69265830000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-08-29",
+        "best_net_usd": "14.052283120",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-08-29",
+              "side": 1,
+              "pnl_usd": "14.052283120",
+              "lots": "0.01",
+              "entry_utc": "2025-08-29T14:00:01.355+00:00",
+              "exit_utc": "2025-08-29T18:00:01.159+00:00",
+              "exit_reason": "time",
+              "entry": "3429.492",
+              "exit": "3443.668",
+              "protective_stop": "3426.492",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.70746171200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-08-29",
+              "side": -1,
+              "pnl_usd": "-3.257504300",
+              "lots": "0.01",
+              "entry_utc": "2025-08-29T14:00:01.355+00:00",
+              "exit_utc": "2025-08-29T14:05:04.966+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3429.108",
+              "exit": "3432.242",
+              "protective_stop": "3432.108",
+              "stop_delay_ms": 1051,
+              "planned_loss_usd": "3.70744788800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-05",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-05",
+              "side": 1,
+              "pnl_usd": "-3.479350520",
+              "lots": "0.01",
+              "entry_utc": "2025-09-05T14:00:01.080+00:00",
+              "exit_utc": "2025-09-05T14:18:50.098+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3594.745",
+              "exit": "3591.395",
+              "protective_stop": "3591.745",
+              "stop_delay_ms": 1096,
+              "planned_loss_usd": "3.69941082000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-05",
+              "side": -1,
+              "pnl_usd": "-3.229453660",
+              "lots": "0.01",
+              "entry_utc": "2025-09-05T14:00:01.080+00:00",
+              "exit_utc": "2025-09-05T14:04:55.536+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3594.385",
+              "exit": "3597.485",
+              "protective_stop": "3597.385",
+              "stop_delay_ms": 1205,
+              "planned_loss_usd": "3.69939786000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-09",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-09",
+              "side": 1,
+              "pnl_usd": "-3.777964660",
+              "lots": "0.01",
+              "entry_utc": "2025-09-09T14:00:01.217+00:00",
+              "exit_utc": "2025-09-09T14:03:25.446+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3667.508",
+              "exit": "3663.862",
+              "protective_stop": "3664.508",
+              "stop_delay_ms": 1225,
+              "planned_loss_usd": "3.68803028800",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-09",
+              "side": -1,
+              "pnl_usd": "-4.568098040",
+              "lots": "0.01",
+              "entry_utc": "2025-09-09T14:00:01.217+00:00",
+              "exit_utc": "2025-09-09T14:00:04.765+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3667.172",
+              "exit": "3671.608",
+              "protective_stop": "3670.172",
+              "stop_delay_ms": 1587,
+              "planned_loss_usd": "3.68801819200",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-11",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-11",
+              "side": 1,
+              "pnl_usd": "-3.304649940",
+              "lots": "0.01",
+              "entry_utc": "2025-09-11T14:00:01.223+00:00",
+              "exit_utc": "2025-09-11T14:02:18.544+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3630.752",
+              "exit": "3627.578",
+              "protective_stop": "3627.752",
+              "stop_delay_ms": 1246,
+              "planned_loss_usd": "3.71470707200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-11",
+              "side": -1,
+              "pnl_usd": "-3.634756320",
+              "lots": "0.01",
+              "entry_utc": "2025-09-11T14:00:01.223+00:00",
+              "exit_utc": "2025-09-11T14:08:44.239+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3630.368",
+              "exit": "3633.872",
+              "protective_stop": "3633.368",
+              "stop_delay_ms": 1240,
+              "planned_loss_usd": "3.71469324800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-15",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-15",
+              "side": 1,
+              "pnl_usd": "-3.063633460",
+              "lots": "0.01",
+              "entry_utc": "2025-09-15T14:00:01.284+00:00",
+              "exit_utc": "2025-09-15T14:00:37.807+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3657.951",
+              "exit": "3655.019",
+              "protective_stop": "3654.951",
+              "stop_delay_ms": 1067,
+              "planned_loss_usd": "3.81368623600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-15",
+              "side": -1,
+              "pnl_usd": "-3.423725620",
+              "lots": "0.01",
+              "entry_utc": "2025-09-15T14:00:01.284+00:00",
+              "exit_utc": "2025-09-15T14:10:23.798+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3657.399",
+              "exit": "3660.691",
+              "protective_stop": "3660.399",
+              "stop_delay_ms": 1047,
+              "planned_loss_usd": "3.81366636400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-16",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-16",
+              "side": 1,
+              "pnl_usd": "-4.042978240",
+              "lots": "0.01",
+              "entry_utc": "2025-09-16T14:00:01.382+00:00",
+              "exit_utc": "2025-09-16T14:29:25.657+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3695.795",
+              "exit": "3691.885",
+              "protective_stop": "3692.795",
+              "stop_delay_ms": 1003,
+              "planned_loss_usd": "3.70304862000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-16",
+              "side": -1,
+              "pnl_usd": "-3.433095060",
+              "lots": "0.01",
+              "entry_utc": "2025-09-16T14:00:01.382+00:00",
+              "exit_utc": "2025-09-16T14:11:15.552+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3695.435",
+              "exit": "3698.735",
+              "protective_stop": "3698.435",
+              "stop_delay_ms": 1097,
+              "planned_loss_usd": "3.70303566000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-18",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-18",
+              "side": 1,
+              "pnl_usd": "-3.479057100",
+              "lots": "0.01",
+              "entry_utc": "2025-09-18T14:00:01.175+00:00",
+              "exit_utc": "2025-09-18T14:08:49.879+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3642.149",
+              "exit": "3638.801",
+              "protective_stop": "3639.149",
+              "stop_delay_ms": 1150,
+              "planned_loss_usd": "3.72911736400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-18",
+              "side": -1,
+              "pnl_usd": "-3.949171400",
+              "lots": "0.01",
+              "entry_utc": "2025-09-18T14:00:01.175+00:00",
+              "exit_utc": "2025-09-18T14:01:10.405+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3641.741",
+              "exit": "3645.559",
+              "protective_stop": "3644.741",
+              "stop_delay_ms": 1046,
+              "planned_loss_usd": "3.72910267600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-19",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-19",
+              "side": 1,
+              "pnl_usd": "-3.301845680",
+              "lots": "0.01",
+              "entry_utc": "2025-09-19T14:00:01.649+00:00",
+              "exit_utc": "2025-09-19T14:05:18.192+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3663.965",
+              "exit": "3660.795",
+              "protective_stop": "3660.965",
+              "stop_delay_ms": 1354,
+              "planned_loss_usd": "3.70190274000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-19",
+              "side": -1,
+              "pnl_usd": "-3.561951520",
+              "lots": "0.01",
+              "entry_utc": "2025-09-19T14:00:01.649+00:00",
+              "exit_utc": "2025-09-19T14:53:17.552+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3663.605",
+              "exit": "3667.035",
+              "protective_stop": "3666.605",
+              "stop_delay_ms": 1232,
+              "planned_loss_usd": "3.70188978000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-24",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-24",
+              "side": 1,
+              "pnl_usd": "-4.733302760",
+              "lots": "0.01",
+              "entry_utc": "2025-09-24T14:00:01.499+00:00",
+              "exit_utc": "2025-09-24T14:08:56.062+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3760.709",
+              "exit": "3756.111",
+              "protective_stop": "3757.709",
+              "stop_delay_ms": 1236,
+              "planned_loss_usd": "3.73338552400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-24",
+              "side": -1,
+              "pnl_usd": "-3.423430020",
+              "lots": "0.01",
+              "entry_utc": "2025-09-24T14:00:01.499+00:00",
+              "exit_utc": "2025-09-24T14:02:44.002+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3760.301",
+              "exit": "3763.589",
+              "protective_stop": "3763.301",
+              "stop_delay_ms": 1366,
+              "planned_loss_usd": "3.73337083600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-09-29",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-09-29",
+              "side": 1,
+              "pnl_usd": "-3.967504160",
+              "lots": "0.01",
+              "entry_utc": "2025-09-29T14:00:01.052+00:00",
+              "exit_utc": "2025-09-29T14:20:05.754+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3821.475",
+              "exit": "3817.645",
+              "protective_stop": "3818.475",
+              "stop_delay_ms": 1167,
+              "planned_loss_usd": "3.70757310000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-09-29",
+              "side": -1,
+              "pnl_usd": "-3.817626380",
+              "lots": "0.01",
+              "entry_utc": "2025-09-29T14:00:01.052+00:00",
+              "exit_utc": "2025-09-29T14:00:33.576+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3821.115",
+              "exit": "3824.795",
+              "protective_stop": "3824.115",
+              "stop_delay_ms": 1061,
+              "planned_loss_usd": "3.70756014000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-02",
+        "best_net_usd": "30.299039100",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-02",
+              "side": 1,
+              "pnl_usd": "-3.611461840",
+              "lots": "0.01",
+              "entry_utc": "2025-10-02T14:00:01.100+00:00",
+              "exit_utc": "2025-10-02T14:02:51.960+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3875.676",
+              "exit": "3872.204",
+              "protective_stop": "3872.676",
+              "stop_delay_ms": 1246,
+              "planned_loss_usd": "3.75152433600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-02",
+              "side": -1,
+              "pnl_usd": "30.299039100",
+              "lots": "0.01",
+              "entry_utc": "2025-10-02T14:00:01.100+00:00",
+              "exit_utc": "2025-10-02T18:00:01.068+00:00",
+              "exit_reason": "time",
+              "entry": "3875.244",
+              "exit": "3844.806",
+              "protective_stop": "3878.244",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.75150878400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-06",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-06",
+              "side": 1,
+              "pnl_usd": "-3.221939900",
+              "lots": "0.01",
+              "entry_utc": "2025-10-06T14:00:01.007+00:00",
+              "exit_utc": "2025-10-06T14:06:11.369+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3944.315",
+              "exit": "3941.235",
+              "protective_stop": "3941.315",
+              "stop_delay_ms": 1193,
+              "planned_loss_usd": "3.71199534000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-06",
+              "side": -1,
+              "pnl_usd": "-4.212055640",
+              "lots": "0.01",
+              "entry_utc": "2025-10-06T14:00:01.007+00:00",
+              "exit_utc": "2025-10-06T14:01:16.574+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3943.955",
+              "exit": "3948.025",
+              "protective_stop": "3946.955",
+              "stop_delay_ms": 1195,
+              "planned_loss_usd": "3.71198238000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-08",
+        "best_net_usd": "12.344383240",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-08",
+              "side": 1,
+              "pnl_usd": "12.344383240",
+              "lots": "0.01",
+              "entry_utc": "2025-10-08T14:00:01.474+00:00",
+              "exit_utc": "2025-10-08T18:00:01.177+00:00",
+              "exit_reason": "time",
+              "entry": "4038.665",
+              "exit": "4051.155",
+              "protective_stop": "4035.665",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.71539194000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-08",
+              "side": -1,
+              "pnl_usd": "-3.425438020",
+              "lots": "0.01",
+              "entry_utc": "2025-10-08T14:00:01.474+00:00",
+              "exit_utc": "2025-10-08T14:02:31.346+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4038.305",
+              "exit": "4041.585",
+              "protective_stop": "4041.305",
+              "stop_delay_ms": 1003,
+              "planned_loss_usd": "3.71537898000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-09",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-09",
+              "side": 1,
+              "pnl_usd": "-3.904553860",
+              "lots": "0.01",
+              "entry_utc": "2025-10-09T14:00:01.010+00:00",
+              "exit_utc": "2025-10-09T14:00:17.287+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4017.265",
+              "exit": "4013.505",
+              "protective_stop": "4014.265",
+              "stop_delay_ms": 1240,
+              "planned_loss_usd": "3.71462154000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-09",
+              "side": -1,
+              "pnl_usd": "-4.564688140",
+              "lots": "0.01",
+              "entry_utc": "2025-10-09T14:00:01.010+00:00",
+              "exit_utc": "2025-10-09T14:01:47.719+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4016.905",
+              "exit": "4021.325",
+              "protective_stop": "4019.905",
+              "stop_delay_ms": 1615,
+              "planned_loss_usd": "3.71460858000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-13",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-13",
+              "side": 1,
+              "pnl_usd": "-3.201330180",
+              "lots": "0.01",
+              "entry_utc": "2025-10-13T14:00:01.265+00:00",
+              "exit_utc": "2025-10-13T14:16:41.160+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4094.032",
+              "exit": "4090.978",
+              "protective_stop": "4091.032",
+              "stop_delay_ms": 1017,
+              "planned_loss_usd": "3.73138515200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-13",
+              "side": -1,
+              "pnl_usd": "-3.061423780",
+              "lots": "0.01",
+              "entry_utc": "2025-10-13T14:00:01.265+00:00",
+              "exit_utc": "2025-10-13T14:00:58.804+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4093.648",
+              "exit": "4096.562",
+              "protective_stop": "4096.648",
+              "stop_delay_ms": 1220,
+              "planned_loss_usd": "3.73137132800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-15",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-15",
+              "side": 1,
+              "pnl_usd": "-3.798878340",
+              "lots": "0.01",
+              "entry_utc": "2025-10-15T14:00:01.546+00:00",
+              "exit_utc": "2025-10-15T15:34:32.715+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4192.889",
+              "exit": "4189.241",
+              "protective_stop": "4189.889",
+              "stop_delay_ms": 1081,
+              "planned_loss_usd": "3.74894400400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-15",
+              "side": -1,
+              "pnl_usd": "-4.289003800",
+              "lots": "0.01",
+              "entry_utc": "2025-10-15T14:00:01.546+00:00",
+              "exit_utc": "2025-10-15T14:00:32.732+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4192.481",
+              "exit": "4196.619",
+              "protective_stop": "4195.481",
+              "stop_delay_ms": 1512,
+              "planned_loss_usd": "3.74892931600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-17",
+        "best_net_usd": "51.737097920",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-17",
+              "side": 1,
+              "pnl_usd": "-5.743748440",
+              "lots": "0.01",
+              "entry_utc": "2025-10-17T14:00:01.251+00:00",
+              "exit_utc": "2025-10-17T14:00:23.290+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4273.585",
+              "exit": "4267.995",
+              "protective_stop": "4270.585",
+              "stop_delay_ms": 1026,
+              "planned_loss_usd": "3.72384906000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-17",
+              "side": -1,
+              "pnl_usd": "51.737097920",
+              "lots": "0.01",
+              "entry_utc": "2025-10-17T14:00:01.251+00:00",
+              "exit_utc": "2025-10-17T18:00:01.194+00:00",
+              "exit_reason": "time",
+              "entry": "4273.225",
+              "exit": "4221.335",
+              "protective_stop": "4276.225",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.72383610000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-21",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-21",
+              "side": 1,
+              "pnl_usd": "-3.048234480",
+              "lots": "0.01",
+              "entry_utc": "2025-10-21T14:00:01.492+00:00",
+              "exit_utc": "2025-10-21T14:00:06.636+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4174.629",
+              "exit": "4171.731",
+              "protective_stop": "4171.629",
+              "stop_delay_ms": 1230,
+              "planned_loss_usd": "3.74828664400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-21",
+              "side": -1,
+              "pnl_usd": "-3.588333840",
+              "lots": "0.01",
+              "entry_utc": "2025-10-21T14:00:01.492+00:00",
+              "exit_utc": "2025-10-21T14:05:10.703+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4174.221",
+              "exit": "4177.659",
+              "protective_stop": "4177.221",
+              "stop_delay_ms": 1228,
+              "planned_loss_usd": "3.74827195600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-22",
+        "best_net_usd": "6.289367320",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-22",
+              "side": 1,
+              "pnl_usd": "-3.150708280",
+              "lots": "0.01",
+              "entry_utc": "2025-10-22T14:00:01.207+00:00",
+              "exit_utc": "2025-10-22T14:00:33.527+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4076.732",
+              "exit": "4073.728",
+              "protective_stop": "4073.732",
+              "stop_delay_ms": 1197,
+              "planned_loss_usd": "3.73076235200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-22",
+              "side": -1,
+              "pnl_usd": "6.289367320",
+              "lots": "0.01",
+              "entry_utc": "2025-10-22T14:00:01.207+00:00",
+              "exit_utc": "2025-10-22T18:00:01.377+00:00",
+              "exit_reason": "time",
+              "entry": "4076.348",
+              "exit": "4069.912",
+              "protective_stop": "4079.348",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.73074852800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-24",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-24",
+              "side": 1,
+              "pnl_usd": "-2.175820500",
+              "lots": "0.01",
+              "entry_utc": "2025-10-24T14:00:01.258+00:00",
+              "exit_utc": "2025-10-24T14:00:37.135+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4107.139",
+              "exit": "4105.111",
+              "protective_stop": "4104.139",
+              "stop_delay_ms": 1107,
+              "planned_loss_usd": "3.74585700400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-24",
+              "side": -1,
+              "pnl_usd": "-5.835944700",
+              "lots": "0.01",
+              "entry_utc": "2025-10-24T14:00:01.258+00:00",
+              "exit_utc": "2025-10-24T14:06:27.557+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4106.731",
+              "exit": "4112.419",
+              "protective_stop": "4109.731",
+              "stop_delay_ms": 1235,
+              "planned_loss_usd": "3.74584231600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-28",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-28",
+              "side": 1,
+              "pnl_usd": "-4.380115040",
+              "lots": "0.01",
+              "entry_utc": "2025-10-28T14:00:01.085+00:00",
+              "exit_utc": "2025-10-28T17:32:49.728+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3949.759",
+              "exit": "3945.521",
+              "protective_stop": "3946.759",
+              "stop_delay_ms": 1239,
+              "planned_loss_usd": "3.74019132400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-28",
+              "side": -1,
+              "pnl_usd": "-3.360234560",
+              "lots": "0.01",
+              "entry_utc": "2025-10-28T14:00:01.085+00:00",
+              "exit_utc": "2025-10-28T14:02:49.617+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3949.351",
+              "exit": "3952.569",
+              "protective_stop": "3952.351",
+              "stop_delay_ms": 1127,
+              "planned_loss_usd": "3.74017663600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-30",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-30",
+              "side": 1,
+              "pnl_usd": "-3.761849160",
+              "lots": "0.01",
+              "entry_utc": "2025-10-30T14:00:01.040+00:00",
+              "exit_utc": "2025-10-30T14:00:33.388+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3997.619",
+              "exit": "3994.001",
+              "protective_stop": "3994.619",
+              "stop_delay_ms": 1574,
+              "planned_loss_usd": "3.74191428400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-30",
+              "side": -1,
+              "pnl_usd": "-3.591961660",
+              "lots": "0.01",
+              "entry_utc": "2025-10-30T14:00:01.040+00:00",
+              "exit_utc": "2025-10-30T14:10:46.274+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3997.211",
+              "exit": "4000.659",
+              "protective_stop": "4000.211",
+              "stop_delay_ms": 1341,
+              "planned_loss_usd": "3.74189959600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-10-31",
+        "best_net_usd": "19.557622000",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-10-31",
+              "side": 1,
+              "pnl_usd": "-4.282672840",
+              "lots": "0.01",
+              "entry_utc": "2025-10-31T14:00:01.367+00:00",
+              "exit_utc": "2025-10-31T14:00:32.281+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4020.759",
+              "exit": "4016.621",
+              "protective_stop": "4017.759",
+              "stop_delay_ms": 1082,
+              "planned_loss_usd": "3.74274732400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-10-31",
+              "side": -1,
+              "pnl_usd": "19.557622000",
+              "lots": "0.01",
+              "entry_utc": "2025-10-31T14:00:01.367+00:00",
+              "exit_utc": "2025-10-31T18:00:01.515+00:00",
+              "exit_reason": "time",
+              "entry": "4020.351",
+              "exit": "4000.649",
+              "protective_stop": "4023.351",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.74273263600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-11",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-11",
+              "side": 1,
+              "pnl_usd": "-3.026396500",
+              "lots": "0.01",
+              "entry_utc": "2025-11-11T15:00:01.626+00:00",
+              "exit_utc": "2025-11-11T15:06:37.256+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4123.564",
+              "exit": "4120.686",
+              "protective_stop": "4120.564",
+              "stop_delay_ms": 1364,
+              "planned_loss_usd": "3.81644830400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-11",
+              "side": -1,
+              "pnl_usd": "-3.606491540",
+              "lots": "0.01",
+              "entry_utc": "2025-11-11T15:00:01.626+00:00",
+              "exit_utc": "2025-11-11T15:02:00.560+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4123.036",
+              "exit": "4126.494",
+              "protective_stop": "4126.036",
+              "stop_delay_ms": 1246,
+              "planned_loss_usd": "3.81642929600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-13",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-13",
+              "side": 1,
+              "pnl_usd": "-3.912953940",
+              "lots": "0.01",
+              "entry_utc": "2025-11-13T15:00:01.154+00:00",
+              "exit_utc": "2025-11-13T15:01:26.174+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4195.046",
+              "exit": "4191.284",
+              "protective_stop": "4192.046",
+              "stop_delay_ms": 1437,
+              "planned_loss_usd": "3.76302165600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-13",
+              "side": -1,
+              "pnl_usd": "-4.093077060",
+              "lots": "0.01",
+              "entry_utc": "2025-11-13T15:00:01.154+00:00",
+              "exit_utc": "2025-11-13T15:05:09.710+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4194.614",
+              "exit": "4198.556",
+              "protective_stop": "4197.614",
+              "stop_delay_ms": 1238,
+              "planned_loss_usd": "3.76300610400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-17",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-17",
+              "side": 1,
+              "pnl_usd": "-4.304668680",
+              "lots": "0.01",
+              "entry_utc": "2025-11-17T15:00:01.233+00:00",
+              "exit_utc": "2025-11-17T15:00:33.275+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4076.209",
+              "exit": "4072.051",
+              "protective_stop": "4073.209",
+              "stop_delay_ms": 1476,
+              "planned_loss_usd": "3.74474352400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-17",
+              "side": -1,
+              "pnl_usd": "-3.454788380",
+              "lots": "0.01",
+              "entry_utc": "2025-11-17T15:00:01.233+00:00",
+              "exit_utc": "2025-11-17T17:20:45.346+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4075.801",
+              "exit": "4079.109",
+              "protective_stop": "4078.801",
+              "stop_delay_ms": 1101,
+              "planned_loss_usd": "3.74472883600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-18",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-18",
+              "side": 1,
+              "pnl_usd": "-3.434321100",
+              "lots": "0.01",
+              "entry_utc": "2025-11-18T15:00:01.332+00:00",
+              "exit_utc": "2025-11-18T15:00:32.915+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4066.119",
+              "exit": "4062.831",
+              "protective_stop": "4063.119",
+              "stop_delay_ms": 1037,
+              "planned_loss_usd": "3.74438028400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-18",
+              "side": -1,
+              "pnl_usd": "-4.034435580",
+              "lots": "0.01",
+              "entry_utc": "2025-11-18T15:00:01.332+00:00",
+              "exit_utc": "2025-11-18T15:31:07.942+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4065.711",
+              "exit": "4069.599",
+              "protective_stop": "4068.711",
+              "stop_delay_ms": 1474,
+              "planned_loss_usd": "3.74436559600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-19",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-19",
+              "side": 1,
+              "pnl_usd": "-3.394546800",
+              "lots": "0.01",
+              "entry_utc": "2025-11-19T15:00:01.359+00:00",
+              "exit_utc": "2025-11-19T15:02:52.096+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4127.923",
+              "exit": "4124.677",
+              "protective_stop": "4124.923",
+              "stop_delay_ms": 1234,
+              "planned_loss_usd": "3.77460522800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-19",
+              "side": -1,
+              "pnl_usd": "-2.934638960",
+              "lots": "0.01",
+              "entry_utc": "2025-11-19T15:00:01.359+00:00",
+              "exit_utc": "2025-11-19T15:14:47.311+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4127.467",
+              "exit": "4130.253",
+              "protective_stop": "4130.467",
+              "stop_delay_ms": 1236,
+              "planned_loss_usd": "3.77458881200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-24",
+        "best_net_usd": "38.114361480",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-24",
+              "side": 1,
+              "pnl_usd": "38.114361480",
+              "lots": "0.01",
+              "entry_utc": "2025-11-24T15:00:01.232+00:00",
+              "exit_utc": "2025-11-24T19:00:01.467+00:00",
+              "exit_reason": "time",
+              "entry": "4081.939",
+              "exit": "4120.201",
+              "protective_stop": "4078.939",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.74494980400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-24",
+              "side": -1,
+              "pnl_usd": "-3.404993760",
+              "lots": "0.01",
+              "entry_utc": "2025-11-24T15:00:01.232+00:00",
+              "exit_utc": "2025-11-24T15:00:45.245+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4081.531",
+              "exit": "4084.789",
+              "protective_stop": "4084.531",
+              "stop_delay_ms": 1124,
+              "planned_loss_usd": "3.74493511600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-11-25",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-11-25",
+              "side": 1,
+              "pnl_usd": "-3.506472280",
+              "lots": "0.01",
+              "entry_utc": "2025-11-25T15:00:01.242+00:00",
+              "exit_utc": "2025-11-25T15:00:34.344+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4125.909",
+              "exit": "4122.551",
+              "protective_stop": "4122.909",
+              "stop_delay_ms": 1219,
+              "planned_loss_usd": "3.74653272400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-11-25",
+              "side": -1,
+              "pnl_usd": "-3.386576320",
+              "lots": "0.01",
+              "entry_utc": "2025-11-25T15:00:01.242+00:00",
+              "exit_utc": "2025-11-25T15:08:51.424+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4125.501",
+              "exit": "4128.739",
+              "protective_stop": "4128.501",
+              "stop_delay_ms": 1216,
+              "planned_loss_usd": "3.74651803600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-04",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-04",
+              "side": 1,
+              "pnl_usd": "-3.549215120",
+              "lots": "0.01",
+              "entry_utc": "2025-12-04T15:00:01.578+00:00",
+              "exit_utc": "2025-12-04T15:02:08.360+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4202.119",
+              "exit": "4198.721",
+              "protective_stop": "4199.119",
+              "stop_delay_ms": 1241,
+              "planned_loss_usd": "3.74927628400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-04",
+              "side": -1,
+              "pnl_usd": "-3.129315200",
+              "lots": "0.01",
+              "entry_utc": "2025-12-04T15:00:01.578+00:00",
+              "exit_utc": "2025-12-04T15:17:25.742+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4201.711",
+              "exit": "4204.689",
+              "protective_stop": "4204.711",
+              "stop_delay_ms": 1361,
+              "planned_loss_usd": "3.74926159600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-11",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-11",
+              "side": 1,
+              "pnl_usd": "-4.264243100",
+              "lots": "0.01",
+              "entry_utc": "2025-12-11T15:00:01.027+00:00",
+              "exit_utc": "2025-12-11T15:01:32.495+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4231.031",
+              "exit": "4226.919",
+              "protective_stop": "4228.031",
+              "stop_delay_ms": 1078,
+              "planned_loss_usd": "3.69431711600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-11",
+              "side": -1,
+              "pnl_usd": "-3.454365320",
+              "lots": "0.01",
+              "entry_utc": "2025-12-11T15:00:01.027+00:00",
+              "exit_utc": "2025-12-11T15:04:04.503+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4230.719",
+              "exit": "4234.021",
+              "protective_stop": "4233.719",
+              "stop_delay_ms": 1031,
+              "planned_loss_usd": "3.69430588400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-16",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-16",
+              "side": 1,
+              "pnl_usd": "-2.721619000",
+              "lots": "0.01",
+              "entry_utc": "2025-12-16T15:00:01.011+00:00",
+              "exit_utc": "2025-12-16T15:00:29.521+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4324.033",
+              "exit": "4321.467",
+              "protective_stop": "4321.033",
+              "stop_delay_ms": 1006,
+              "planned_loss_usd": "3.78166518800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-16",
+              "side": -1,
+              "pnl_usd": "-3.571710260",
+              "lots": "0.01",
+              "entry_utc": "2025-12-16T15:00:01.011+00:00",
+              "exit_utc": "2025-12-16T15:01:21.027+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4323.577",
+              "exit": "4326.993",
+              "protective_stop": "4326.577",
+              "stop_delay_ms": 1025,
+              "planned_loss_usd": "3.78164877200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-17",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-17",
+              "side": 1,
+              "pnl_usd": "-3.36613110",
+              "lots": "0.01",
+              "entry_utc": "2025-12-17T15:00:01.020+00:00",
+              "exit_utc": "2025-12-17T15:00:30.763+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4338.58",
+              "exit": "4335.37",
+              "protective_stop": "4335.58",
+              "stop_delay_ms": 1008,
+              "planned_loss_usd": "3.6161888800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-17",
+              "side": -1,
+              "pnl_usd": "-3.36624162",
+              "lots": "0.01",
+              "entry_utc": "2025-12-17T15:00:01.020+00:00",
+              "exit_utc": "2025-12-17T15:01:42.906+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4338.44",
+              "exit": "4341.65",
+              "protective_stop": "4341.44",
+              "stop_delay_ms": 1004,
+              "planned_loss_usd": "3.6161838400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-18",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-18",
+              "side": 1,
+              "pnl_usd": "-3.383795580",
+              "lots": "0.01",
+              "entry_utc": "2025-12-18T15:00:01.019+00:00",
+              "exit_utc": "2025-12-18T15:21:25.360+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4329.269",
+              "exit": "4326.041",
+              "protective_stop": "4326.269",
+              "stop_delay_ms": 1141,
+              "planned_loss_usd": "3.75385368400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-18",
+              "side": -1,
+              "pnl_usd": "-3.543899980",
+              "lots": "0.01",
+              "entry_utc": "2025-12-18T15:00:01.019+00:00",
+              "exit_utc": "2025-12-18T15:01:12.955+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4328.861",
+              "exit": "4332.249",
+              "protective_stop": "4331.861",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.75383899600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-22",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-22",
+              "side": 1,
+              "pnl_usd": "-3.611034500",
+              "lots": "0.01",
+              "entry_utc": "2025-12-22T15:00:01.072+00:00",
+              "exit_utc": "2025-12-22T15:12:54.547+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4419.351",
+              "exit": "4415.899",
+              "protective_stop": "4416.351",
+              "stop_delay_ms": 1009,
+              "planned_loss_usd": "3.70109663600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-22",
+              "side": -1,
+              "pnl_usd": "-3.211140340",
+              "lots": "0.01",
+              "entry_utc": "2025-12-22T15:00:01.072+00:00",
+              "exit_utc": "2025-12-22T15:00:18.994+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4419.039",
+              "exit": "4422.091",
+              "protective_stop": "4422.039",
+              "stop_delay_ms": 1051,
+              "planned_loss_usd": "3.70108540400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-23",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-23",
+              "side": 1,
+              "pnl_usd": "-2.785979320",
+              "lots": "0.01",
+              "entry_utc": "2025-12-23T15:00:01.030+00:00",
+              "exit_utc": "2025-12-23T15:02:19.335+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4445.183",
+              "exit": "4442.557",
+              "protective_stop": "4442.183",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.78602658800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-23",
+              "side": -1,
+              "pnl_usd": "-2.826058160",
+              "lots": "0.01",
+              "entry_utc": "2025-12-23T15:00:01.030+00:00",
+              "exit_utc": "2025-12-23T15:00:33.168+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4444.727",
+              "exit": "4447.393",
+              "protective_stop": "4447.727",
+              "stop_delay_ms": 1062,
+              "planned_loss_usd": "3.78601017200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-29",
+        "best_net_usd": "27.29351574",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-29",
+              "side": 1,
+              "pnl_usd": "-7.43685344",
+              "lots": "0.01",
+              "entry_utc": "2025-12-29T15:00:01.005+00:00",
+              "exit_utc": "2025-12-29T15:00:05.342+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4360.68",
+              "exit": "4353.40",
+              "protective_stop": "4357.68",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.6169844800",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-29",
+              "side": -1,
+              "pnl_usd": "27.29351574",
+              "lots": "0.01",
+              "entry_utc": "2025-12-29T15:00:01.005+00:00",
+              "exit_utc": "2025-12-29T19:00:01.003+00:00",
+              "exit_reason": "time",
+              "entry": "4360.51",
+              "exit": "4333.06",
+              "protective_stop": "4363.51",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.6169783600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2025-12-31",
+        "best_net_usd": "25.250011100",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2025-12-31",
+              "side": 1,
+              "pnl_usd": "-3.380402000",
+              "lots": "0.01",
+              "entry_utc": "2025-12-31T15:00:01.009+00:00",
+              "exit_utc": "2025-12-31T15:00:17.942+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4346.112",
+              "exit": "4342.888",
+              "protective_stop": "4343.112",
+              "stop_delay_ms": 1087,
+              "planned_loss_usd": "3.74046003200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2025-12-31",
+              "side": -1,
+              "pnl_usd": "25.250011100",
+              "lots": "0.01",
+              "entry_utc": "2025-12-31T15:00:01.009+00:00",
+              "exit_utc": "2025-12-31T19:00:01.176+00:00",
+              "exit_reason": "time",
+              "entry": "4345.728",
+              "exit": "4320.322",
+              "protective_stop": "4348.728",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.74044620800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      }
+    ],
+    "Feb–Oct 2026": [
+      {
+        "date": "2026-03-23",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-03-23",
+              "side": 1,
+              "pnl_usd": "-8.07054290",
+              "lots": "0.01",
+              "entry_utc": "2026-03-23T14:00:01.008+00:00",
+              "exit_utc": "2026-03-23T14:00:05.757+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4463.48",
+              "exit": "4455.57",
+              "protective_stop": "4460.48",
+              "stop_delay_ms": 1004,
+              "planned_loss_usd": "3.6206852800",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-03-23",
+              "side": -1,
+              "pnl_usd": "-6.17078842",
+              "lots": "0.01",
+              "entry_utc": "2026-03-23T14:00:01.008+00:00",
+              "exit_utc": "2026-03-23T14:01:26.340+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4463.34",
+              "exit": "4469.35",
+              "protective_stop": "4466.34",
+              "stop_delay_ms": 1056,
+              "planned_loss_usd": "3.6206802400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-03-24",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-03-24",
+              "side": 1,
+              "pnl_usd": "-5.270853240",
+              "lots": "0.01",
+              "entry_utc": "2026-03-24T14:00:01.030+00:00",
+              "exit_utc": "2026-03-24T14:00:33.334+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4415.146",
+              "exit": "4410.034",
+              "protective_stop": "4412.146",
+              "stop_delay_ms": 1015,
+              "planned_loss_usd": "3.77094525600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-03-24",
+              "side": -1,
+              "pnl_usd": "-2.880978700",
+              "lots": "0.01",
+              "entry_utc": "2026-03-24T14:00:01.030+00:00",
+              "exit_utc": "2026-03-24T14:00:03.766+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4414.714",
+              "exit": "4417.436",
+              "protective_stop": "4417.714",
+              "stop_delay_ms": 1022,
+              "planned_loss_usd": "3.77092970400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-03-25",
+        "best_net_usd": "28.02611882",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-03-25",
+              "side": 1,
+              "pnl_usd": "-3.16433964",
+              "lots": "0.01",
+              "entry_utc": "2026-03-25T14:00:01.043+00:00",
+              "exit_utc": "2026-03-25T14:00:38.459+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4566.49",
+              "exit": "4563.49",
+              "protective_stop": "4563.49",
+              "stop_delay_ms": 1007,
+              "planned_loss_usd": "3.6243936400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-03-25",
+              "side": -1,
+              "pnl_usd": "28.02611882",
+              "lots": "0.01",
+              "entry_utc": "2026-03-25T14:00:01.043+00:00",
+              "exit_utc": "2026-03-25T18:00:01.172+00:00",
+              "exit_reason": "time",
+              "entry": "4566.35",
+              "exit": "4538.16",
+              "protective_stop": "4569.35",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.6243886000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-03-27",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-03-27",
+              "side": 1,
+              "pnl_usd": "-2.63236342",
+              "lots": "0.01",
+              "entry_utc": "2026-03-27T14:00:01.100+00:00",
+              "exit_utc": "2026-03-27T14:00:22.647+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4511.33",
+              "exit": "4508.86",
+              "protective_stop": "4508.33",
+              "stop_delay_ms": 1007,
+              "planned_loss_usd": "3.6224078800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-03-27",
+              "side": -1,
+              "pnl_usd": "-3.22245792",
+              "lots": "0.01",
+              "entry_utc": "2026-03-27T14:00:01.100+00:00",
+              "exit_utc": "2026-03-27T14:03:51.916+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4511.19",
+              "exit": "4514.25",
+              "protective_stop": "4514.19",
+              "stop_delay_ms": 1051,
+              "planned_loss_usd": "3.6224028400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-03-30",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-03-30",
+              "side": 1,
+              "pnl_usd": "-3.032807300",
+              "lots": "0.01",
+              "entry_utc": "2026-03-30T14:00:01.035+00:00",
+              "exit_utc": "2026-03-30T14:05:42.367+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4523.860",
+              "exit": "4520.990",
+              "protective_stop": "4520.860",
+              "stop_delay_ms": 1000,
+              "planned_loss_usd": "3.66285896000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-03-30",
+              "side": -1,
+              "pnl_usd": "-4.052920340",
+              "lots": "0.01",
+              "entry_utc": "2026-03-30T14:00:01.035+00:00",
+              "exit_utc": "2026-03-30T14:00:09.308+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4523.620",
+              "exit": "4527.510",
+              "protective_stop": "4526.620",
+              "stop_delay_ms": 1004,
+              "planned_loss_usd": "3.66285032000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-04-08",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-04-08",
+              "side": 1,
+              "pnl_usd": "-4.357914760",
+              "lots": "0.01",
+              "entry_utc": "2026-04-08T14:00:01.069+00:00",
+              "exit_utc": "2026-04-08T14:19:32.425+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4777.503",
+              "exit": "4773.317",
+              "protective_stop": "4774.503",
+              "stop_delay_ms": 1008,
+              "planned_loss_usd": "3.79799010800",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-04-08",
+              "side": -1,
+              "pnl_usd": "-3.698037160",
+              "lots": "0.01",
+              "entry_utc": "2026-04-08T14:00:01.069+00:00",
+              "exit_utc": "2026-04-08T14:00:11.763+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4777.047",
+              "exit": "4780.573",
+              "protective_stop": "4780.047",
+              "stop_delay_ms": 1001,
+              "planned_loss_usd": "3.79797369200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-04-17",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-04-17",
+              "side": 1,
+              "pnl_usd": "-3.483678380",
+              "lots": "0.01",
+              "entry_utc": "2026-04-17T14:00:01.009+00:00",
+              "exit_utc": "2026-04-17T14:00:12.492+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4881.609",
+              "exit": "4878.301",
+              "protective_stop": "4878.609",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.77373792400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-04-17",
+              "side": -1,
+              "pnl_usd": "-3.373780800",
+              "lots": "0.01",
+              "entry_utc": "2026-04-17T14:00:01.009+00:00",
+              "exit_utc": "2026-04-17T14:01:17.305+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4881.201",
+              "exit": "4884.399",
+              "protective_stop": "4884.201",
+              "stop_delay_ms": 1049,
+              "planned_loss_usd": "3.77372323600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-04-22",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-04-22",
+              "side": 1,
+              "pnl_usd": "-3.209082800",
+              "lots": "0.01",
+              "entry_utc": "2026-04-22T14:00:01.074+00:00",
+              "exit_utc": "2026-04-22T14:01:45.124+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4753.819",
+              "exit": "4750.781",
+              "protective_stop": "4750.819",
+              "stop_delay_ms": 1308,
+              "planned_loss_usd": "3.76913748400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-04-22",
+              "side": -1,
+              "pnl_usd": "-3.159176580",
+              "lots": "0.01",
+              "entry_utc": "2026-04-22T14:00:01.074+00:00",
+              "exit_utc": "2026-04-22T14:00:20.005+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4753.411",
+              "exit": "4756.399",
+              "protective_stop": "4756.411",
+              "stop_delay_ms": 1108,
+              "planned_loss_usd": "3.76912279600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-04-24",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-04-24",
+              "side": 1,
+              "pnl_usd": "-4.003554600",
+              "lots": "0.01",
+              "entry_utc": "2026-04-24T14:00:01.021+00:00",
+              "exit_utc": "2026-04-24T14:04:20.251+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4711.767",
+              "exit": "4707.933",
+              "protective_stop": "4708.767",
+              "stop_delay_ms": 1058,
+              "planned_loss_usd": "3.68362361200",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-04-24",
+              "side": -1,
+              "pnl_usd": "-4.173686180",
+              "lots": "0.01",
+              "entry_utc": "2026-04-24T14:00:01.021+00:00",
+              "exit_utc": "2026-04-24T14:01:24.958+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4711.503",
+              "exit": "4715.507",
+              "protective_stop": "4714.503",
+              "stop_delay_ms": 1001,
+              "planned_loss_usd": "3.68361410800",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-05-06",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-05-06",
+              "side": 1,
+              "pnl_usd": "-2.667197300",
+              "lots": "0.01",
+              "entry_utc": "2026-05-06T14:00:01.044+00:00",
+              "exit_utc": "2026-05-06T14:07:06.515+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4701.174",
+              "exit": "4698.676",
+              "protective_stop": "4698.174",
+              "stop_delay_ms": 1055,
+              "planned_loss_usd": "3.69724226400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-05-06",
+              "side": -1,
+              "pnl_usd": "-3.827297740",
+              "lots": "0.01",
+              "entry_utc": "2026-05-06T14:00:01.044+00:00",
+              "exit_utc": "2026-05-06T14:00:34.664+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4700.886",
+              "exit": "4704.544",
+              "protective_stop": "4703.886",
+              "stop_delay_ms": 1008,
+              "planned_loss_usd": "3.69723189600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-05-18",
+        "best_net_usd": "27.79580292",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-05-18",
+              "side": 1,
+              "pnl_usd": "-3.26464960",
+              "lots": "0.01",
+              "entry_utc": "2026-05-18T14:00:01.021+00:00",
+              "exit_utc": "2026-05-18T14:00:19.707+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4575.15",
+              "exit": "4572.05",
+              "protective_stop": "4572.15",
+              "stop_delay_ms": 1006,
+              "planned_loss_usd": "3.6247054000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-05-18",
+              "side": -1,
+              "pnl_usd": "27.79580292",
+              "lots": "0.01",
+              "entry_utc": "2026-05-18T14:00:01.021+00:00",
+              "exit_utc": "2026-05-18T18:00:01.029+00:00",
+              "exit_reason": "time",
+              "entry": "4575.01",
+              "exit": "4547.05",
+              "protective_stop": "4578.01",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.6247003600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-05-21",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-05-21",
+              "side": 1,
+              "pnl_usd": "-3.256419940",
+              "lots": "0.01",
+              "entry_utc": "2026-05-21T14:00:01.007+00:00",
+              "exit_utc": "2026-05-21T14:00:46.976+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4513.212",
+              "exit": "4510.118",
+              "protective_stop": "4510.212",
+              "stop_delay_ms": 1006,
+              "planned_loss_usd": "3.74647563200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-05-21",
+              "side": -1,
+              "pnl_usd": "-3.256517500",
+              "lots": "0.01",
+              "entry_utc": "2026-05-21T14:00:01.007+00:00",
+              "exit_utc": "2026-05-21T16:00:35.057+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4512.828",
+              "exit": "4515.922",
+              "protective_stop": "4515.828",
+              "stop_delay_ms": 1007,
+              "planned_loss_usd": "3.74646180800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-05-28",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-05-28",
+              "side": 1,
+              "pnl_usd": "-3.315468120",
+              "lots": "0.01",
+              "entry_utc": "2026-05-28T14:00:01.011+00:00",
+              "exit_utc": "2026-05-28T14:00:34.348+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4431.248",
+              "exit": "4428.092",
+              "protective_stop": "4428.248",
+              "stop_delay_ms": 1105,
+              "planned_loss_usd": "3.71552492800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-05-28",
+              "side": -1,
+              "pnl_usd": "-3.695576480",
+              "lots": "0.01",
+              "entry_utc": "2026-05-28T14:00:01.011+00:00",
+              "exit_utc": "2026-05-28T14:08:55.138+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4430.912",
+              "exit": "4434.448",
+              "protective_stop": "4433.912",
+              "stop_delay_ms": 1000,
+              "planned_loss_usd": "3.71551283200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-06-04",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-06-04",
+              "side": 1,
+              "pnl_usd": "-2.979826840",
+              "lots": "0.01",
+              "entry_utc": "2026-06-04T14:00:01.032+00:00",
+              "exit_utc": "2026-06-04T14:08:17.003+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4496.599",
+              "exit": "4493.781",
+              "protective_stop": "4493.599",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.75987756400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-06-04",
+              "side": -1,
+              "pnl_usd": "-3.739927280",
+              "lots": "0.01",
+              "entry_utc": "2026-06-04T14:00:01.032+00:00",
+              "exit_utc": "2026-06-04T14:00:12.207+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4496.191",
+              "exit": "4499.769",
+              "protective_stop": "4499.191",
+              "stop_delay_ms": 1014,
+              "planned_loss_usd": "3.75986287600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-06-05",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-06-05",
+              "side": 1,
+              "pnl_usd": "-4.937102380",
+              "lots": "0.01",
+              "entry_utc": "2026-06-05T14:00:01.023+00:00",
+              "exit_utc": "2026-06-05T14:22:28.382+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4366.345",
+              "exit": "4361.565",
+              "protective_stop": "4363.345",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.72718842000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-06-05",
+              "side": -1,
+              "pnl_usd": "-2.777222620",
+              "lots": "0.01",
+              "entry_utc": "2026-06-05T14:00:01.023+00:00",
+              "exit_utc": "2026-06-05T14:00:56.270+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4365.985",
+              "exit": "4368.605",
+              "protective_stop": "4368.985",
+              "stop_delay_ms": 1021,
+              "planned_loss_usd": "3.72717546000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-06-08",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-06-08",
+              "side": 1,
+              "pnl_usd": "-3.523726460",
+              "lots": "0.01",
+              "entry_utc": "2026-06-08T14:00:01.067+00:00",
+              "exit_utc": "2026-06-08T14:04:01.331+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4327.419",
+              "exit": "4324.051",
+              "protective_stop": "4324.419",
+              "stop_delay_ms": 1007,
+              "planned_loss_usd": "3.75378708400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-06-08",
+              "side": -1,
+              "pnl_usd": "-3.683835900",
+              "lots": "0.01",
+              "entry_utc": "2026-06-08T14:00:01.067+00:00",
+              "exit_utc": "2026-06-08T14:01:55.017+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4327.011",
+              "exit": "4330.539",
+              "protective_stop": "4330.011",
+              "stop_delay_ms": 1036,
+              "planned_loss_usd": "3.75377239600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-06-18",
+        "best_net_usd": "25.249230760",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-06-18",
+              "side": 1,
+              "pnl_usd": "-5.801139500",
+              "lots": "0.01",
+              "entry_utc": "2026-06-18T14:00:01.037+00:00",
+              "exit_utc": "2026-06-18T14:00:31.882+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4256.699",
+              "exit": "4251.051",
+              "protective_stop": "4253.699",
+              "stop_delay_ms": 1007,
+              "planned_loss_usd": "3.75124116400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-06-18",
+              "side": -1,
+              "pnl_usd": "25.249230760",
+              "lots": "0.01",
+              "entry_utc": "2026-06-18T14:00:01.037+00:00",
+              "exit_utc": "2026-06-18T18:00:01.035+00:00",
+              "exit_reason": "time",
+              "entry": "4256.291",
+              "exit": "4230.889",
+              "protective_stop": "4259.291",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.75122647600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-06-23",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-06-23",
+              "side": 1,
+              "pnl_usd": "-3.710862520",
+              "lots": "0.01",
+              "entry_utc": "2026-06-23T14:00:01.074+00:00",
+              "exit_utc": "2026-06-23T14:03:14.871+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4136.851",
+              "exit": "4133.289",
+              "protective_stop": "4133.851",
+              "stop_delay_ms": 1108,
+              "planned_loss_usd": "3.69092663600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-06-23",
+              "side": -1,
+              "pnl_usd": "-3.880982580",
+              "lots": "0.01",
+              "entry_utc": "2026-06-23T14:00:01.074+00:00",
+              "exit_utc": "2026-06-23T14:00:16.247+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4136.539",
+              "exit": "4140.271",
+              "protective_stop": "4139.539",
+              "stop_delay_ms": 1016,
+              "planned_loss_usd": "3.69091540400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-06-24",
+        "best_net_usd": "64.617785980",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-06-24",
+              "side": 1,
+              "pnl_usd": "-4.703308060",
+              "lots": "0.01",
+              "entry_utc": "2026-06-24T14:00:01.084+00:00",
+              "exit_utc": "2026-06-24T14:00:31.869+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4038.614",
+              "exit": "4034.056",
+              "protective_stop": "4035.614",
+              "stop_delay_ms": 1003,
+              "planned_loss_usd": "3.67339010400",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-06-24",
+              "side": -1,
+              "pnl_usd": "64.617785980",
+              "lots": "0.01",
+              "entry_utc": "2026-06-24T14:00:01.084+00:00",
+              "exit_utc": "2026-06-24T18:00:01.029+00:00",
+              "exit_reason": "time",
+              "entry": "4038.326",
+              "exit": "3973.564",
+              "protective_stop": "4041.326",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.67337973600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-07-02",
+        "best_net_usd": "31.109593960",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-07-02",
+              "side": 1,
+              "pnl_usd": "-3.920912020",
+              "lots": "0.01",
+              "entry_utc": "2026-07-02T14:00:01.023+00:00",
+              "exit_utc": "2026-07-02T14:00:27.694+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4138.331",
+              "exit": "4134.559",
+              "protective_stop": "4135.331",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "3.69097991600",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-07-02",
+              "side": -1,
+              "pnl_usd": "31.109593960",
+              "lots": "0.01",
+              "entry_utc": "2026-07-02T14:00:01.023+00:00",
+              "exit_utc": "2026-07-02T18:00:01.214+00:00",
+              "exit_reason": "time",
+              "entry": "4138.019",
+              "exit": "4106.761",
+              "protective_stop": "4141.019",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.69096868400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-07-14",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-07-14",
+              "side": 1,
+              "pnl_usd": "-3.850712060",
+              "lots": "0.01",
+              "entry_utc": "2026-07-14T14:00:01.058+00:00",
+              "exit_utc": "2026-07-14T14:02:50.158+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4077.187",
+              "exit": "4073.483",
+              "protective_stop": "4074.187",
+              "stop_delay_ms": 1003,
+              "planned_loss_usd": "3.94077873200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-07-14",
+              "side": -1,
+              "pnl_usd": "-3.520812680",
+              "lots": "0.01",
+              "entry_utc": "2026-07-14T14:00:01.058+00:00",
+              "exit_utc": "2026-07-14T14:01:39.114+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4076.443",
+              "exit": "4079.817",
+              "protective_stop": "4079.443",
+              "stop_delay_ms": 1006,
+              "planned_loss_usd": "3.94075194800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-07-16",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-07-16",
+              "side": 1,
+              "pnl_usd": "-3.627587440",
+              "lots": "0.01",
+              "entry_utc": "2026-07-16T14:00:01.035+00:00",
+              "exit_utc": "2026-07-16T14:12:32.237+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3990.282",
+              "exit": "3986.798",
+              "protective_stop": "3987.282",
+              "stop_delay_ms": 1045,
+              "planned_loss_usd": "4.28765015200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-07-16",
+              "side": -1,
+              "pnl_usd": "-4.637682660",
+              "lots": "0.01",
+              "entry_utc": "2026-07-16T14:00:01.035+00:00",
+              "exit_utc": "2026-07-16T14:00:04.798+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3988.938",
+              "exit": "3993.432",
+              "protective_stop": "3991.938",
+              "stop_delay_ms": 1008,
+              "planned_loss_usd": "4.28760176800",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-07-23",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-07-23",
+              "side": 1,
+              "pnl_usd": "-3.633532880",
+              "lots": "0.01",
+              "entry_utc": "2026-07-23T14:00:01.022+00:00",
+              "exit_utc": "2026-07-23T14:07:45.189+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4044.324",
+              "exit": "4040.836",
+              "protective_stop": "4041.324",
+              "stop_delay_ms": 1044,
+              "planned_loss_usd": "4.09359566400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-07-23",
+              "side": -1,
+              "pnl_usd": "-3.563620900",
+              "lots": "0.01",
+              "entry_utc": "2026-07-23T14:00:01.022+00:00",
+              "exit_utc": "2026-07-23T14:00:36.949+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4043.316",
+              "exit": "4046.734",
+              "protective_stop": "4046.316",
+              "stop_delay_ms": 1048,
+              "planned_loss_usd": "4.09355937600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-07-27",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-07-27",
+              "side": 1,
+              "pnl_usd": "-3.644633580",
+              "lots": "0.01",
+              "entry_utc": "2026-07-27T14:00:01.017+00:00",
+              "exit_utc": "2026-07-27T14:00:08.118+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4074.904",
+              "exit": "4071.406",
+              "protective_stop": "4071.904",
+              "stop_delay_ms": 1091,
+              "planned_loss_usd": "4.23469654400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-07-27",
+              "side": -1,
+              "pnl_usd": "-3.374709720",
+              "lots": "0.01",
+              "entry_utc": "2026-07-27T14:00:01.017+00:00",
+              "exit_utc": "2026-07-27T14:01:42.684+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4073.656",
+              "exit": "4076.884",
+              "protective_stop": "4076.656",
+              "stop_delay_ms": 1152,
+              "planned_loss_usd": "4.23465161600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-07-30",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-07-30",
+              "side": 1,
+              "pnl_usd": "-2.378013640",
+              "lots": "0.01",
+              "entry_utc": "2026-07-30T14:00:01.031+00:00",
+              "exit_utc": "2026-07-30T14:00:15.129+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4112.605",
+              "exit": "4110.375",
+              "protective_stop": "4109.605",
+              "stop_delay_ms": 1197,
+              "planned_loss_usd": "3.99805378000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-07-30",
+              "side": -1,
+              "pnl_usd": "-7.428154580",
+              "lots": "0.01",
+              "entry_utc": "2026-07-30T14:00:01.031+00:00",
+              "exit_utc": "2026-07-30T14:00:34.439+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4111.765",
+              "exit": "4119.045",
+              "protective_stop": "4114.765",
+              "stop_delay_ms": 1029,
+              "planned_loss_usd": "3.99802354000",
+              "stop_overrun": true
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-08-07",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-08-07",
+              "side": 1,
+              "pnl_usd": "-3.444499920",
+              "lots": "0.01",
+              "entry_utc": "2026-08-07T14:00:01.006+00:00",
+              "exit_utc": "2026-08-07T14:00:17.573+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4348.864",
+              "exit": "4345.576",
+              "protective_stop": "4345.864",
+              "stop_delay_ms": 1001,
+              "planned_loss_usd": "3.96455910400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-08-07",
+              "side": -1,
+              "pnl_usd": "-3.254587220",
+              "lots": "0.01",
+              "entry_utc": "2026-08-07T14:00:01.006+00:00",
+              "exit_utc": "2026-08-07T14:24:02.279+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4348.096",
+              "exit": "4351.194",
+              "protective_stop": "4351.096",
+              "stop_delay_ms": 1060,
+              "planned_loss_usd": "3.96453145600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-08-12",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-08-12",
+              "side": 1,
+              "pnl_usd": "-4.185329880",
+              "lots": "0.01",
+              "entry_utc": "2026-08-12T14:00:01.020+00:00",
+              "exit_utc": "2026-08-12T14:00:27.028+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4427.843",
+              "exit": "4423.817",
+              "protective_stop": "4424.843",
+              "stop_delay_ms": 1005,
+              "planned_loss_usd": "4.20540234800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-08-12",
+              "side": -1,
+              "pnl_usd": "-3.665423120",
+              "lots": "0.01",
+              "entry_utc": "2026-08-12T14:00:01.020+00:00",
+              "exit_utc": "2026-08-12T14:07:08.186+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4426.667",
+              "exit": "4430.173",
+              "protective_stop": "4429.667",
+              "stop_delay_ms": 1046,
+              "planned_loss_usd": "4.20536001200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-08-19",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-08-19",
+              "side": 1,
+              "pnl_usd": "-3.002503840",
+              "lots": "0.01",
+              "entry_utc": "2026-08-19T14:00:01.016+00:00",
+              "exit_utc": "2026-08-19T14:00:37.589+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4459.861",
+              "exit": "4457.019",
+              "protective_stop": "4456.861",
+              "stop_delay_ms": 1048,
+              "planned_loss_usd": "3.98255499600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-08-19",
+              "side": -1,
+              "pnl_usd": "-2.752573140",
+              "lots": "0.01",
+              "entry_utc": "2026-08-19T14:00:01.016+00:00",
+              "exit_utc": "2026-08-19T14:00:09.124+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4459.069",
+              "exit": "4461.661",
+              "protective_stop": "4462.069",
+              "stop_delay_ms": 1004,
+              "planned_loss_usd": "3.98252648400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-08-20",
+        "best_net_usd": "37.169971560",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-08-20",
+              "side": 1,
+              "pnl_usd": "37.169971560",
+              "lots": "0.01",
+              "entry_utc": "2026-08-20T14:00:01.074+00:00",
+              "exit_utc": "2026-08-20T18:00:01.010+00:00",
+              "exit_reason": "time",
+              "entry": "4482.124",
+              "exit": "4519.456",
+              "protective_stop": "4479.124",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.96935646400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-08-20",
+              "side": -1,
+              "pnl_usd": "-3.419387460",
+              "lots": "0.01",
+              "entry_utc": "2026-08-20T14:00:01.074+00:00",
+              "exit_utc": "2026-08-20T14:00:20.340+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4481.356",
+              "exit": "4484.614",
+              "protective_stop": "4484.356",
+              "stop_delay_ms": 1051,
+              "planned_loss_usd": "3.96932881600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-09-04",
+        "best_net_usd": "2.995042720",
+        "perfect_choice": "long",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-09-04",
+              "side": 1,
+              "pnl_usd": "2.995042720",
+              "lots": "0.01",
+              "entry_utc": "2026-09-04T14:00:01.009+00:00",
+              "exit_utc": "2026-09-04T18:00:01.009+00:00",
+              "exit_reason": "time",
+              "entry": "4413.903",
+              "exit": "4417.057",
+              "protective_stop": "4410.903",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "3.92490050800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-09-04",
+              "side": -1,
+              "pnl_usd": "-3.314932260",
+              "lots": "0.01",
+              "entry_utc": "2026-09-04T14:00:01.009+00:00",
+              "exit_utc": "2026-09-04T14:00:41.148+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4413.207",
+              "exit": "4416.363",
+              "protective_stop": "4416.207",
+              "stop_delay_ms": 1050,
+              "planned_loss_usd": "3.92487545200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-09-09",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-09-09",
+              "side": 1,
+              "pnl_usd": "-3.352914980",
+              "lots": "0.01",
+              "entry_utc": "2026-09-09T14:00:01.030+00:00",
+              "exit_utc": "2026-09-09T14:22:14.140+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4415.902",
+              "exit": "4412.708",
+              "protective_stop": "4412.902",
+              "stop_delay_ms": 1045,
+              "planned_loss_usd": "4.02297247200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-09-09",
+              "side": -1,
+              "pnl_usd": "-3.653004260",
+              "lots": "0.01",
+              "entry_utc": "2026-09-09T14:00:01.030+00:00",
+              "exit_utc": "2026-09-09T14:01:53.640+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4415.038",
+              "exit": "4418.532",
+              "protective_stop": "4418.038",
+              "stop_delay_ms": 1003,
+              "planned_loss_usd": "4.02294136800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-09-17",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-09-17",
+              "side": 1,
+              "pnl_usd": "-3.111199400",
+              "lots": "0.01",
+              "entry_utc": "2026-09-17T14:00:01.091+00:00",
+              "exit_utc": "2026-09-17T14:00:25.709+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4368.127",
+              "exit": "4365.173",
+              "protective_stop": "4365.127",
+              "stop_delay_ms": 1090,
+              "planned_loss_usd": "4.09125257200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-09-17",
+              "side": -1,
+              "pnl_usd": "-3.331274280",
+              "lots": "0.01",
+              "entry_utc": "2026-09-17T14:00:01.091+00:00",
+              "exit_utc": "2026-09-17T14:03:45.548+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4367.143",
+              "exit": "4370.317",
+              "protective_stop": "4370.143",
+              "stop_delay_ms": 1035,
+              "planned_loss_usd": "4.09121714800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-09-18",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-09-18",
+              "side": 1,
+              "pnl_usd": "-3.374529260",
+              "lots": "0.01",
+              "entry_utc": "2026-09-18T14:00:01.087+00:00",
+              "exit_utc": "2026-09-18T14:20:32.605+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4349.644",
+              "exit": "4346.426",
+              "protective_stop": "4346.644",
+              "stop_delay_ms": 1046,
+              "planned_loss_usd": "4.10458718400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-09-18",
+              "side": -1,
+              "pnl_usd": "-3.324607920",
+              "lots": "0.01",
+              "entry_utc": "2026-09-18T14:00:01.087+00:00",
+              "exit_utc": "2026-09-18T14:02:00.161+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4348.636",
+              "exit": "4351.804",
+              "protective_stop": "4351.636",
+              "stop_delay_ms": 1108,
+              "planned_loss_usd": "4.10455089600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-09-30",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-09-30",
+              "side": 1,
+              "pnl_usd": "-4.044327900",
+              "lots": "0.01",
+              "entry_utc": "2026-09-30T14:00:01.041+00:00",
+              "exit_utc": "2026-09-30T14:01:33.383+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4177.722",
+              "exit": "4173.828",
+              "protective_stop": "4174.722",
+              "stop_delay_ms": 1037,
+              "planned_loss_usd": "4.15439799200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-09-30",
+              "side": -1,
+              "pnl_usd": "-2.944408540",
+              "lots": "0.01",
+              "entry_utc": "2026-09-30T14:00:01.041+00:00",
+              "exit_utc": "2026-09-30T14:04:57.508+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4176.618",
+              "exit": "4179.412",
+              "protective_stop": "4179.618",
+              "stop_delay_ms": 1039,
+              "planned_loss_usd": "4.15435824800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-06",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-06",
+              "side": 1,
+              "pnl_usd": "-3.771429880",
+              "lots": "0.01",
+              "entry_utc": "2026-10-06T14:00:01.039+00:00",
+              "exit_utc": "2026-10-06T14:18:17.447+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4152.641",
+              "exit": "4149.019",
+              "protective_stop": "4149.641",
+              "stop_delay_ms": 1347,
+              "planned_loss_usd": "4.11149507600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-06",
+              "side": -1,
+              "pnl_usd": "-3.641520780",
+              "lots": "0.01",
+              "entry_utc": "2026-10-06T14:00:01.039+00:00",
+              "exit_utc": "2026-10-06T14:00:35.553+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4151.609",
+              "exit": "4155.101",
+              "protective_stop": "4154.609",
+              "stop_delay_ms": 1090,
+              "planned_loss_usd": "4.11145792400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-07",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-07",
+              "side": 1,
+              "pnl_usd": "-3.347510720",
+              "lots": "0.01",
+              "entry_utc": "2026-10-07T14:00:01.033+00:00",
+              "exit_utc": "2026-10-07T14:02:36.715+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4099.120",
+              "exit": "4095.920",
+              "protective_stop": "4096.120",
+              "stop_delay_ms": 1454,
+              "planned_loss_usd": "4.06756832000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-07",
+              "side": -1,
+              "pnl_usd": "-3.127587400",
+              "lots": "0.01",
+              "entry_utc": "2026-10-07T14:00:01.033+00:00",
+              "exit_utc": "2026-10-07T14:01:40.846+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4098.160",
+              "exit": "4101.140",
+              "protective_stop": "4101.160",
+              "stop_delay_ms": 1112,
+              "planned_loss_usd": "4.06753376000",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-14",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-14",
+              "side": 1,
+              "pnl_usd": "-3.733117960",
+              "lots": "0.01",
+              "entry_utc": "2026-10-14T14:00:01.008+00:00",
+              "exit_utc": "2026-10-14T15:08:54.005+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4088.403",
+              "exit": "4084.817",
+              "protective_stop": "4085.403",
+              "stop_delay_ms": 1015,
+              "planned_loss_usd": "3.91318250800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-14",
+              "side": -1,
+              "pnl_usd": "-3.493217680",
+              "lots": "0.01",
+              "entry_utc": "2026-10-14T14:00:01.008+00:00",
+              "exit_utc": "2026-10-14T14:01:22.106+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4087.707",
+              "exit": "4091.053",
+              "protective_stop": "4090.707",
+              "stop_delay_ms": 1118,
+              "planned_loss_usd": "3.91315745200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-20",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-20",
+              "side": 1,
+              "pnl_usd": "-3.692575060",
+              "lots": "0.01",
+              "entry_utc": "2026-10-20T14:00:01.016+00:00",
+              "exit_utc": "2026-10-20T14:00:19.949+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4128.857",
+              "exit": "4125.313",
+              "protective_stop": "4125.857",
+              "stop_delay_ms": 1111,
+              "planned_loss_usd": "4.36263885200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-20",
+              "side": -1,
+              "pnl_usd": "-3.712650300",
+              "lots": "0.01",
+              "entry_utc": "2026-10-20T14:00:01.016+00:00",
+              "exit_utc": "2026-10-20T14:09:15.333+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4127.393",
+              "exit": "4130.957",
+              "protective_stop": "4130.393",
+              "stop_delay_ms": 1095,
+              "planned_loss_usd": "4.36258614800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-22",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-22",
+              "side": 1,
+              "pnl_usd": "-3.418032560",
+              "lots": "0.01",
+              "entry_utc": "2026-10-22T14:00:01.043+00:00",
+              "exit_utc": "2026-10-22T14:00:32.832+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4058.096",
+              "exit": "4054.824",
+              "protective_stop": "4055.096",
+              "stop_delay_ms": 1000,
+              "planned_loss_usd": "4.31809145600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-22",
+              "side": -1,
+              "pnl_usd": "-4.038111400",
+              "lots": "0.01",
+              "entry_utc": "2026-10-22T14:00:01.043+00:00",
+              "exit_utc": "2026-10-22T14:00:11.607+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4056.704",
+              "exit": "4060.596",
+              "protective_stop": "4059.704",
+              "stop_delay_ms": 1148,
+              "planned_loss_usd": "4.31804134400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-26",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-26",
+              "side": 1,
+              "pnl_usd": "-3.130799200",
+              "lots": "0.01",
+              "entry_utc": "2026-10-26T14:00:01.130+00:00",
+              "exit_utc": "2026-10-26T14:09:01.338+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4023.693",
+              "exit": "4020.707",
+              "protective_stop": "4020.693",
+              "stop_delay_ms": 1047,
+              "planned_loss_usd": "4.05085294800",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-26",
+              "side": -1,
+              "pnl_usd": "-3.630882000",
+              "lots": "0.01",
+              "entry_utc": "2026-10-26T14:00:01.130+00:00",
+              "exit_utc": "2026-10-26T14:05:13.120+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4022.757",
+              "exit": "4026.243",
+              "protective_stop": "4025.757",
+              "stop_delay_ms": 1038,
+              "planned_loss_usd": "4.05081925200",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-29",
+        "best_net_usd": "13.517301960",
+        "perfect_choice": "short",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-29",
+              "side": 1,
+              "pnl_usd": "-3.662912600",
+              "lots": "0.01",
+              "entry_utc": "2026-10-29T14:00:01.012+00:00",
+              "exit_utc": "2026-10-29T14:03:29.383+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "4027.109",
+              "exit": "4023.591",
+              "protective_stop": "4024.109",
+              "stop_delay_ms": 1194,
+              "planned_loss_usd": "4.02297592400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-29",
+              "side": -1,
+              "pnl_usd": "13.517301960",
+              "lots": "0.01",
+              "entry_utc": "2026-10-29T14:00:01.012+00:00",
+              "exit_utc": "2026-10-29T18:00:01.003+00:00",
+              "exit_reason": "time",
+              "entry": "4026.221",
+              "exit": "4012.559",
+              "protective_stop": "4029.221",
+              "stop_delay_ms": null,
+              "planned_loss_usd": "4.02294395600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      },
+      {
+        "date": "2026-10-30",
+        "best_net_usd": "0",
+        "perfect_choice": "skip",
+        "alternatives": {
+          "long": {
+            "trade": {
+              "date": "2026-10-30",
+              "side": 1,
+              "pnl_usd": "-3.662990760",
+              "lots": "0.01",
+              "entry_utc": "2026-10-30T14:00:01.065+00:00",
+              "exit_utc": "2026-10-30T14:06:20.624+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3918.171",
+              "exit": "3914.649",
+              "protective_stop": "3915.171",
+              "stop_delay_ms": 1096,
+              "planned_loss_usd": "4.10305415600",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          },
+          "short": {
+            "trade": {
+              "date": "2026-10-30",
+              "side": -1,
+              "pnl_usd": "-3.943085440",
+              "lots": "0.01",
+              "entry_utc": "2026-10-30T14:00:01.065+00:00",
+              "exit_utc": "2026-10-30T14:00:35.394+00:00",
+              "exit_reason": "protective_stop",
+              "entry": "3917.139",
+              "exit": "3920.941",
+              "protective_stop": "3920.139",
+              "stop_delay_ms": 1195,
+              "planned_loss_usd": "4.10301700400",
+              "stop_overrun": false
+            },
+            "account_limit_breaches": [],
+            "rejections": []
+          }
+        }
+      }
+    ]
+  },
+  "directional_strategy_run": false,
+  "stop_variants_run": false,
+  "live_trading": false,
+  "holdout_opened": false
+}

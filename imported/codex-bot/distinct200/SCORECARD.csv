@@ -1,0 +1,761 @@
+Rule ID,Rule,Family,Market sleeve,Execution pair,Base trades,Stress trades,Base net USD,Stress net USD,First block stress USD,Second block stress USD,Enough trades,Positive both blocks,Adjusted p,Historical starts per mode,Base Phase 1 passes,Stress Phase 1 passes,Base two-phase passes,Stress two-phase passes,Best base Phase 1 USD,Best stress Phase 1 USD,Base P1 passes with 60-day inactivity,Stress P1 passes with 60-day inactivity,Qualified
+1,Stepped channel retest,Structure,AUDUSD,AUDUSD,44,44,-47.82,-64.44,-31.05,-33.39,False,False,1.0,343,0,0,0,0,22.44,19.17,0,0,False
+1,Stepped channel retest,Structure,EURUSD,EURUSD,28,28,18.27,9.39,34.77,-25.38,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+1,Stepped channel retest,Structure,GBPUSD,GBPUSD,25,25,-27.51,-35.64,-20.91,-14.73,False,False,1.0,81,0,0,0,0,5.07,4.53,0,0,False
+1,Stepped channel retest,Structure,NZDUSD,NZDUSD,26,26,-24.0,-33.54,-24.6,-8.94,False,False,1.0,81,0,0,0,0,1.11,0.54,0,0,False
+2,Opposing impulse absorbed,Structure,AUDUSD,AUDUSD,29,29,-39.63,-50.31,-27.87,-22.44,False,False,1.0,343,0,0,0,0,3.72,3.36,0,0,False
+2,Opposing impulse absorbed,Structure,EURUSD,EURUSD,33,33,-42.12,-53.37,-30.39,-22.98,False,False,1.0,16,0,0,0,0,4.56,4.26,0,0,False
+2,Opposing impulse absorbed,Structure,GBPUSD,GBPUSD,21,21,-7.71,-26.31,14.16,-40.47,False,False,1.0,81,0,0,0,0,11.16,10.29,0,0,False
+2,Opposing impulse absorbed,Structure,NZDUSD,NZDUSD,19,19,-11.88,-18.63,-14.58,-4.05,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+3,Failed swing migration,Structure,AUDUSD,AUDUSD,19,19,-8.16,-14.91,-9.63,-5.28,False,False,1.0,343,0,0,0,0,6.3,5.91,0,0,False
+3,Failed swing migration,Structure,EURUSD,EURUSD,35,35,-1.86,-13.68,-21.0,7.32,False,False,1.0,16,0,0,0,0,10.89,8.04,0,0,False
+3,Failed swing migration,Structure,GBPUSD,GBPUSD,29,29,-11.67,-22.86,-20.55,-2.31,False,False,1.0,81,0,0,0,0,4.95,3.48,0,0,False
+3,Failed swing migration,Structure,NZDUSD,NZDUSD,21,21,1.53,-6.3,-1.26,-5.04,False,False,1.0,81,0,0,0,0,6.09,5.43,0,0,False
+4,Ascending lows rejection,Structure,AUDUSD,AUDUSD,47,47,-17.34,-33.24,-22.44,-10.8,False,False,1.0,343,0,0,0,0,13.59,11.94,0,0,False
+4,Ascending lows rejection,Structure,EURUSD,EURUSD,31,31,22.8,12.12,16.62,-4.5,False,False,1.0,16,0,0,0,0,4.83,4.32,0,0,False
+4,Ascending lows rejection,Structure,GBPUSD,GBPUSD,26,26,-18.45,-26.43,-22.5,-3.93,False,False,1.0,81,0,0,0,0,14.01,12.0,0,0,False
+4,Ascending lows rejection,Structure,NZDUSD,NZDUSD,24,24,-7.89,-16.68,-23.01,6.33,False,False,1.0,81,0,0,0,0,3.03,2.73,0,0,False
+5,Internal range rotation,Structure,AUDUSD,AUDUSD,7,7,-1.98,-7.47,-3.66,-3.81,False,False,1.0,343,0,0,0,0,6.6,5.4,0,0,False
+5,Internal range rotation,Structure,EURUSD,EURUSD,2,2,3.24,2.46,1.86,0.6,False,True,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+5,Internal range rotation,Structure,GBPUSD,GBPUSD,2,2,-4.17,-5.43,0.3,-5.73,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+5,Internal range rotation,Structure,NZDUSD,NZDUSD,5,5,-8.85,-10.83,-10.83,0.0,False,False,1.0,81,0,0,0,0,0.48,0.09,0,0,False
+6,Midline refusal,Structure,AUDUSD,AUDUSD,53,53,-83.16,-103.86,-37.98,-65.88,False,False,1.0,343,0,0,0,0,10.41,8.91,0,0,False
+6,Midline refusal,Structure,EURUSD,EURUSD,27,27,-55.89,-62.73,-4.38,-58.35,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+6,Midline refusal,Structure,GBPUSD,GBPUSD,20,20,-41.28,-48.42,-44.01,-4.41,False,False,1.0,81,0,0,0,0,3.81,3.48,0,0,False
+6,Midline refusal,Structure,NZDUSD,NZDUSD,24,24,-49.32,-58.47,-36.75,-21.72,False,False,1.0,81,0,0,0,0,1.59,1.05,0,0,False
+7,One-sided widening continuation,Structure,AUDUSD,AUDUSD,37,37,-67.2,-83.13,-30.9,-52.23,False,False,1.0,343,0,0,0,0,14.97,13.8,0,0,False
+7,One-sided widening continuation,Structure,EURUSD,EURUSD,35,35,-55.29,-67.8,-36.81,-30.99,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+7,One-sided widening continuation,Structure,GBPUSD,GBPUSD,26,26,-83.4,-92.25,-41.43,-50.82,False,False,1.0,81,0,0,0,0,3.9,3.48,0,0,False
+7,One-sided widening continuation,Structure,NZDUSD,NZDUSD,15,15,-25.02,-30.87,-22.71,-8.16,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+8,Flat boundary compression,Structure,AUDUSD,AUDUSD,18,18,-11.25,-18.03,-12.15,-5.88,False,False,1.0,343,0,0,0,0,8.43,7.8,0,0,False
+8,Flat boundary compression,Structure,EURUSD,EURUSD,15,15,-14.52,-19.05,0.18,-19.23,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+8,Flat boundary compression,Structure,GBPUSD,GBPUSD,9,9,3.66,0.51,10.8,-10.29,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+8,Flat boundary compression,Structure,NZDUSD,NZDUSD,8,8,1.56,-1.14,-1.8,0.66,False,False,1.0,81,0,0,0,0,2.46,2.22,0,0,False
+9,Late polarity regain,Structure,AUDUSD,AUDUSD,7,7,-2.04,-4.53,1.11,-5.64,False,False,1.0,343,0,0,0,0,5.28,5.01,0,0,False
+9,Late polarity regain,Structure,EURUSD,EURUSD,3,3,-12.66,-13.44,-9.06,-4.38,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+9,Late polarity regain,Structure,GBPUSD,GBPUSD,2,2,-3.87,-4.17,0.84,-5.01,False,False,1.0,81,0,0,0,0,1.14,0.84,0,0,False
+9,Late polarity regain,Structure,NZDUSD,NZDUSD,2,2,-0.99,-1.68,0.0,-1.68,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+10,Overlapping hour rotation,Structure,AUDUSD,AUDUSD,28,28,1.44,-9.45,8.94,-18.39,False,False,1.0,343,0,0,0,0,7.44,6.81,0,0,False
+10,Overlapping hour rotation,Structure,EURUSD,EURUSD,20,20,-13.62,-20.16,-16.17,-3.99,False,False,1.0,16,0,0,0,0,2.94,2.7,0,0,False
+10,Overlapping hour rotation,Structure,GBPUSD,GBPUSD,18,18,21.6,15.51,17.94,-2.43,False,False,1.0,81,0,0,0,0,24.24,23.22,0,0,False
+10,Overlapping hour rotation,Structure,NZDUSD,NZDUSD,14,14,-20.04,-25.53,-14.46,-11.07,False,False,1.0,81,0,0,0,0,3.21,2.85,0,0,False
+11,Close and slope disagreement,Structure,AUDUSD,AUDUSD,11,11,-14.85,-18.78,-2.88,-15.9,False,False,1.0,343,0,0,0,0,3.33,2.97,0,0,False
+11,Close and slope disagreement,Structure,EURUSD,EURUSD,14,14,-14.58,-19.29,-5.52,-13.77,False,False,1.0,16,0,0,0,0,3.72,2.82,0,0,False
+11,Close and slope disagreement,Structure,GBPUSD,GBPUSD,11,11,-13.92,-16.95,-13.89,-3.06,False,False,1.0,81,0,0,0,0,5.22,4.68,0,0,False
+11,Close and slope disagreement,Structure,NZDUSD,NZDUSD,12,12,-32.4,-36.72,-18.48,-18.24,False,False,1.0,81,0,0,0,0,1.98,1.62,0,0,False
+12,Higher-high lower-close divergence,Structure,AUDUSD,AUDUSD,4,4,1.38,-0.33,-0.03,-0.3,False,False,1.0,343,0,0,0,0,0.36,0.0,0,0,False
+12,Higher-high lower-close divergence,Structure,EURUSD,EURUSD,8,8,-7.8,-10.47,-3.0,-7.47,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+12,Higher-high lower-close divergence,Structure,GBPUSD,GBPUSD,6,6,18.48,16.74,0.0,16.74,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+12,Higher-high lower-close divergence,Structure,NZDUSD,NZDUSD,5,5,-10.53,-12.21,-2.07,-10.14,False,False,1.0,81,0,0,0,0,1.38,1.02,0,0,False
+13,Trend recovers from inside bar,Structure,AUDUSD,AUDUSD,18,18,-17.64,-24.42,-11.58,-12.84,False,False,1.0,343,0,0,0,0,5.49,4.71,0,0,False
+13,Trend recovers from inside bar,Structure,EURUSD,EURUSD,9,9,-0.48,-3.63,1.95,-5.58,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+13,Trend recovers from inside bar,Structure,GBPUSD,GBPUSD,17,17,-9.12,-17.79,-1.29,-16.5,False,False,1.0,81,0,0,0,0,22.32,20.19,0,0,False
+13,Trend recovers from inside bar,Structure,NZDUSD,NZDUSD,11,11,7.95,4.11,10.77,-6.66,False,False,1.0,81,0,0,0,0,9.09,8.43,0,0,False
+14,Prior hour body renewal,Structure,AUDUSD,AUDUSD,1,1,0.69,0.27,0.27,0.0,False,False,1.0,343,0,0,0,0,0.69,0.27,0,0,False
+14,Prior hour body renewal,Structure,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+14,Prior hour body renewal,Structure,GBPUSD,GBPUSD,2,2,7.41,7.23,0.0,7.23,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+14,Prior hour body renewal,Structure,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+15,Forked swing drift,Structure,AUDUSD,AUDUSD,15,15,-22.83,-29.01,-7.8,-21.21,False,False,1.0,343,0,0,0,0,0.93,0.21,0,0,False
+15,Forked swing drift,Structure,EURUSD,EURUSD,6,6,-6.84,-9.48,-5.13,-4.35,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+15,Forked swing drift,Structure,GBPUSD,GBPUSD,8,8,23.82,4.5,19.92,-15.42,False,False,1.0,81,0,0,0,0,11.01,10.35,0,0,False
+15,Forked swing drift,Structure,NZDUSD,NZDUSD,6,6,-14.97,-16.83,-4.05,-12.78,False,False,1.0,81,0,0,0,0,3.75,3.51,0,0,False
+16,Range midpoint slope confluence,Structure,AUDUSD,AUDUSD,48,48,-64.59,-83.43,-24.57,-58.86,False,False,1.0,343,0,0,0,0,15.69,13.83,0,0,False
+16,Range midpoint slope confluence,Structure,EURUSD,EURUSD,25,25,-62.13,-68.82,-12.63,-56.19,False,False,1.0,16,0,0,0,0,4.38,3.93,0,0,False
+16,Range midpoint slope confluence,Structure,GBPUSD,GBPUSD,12,12,-33.6,-37.65,-22.32,-15.33,False,False,1.0,81,0,0,0,0,0.06,0.0,0,0,False
+16,Range midpoint slope confluence,Structure,NZDUSD,NZDUSD,25,25,-32.79,-42.45,-30.9,-11.55,False,False,1.0,81,0,0,0,0,6.0,5.16,0,0,False
+17,Fitted trend flattening fade,Structure,AUDUSD,AUDUSD,108,108,-9.99,-50.46,-31.71,-18.75,True,False,1.0,343,0,0,0,0,37.14,24.48,0,0,False
+17,Fitted trend flattening fade,Structure,EURUSD,EURUSD,75,75,-45.3,-72.48,-49.05,-23.43,False,False,1.0,16,0,0,0,0,25.86,12.27,0,0,False
+17,Fitted trend flattening fade,Structure,GBPUSD,GBPUSD,57,57,12.3,-6.36,19.29,-25.65,False,False,1.0,81,0,0,0,0,78.12,72.48,0,0,False
+17,Fitted trend flattening fade,Structure,NZDUSD,NZDUSD,57,57,-25.8,-47.22,-33.81,-13.41,False,False,1.0,81,0,0,0,0,7.38,4.26,0,0,False
+18,Countertrend wick trap,Structure,AUDUSD,AUDUSD,9,9,-18.63,-22.17,-0.78,-21.39,False,False,1.0,343,0,0,0,0,3.63,3.24,0,0,False
+18,Countertrend wick trap,Structure,EURUSD,EURUSD,5,5,-3.54,-4.44,11.13,-15.57,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+18,Countertrend wick trap,Structure,GBPUSD,GBPUSD,5,5,-16.29,-17.94,1.08,-19.02,False,False,1.0,81,0,0,0,0,3.81,3.48,0,0,False
+18,Countertrend wick trap,Structure,NZDUSD,NZDUSD,4,4,-5.76,-7.38,1.05,-8.43,False,False,1.0,81,0,0,0,0,1.59,1.05,0,0,False
+19,Serial pullback deterioration,Structure,AUDUSD,AUDUSD,10,10,-12.96,-16.08,-7.17,-8.91,False,False,1.0,343,0,0,0,0,2.52,2.19,0,0,False
+19,Serial pullback deterioration,Structure,EURUSD,EURUSD,8,8,10.74,8.07,-3.21,11.28,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+19,Serial pullback deterioration,Structure,GBPUSD,GBPUSD,3,3,-20.91,-21.42,-9.18,-12.24,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+19,Serial pullback deterioration,Structure,NZDUSD,NZDUSD,7,7,4.26,1.83,2.46,-0.63,False,False,1.0,81,0,0,0,0,1.47,0.96,0,0,False
+20,Boundary convergence snap,Structure,AUDUSD,AUDUSD,10,10,-19.02,-25.77,-21.21,-4.56,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+20,Boundary convergence snap,Structure,EURUSD,EURUSD,5,5,0.21,-0.6,3.45,-4.05,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+20,Boundary convergence snap,Structure,GBPUSD,GBPUSD,8,8,17.58,15.81,18.27,-2.46,False,False,1.0,81,0,0,0,0,16.38,16.38,0,0,False
+20,Boundary convergence snap,Structure,NZDUSD,NZDUSD,6,6,-10.86,-13.08,-7.35,-5.73,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+21,Last-bar lower-range trap,Failed auction,AUDUSD,AUDUSD,9,9,-4.52,-9.16,-11.92,2.76,False,False,1.0,343,0,0,0,0,11.16,10.2,0,0,False
+21,Last-bar lower-range trap,Failed auction,EURUSD,EURUSD,7,7,-27.48,-30.04,-12.52,-17.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+21,Last-bar lower-range trap,Failed auction,GBPUSD,GBPUSD,6,6,12.68,10.6,9.52,1.08,False,True,1.0,81,0,0,0,0,19.84,19.2,0,0,False
+21,Last-bar lower-range trap,Failed auction,NZDUSD,NZDUSD,4,4,-16.4,-17.96,-12.88,-5.08,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+22,Dual-edge escape follow,Failed auction,AUDUSD,AUDUSD,3,3,7.32,6.32,6.28,0.04,False,True,1.0,343,0,0,0,0,10.04,9.6,0,0,False
+22,Dual-edge escape follow,Failed auction,EURUSD,EURUSD,4,4,-2.96,-5.0,-7.52,2.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+22,Dual-edge escape follow,Failed auction,GBPUSD,GBPUSD,4,4,-36.12,-37.36,-19.64,-17.72,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+22,Dual-edge escape follow,Failed auction,NZDUSD,NZDUSD,1,1,-3.96,-4.4,-4.4,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+23,Old high defended fade,Failed auction,AUDUSD,AUDUSD,4,4,-2.72,-4.84,-2.56,-2.28,False,False,1.0,343,0,0,0,0,1.08,0.56,0,0,False
+23,Old high defended fade,Failed auction,EURUSD,EURUSD,4,4,-28.64,-30.16,0.0,-30.16,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+23,Old high defended fade,Failed auction,GBPUSD,GBPUSD,3,3,-9.24,-9.96,-11.52,1.56,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+23,Old high defended fade,Failed auction,NZDUSD,NZDUSD,2,2,-4.12,-5.04,-4.16,-0.88,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+24,One-tick overshoot stall,Failed auction,AUDUSD,AUDUSD,8,8,-10.52,-14.64,-13.44,-1.2,False,False,1.0,343,0,0,0,0,2.88,2.2,0,0,False
+24,One-tick overshoot stall,Failed auction,EURUSD,EURUSD,18,18,2.24,-23.52,11.2,-34.72,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+24,One-tick overshoot stall,Failed auction,GBPUSD,GBPUSD,7,7,-49.12,-51.4,-48.6,-2.8,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+24,One-tick overshoot stall,Failed auction,NZDUSD,NZDUSD,12,12,-10.44,-16.12,-4.28,-11.84,False,False,1.0,81,0,0,0,0,1.72,1.28,0,0,False
+25,Range acceptance after rejection,Failed auction,AUDUSD,AUDUSD,19,19,-1.48,-11.0,-16.36,5.36,False,False,1.0,343,0,0,0,0,22.88,21.32,0,0,False
+25,Range acceptance after rejection,Failed auction,EURUSD,EURUSD,9,9,-26.64,-30.16,-12.52,-17.64,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+25,Range acceptance after rejection,Failed auction,GBPUSD,GBPUSD,12,12,-4.68,-9.08,0.28,-9.36,False,False,1.0,81,0,0,0,0,19.84,19.2,0,0,False
+25,Range acceptance after rejection,Failed auction,NZDUSD,NZDUSD,8,8,-34.96,-38.48,-26.92,-11.56,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+26,Previous-day high vacuum,Failed auction,AUDUSD,AUDUSD,1,1,6.16,5.76,0.0,5.76,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+26,Previous-day high vacuum,Failed auction,EURUSD,EURUSD,2,2,0.52,-0.36,0.0,-0.36,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+26,Previous-day high vacuum,Failed auction,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+26,Previous-day high vacuum,Failed auction,NZDUSD,NZDUSD,2,2,-5.56,-6.52,0.0,-6.52,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+27,Prior-day sweep fade,Failed auction,AUDUSD,AUDUSD,2,2,0.36,-0.92,-6.04,5.12,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+27,Prior-day sweep fade,Failed auction,EURUSD,EURUSD,4,4,-16.48,-18.44,-8.36,-10.08,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+27,Prior-day sweep fade,Failed auction,GBPUSD,GBPUSD,6,6,-15.8,-18.04,-19.08,1.04,False,False,1.0,81,0,0,0,0,7.52,6.92,0,0,False
+27,Prior-day sweep fade,Failed auction,NZDUSD,NZDUSD,4,4,-3.36,-5.12,0.68,-5.8,False,False,1.0,81,0,0,0,0,1.04,0.68,0,0,False
+28,Prior-day failed continuation,Failed auction,AUDUSD,AUDUSD,2,2,-5.48,-6.4,0.0,-6.4,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+28,Prior-day failed continuation,Failed auction,EURUSD,EURUSD,1,1,-5.6,-6.12,0.0,-6.12,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+28,Prior-day failed continuation,Failed auction,GBPUSD,GBPUSD,3,3,-7.44,-8.48,-9.52,1.04,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+28,Prior-day failed continuation,Failed auction,NZDUSD,NZDUSD,2,2,-1.4,-2.36,0.0,-2.36,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+29,Early book top rejection,Failed auction,AUDUSD,AUDUSD,5,5,6.08,4.04,14.8,-10.76,False,False,1.0,343,0,0,0,0,17.04,17.04,0,0,False
+29,Early book top rejection,Failed auction,EURUSD,EURUSD,5,5,-20.68,-22.76,-19.92,-2.84,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+29,Early book top rejection,Failed auction,GBPUSD,GBPUSD,2,2,11.16,10.44,6.48,3.96,False,True,1.0,81,0,0,0,0,6.72,6.48,0,0,False
+29,Early book top rejection,Failed auction,NZDUSD,NZDUSD,3,3,0.04,-1.56,2.64,-4.2,False,False,1.0,81,0,0,0,0,2.16,1.6,0,0,False
+30,Early range landing continuation,Failed auction,AUDUSD,AUDUSD,3,3,17.24,16.0,16.0,0.0,False,False,1.0,343,0,0,0,0,10.04,9.6,0,0,False
+30,Early range landing continuation,Failed auction,EURUSD,EURUSD,4,4,-4.84,-6.84,-1.24,-5.6,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+30,Early range landing continuation,Failed auction,GBPUSD,GBPUSD,5,5,-17.4,-19.88,-15.96,-3.92,False,False,1.0,81,0,0,0,0,0.56,0.0,0,0,False
+30,Early range landing continuation,Failed auction,NZDUSD,NZDUSD,3,3,-0.72,-1.88,7.76,-9.64,False,False,1.0,81,0,0,0,0,8.2,7.72,0,0,False
+31,Wick sweep against short trend,Failed auction,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+31,Wick sweep against short trend,Failed auction,EURUSD,EURUSD,1,1,-9.36,-9.64,0.0,-9.64,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+31,Wick sweep against short trend,Failed auction,GBPUSD,GBPUSD,2,2,10.28,9.72,4.6,5.12,False,True,1.0,81,0,0,0,0,4.68,4.6,0,0,False
+31,Wick sweep against short trend,Failed auction,NZDUSD,NZDUSD,3,3,-11.72,-13.0,-13.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+32,Last close loses prior day value,Failed auction,AUDUSD,AUDUSD,2,2,-12.08,-12.92,-3.24,-9.68,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+32,Last close loses prior day value,Failed auction,EURUSD,EURUSD,2,2,-9.44,-10.24,-9.72,-0.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+32,Last close loses prior day value,Failed auction,GBPUSD,GBPUSD,2,2,1.96,0.4,3.0,-2.6,False,False,1.0,81,0,0,0,0,4.08,3.0,0,0,False
+32,Last close loses prior day value,Failed auction,NZDUSD,NZDUSD,3,3,-14.12,-15.2,-0.84,-14.36,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+33,Double-range contact then balance,Failed auction,AUDUSD,AUDUSD,8,8,-17.64,-22.76,-2.56,-20.2,False,False,1.0,343,0,0,0,0,2.48,1.84,0,0,False
+33,Double-range contact then balance,Failed auction,EURUSD,EURUSD,5,5,4.24,2.32,-6.32,8.64,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+33,Double-range contact then balance,Failed auction,GBPUSD,GBPUSD,4,4,18.2,17.08,9.52,7.56,False,True,1.0,81,0,0,0,0,17.04,17.04,0,0,False
+33,Double-range contact then balance,Failed auction,NZDUSD,NZDUSD,4,4,-2.52,-4.08,-2.76,-1.32,False,False,1.0,81,0,0,0,0,2.8,2.48,0,0,False
+34,Overshoot with waning range,Failed auction,AUDUSD,AUDUSD,1,1,-9.52,-9.68,-9.68,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+34,Overshoot with waning range,Failed auction,EURUSD,EURUSD,2,2,5.08,4.32,4.32,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+34,Overshoot with waning range,Failed auction,GBPUSD,GBPUSD,4,4,3.0,1.72,10.2,-8.48,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+34,Overshoot with waning range,Failed auction,NZDUSD,NZDUSD,2,2,-10.88,-11.56,-11.56,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+35,Exhausted day outside then return,Failed auction,AUDUSD,AUDUSD,12,12,-31.76,-36.84,-18.44,-18.4,False,False,1.0,343,0,0,0,0,10.04,9.6,0,0,False
+35,Exhausted day outside then return,Failed auction,EURUSD,EURUSD,13,13,-31.08,-36.6,-29.88,-6.72,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+35,Exhausted day outside then return,Failed auction,GBPUSD,GBPUSD,9,9,2.12,-1.8,1.92,-3.72,False,False,1.0,81,0,0,0,0,6.72,6.48,0,0,False
+35,Exhausted day outside then return,Failed auction,NZDUSD,NZDUSD,6,6,-0.48,-3.6,-0.8,-2.8,False,False,1.0,81,0,0,0,0,7.08,6.44,0,0,False
+36,Inverted late bar return,Failed auction,AUDUSD,AUDUSD,3,3,-6.96,-8.16,0.0,-8.16,False,False,1.0,343,0,0,0,0,2.52,2.12,0,0,False
+36,Inverted late bar return,Failed auction,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+36,Inverted late bar return,Failed auction,GBPUSD,GBPUSD,1,1,-5.8,-5.96,-5.96,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+36,Inverted late bar return,Failed auction,NZDUSD,NZDUSD,1,1,-2.72,-3.28,-3.28,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+37,Prior close liquidity reversal,Failed auction,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+37,Prior close liquidity reversal,Failed auction,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+37,Prior close liquidity reversal,Failed auction,GBPUSD,GBPUSD,1,1,5.4,4.88,4.88,0.0,False,False,1.0,81,0,0,0,0,5.4,4.88,0,0,False
+37,Prior close liquidity reversal,Failed auction,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+38,Rejected auction rotation follow,Failed auction,AUDUSD,AUDUSD,1,1,1.08,0.56,0.56,0.0,False,False,1.0,343,0,0,0,0,1.08,0.56,0,0,False
+38,Rejected auction rotation follow,Failed auction,EURUSD,EURUSD,6,6,21.12,18.68,1.08,17.6,False,True,1.0,16,0,0,0,0,17.04,17.04,0,0,False
+38,Rejected auction rotation follow,Failed auction,GBPUSD,GBPUSD,3,3,-9.04,-10.4,0.0,-10.4,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+38,Rejected auction rotation follow,Failed auction,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+39,Unconfirmed channel close reversal,Failed auction,AUDUSD,AUDUSD,3,3,-8.36,-9.88,-3.72,-6.16,False,False,1.0,343,0,0,0,0,1.84,1.36,0,0,False
+39,Unconfirmed channel close reversal,Failed auction,EURUSD,EURUSD,5,5,10.52,7.72,8.88,-1.16,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+39,Unconfirmed channel close reversal,Failed auction,GBPUSD,GBPUSD,7,7,20.0,18.72,20.92,-2.2,False,False,1.0,81,0,0,0,0,23.48,23.16,0,0,False
+39,Unconfirmed channel close reversal,Failed auction,NZDUSD,NZDUSD,4,4,-9.64,-11.52,-8.76,-2.76,False,False,1.0,81,0,0,0,0,1.6,0.92,0,0,False
+40,Day-range reversal with asymmetric quote,Failed auction,AUDUSD,AUDUSD,15,15,11.84,4.36,10.36,-6.0,False,False,1.0,343,0,0,0,0,14.56,13.24,0,0,False
+40,Day-range reversal with asymmetric quote,Failed auction,EURUSD,EURUSD,18,18,-39.36,-47.24,-17.4,-29.84,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+40,Day-range reversal with asymmetric quote,Failed auction,GBPUSD,GBPUSD,16,16,-41.36,-47.4,-33.68,-13.72,False,False,1.0,81,0,0,0,0,2.56,2.08,0,0,False
+40,Day-range reversal with asymmetric quote,Failed auction,NZDUSD,NZDUSD,5,5,-19.0,-20.48,-9.64,-10.84,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+41,Quiet push from inside bar,Volatility state,AUDUSD,AUDUSD,4,4,-2.64,-4.44,-1.44,-3.0,False,False,1.0,343,0,0,0,0,0.88,0.48,0,0,False
+41,Quiet push from inside bar,Volatility state,EURUSD,EURUSD,1,1,4.28,3.88,0.0,3.88,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+41,Quiet push from inside bar,Volatility state,GBPUSD,GBPUSD,4,4,-8.48,-9.92,5.36,-15.28,False,False,1.0,81,0,0,0,0,6.44,5.72,0,0,False
+41,Quiet push from inside bar,Volatility state,NZDUSD,NZDUSD,4,4,3.04,1.2,1.04,0.16,False,True,1.0,81,0,0,0,0,2.12,1.64,0,0,False
+42,Compression aligns long channel,Volatility state,AUDUSD,AUDUSD,4,4,-6.56,-8.48,-10.36,1.88,False,False,1.0,343,0,0,0,0,4.44,3.92,0,0,False
+42,Compression aligns long channel,Volatility state,EURUSD,EURUSD,1,1,-2.28,-2.68,0.0,-2.68,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+42,Compression aligns long channel,Volatility state,GBPUSD,GBPUSD,2,2,-12.68,-13.64,-13.64,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+42,Compression aligns long channel,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+43,Violent range ineffective,Volatility state,AUDUSD,AUDUSD,5,5,-19.44,-22.04,-20.16,-1.88,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+43,Violent range ineffective,Volatility state,EURUSD,EURUSD,6,6,2.04,-1.0,-1.92,0.92,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+43,Violent range ineffective,Volatility state,GBPUSD,GBPUSD,5,5,-5.8,-7.84,-3.84,-4.0,False,False,1.0,81,0,0,0,0,7.24,6.64,0,0,False
+43,Violent range ineffective,Volatility state,NZDUSD,NZDUSD,5,5,-2.56,-4.76,1.08,-5.84,False,False,1.0,81,0,0,0,0,1.48,1.08,0,0,False
+44,Rising dispersion reversal,Volatility state,AUDUSD,AUDUSD,7,7,-16.4,-19.4,-19.28,-0.12,False,False,1.0,343,0,0,0,0,2.32,1.84,0,0,False
+44,Rising dispersion reversal,Volatility state,EURUSD,EURUSD,10,10,-13.96,-19.08,-14.68,-4.4,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+44,Rising dispersion reversal,Volatility state,GBPUSD,GBPUSD,12,12,-6.36,-11.52,-5.0,-6.52,False,False,1.0,81,0,0,0,0,6.08,5.44,0,0,False
+44,Rising dispersion reversal,Volatility state,NZDUSD,NZDUSD,5,5,-1.36,-3.24,-5.2,1.96,False,False,1.0,81,0,0,0,0,1.48,1.08,0,0,False
+45,Shrink with unresolved excursion,Volatility state,AUDUSD,AUDUSD,1,1,-5.52,-5.88,0.0,-5.88,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+45,Shrink with unresolved excursion,Volatility state,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+45,Shrink with unresolved excursion,Volatility state,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+45,Shrink with unresolved excursion,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+46,Range jump directional follow,Volatility state,AUDUSD,AUDUSD,1,1,5.24,4.88,4.88,0.0,False,False,1.0,343,0,0,0,0,5.24,4.88,0,0,False
+46,Range jump directional follow,Volatility state,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+46,Range jump directional follow,Volatility state,GBPUSD,GBPUSD,1,1,-10.44,-10.44,-10.44,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+46,Range jump directional follow,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+47,Narrow prior session clock drift,Volatility state,AUDUSD,AUDUSD,160,160,-263.08,-343.32,-134.44,-208.88,True,False,1.0,343,0,0,0,0,17.52,14.44,0,0,False
+47,Narrow prior session clock drift,Volatility state,EURUSD,EURUSD,123,123,-90.92,-146.44,-91.96,-54.48,True,False,1.0,16,0,0,0,0,6.12,0.96,0,0,False
+47,Narrow prior session clock drift,Volatility state,GBPUSD,GBPUSD,73,73,-8.24,-44.84,-29.44,-15.4,False,False,1.0,81,0,0,0,0,54.04,34.16,0,0,False
+47,Narrow prior session clock drift,Volatility state,NZDUSD,NZDUSD,59,59,-44.72,-74.16,-66.4,-7.76,False,False,1.0,81,0,0,0,0,9.64,8.12,0,0,False
+48,Prior-range expansion fade,Volatility state,AUDUSD,AUDUSD,1,1,-0.48,-1.08,-1.08,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+48,Prior-range expansion fade,Volatility state,EURUSD,EURUSD,1,1,3.36,2.84,0.0,2.84,False,False,1.0,16,0,0,0,0,3.36,2.84,0,0,False
+48,Prior-range expansion fade,Volatility state,GBPUSD,GBPUSD,2,2,8.12,6.28,8.8,-2.52,False,False,1.0,81,0,0,0,0,10.04,8.8,0,0,False
+48,Prior-range expansion fade,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+49,Imbalance net-volatility disagreement,Volatility state,AUDUSD,AUDUSD,6,6,-19.16,-21.84,-20.92,-0.92,False,False,1.0,343,0,0,0,0,1.56,0.96,0,0,False
+49,Imbalance net-volatility disagreement,Volatility state,EURUSD,EURUSD,7,7,-8.44,-11.12,-10.6,-0.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+49,Imbalance net-volatility disagreement,Volatility state,GBPUSD,GBPUSD,7,7,1.6,-1.76,-5.92,4.16,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+49,Imbalance net-volatility disagreement,Volatility state,NZDUSD,NZDUSD,3,3,-20.2,-21.64,-21.32,-0.32,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+50,Volatility compresses plus serial run,Volatility state,AUDUSD,AUDUSD,3,3,6.0,4.2,0.0,4.2,False,False,1.0,343,0,0,0,0,4.2,3.6,0,0,False
+50,Volatility compresses plus serial run,Volatility state,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+50,Volatility compresses plus serial run,Volatility state,GBPUSD,GBPUSD,3,3,-14.88,-16.72,-16.72,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+50,Volatility compresses plus serial run,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+51,Volatility expands on dominant tail,Volatility state,AUDUSD,AUDUSD,49,49,-105.68,-127.92,-87.72,-40.2,False,False,1.0,343,0,0,0,0,14.12,12.56,0,0,False
+51,Volatility expands on dominant tail,Volatility state,EURUSD,EURUSD,81,81,-69.32,-106.04,-48.92,-57.12,False,False,1.0,16,0,0,0,0,15.08,14.28,0,0,False
+51,Volatility expands on dominant tail,Volatility state,GBPUSD,GBPUSD,64,64,-26.76,-55.16,34.24,-89.4,False,False,1.0,81,0,0,0,0,67.36,57.4,0,0,False
+51,Volatility expands on dominant tail,Volatility state,NZDUSD,NZDUSD,39,39,-51.64,-77.76,-61.76,-16.0,False,False,1.0,81,0,0,0,0,1.56,1.04,0,0,False
+52,Fast-range stall despite quote speed,Volatility state,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+52,Fast-range stall despite quote speed,Volatility state,EURUSD,EURUSD,4,4,6.92,4.44,-0.08,4.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+52,Fast-range stall despite quote speed,Volatility state,GBPUSD,GBPUSD,3,3,-13.92,-15.16,-2.84,-12.32,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+52,Fast-range stall despite quote speed,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+53,Fading pressure quiet-to-loud,Volatility state,AUDUSD,AUDUSD,12,12,-16.08,-22.6,-5.12,-17.48,False,False,1.0,343,0,0,0,0,8.56,7.52,0,0,False
+53,Fading pressure quiet-to-loud,Volatility state,EURUSD,EURUSD,19,19,-14.68,-23.4,-3.72,-19.68,False,False,1.0,16,0,0,0,0,0.68,0.32,0,0,False
+53,Fading pressure quiet-to-loud,Volatility state,GBPUSD,GBPUSD,17,17,-45.16,-53.56,-2.48,-51.08,False,False,1.0,81,0,0,0,0,5.16,4.0,0,0,False
+53,Fading pressure quiet-to-loud,Volatility state,NZDUSD,NZDUSD,6,6,-13.44,-16.24,-6.6,-9.64,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+54,Quote speed compression release,Volatility state,AUDUSD,AUDUSD,21,21,-3.8,-13.56,6.92,-20.48,False,False,1.0,343,0,0,0,0,10.72,9.8,0,0,False
+54,Quote speed compression release,Volatility state,EURUSD,EURUSD,5,5,8.4,5.52,-7.12,12.64,False,False,1.0,16,0,0,0,0,2.0,1.44,0,0,False
+54,Quote speed compression release,Volatility state,GBPUSD,GBPUSD,6,6,-2.0,-4.0,3.08,-7.08,False,False,1.0,81,0,0,0,0,16.36,15.28,0,0,False
+54,Quote speed compression release,Volatility state,NZDUSD,NZDUSD,7,7,-7.4,-11.16,-5.6,-5.56,False,False,1.0,81,0,0,0,0,8.28,7.96,0,0,False
+55,Morning range reset,Volatility state,AUDUSD,AUDUSD,1,1,-5.24,-5.96,0.0,-5.96,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+55,Morning range reset,Volatility state,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+55,Morning range reset,Volatility state,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+55,Morning range reset,Volatility state,NZDUSD,NZDUSD,1,1,-1.4,-1.88,0.0,-1.88,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+56,Dispersion closes near midpoint,Volatility state,AUDUSD,AUDUSD,25,25,-37.4,-50.28,-6.0,-44.28,False,False,1.0,343,0,0,0,0,11.68,10.72,0,0,False
+56,Dispersion closes near midpoint,Volatility state,EURUSD,EURUSD,23,23,-12.52,-26.8,11.12,-37.92,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+56,Dispersion closes near midpoint,Volatility state,GBPUSD,GBPUSD,16,16,6.92,1.24,-20.72,21.96,False,False,1.0,81,0,0,0,0,6.84,5.44,0,0,False
+56,Dispersion closes near midpoint,Volatility state,NZDUSD,NZDUSD,12,12,-29.08,-34.44,6.8,-41.24,False,False,1.0,81,0,0,0,0,7.92,7.12,0,0,False
+57,Alternating surge mean reversion,Volatility state,AUDUSD,AUDUSD,2,2,0.4,-0.68,0.0,-0.68,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+57,Alternating surge mean reversion,Volatility state,EURUSD,EURUSD,1,1,-1.84,-2.32,0.0,-2.32,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+57,Alternating surge mean reversion,Volatility state,GBPUSD,GBPUSD,3,3,-7.0,-8.12,-11.52,3.4,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+57,Alternating surge mean reversion,Volatility state,NZDUSD,NZDUSD,4,4,-5.12,-6.76,-5.4,-1.36,False,False,1.0,81,0,0,0,0,1.48,1.08,0,0,False
+58,Broad channel trend admission,Volatility state,AUDUSD,AUDUSD,138,138,-253.84,-320.32,-136.68,-183.64,True,False,1.0,343,0,0,0,0,29.48,26.44,0,0,False
+58,Broad channel trend admission,Volatility state,EURUSD,EURUSD,99,99,-112.44,-159.32,-39.28,-120.04,False,False,1.0,16,0,0,0,0,3.0,1.8,0,0,False
+58,Broad channel trend admission,Volatility state,GBPUSD,GBPUSD,80,80,-154.4,-193.92,-47.44,-146.48,False,False,1.0,81,0,0,0,0,28.12,26.72,0,0,False
+58,Broad channel trend admission,Volatility state,NZDUSD,NZDUSD,93,93,-123.04,-165.2,-79.6,-85.6,False,False,1.0,81,0,0,0,0,7.56,6.24,0,0,False
+59,Declining range release veto,Volatility state,AUDUSD,AUDUSD,1,1,-3.64,-4.12,0.0,-4.12,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+59,Declining range release veto,Volatility state,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+59,Declining range release veto,Volatility state,GBPUSD,GBPUSD,2,2,0.72,-0.44,-0.44,0.0,False,False,1.0,81,0,0,0,0,10.48,9.84,0,0,False
+59,Declining range release veto,Volatility state,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+60,Opposite dispersion halves fade,Volatility state,AUDUSD,AUDUSD,34,34,-57.6,-73.52,-38.72,-34.8,False,False,1.0,343,0,0,0,0,10.84,9.24,0,0,False
+60,Opposite dispersion halves fade,Volatility state,EURUSD,EURUSD,61,61,-70.52,-100.92,-52.8,-48.12,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+60,Opposite dispersion halves fade,Volatility state,GBPUSD,GBPUSD,43,43,-69.64,-87.72,-32.4,-55.32,False,False,1.0,81,0,0,0,0,8.48,7.24,0,0,False
+60,Opposite dispersion halves fade,Volatility state,NZDUSD,NZDUSD,18,18,-24.72,-32.6,-5.2,-27.4,False,False,1.0,81,0,0,0,0,0.04,0.0,0,0,False
+61,Sign breadth against largest jump,Distribution and path,AUDUSD,AUDUSD,8,8,-25.05,-29.3,-7.4,-21.9,False,False,1.0,343,0,0,0,0,4.65,3.95,0,0,False
+61,Sign breadth against largest jump,Distribution and path,EURUSD,EURUSD,10,10,-31.35,-35.75,-14.1,-21.65,False,False,1.0,16,0,0,0,0,0.85,1.15,0,0,False
+61,Sign breadth against largest jump,Distribution and path,GBPUSD,GBPUSD,2,2,-11.2,-11.1,-10.7,-0.4,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+61,Sign breadth against largest jump,Distribution and path,NZDUSD,NZDUSD,11,11,-37.1,-42.6,-21.95,-20.65,False,False,1.0,81,0,0,0,0,1.1,0.6,0,0,False
+62,Skew pressure contraction,Distribution and path,AUDUSD,AUDUSD,30,30,-24.4,-42.0,-29.35,-12.65,False,False,1.0,343,0,0,0,0,8.85,8.45,0,0,False
+62,Skew pressure contraction,Distribution and path,EURUSD,EURUSD,45,45,50.2,21.85,20.65,1.2,False,True,1.0,16,0,0,0,0,16.35,14.0,0,0,False
+62,Skew pressure contraction,Distribution and path,GBPUSD,GBPUSD,28,28,8.9,-11.3,-19.0,7.7,False,False,1.0,81,0,0,0,0,10.7,10.1,0,0,False
+62,Skew pressure contraction,Distribution and path,NZDUSD,NZDUSD,22,22,-21.8,-35.9,-29.6,-6.3,False,False,1.0,81,0,0,0,0,2.85,2.25,0,0,False
+63,Median return persists after gap,Distribution and path,AUDUSD,AUDUSD,78,78,-119.35,-165.7,-36.8,-128.9,False,False,1.0,343,0,0,0,0,24.1,21.9,0,0,False
+63,Median return persists after gap,Distribution and path,EURUSD,EURUSD,56,56,-93.95,-126.1,-49.5,-76.6,False,False,1.0,16,0,0,0,0,4.55,2.6,0,0,False
+63,Median return persists after gap,Distribution and path,GBPUSD,GBPUSD,37,37,-54.45,-77.8,-22.05,-55.75,False,False,1.0,81,0,0,0,0,23.0,14.4,0,0,False
+63,Median return persists after gap,Distribution and path,NZDUSD,NZDUSD,45,45,-100.7,-126.9,-65.8,-61.1,False,False,1.0,81,0,0,0,0,3.55,2.85,0,0,False
+64,Asymmetric path variance rebound,Distribution and path,AUDUSD,AUDUSD,54,54,-80.95,-113.1,-25.4,-87.7,False,False,1.0,343,0,0,0,0,18.0,15.55,0,0,False
+64,Asymmetric path variance rebound,Distribution and path,EURUSD,EURUSD,47,47,-121.4,-148.2,-72.2,-76.0,False,False,1.0,16,0,0,0,0,9.1,8.55,0,0,False
+64,Asymmetric path variance rebound,Distribution and path,GBPUSD,GBPUSD,32,32,5.55,-15.25,-9.15,-6.1,False,False,1.0,81,0,0,0,0,42.0,40.6,0,0,False
+64,Asymmetric path variance rebound,Distribution and path,NZDUSD,NZDUSD,37,37,-36.4,-55.9,-20.15,-35.75,False,False,1.0,81,0,0,0,0,27.5,23.8,0,0,False
+65,Last return opposes both halves,Distribution and path,AUDUSD,AUDUSD,3,3,16.7,15.05,-0.25,15.3,False,False,1.0,343,0,0,0,0,6.4,5.9,0,0,False
+65,Last return opposes both halves,Distribution and path,EURUSD,EURUSD,1,1,-0.05,-0.6,-0.6,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+65,Last return opposes both halves,Distribution and path,GBPUSD,GBPUSD,5,5,-33.85,-36.15,-21.75,-14.4,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+65,Last return opposes both halves,Distribution and path,NZDUSD,NZDUSD,3,3,-13.7,-15.05,-2.1,-12.95,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+66,Serial up closes but negative bodies,Distribution and path,AUDUSD,AUDUSD,18,18,-39.9,-59.5,-40.35,-19.15,False,False,1.0,343,0,0,0,0,6.1,4.8,0,0,False
+66,Serial up closes but negative bodies,Distribution and path,EURUSD,EURUSD,23,23,-69.55,-84.1,-4.3,-79.8,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+66,Serial up closes but negative bodies,Distribution and path,GBPUSD,GBPUSD,15,15,-23.5,-30.05,-25.6,-4.45,False,False,1.0,81,0,0,0,0,1.4,1.2,0,0,False
+66,Serial up closes but negative bodies,Distribution and path,NZDUSD,NZDUSD,15,15,-33.95,-41.95,-30.75,-11.2,False,False,1.0,81,0,0,0,0,4.5,4.05,0,0,False
+67,Cluster skew with no trend,Distribution and path,AUDUSD,AUDUSD,21,21,-3.3,-15.6,-8.85,-6.75,False,False,1.0,343,0,0,0,0,6.75,6.15,0,0,False
+67,Cluster skew with no trend,Distribution and path,EURUSD,EURUSD,17,17,6.95,-4.8,0.35,-5.15,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+67,Cluster skew with no trend,Distribution and path,GBPUSD,GBPUSD,15,15,-19.9,-25.95,-26.3,0.35,False,False,1.0,81,0,0,0,0,3.85,3.2,0,0,False
+67,Cluster skew with no trend,Distribution and path,NZDUSD,NZDUSD,17,17,-11.35,-21.3,-12.9,-8.4,False,False,1.0,81,0,0,0,0,7.15,6.2,0,0,False
+68,Net return follows wick flow,Distribution and path,AUDUSD,AUDUSD,5,5,3.4,0.35,0.0,0.35,False,False,1.0,343,0,0,0,0,4.45,3.6,0,0,False
+68,Net return follows wick flow,Distribution and path,EURUSD,EURUSD,5,5,-10.0,-12.85,-0.2,-12.65,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+68,Net return follows wick flow,Distribution and path,GBPUSD,GBPUSD,5,5,4.4,1.55,6.35,-4.8,False,False,1.0,81,0,0,0,0,9.85,9.6,0,0,False
+68,Net return follows wick flow,Distribution and path,NZDUSD,NZDUSD,3,3,-11.2,-12.35,-7.8,-4.55,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+69,Large positive body weak location,Distribution and path,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+69,Large positive body weak location,Distribution and path,EURUSD,EURUSD,1,1,-5.4,-6.5,0.0,-6.5,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+69,Large positive body weak location,Distribution and path,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+69,Large positive body weak location,Distribution and path,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+70,Tail and breadth oppose early trend,Distribution and path,AUDUSD,AUDUSD,7,7,-20.75,-25.5,-2.0,-23.5,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+70,Tail and breadth oppose early trend,Distribution and path,EURUSD,EURUSD,10,10,-26.05,-28.9,-20.85,-8.05,False,False,1.0,16,0,0,0,0,0.85,1.15,0,0,False
+70,Tail and breadth oppose early trend,Distribution and path,GBPUSD,GBPUSD,10,10,-16.3,-21.85,1.75,-23.6,False,False,1.0,81,0,0,0,0,4.45,4.0,0,0,False
+70,Tail and breadth oppose early trend,Distribution and path,NZDUSD,NZDUSD,7,7,-2.1,-6.35,-2.6,-3.75,False,False,1.0,81,0,0,0,0,11.0,10.35,0,0,False
+71,Mean and median divergence fade,Distribution and path,AUDUSD,AUDUSD,10,10,-35.8,-43.0,0.0,-43.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+71,Mean and median divergence fade,Distribution and path,EURUSD,EURUSD,9,9,-25.4,-32.85,-23.4,-9.45,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+71,Mean and median divergence fade,Distribution and path,GBPUSD,GBPUSD,3,3,-8.45,-9.45,-9.45,0.0,False,False,1.0,81,0,0,0,0,6.5,6.1,0,0,False
+71,Mean and median divergence fade,Distribution and path,NZDUSD,NZDUSD,3,3,-13.45,-14.85,-13.8,-1.05,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+72,Strong last close with skew alignment,Distribution and path,AUDUSD,AUDUSD,12,12,1.15,-5.4,-4.5,-0.9,False,False,1.0,343,0,0,0,0,12.85,12.2,0,0,False
+72,Strong last close with skew alignment,Distribution and path,EURUSD,EURUSD,9,9,-31.9,-36.9,2.95,-39.85,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+72,Strong last close with skew alignment,Distribution and path,GBPUSD,GBPUSD,16,16,-26.6,-35.15,-32.95,-2.2,False,False,1.0,81,0,0,0,0,0.25,0.0,0,0,False
+72,Strong last close with skew alignment,Distribution and path,NZDUSD,NZDUSD,10,10,-5.5,-10.95,-6.25,-4.7,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+73,Tight churn close sign,Distribution and path,AUDUSD,AUDUSD,3,3,-2.3,-4.15,4.05,-8.2,False,False,1.0,343,0,0,0,0,4.65,4.05,0,0,False
+73,Tight churn close sign,Distribution and path,EURUSD,EURUSD,2,2,11.3,9.95,-0.4,10.35,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+73,Tight churn close sign,Distribution and path,GBPUSD,GBPUSD,3,3,7.7,5.95,0.0,5.95,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+73,Tight churn close sign,Distribution and path,NZDUSD,NZDUSD,1,1,-3.6,-4.65,-4.65,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+74,Path acceleration against breadth,Distribution and path,AUDUSD,AUDUSD,28,28,-51.55,-69.45,-39.1,-30.35,False,False,1.0,343,0,0,0,0,4.85,4.25,0,0,False
+74,Path acceleration against breadth,Distribution and path,EURUSD,EURUSD,27,27,-12.1,-28.7,-19.35,-9.35,False,False,1.0,16,0,0,0,0,2.4,1.6,0,0,False
+74,Path acceleration against breadth,Distribution and path,GBPUSD,GBPUSD,21,21,-16.05,-25.9,-16.05,-9.85,False,False,1.0,81,0,0,0,0,9.85,9.6,0,0,False
+74,Path acceleration against breadth,Distribution and path,NZDUSD,NZDUSD,24,24,-42.55,-56.85,-31.25,-25.6,False,False,1.0,81,0,0,0,0,6.25,4.65,0,0,False
+75,Net displacement defeats return variance,Distribution and path,AUDUSD,AUDUSD,18,18,-64.75,-75.05,-33.3,-41.75,False,False,1.0,343,0,0,0,0,0.9,0.25,0,0,False
+75,Net displacement defeats return variance,Distribution and path,EURUSD,EURUSD,19,19,25.05,15.0,7.6,7.4,False,True,1.0,16,0,0,0,0,3.25,2.75,0,0,False
+75,Net displacement defeats return variance,Distribution and path,GBPUSD,GBPUSD,8,8,-8.0,-17.9,-6.9,-11.0,False,False,1.0,81,0,0,0,0,2.8,2.8,0,0,False
+75,Net displacement defeats return variance,Distribution and path,NZDUSD,NZDUSD,13,13,-27.75,-35.25,-12.9,-22.35,False,False,1.0,81,0,0,0,0,3.4,2.85,0,0,False
+76,Balanced sign drift continuation,Distribution and path,AUDUSD,AUDUSD,17,17,-48.85,-59.55,-16.5,-43.05,False,False,1.0,343,0,0,0,0,5.6,4.95,0,0,False
+76,Balanced sign drift continuation,Distribution and path,EURUSD,EURUSD,15,15,-21.4,-30.1,-29.7,-0.4,False,False,1.0,16,0,0,0,0,12.55,11.75,0,0,False
+76,Balanced sign drift continuation,Distribution and path,GBPUSD,GBPUSD,16,16,-15.3,-24.0,-25.85,1.85,False,False,1.0,81,0,0,0,0,7.1,6.55,0,0,False
+76,Balanced sign drift continuation,Distribution and path,NZDUSD,NZDUSD,10,10,-20.1,-26.35,-4.0,-22.35,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+77,Paired bodies overcome heavy tail,Distribution and path,AUDUSD,AUDUSD,9,9,-26.25,-41.05,-20.2,-20.85,False,False,1.0,343,0,0,0,0,2.1,1.35,0,0,False
+77,Paired bodies overcome heavy tail,Distribution and path,EURUSD,EURUSD,18,18,-14.4,-23.6,-10.3,-13.3,False,False,1.0,16,0,0,0,0,2.4,1.6,0,0,False
+77,Paired bodies overcome heavy tail,Distribution and path,GBPUSD,GBPUSD,17,17,-21.95,-30.6,-33.5,2.9,False,False,1.0,81,0,0,0,0,10.25,10.1,0,0,False
+77,Paired bodies overcome heavy tail,Distribution and path,NZDUSD,NZDUSD,5,5,-6.5,-9.5,-4.45,-5.05,False,False,1.0,81,0,0,0,0,3.25,2.8,0,0,False
+78,Reversal after alternating extremes,Distribution and path,AUDUSD,AUDUSD,3,3,-18.7,-19.75,0.0,-19.75,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+78,Reversal after alternating extremes,Distribution and path,EURUSD,EURUSD,1,1,0.95,0.35,0.0,0.35,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+78,Reversal after alternating extremes,Distribution and path,GBPUSD,GBPUSD,1,1,0.95,0.1,0.1,0.0,False,False,1.0,81,0,0,0,0,0.95,0.1,0,0,False
+78,Reversal after alternating extremes,Distribution and path,NZDUSD,NZDUSD,2,2,-0.9,-2.15,-3.1,0.95,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+79,Smoothed median displacement,Distribution and path,AUDUSD,AUDUSD,52,52,12.55,-19.5,10.95,-30.45,False,False,1.0,343,0,0,0,0,36.65,29.15,0,0,False
+79,Smoothed median displacement,Distribution and path,EURUSD,EURUSD,59,59,-98.95,-131.55,-74.7,-56.85,False,False,1.0,16,0,0,0,0,18.5,16.85,0,0,False
+79,Smoothed median displacement,Distribution and path,GBPUSD,GBPUSD,56,56,-134.5,-174.6,-78.55,-96.05,False,False,1.0,81,0,0,0,0,25.5,21.25,0,0,False
+79,Smoothed median displacement,Distribution and path,NZDUSD,NZDUSD,46,46,-115.5,-142.0,-88.65,-53.35,False,False,1.0,81,0,0,0,0,7.9,7.0,0,0,False
+80,Minority body last candle rejects,Distribution and path,AUDUSD,AUDUSD,7,7,-17.8,-21.8,-18.2,-3.6,False,False,1.0,343,0,0,0,0,1.95,1.35,0,0,False
+80,Minority body last candle rejects,Distribution and path,EURUSD,EURUSD,5,5,-16.2,-19.05,0.0,-19.05,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+80,Minority body last candle rejects,Distribution and path,GBPUSD,GBPUSD,4,4,-2.9,-5.1,-3.85,-1.25,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+80,Minority body last candle rejects,Distribution and path,NZDUSD,NZDUSD,5,5,6.8,3.65,-0.45,4.1,False,False,1.0,81,0,0,0,0,3.25,2.6,0,0,False
+81,Quiet London morning turns at overlap,Session handoff,AUDUSD,AUDUSD,95,94,-146.97,-181.65,-115.23,-66.42,False,False,1.0,343,0,0,0,0,26.82,21.6,0,0,False
+81,Quiet London morning turns at overlap,Session handoff,EURUSD,EURUSD,79,79,-85.74,-112.65,-66.18,-46.47,False,False,1.0,16,0,0,0,0,13.83,6.69,0,0,False
+81,Quiet London morning turns at overlap,Session handoff,GBPUSD,GBPUSD,64,64,-62.73,-85.44,-98.64,13.2,False,False,1.0,81,0,0,0,0,9.3,7.95,0,0,False
+81,Quiet London morning turns at overlap,Session handoff,NZDUSD,NZDUSD,65,65,-109.53,-133.02,-87.51,-45.51,False,False,1.0,81,0,0,0,0,7.95,7.14,0,0,False
+82,Three sessions agree with brief retrace,Session handoff,AUDUSD,AUDUSD,9,9,-6.57,-9.81,-0.6,-9.21,False,False,1.0,343,0,0,0,0,7.2,6.39,0,0,False
+82,Three sessions agree with brief retrace,Session handoff,EURUSD,EURUSD,14,14,-12.54,-17.16,3.57,-20.73,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+82,Three sessions agree with brief retrace,Session handoff,GBPUSD,GBPUSD,6,6,-8.97,-11.22,-6.36,-4.86,False,False,1.0,81,0,0,0,0,6.9,6.24,0,0,False
+82,Three sessions agree with brief retrace,Session handoff,NZDUSD,NZDUSD,11,11,17.01,12.93,-3.36,16.29,False,False,1.0,81,0,0,0,0,0.33,0.0,0,0,False
+83,Asia versus London range dominance,Session handoff,AUDUSD,AUDUSD,28,27,-7.89,-11.79,8.58,-20.37,False,False,1.0,343,0,0,0,0,16.38,16.38,0,0,False
+83,Asia versus London range dominance,Session handoff,EURUSD,EURUSD,45,45,-43.23,-57.45,-38.37,-19.08,False,False,1.0,16,0,0,0,0,30.39,27.3,0,0,False
+83,Asia versus London range dominance,Session handoff,GBPUSD,GBPUSD,43,43,26.46,8.07,9.06,-0.99,False,False,1.0,81,0,0,0,0,31.29,24.87,0,0,False
+83,Asia versus London range dominance,Session handoff,NZDUSD,NZDUSD,26,26,8.79,-9.3,-11.22,1.92,False,False,1.0,81,0,0,0,0,7.71,4.41,0,0,False
+84,Overlap completes Asia displacement,Session handoff,AUDUSD,AUDUSD,53,52,-59.31,-79.65,-72.21,-7.44,False,False,1.0,343,0,0,0,0,24.3,21.36,0,0,False
+84,Overlap completes Asia displacement,Session handoff,EURUSD,EURUSD,38,38,-38.34,-52.95,-31.77,-21.18,False,False,1.0,16,0,0,0,0,16.71,15.33,0,0,False
+84,Overlap completes Asia displacement,Session handoff,GBPUSD,GBPUSD,27,27,-43.23,-54.48,-62.46,7.98,False,False,1.0,81,0,0,0,0,2.64,2.31,0,0,False
+84,Overlap completes Asia displacement,Session handoff,NZDUSD,NZDUSD,26,26,-46.86,-55.77,-34.56,-21.21,False,False,1.0,81,0,0,0,0,4.35,3.93,0,0,False
+85,Morning drift without opening confirmation,Session handoff,AUDUSD,AUDUSD,22,22,-34.59,-42.99,-23.16,-19.83,False,False,1.0,343,0,0,0,0,11.37,10.53,0,0,False
+85,Morning drift without opening confirmation,Session handoff,EURUSD,EURUSD,16,16,-7.02,-13.26,-4.38,-8.88,False,False,1.0,16,0,0,0,0,6.81,6.12,0,0,False
+85,Morning drift without opening confirmation,Session handoff,GBPUSD,GBPUSD,11,11,-32.61,-36.39,-6.24,-30.15,False,False,1.0,81,0,0,0,0,5.13,4.77,0,0,False
+85,Morning drift without opening confirmation,Session handoff,NZDUSD,NZDUSD,13,13,-25.86,-30.51,-0.6,-29.91,False,False,1.0,81,0,0,0,0,1.65,1.38,0,0,False
+86,Open and overlap strong opposite,Session handoff,AUDUSD,AUDUSD,66,65,-47.43,-72.21,-51.36,-20.85,False,False,1.0,343,0,0,0,0,21.3,18.27,0,0,False
+86,Open and overlap strong opposite,Session handoff,EURUSD,EURUSD,53,53,-29.85,-48.48,-43.02,-5.46,False,False,1.0,16,0,0,0,0,16.83,11.34,0,0,False
+86,Open and overlap strong opposite,Session handoff,GBPUSD,GBPUSD,51,51,-74.37,-94.59,-65.55,-29.04,False,False,1.0,81,0,0,0,0,9.75,9.24,0,0,False
+86,Open and overlap strong opposite,Session handoff,NZDUSD,NZDUSD,38,38,-42.27,-56.49,-38.79,-17.7,False,False,1.0,81,0,0,0,0,4.65,3.93,0,0,False
+87,Persistent quiet Asia selloff correction,Session handoff,AUDUSD,AUDUSD,8,8,-19.08,-22.11,-16.14,-5.97,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+87,Persistent quiet Asia selloff correction,Session handoff,EURUSD,EURUSD,6,6,11.91,10.8,12.0,-1.2,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+87,Persistent quiet Asia selloff correction,Session handoff,GBPUSD,GBPUSD,2,2,8.04,7.77,6.78,0.99,False,True,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+87,Persistent quiet Asia selloff correction,Session handoff,NZDUSD,NZDUSD,6,6,-13.5,-15.81,-7.2,-8.61,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+88,London breakout held retest,Session handoff,AUDUSD,AUDUSD,36,36,-77.94,-92.55,-55.71,-36.84,False,False,1.0,343,0,0,0,0,3.33,2.73,0,0,False
+88,London breakout held retest,Session handoff,EURUSD,EURUSD,20,20,-10.08,-17.85,10.44,-28.29,False,False,1.0,16,0,0,0,0,1.2,0.63,0,0,False
+88,London breakout held retest,Session handoff,GBPUSD,GBPUSD,18,18,17.67,11.4,18.33,-6.93,False,False,1.0,81,0,0,0,0,9.0,8.73,0,0,False
+88,London breakout held retest,Session handoff,NZDUSD,NZDUSD,18,18,-11.52,-20.43,-14.37,-6.06,False,False,1.0,81,0,0,0,0,6.24,4.92,0,0,False
+89,Lunch overlap handoff imbalance,Session handoff,AUDUSD,AUDUSD,3,3,-15.09,-15.75,-4.92,-10.83,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+89,Lunch overlap handoff imbalance,Session handoff,EURUSD,EURUSD,1,1,1.98,1.62,0.0,1.62,False,False,1.0,16,0,0,0,0,1.98,1.62,0,0,False
+89,Lunch overlap handoff imbalance,Session handoff,GBPUSD,GBPUSD,2,2,13.26,12.87,0.0,12.87,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+89,Lunch overlap handoff imbalance,Session handoff,NZDUSD,NZDUSD,1,1,-0.93,-1.26,-1.26,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+90,Open-range reclaim delayed,Session handoff,AUDUSD,AUDUSD,4,4,-2.73,-4.38,1.98,-6.36,False,False,1.0,343,0,0,0,0,2.25,1.65,0,0,False
+90,Open-range reclaim delayed,Session handoff,EURUSD,EURUSD,2,2,-6.12,-6.84,0.0,-6.84,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+90,Open-range reclaim delayed,Session handoff,GBPUSD,GBPUSD,4,4,-3.57,-4.86,-4.65,-0.21,False,False,1.0,81,0,0,0,0,5.37,4.74,0,0,False
+90,Open-range reclaim delayed,Session handoff,NZDUSD,NZDUSD,2,2,-4.65,-5.43,0.0,-5.43,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+91,Overlap impulse rejected at prior boundaries,Session handoff,AUDUSD,AUDUSD,38,39,-20.73,-31.26,0.24,-31.5,False,False,1.0,343,0,0,0,0,12.81,10.98,0,0,False
+91,Overlap impulse rejected at prior boundaries,Session handoff,EURUSD,EURUSD,47,47,-41.58,-58.86,-20.04,-38.82,False,False,1.0,16,0,0,0,0,10.65,8.64,0,0,False
+91,Overlap impulse rejected at prior boundaries,Session handoff,GBPUSD,GBPUSD,32,32,-33.93,-43.68,-24.66,-19.02,False,False,1.0,81,0,0,0,0,16.38,16.38,0,0,False
+91,Overlap impulse rejected at prior boundaries,Session handoff,NZDUSD,NZDUSD,38,38,-50.46,-64.2,-34.11,-30.09,False,False,1.0,81,0,0,0,0,12.06,11.13,0,0,False
+92,Large London range and weak overlap,Session handoff,AUDUSD,AUDUSD,4,4,-4.74,-6.24,-1.86,-4.38,False,False,1.0,343,0,0,0,0,2.64,2.34,0,0,False
+92,Large London range and weak overlap,Session handoff,EURUSD,EURUSD,15,15,13.44,7.26,-9.48,16.74,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+92,Large London range and weak overlap,Session handoff,GBPUSD,GBPUSD,13,13,4.92,0.69,18.0,-17.31,False,False,1.0,81,0,0,0,0,16.38,16.38,0,0,False
+92,Large London range and weak overlap,Session handoff,NZDUSD,NZDUSD,6,6,8.79,6.33,-5.76,12.09,False,False,0.9852,81,0,0,0,0,0.0,0.0,0,0,False
+93,Indecisive sessions open trap,Session handoff,AUDUSD,AUDUSD,4,4,1.05,-0.39,-2.73,2.34,False,False,1.0,343,0,0,0,0,0.87,0.54,0,0,False
+93,Indecisive sessions open trap,Session handoff,EURUSD,EURUSD,8,8,14.19,11.76,3.93,7.83,False,True,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+93,Indecisive sessions open trap,Session handoff,GBPUSD,GBPUSD,3,3,-17.25,-18.51,-3.24,-15.27,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+93,Indecisive sessions open trap,Session handoff,NZDUSD,NZDUSD,2,2,-2.52,-3.24,0.0,-3.24,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+94,Late range smaller but cleaner,Session handoff,AUDUSD,AUDUSD,5,5,-30.21,-31.29,-25.8,-5.49,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+94,Late range smaller but cleaner,Session handoff,EURUSD,EURUSD,4,4,0.81,-0.6,-2.49,1.89,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+94,Late range smaller but cleaner,Session handoff,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+94,Late range smaller but cleaner,Session handoff,NZDUSD,NZDUSD,3,3,2.16,0.78,3.18,-2.4,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+95,Morning little follow-through from Asia,Session handoff,AUDUSD,AUDUSD,20,20,-29.73,-37.08,-14.22,-22.86,False,False,1.0,343,0,0,0,0,5.85,5.64,0,0,False
+95,Morning little follow-through from Asia,Session handoff,EURUSD,EURUSD,10,10,9.72,6.63,19.56,-12.93,False,False,1.0,16,0,0,0,0,4.95,4.32,0,0,False
+95,Morning little follow-through from Asia,Session handoff,GBPUSD,GBPUSD,10,10,-41.82,-44.58,-32.34,-12.24,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+95,Morning little follow-through from Asia,Session handoff,NZDUSD,NZDUSD,10,10,-20.52,-24.03,-11.58,-12.45,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+96,Prior afternoon continuation with session pivot,Session handoff,AUDUSD,AUDUSD,36,36,-45.42,-56.34,-49.8,-6.54,False,False,1.0,343,0,0,0,0,8.37,7.65,0,0,False
+96,Prior afternoon continuation with session pivot,Session handoff,EURUSD,EURUSD,39,39,15.75,3.3,11.88,-8.58,False,False,1.0,16,0,0,0,0,19.44,16.11,0,0,False
+96,Prior afternoon continuation with session pivot,Session handoff,GBPUSD,GBPUSD,31,31,-52.56,-62.16,-43.68,-18.48,False,False,1.0,81,0,0,0,0,3.84,3.48,0,0,False
+96,Prior afternoon continuation with session pivot,Session handoff,NZDUSD,NZDUSD,22,22,-9.6,-17.37,-7.14,-10.23,False,False,1.0,81,0,0,0,0,5.22,4.38,0,0,False
+97,Session turnover favors stalled open,Session handoff,AUDUSD,AUDUSD,37,37,-36.75,-51.36,-36.0,-15.36,False,False,1.0,343,0,0,0,0,4.11,3.81,0,0,False
+97,Session turnover favors stalled open,Session handoff,EURUSD,EURUSD,20,20,-10.83,-20.94,-16.62,-4.32,False,False,1.0,16,0,0,0,0,2.7,1.92,0,0,False
+97,Session turnover favors stalled open,Session handoff,GBPUSD,GBPUSD,20,20,-76.98,-82.62,-49.44,-33.18,False,False,1.0,81,0,0,0,0,13.92,12.63,0,0,False
+97,Session turnover favors stalled open,Session handoff,NZDUSD,NZDUSD,19,19,-12.63,-19.11,-10.83,-8.28,False,False,1.0,81,0,0,0,0,13.11,12.15,0,0,False
+98,London and overlap match previous close trend,Session handoff,AUDUSD,AUDUSD,46,47,-84.51,-106.53,-48.21,-58.32,False,False,1.0,343,0,0,0,0,25.41,23.01,0,0,False
+98,London and overlap match previous close trend,Session handoff,EURUSD,EURUSD,42,42,-67.11,-80.58,-33.06,-47.52,False,False,1.0,16,0,0,0,0,1.23,0.96,0,0,False
+98,London and overlap match previous close trend,Session handoff,GBPUSD,GBPUSD,18,18,-13.62,-20.88,1.71,-22.59,False,False,1.0,81,0,0,0,0,19.05,17.52,0,0,False
+98,London and overlap match previous close trend,Session handoff,NZDUSD,NZDUSD,29,29,-12.15,-23.19,-18.51,-4.68,False,False,1.0,81,0,0,0,0,3.63,3.12,0,0,False
+99,Early high traded then session fade,Session handoff,AUDUSD,AUDUSD,89,88,-114.27,-147.21,-120.66,-26.55,False,False,1.0,343,0,0,0,0,11.88,11.19,0,0,False
+99,Early high traded then session fade,Session handoff,EURUSD,EURUSD,72,72,-14.25,-38.16,-11.64,-26.52,False,False,1.0,16,0,0,0,0,20.43,14.73,0,0,False
+99,Early high traded then session fade,Session handoff,GBPUSD,GBPUSD,64,64,-49.38,-72.09,-82.89,10.8,False,False,1.0,81,0,0,0,0,14.88,13.17,0,0,False
+99,Early high traded then session fade,Session handoff,NZDUSD,NZDUSD,65,65,-128.94,-152.1,-101.28,-50.82,False,False,1.0,81,0,0,0,0,6.99,6.36,0,0,False
+100,Late hold beyond both earlier ranges,Session handoff,AUDUSD,AUDUSD,113,113,-184.26,-231.18,-128.97,-102.21,True,False,1.0,343,0,0,0,0,16.56,14.43,0,0,False
+100,Late hold beyond both earlier ranges,Session handoff,EURUSD,EURUSD,103,103,-58.86,-96.72,-27.75,-68.97,True,False,1.0,16,0,0,0,0,8.52,5.31,0,0,False
+100,Late hold beyond both earlier ranges,Session handoff,GBPUSD,GBPUSD,82,82,-93.18,-118.83,-63.75,-55.08,False,False,1.0,81,0,0,0,0,22.65,20.76,0,0,False
+100,Late hold beyond both earlier ranges,Session handoff,NZDUSD,NZDUSD,72,72,-61.17,-86.25,-72.0,-14.25,False,False,1.0,81,0,0,0,0,1.92,1.47,0,0,False
+101,Gap fades while prior close holds,Previous session and opening gap,AUDUSD,AUDUSD,79,79,-33.69,-61.38,-18.33,-43.05,False,False,1.0,343,0,0,0,0,23.85,22.29,0,0,False
+101,Gap fades while prior close holds,Previous session and opening gap,EURUSD,EURUSD,50,50,-44.85,-60.99,-23.52,-37.47,False,False,1.0,16,0,0,0,0,10.23,9.06,0,0,False
+101,Gap fades while prior close holds,Previous session and opening gap,GBPUSD,GBPUSD,48,48,-63.75,-76.92,-32.1,-44.82,False,False,1.0,81,0,0,0,0,30.81,29.31,0,0,False
+101,Gap fades while prior close holds,Previous session and opening gap,NZDUSD,NZDUSD,41,41,-38.79,-53.52,-17.16,-36.36,False,False,1.0,81,0,0,0,0,6.21,4.47,0,0,False
+102,Weak opening gap erodes,Previous session and opening gap,AUDUSD,AUDUSD,19,19,-44.91,-51.48,-21.36,-30.12,False,False,1.0,343,0,0,0,0,0.03,0.0,0,0,False
+102,Weak opening gap erodes,Previous session and opening gap,EURUSD,EURUSD,21,21,6.54,0.18,11.85,-11.67,False,False,1.0,16,0,0,0,0,11.43,9.78,0,0,False
+102,Weak opening gap erodes,Previous session and opening gap,GBPUSD,GBPUSD,17,17,-43.83,-50.37,-45.57,-4.8,False,False,1.0,81,0,0,0,0,1.59,1.2,0,0,False
+102,Weak opening gap erodes,Previous session and opening gap,NZDUSD,NZDUSD,13,13,-10.71,-15.27,-10.02,-5.25,False,False,1.0,81,0,0,0,0,2.76,2.16,0,0,False
+103,Opening gap accelerates against day,Previous session and opening gap,AUDUSD,AUDUSD,25,25,-7.8,-16.74,-0.48,-16.26,False,False,1.0,343,0,0,0,0,5.91,5.52,0,0,False
+103,Opening gap accelerates against day,Previous session and opening gap,EURUSD,EURUSD,12,12,-12.36,-16.41,-20.28,3.87,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+103,Opening gap accelerates against day,Previous session and opening gap,GBPUSD,GBPUSD,17,17,-20.31,-24.09,-12.03,-12.06,False,False,1.0,81,0,0,0,0,9.72,8.91,0,0,False
+103,Opening gap accelerates against day,Previous session and opening gap,NZDUSD,NZDUSD,12,12,-11.37,-15.21,-3.6,-11.61,False,False,1.0,81,0,0,0,0,3.03,2.73,0,0,False
+104,Gap with prior range escape,Previous session and opening gap,AUDUSD,AUDUSD,151,151,-170.49,-226.53,-83.91,-142.62,True,False,1.0,343,0,0,0,0,20.52,14.76,0,0,False
+104,Gap with prior range escape,Previous session and opening gap,EURUSD,EURUSD,116,116,-79.71,-122.61,-64.05,-58.56,True,False,1.0,16,0,0,0,0,19.77,16.92,0,0,False
+104,Gap with prior range escape,Previous session and opening gap,GBPUSD,GBPUSD,80,80,17.94,-16.65,12.15,-28.8,False,False,1.0,81,0,0,0,0,52.98,38.79,0,0,False
+104,Gap with prior range escape,Previous session and opening gap,NZDUSD,NZDUSD,100,100,-61.68,-97.68,-50.64,-47.04,True,False,1.0,81,0,0,0,0,6.9,5.49,0,0,False
+105,Previous tight range break,Previous session and opening gap,AUDUSD,AUDUSD,2,2,8.22,7.23,0.0,7.23,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+105,Previous tight range break,Previous session and opening gap,EURUSD,EURUSD,1,1,-8.88,-9.03,0.0,-9.03,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+105,Previous tight range break,Previous session and opening gap,GBPUSD,GBPUSD,1,1,-8.82,-9.18,-9.18,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+105,Previous tight range break,Previous session and opening gap,NZDUSD,NZDUSD,4,4,-5.28,-6.57,-1.56,-5.01,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+106,Large prior day compressed open,Previous session and opening gap,AUDUSD,AUDUSD,53,53,-79.86,-100.02,-38.07,-61.95,False,False,1.0,343,0,0,0,0,7.68,7.26,0,0,False
+106,Large prior day compressed open,Previous session and opening gap,EURUSD,EURUSD,35,35,-51.66,-63.36,-36.93,-26.43,False,False,1.0,16,0,0,0,0,18.66,17.73,0,0,False
+106,Large prior day compressed open,Previous session and opening gap,GBPUSD,GBPUSD,31,31,-23.4,-32.64,-30.54,-2.1,False,False,1.0,81,0,0,0,0,5.61,4.83,0,0,False
+106,Large prior day compressed open,Previous session and opening gap,NZDUSD,NZDUSD,26,26,-16.71,-25.71,-19.71,-6.0,False,False,1.0,81,0,0,0,0,2.76,2.34,0,0,False
+107,Previous midday reversal continues,Previous session and opening gap,AUDUSD,AUDUSD,47,47,-62.04,-77.97,-46.71,-31.26,False,False,1.0,343,0,0,0,0,7.74,6.99,0,0,False
+107,Previous midday reversal continues,Previous session and opening gap,EURUSD,EURUSD,32,32,16.11,5.04,10.44,-5.4,False,False,1.0,16,0,0,0,0,17.4,15.15,0,0,False
+107,Previous midday reversal continues,Previous session and opening gap,GBPUSD,GBPUSD,30,30,-13.23,-23.25,11.28,-34.53,False,False,1.0,81,0,0,0,0,34.47,31.89,0,0,False
+107,Previous midday reversal continues,Previous session and opening gap,NZDUSD,NZDUSD,25,25,-0.51,-10.08,-2.46,-7.62,False,False,1.0,81,0,0,0,0,12.09,10.8,0,0,False
+108,Prior session polarity flips on open,Previous session and opening gap,AUDUSD,AUDUSD,32,32,-36.72,-47.97,-29.67,-18.3,False,False,1.0,343,0,0,0,0,5.31,4.71,0,0,False
+108,Prior session polarity flips on open,Previous session and opening gap,EURUSD,EURUSD,20,20,1.14,-5.76,19.65,-25.41,False,False,1.0,16,0,0,0,0,0.96,0.48,0,0,False
+108,Prior session polarity flips on open,Previous session and opening gap,GBPUSD,GBPUSD,19,19,-39.87,-47.28,-17.91,-29.37,False,False,1.0,81,0,0,0,0,4.68,3.72,0,0,False
+108,Prior session polarity flips on open,Previous session and opening gap,NZDUSD,NZDUSD,23,23,-21.33,-30.03,-26.13,-3.9,False,False,1.0,81,0,0,0,0,0.99,0.63,0,0,False
+109,Gap and wick mean revert,Previous session and opening gap,AUDUSD,AUDUSD,8,8,-21.33,-24.21,-4.26,-19.95,False,False,1.0,343,0,0,0,0,1.29,0.96,0,0,False
+109,Gap and wick mean revert,Previous session and opening gap,EURUSD,EURUSD,13,13,-4.83,-9.15,0.96,-10.11,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+109,Gap and wick mean revert,Previous session and opening gap,GBPUSD,GBPUSD,14,14,-25.05,-30.39,-15.63,-14.76,False,False,1.0,81,0,0,0,0,9.75,9.09,0,0,False
+109,Gap and wick mean revert,Previous session and opening gap,NZDUSD,NZDUSD,10,10,-25.56,-29.73,-15.6,-14.13,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+110,Gap toward previous midpoint then acceleration,Previous session and opening gap,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+110,Gap toward previous midpoint then acceleration,Previous session and opening gap,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+110,Gap toward previous midpoint then acceleration,Previous session and opening gap,GBPUSD,GBPUSD,1,1,-5.25,-5.64,0.0,-5.64,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+110,Gap toward previous midpoint then acceleration,Previous session and opening gap,NZDUSD,NZDUSD,1,1,6.54,6.33,6.33,0.0,False,False,1.0,81,0,0,0,0,6.54,6.33,0,0,False
+111,Previous low rebuilt as support,Previous session and opening gap,AUDUSD,AUDUSD,8,8,-1.35,-4.2,10.47,-14.67,False,False,1.0,343,0,0,0,0,11.79,10.47,0,0,False
+111,Previous low rebuilt as support,Previous session and opening gap,EURUSD,EURUSD,7,7,1.08,-1.59,7.47,-9.06,False,False,1.0,16,0,0,0,0,0.57,0.0,0,0,False
+111,Previous low rebuilt as support,Previous session and opening gap,GBPUSD,GBPUSD,6,6,18.36,15.54,15.54,0.0,False,False,1.0,81,0,0,0,0,9.75,9.09,0,0,False
+111,Previous low rebuilt as support,Previous session and opening gap,NZDUSD,NZDUSD,2,2,-0.93,-1.68,0.0,-1.68,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+112,Thin gap into old day extreme,Previous session and opening gap,AUDUSD,AUDUSD,11,11,-8.85,-14.19,-9.81,-4.38,False,False,1.0,343,0,0,0,0,3.57,3.18,0,0,False
+112,Thin gap into old day extreme,Previous session and opening gap,EURUSD,EURUSD,6,6,-11.4,-13.41,0.57,-13.98,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+112,Thin gap into old day extreme,Previous session and opening gap,GBPUSD,GBPUSD,10,10,-2.22,-5.88,-7.02,1.14,False,False,1.0,81,0,0,0,0,12.69,11.61,0,0,False
+112,Thin gap into old day extreme,Previous session and opening gap,NZDUSD,NZDUSD,4,4,-3.93,-5.34,-3.51,-1.83,False,False,1.0,81,0,0,0,0,0.24,0.0,0,0,False
+113,Opening burst against old body,Previous session and opening gap,AUDUSD,AUDUSD,8,8,1.86,-0.42,4.2,-4.62,False,False,1.0,343,0,0,0,0,9.96,9.18,0,0,False
+113,Opening burst against old body,Previous session and opening gap,EURUSD,EURUSD,5,5,4.86,2.76,-3.33,6.09,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+113,Opening burst against old body,Previous session and opening gap,GBPUSD,GBPUSD,5,5,28.2,25.77,17.64,8.13,False,True,1.0,81,0,0,0,0,14.79,13.71,0,0,False
+113,Opening burst against old body,Previous session and opening gap,NZDUSD,NZDUSD,3,3,5.88,4.95,4.95,0.0,False,False,1.0,81,0,0,0,0,8.97,8.34,0,0,False
+114,Previous close anchors near London open,Previous session and opening gap,AUDUSD,AUDUSD,14,14,-29.55,-34.74,-7.5,-27.24,False,False,1.0,343,0,0,0,0,0.03,0.0,0,0,False
+114,Previous close anchors near London open,Previous session and opening gap,EURUSD,EURUSD,20,20,23.07,16.59,14.94,1.65,False,True,1.0,16,0,0,0,0,7.56,6.45,0,0,False
+114,Previous close anchors near London open,Previous session and opening gap,GBPUSD,GBPUSD,18,18,-37.53,-38.01,-42.21,4.2,False,False,1.0,81,0,0,0,0,5.88,5.85,0,0,False
+114,Previous close anchors near London open,Previous session and opening gap,NZDUSD,NZDUSD,7,7,4.23,1.59,-2.88,4.47,False,False,1.0,81,0,0,0,0,2.58,2.13,0,0,False
+115,Prior afternoon failure invalidates gap,Previous session and opening gap,AUDUSD,AUDUSD,11,11,-10.29,-17.19,-9.06,-8.13,False,False,1.0,343,0,0,0,0,1.26,0.72,0,0,False
+115,Prior afternoon failure invalidates gap,Previous session and opening gap,EURUSD,EURUSD,10,10,9.84,6.3,3.36,2.94,False,True,1.0,16,0,0,0,0,1.44,1.02,0,0,False
+115,Prior afternoon failure invalidates gap,Previous session and opening gap,GBPUSD,GBPUSD,10,10,3.69,-1.17,-4.56,3.39,False,False,1.0,81,0,0,0,0,30.06,28.89,0,0,False
+115,Prior afternoon failure invalidates gap,Previous session and opening gap,NZDUSD,NZDUSD,6,6,-2.73,-4.74,-4.62,-0.12,False,False,1.0,81,0,0,0,0,3.21,2.85,0,0,False
+116,Overnight disequilibrium minimal follow-through,Previous session and opening gap,AUDUSD,AUDUSD,1,1,-5.55,-6.03,0.0,-6.03,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+116,Overnight disequilibrium minimal follow-through,Previous session and opening gap,EURUSD,EURUSD,3,3,3.36,2.28,0.3,1.98,False,True,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+116,Overnight disequilibrium minimal follow-through,Previous session and opening gap,GBPUSD,GBPUSD,1,1,1.95,1.59,0.0,1.59,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+116,Overnight disequilibrium minimal follow-through,Previous session and opening gap,NZDUSD,NZDUSD,2,2,-4.92,-5.67,-5.67,0.0,False,False,1.0,81,0,0,0,0,0.99,0.63,0,0,False
+117,Narrow history strong overnight,Previous session and opening gap,AUDUSD,AUDUSD,9,9,-16.32,-19.29,-10.86,-8.43,False,False,1.0,343,0,0,0,0,2.88,2.37,0,0,False
+117,Narrow history strong overnight,Previous session and opening gap,EURUSD,EURUSD,2,2,-6.72,-7.44,0.0,-7.44,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+117,Narrow history strong overnight,Previous session and opening gap,GBPUSD,GBPUSD,1,1,-1.95,-2.31,0.0,-2.31,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+117,Narrow history strong overnight,Previous session and opening gap,NZDUSD,NZDUSD,7,7,-4.71,-7.38,0.33,-7.71,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+118,Midpoint cross inside old value,Previous session and opening gap,AUDUSD,AUDUSD,3,3,4.53,3.48,-4.65,8.13,False,False,1.0,343,0,0,0,0,4.86,4.56,0,0,False
+118,Midpoint cross inside old value,Previous session and opening gap,EURUSD,EURUSD,3,3,-5.64,-6.57,-9.09,2.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+118,Midpoint cross inside old value,Previous session and opening gap,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+118,Midpoint cross inside old value,Previous session and opening gap,NZDUSD,NZDUSD,3,3,1.77,0.45,0.33,0.12,False,True,1.0,81,0,0,0,0,1.29,0.33,0,0,False
+119,Prior range edge and orderly open,Previous session and opening gap,AUDUSD,AUDUSD,26,26,-21.75,-32.85,-17.88,-14.97,False,False,1.0,343,0,0,0,0,7.71,7.05,0,0,False
+119,Prior range edge and orderly open,Previous session and opening gap,EURUSD,EURUSD,19,19,-27.78,-33.27,-24.69,-8.58,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+119,Prior range edge and orderly open,Previous session and opening gap,GBPUSD,GBPUSD,20,20,-28.02,-34.05,-31.29,-2.76,False,False,1.0,81,0,0,0,0,6.03,5.13,0,0,False
+119,Prior range edge and orderly open,Previous session and opening gap,NZDUSD,NZDUSD,17,17,-11.67,-17.7,-10.53,-7.17,False,False,1.0,81,0,0,0,0,3.72,3.3,0,0,False
+120,Displacement away from yesterday open,Previous session and opening gap,AUDUSD,AUDUSD,32,32,-51.18,-61.98,-30.39,-31.59,False,False,1.0,343,0,0,0,0,11.64,9.96,0,0,False
+120,Displacement away from yesterday open,Previous session and opening gap,EURUSD,EURUSD,36,36,-66.06,-83.13,-34.23,-48.9,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+120,Displacement away from yesterday open,Previous session and opening gap,GBPUSD,GBPUSD,21,21,4.5,-11.28,-10.26,-1.02,False,False,1.0,81,0,0,0,0,20.88,19.2,0,0,False
+120,Displacement away from yesterday open,Previous session and opening gap,NZDUSD,NZDUSD,21,21,11.04,3.69,9.39,-5.7,False,False,1.0,81,0,0,0,0,13.62,12.06,0,0,False
+121,Quote-count majority versus net move,Quote mechanics,AUDUSD,AUDUSD,93,94,-47.85,-94.55,-27.55,-67.0,False,False,1.0,343,0,0,0,0,44.15,32.2,0,0,False
+121,Quote-count majority versus net move,Quote mechanics,EURUSD,EURUSD,76,76,-26.65,-84.2,-102.65,18.45,False,False,1.0,16,0,0,0,0,83.7,47.6,0,0,False
+121,Quote-count majority versus net move,Quote mechanics,GBPUSD,GBPUSD,54,54,-68.9,-93.6,-61.15,-32.45,False,False,1.0,81,0,0,0,0,13.65,10.85,0,0,False
+121,Quote-count majority versus net move,Quote mechanics,NZDUSD,NZDUSD,31,31,-28.95,-47.2,-5.2,-42.0,False,False,1.0,81,0,0,0,0,15.25,12.6,0,0,False
+122,Spread widening with price rejection,Quote mechanics,AUDUSD,AUDUSD,38,38,-89.1,-113.2,-72.7,-40.5,False,False,1.0,343,0,0,0,0,16.0,15.0,0,0,False
+122,Spread widening with price rejection,Quote mechanics,EURUSD,EURUSD,34,34,-15.05,-31.65,-18.95,-12.7,False,False,1.0,16,0,0,0,0,9.05,8.4,0,0,False
+122,Spread widening with price rejection,Quote mechanics,GBPUSD,GBPUSD,22,22,-8.5,-19.7,-4.2,-15.5,False,False,1.0,81,0,0,0,0,29.65,28.4,0,0,False
+122,Spread widening with price rejection,Quote mechanics,NZDUSD,NZDUSD,17,17,-15.85,-26.4,-16.3,-10.1,False,False,1.0,81,0,0,0,0,6.85,5.8,0,0,False
+123,Spread repair follows midpoint pressure,Quote mechanics,AUDUSD,AUDUSD,19,19,-23.35,-33.45,-23.25,-10.2,False,False,1.0,343,0,0,0,0,16.85,16.15,0,0,False
+123,Spread repair follows midpoint pressure,Quote mechanics,EURUSD,EURUSD,39,39,-117.7,-137.05,-63.25,-73.8,False,False,1.0,16,0,0,0,0,12.6,10.35,0,0,False
+123,Spread repair follows midpoint pressure,Quote mechanics,GBPUSD,GBPUSD,33,33,-99.9,-113.1,-90.0,-23.1,False,False,1.0,81,0,0,0,0,24.0,21.9,0,0,False
+123,Spread repair follows midpoint pressure,Quote mechanics,NZDUSD,NZDUSD,15,15,-35.3,-43.65,-25.75,-17.9,False,False,1.0,81,0,0,0,0,1.85,0.85,0,0,False
+124,Fast quote streak fade,Quote mechanics,AUDUSD,AUDUSD,55,55,-42.7,-73.15,6.55,-79.7,False,False,1.0,343,0,0,0,0,73.05,67.25,0,0,False
+124,Fast quote streak fade,Quote mechanics,EURUSD,EURUSD,20,20,-56.7,-68.3,-47.0,-21.3,False,False,1.0,16,0,0,0,0,12.35,10.65,0,0,False
+124,Fast quote streak fade,Quote mechanics,GBPUSD,GBPUSD,17,17,-23.95,-30.55,-3.8,-26.75,False,False,1.0,81,0,0,0,0,22.65,22.15,0,0,False
+124,Fast quote streak fade,Quote mechanics,NZDUSD,NZDUSD,13,13,-13.35,-20.5,-11.3,-9.2,False,False,1.0,81,0,0,0,0,9.85,8.35,0,0,False
+125,One large quote against consensus,Quote mechanics,AUDUSD,AUDUSD,7,7,-18.65,-23.2,-3.75,-19.45,False,False,1.0,343,0,0,0,0,0.5,0.0,0,0,False
+125,One large quote against consensus,Quote mechanics,EURUSD,EURUSD,1,1,-6.05,-6.65,0.0,-6.65,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+125,One large quote against consensus,Quote mechanics,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+125,One large quote against consensus,Quote mechanics,NZDUSD,NZDUSD,6,6,-17.3,-20.3,-10.35,-9.95,False,False,1.0,81,0,0,0,0,4.7,3.9,0,0,False
+126,Bid and ask updates disagree,Quote mechanics,AUDUSD,AUDUSD,125,124,-165.45,-238.4,-113.8,-124.6,True,False,1.0,343,0,0,0,0,56.0,41.45,0,0,False
+126,Bid and ask updates disagree,Quote mechanics,EURUSD,EURUSD,181,181,-169.75,-300.65,-126.35,-174.3,True,False,1.0,16,0,0,0,0,25.8,13.1,0,0,False
+126,Bid and ask updates disagree,Quote mechanics,GBPUSD,GBPUSD,170,170,-173.65,-256.3,-87.0,-169.3,True,False,1.0,81,0,0,0,0,101.6,89.6,0,0,False
+126,Bid and ask updates disagree,Quote mechanics,NZDUSD,NZDUSD,92,92,-54.4,-112.7,-26.4,-86.3,False,False,1.0,81,0,0,0,0,41.7,33.1,0,0,False
+127,Large quote breadth outvotes small,Quote mechanics,AUDUSD,AUDUSD,102,102,-154.8,-216.15,-86.85,-129.3,True,False,1.0,343,0,0,0,0,24.0,23.0,0,0,False
+127,Large quote breadth outvotes small,Quote mechanics,EURUSD,EURUSD,93,93,-122.5,-168.35,-4.65,-163.7,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+127,Large quote breadth outvotes small,Quote mechanics,GBPUSD,GBPUSD,73,73,-172.75,-211.65,-144.85,-66.8,False,False,1.0,81,0,0,0,0,43.5,42.8,0,0,False
+127,Large quote breadth outvotes small,Quote mechanics,NZDUSD,NZDUSD,43,43,-29.9,-56.85,-40.35,-16.5,False,False,1.0,81,0,0,0,0,10.05,5.2,0,0,False
+128,Dislocated spread tail mean reversion,Quote mechanics,AUDUSD,AUDUSD,260,259,-342.1,-470.85,-132.9,-337.95,True,False,1.0,343,0,0,0,0,52.8,43.5,0,0,False
+128,Dislocated spread tail mean reversion,Quote mechanics,EURUSD,EURUSD,210,210,-87.55,-204.1,-124.3,-79.8,True,False,1.0,16,0,0,0,0,51.65,24.6,0,0,False
+128,Dislocated spread tail mean reversion,Quote mechanics,GBPUSD,GBPUSD,170,170,-209.8,-320.05,-140.75,-179.3,True,False,1.0,81,0,0,0,0,40.65,38.3,0,0,False
+128,Dislocated spread tail mean reversion,Quote mechanics,NZDUSD,NZDUSD,166,166,-191.9,-293.25,-150.85,-142.4,True,False,1.0,81,0,0,0,0,34.8,28.95,0,0,False
+129,Thin book under one-sided climb,Quote mechanics,AUDUSD,AUDUSD,18,18,-58.0,-67.25,-25.1,-42.15,False,False,1.0,343,0,0,0,0,0.65,0.25,0,0,False
+129,Thin book under one-sided climb,Quote mechanics,EURUSD,EURUSD,34,34,-24.8,-42.95,-18.7,-24.25,False,False,1.0,16,0,0,0,0,25.95,22.8,0,0,False
+129,Thin book under one-sided climb,Quote mechanics,GBPUSD,GBPUSD,33,33,-12.5,-28.35,27.2,-55.55,False,False,1.0,81,0,0,0,0,40.2,34.75,0,0,False
+129,Thin book under one-sided climb,Quote mechanics,NZDUSD,NZDUSD,24,24,19.3,5.8,10.3,-4.5,False,False,1.0,81,0,0,0,0,24.1,17.8,0,0,False
+130,Quote imbalance linked to candle extremes,Quote mechanics,AUDUSD,AUDUSD,57,58,11.1,-15.25,-0.4,-14.85,False,False,1.0,343,0,0,0,0,44.9,43.1,0,0,False
+130,Quote imbalance linked to candle extremes,Quote mechanics,EURUSD,EURUSD,36,36,-79.0,-98.6,-25.65,-72.95,False,False,1.0,16,0,0,0,0,12.25,11.45,0,0,False
+130,Quote imbalance linked to candle extremes,Quote mechanics,GBPUSD,GBPUSD,28,28,-65.25,-77.9,-6.75,-71.15,False,False,1.0,81,0,0,0,0,17.95,16.75,0,0,False
+130,Quote imbalance linked to candle extremes,Quote mechanics,NZDUSD,NZDUSD,37,37,-50.8,-70.45,-12.3,-58.15,False,False,1.0,81,0,0,0,0,25.45,24.05,0,0,False
+131,Price drifts despite alternating updates,Quote mechanics,AUDUSD,AUDUSD,6,6,-7.45,-10.95,-2.3,-8.65,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+131,Price drifts despite alternating updates,Quote mechanics,EURUSD,EURUSD,2,2,8.75,8.0,8.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+131,Price drifts despite alternating updates,Quote mechanics,GBPUSD,GBPUSD,10,10,-61.55,-66.65,-14.95,-51.7,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+131,Price drifts despite alternating updates,Quote mechanics,NZDUSD,NZDUSD,12,12,-28.1,-34.9,3.75,-38.65,False,False,1.0,81,0,0,0,0,4.4,3.75,0,0,False
+132,Quiet price with spread recovery,Quote mechanics,AUDUSD,AUDUSD,114,114,-149.8,-214.1,-87.45,-126.65,True,False,1.0,343,0,0,0,0,28.45,26.25,0,0,False
+132,Quiet price with spread recovery,Quote mechanics,EURUSD,EURUSD,103,103,-163.85,-263.35,-149.15,-114.2,True,False,1.0,16,0,0,0,0,57.6,16.45,0,0,False
+132,Quiet price with spread recovery,Quote mechanics,GBPUSD,GBPUSD,76,76,-131.1,-164.6,-84.85,-79.75,False,False,1.0,81,0,0,0,0,27.85,25.25,0,0,False
+132,Quiet price with spread recovery,Quote mechanics,NZDUSD,NZDUSD,84,84,-89.65,-136.65,-60.2,-76.45,False,False,1.0,81,0,0,0,0,26.45,23.3,0,0,False
+133,Bid ask joint repricing,Quote mechanics,AUDUSD,AUDUSD,154,154,-125.05,-215.15,-100.7,-114.45,True,False,1.0,343,0,0,0,0,36.4,34.05,0,0,False
+133,Bid ask joint repricing,Quote mechanics,EURUSD,EURUSD,64,64,-78.65,-115.9,-48.15,-67.75,False,False,1.0,16,0,0,0,0,7.4,6.6,0,0,False
+133,Bid ask joint repricing,Quote mechanics,GBPUSD,GBPUSD,32,32,-52.85,-72.05,-45.3,-26.75,False,False,1.0,81,0,0,0,0,47.0,38.3,0,0,False
+133,Bid ask joint repricing,Quote mechanics,NZDUSD,NZDUSD,100,100,-178.45,-236.5,-111.0,-125.5,True,False,1.0,81,0,0,0,0,13.3,9.9,0,0,False
+134,Faster quiet quotes precede move,Quote mechanics,AUDUSD,AUDUSD,7,7,-4.75,-8.55,-11.95,3.4,False,False,1.0,343,0,0,0,0,1.75,1.15,0,0,False
+134,Faster quiet quotes precede move,Quote mechanics,EURUSD,EURUSD,2,2,-20.1,-20.15,0.0,-20.15,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+134,Faster quiet quotes precede move,Quote mechanics,GBPUSD,GBPUSD,5,5,-13.65,-15.1,-19.9,4.8,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+134,Faster quiet quotes precede move,Quote mechanics,NZDUSD,NZDUSD,3,3,0.0,-1.6,0.2,-1.8,False,False,1.0,81,0,0,0,0,1.4,0.9,0,0,False
+135,Depth proxy wick exhaustion,Quote mechanics,AUDUSD,AUDUSD,9,9,-15.25,-23.15,1.0,-24.15,False,False,1.0,343,0,0,0,0,8.7,8.1,0,0,False
+135,Depth proxy wick exhaustion,Quote mechanics,EURUSD,EURUSD,7,7,-14.95,-19.4,-12.4,-7.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+135,Depth proxy wick exhaustion,Quote mechanics,GBPUSD,GBPUSD,6,6,3.9,-0.1,7.85,-7.95,False,False,1.0,81,0,0,0,0,8.65,7.85,0,0,False
+135,Depth proxy wick exhaustion,Quote mechanics,NZDUSD,NZDUSD,3,3,-0.15,-1.85,-1.1,-0.75,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+136,Extreme plot normalizes to center,Quote mechanics,AUDUSD,AUDUSD,23,23,-28.9,-41.25,0.85,-42.1,False,False,1.0,343,0,0,0,0,17.3,17.3,0,0,False
+136,Extreme plot normalizes to center,Quote mechanics,EURUSD,EURUSD,18,18,-25.95,-36.7,-17.95,-18.75,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+136,Extreme plot normalizes to center,Quote mechanics,GBPUSD,GBPUSD,13,13,-19.65,-26.95,-10.5,-16.45,False,False,1.0,81,0,0,0,0,2.15,1.2,0,0,False
+136,Extreme plot normalizes to center,Quote mechanics,NZDUSD,NZDUSD,16,16,-27.45,-37.25,-27.7,-9.55,False,False,1.0,81,0,0,0,0,10.95,10.55,0,0,False
+137,Quote frequency and apparent gap recovery,Quote mechanics,AUDUSD,AUDUSD,2,2,9.8,8.6,8.1,0.5,False,True,1.0,343,0,0,0,0,8.7,8.1,0,0,False
+137,Quote frequency and apparent gap recovery,Quote mechanics,EURUSD,EURUSD,1,1,7.85,7.8,0.0,7.8,False,False,1.0,16,0,0,0,0,7.85,7.8,0,0,False
+137,Quote frequency and apparent gap recovery,Quote mechanics,GBPUSD,GBPUSD,2,2,12.05,11.65,7.7,3.95,False,True,1.0,81,0,0,0,0,7.75,7.7,0,0,False
+137,Quote frequency and apparent gap recovery,Quote mechanics,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+138,Last-half imbalance offsets body,Quote mechanics,AUDUSD,AUDUSD,51,51,-57.5,-84.55,-56.8,-27.75,False,False,1.0,343,0,0,0,0,23.4,19.05,0,0,False
+138,Last-half imbalance offsets body,Quote mechanics,EURUSD,EURUSD,31,31,-105.2,-122.0,-53.35,-68.65,False,False,1.0,16,0,0,0,0,3.8,3.2,0,0,False
+138,Last-half imbalance offsets body,Quote mechanics,GBPUSD,GBPUSD,23,23,-67.55,-78.55,-53.0,-25.55,False,False,1.0,81,0,0,0,0,13.7,13.05,0,0,False
+138,Last-half imbalance offsets body,Quote mechanics,NZDUSD,NZDUSD,29,29,-68.95,-83.45,-31.85,-51.6,False,False,1.0,81,0,0,0,0,13.0,11.45,0,0,False
+139,Price pressure lags quote direction,Quote mechanics,AUDUSD,AUDUSD,31,31,-3.2,-19.55,-2.05,-17.5,False,False,1.0,343,0,0,0,0,19.45,18.25,0,0,False
+139,Price pressure lags quote direction,Quote mechanics,EURUSD,EURUSD,23,23,6.3,-6.45,-9.8,3.35,False,False,1.0,16,0,0,0,0,7.2,7.05,0,0,False
+139,Price pressure lags quote direction,Quote mechanics,GBPUSD,GBPUSD,12,12,-4.6,-11.55,-3.0,-8.55,False,False,1.0,81,0,0,0,0,7.85,7.45,0,0,False
+139,Price pressure lags quote direction,Quote mechanics,NZDUSD,NZDUSD,21,21,-35.85,-47.9,-38.65,-9.25,False,False,1.0,81,0,0,0,0,4.4,3.9,0,0,False
+140,Update imbalance with limited tails,Quote mechanics,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+140,Update imbalance with limited tails,Quote mechanics,EURUSD,EURUSD,73,73,-141.75,-176.05,4.8,-180.85,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+140,Update imbalance with limited tails,Quote mechanics,GBPUSD,GBPUSD,55,55,-174.6,-204.8,-131.2,-73.6,False,False,1.0,81,0,0,0,0,18.55,16.0,0,0,False
+140,Update imbalance with limited tails,Quote mechanics,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+141,Conditional weekday trend persistence,Conditional trend and regime,AUDUSD,AUDUSD,8,8,34.65,32.4,9.36,23.04,False,True,1.0,343,0,0,0,0,9.99,9.69,0,0,False
+141,Conditional weekday trend persistence,Conditional trend and regime,EURUSD,EURUSD,11,11,-33.9,-37.44,-16.98,-20.46,False,False,1.0,16,0,0,0,0,7.05,6.36,0,0,False
+141,Conditional weekday trend persistence,Conditional trend and regime,GBPUSD,GBPUSD,4,4,4.38,3.45,7.92,-4.47,False,False,1.0,81,0,0,0,0,17.58,17.58,0,0,False
+141,Conditional weekday trend persistence,Conditional trend and regime,NZDUSD,NZDUSD,9,9,-22.65,-25.5,-22.59,-2.91,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+142,First weekday gap toward prior afternoon,Conditional trend and regime,AUDUSD,AUDUSD,8,8,-4.8,-7.92,4.98,-12.9,False,False,1.0,343,0,0,0,0,9.51,9.18,0,0,False
+142,First weekday gap toward prior afternoon,Conditional trend and regime,EURUSD,EURUSD,8,8,-13.56,-16.62,-3.39,-13.23,False,False,1.0,16,0,0,0,0,1.98,1.56,0,0,False
+142,First weekday gap toward prior afternoon,Conditional trend and regime,GBPUSD,GBPUSD,4,4,-22.56,-22.86,-9.24,-13.62,False,False,1.0,81,0,0,0,0,0.54,0.27,0,0,False
+142,First weekday gap toward prior afternoon,Conditional trend and regime,NZDUSD,NZDUSD,12,12,-15.03,-19.38,-0.96,-18.42,False,False,1.0,81,0,0,0,0,9.9,9.06,0,0,False
+143,Friday closing-liquidity reversion,Conditional trend and regime,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+143,Friday closing-liquidity reversion,Conditional trend and regime,EURUSD,EURUSD,1,1,10.8,10.44,0.0,10.44,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+143,Friday closing-liquidity reversion,Conditional trend and regime,GBPUSD,GBPUSD,1,1,-9.48,-9.9,-9.9,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+143,Friday closing-liquidity reversion,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+144,Midweek compression to prior trend,Conditional trend and regime,AUDUSD,AUDUSD,2,2,-11.43,-11.91,-9.66,-2.25,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+144,Midweek compression to prior trend,Conditional trend and regime,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+144,Midweek compression to prior trend,Conditional trend and regime,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+144,Midweek compression to prior trend,Conditional trend and regime,NZDUSD,NZDUSD,1,1,-4.83,-5.19,0.0,-5.19,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+145,Conditional trend by old session quality,Conditional trend and regime,AUDUSD,AUDUSD,9,9,-34.53,-36.87,-9.63,-27.24,False,False,1.0,343,0,0,0,0,1.89,1.56,0,0,False
+145,Conditional trend by old session quality,Conditional trend and regime,EURUSD,EURUSD,10,10,-4.05,-7.23,1.53,-8.76,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+145,Conditional trend by old session quality,Conditional trend and regime,GBPUSD,GBPUSD,7,7,-29.97,-32.25,-30.18,-2.07,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+145,Conditional trend by old session quality,Conditional trend and regime,NZDUSD,NZDUSD,6,6,5.01,2.97,-0.42,3.39,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+146,Chop regime favors wick versus trend,Conditional trend and regime,AUDUSD,AUDUSD,24,24,15.84,7.59,-7.29,14.88,False,False,1.0,343,0,0,0,0,15.18,14.19,0,0,False
+146,Chop regime favors wick versus trend,Conditional trend and regime,EURUSD,EURUSD,19,19,-52.2,-58.92,-30.39,-28.53,False,False,1.0,16,0,0,0,0,5.4,5.04,0,0,False
+146,Chop regime favors wick versus trend,Conditional trend and regime,GBPUSD,GBPUSD,16,16,-53.55,-58.26,-23.79,-34.47,False,False,1.0,81,0,0,0,0,19.71,18.96,0,0,False
+146,Chop regime favors wick versus trend,Conditional trend and regime,NZDUSD,NZDUSD,18,18,-13.08,-19.44,-14.97,-4.47,False,False,1.0,81,0,0,0,0,1.41,0.96,0,0,False
+147,High volatility late impulse plus gap,Conditional trend and regime,AUDUSD,AUDUSD,1,1,-1.05,-1.5,-1.5,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+147,High volatility late impulse plus gap,Conditional trend and regime,EURUSD,EURUSD,1,1,6.51,5.73,5.73,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+147,High volatility late impulse plus gap,Conditional trend and regime,GBPUSD,GBPUSD,2,2,2.01,1.14,1.14,0.0,False,False,1.0,81,0,0,0,0,11.55,10.86,0,0,False
+147,High volatility late impulse plus gap,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+148,Cross-session asset conditional early momentum,Conditional trend and regime,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+148,Cross-session asset conditional early momentum,Conditional trend and regime,EURUSD,EURUSD,5,5,23.64,22.59,19.11,3.48,False,True,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+148,Cross-session asset conditional early momentum,Conditional trend and regime,GBPUSD,GBPUSD,2,2,0.03,-0.69,0.0,-0.69,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+148,Cross-session asset conditional early momentum,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+149,Narrow prior bar conditional path rotation,Conditional trend and regime,AUDUSD,AUDUSD,1,1,-9.36,-9.21,-9.21,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+149,Narrow prior bar conditional path rotation,Conditional trend and regime,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+149,Narrow prior bar conditional path rotation,Conditional trend and regime,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+149,Narrow prior bar conditional path rotation,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+150,Mean reversal blocked by larger direction,Conditional trend and regime,AUDUSD,AUDUSD,14,14,-28.11,-33.27,-1.92,-31.35,False,False,1.0,343,0,0,0,0,8.16,7.74,0,0,False
+150,Mean reversal blocked by larger direction,Conditional trend and regime,EURUSD,EURUSD,36,36,-7.92,-24.9,10.71,-35.61,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+150,Mean reversal blocked by larger direction,Conditional trend and regime,GBPUSD,GBPUSD,27,27,-42.75,-53.01,-24.0,-29.01,False,False,1.0,81,0,0,0,0,11.43,10.92,0,0,False
+150,Mean reversal blocked by larger direction,Conditional trend and regime,NZDUSD,NZDUSD,33,33,-70.89,-82.38,-43.62,-38.76,False,False,1.0,81,0,0,0,0,1.17,0.75,0,0,False
+151,Prior day continuation after late early fade,Conditional trend and regime,AUDUSD,AUDUSD,7,7,-17.94,-19.89,-22.35,2.46,False,False,1.0,343,0,0,0,0,8.88,8.58,0,0,False
+151,Prior day continuation after late early fade,Conditional trend and regime,EURUSD,EURUSD,7,7,7.98,5.58,0.51,5.07,False,True,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+151,Prior day continuation after late early fade,Conditional trend and regime,GBPUSD,GBPUSD,3,3,9.75,8.64,13.05,-4.41,False,False,1.0,81,0,0,0,0,13.56,13.05,0,0,False
+151,Prior day continuation after late early fade,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+152,Regime side switches between range and thrust,Conditional trend and regime,AUDUSD,AUDUSD,28,28,-25.17,-35.25,-21.12,-14.13,False,False,1.0,343,0,0,0,0,14.34,13.38,0,0,False
+152,Regime side switches between range and thrust,Conditional trend and regime,EURUSD,EURUSD,25,25,-49.47,-62.19,-36.33,-25.86,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+152,Regime side switches between range and thrust,Conditional trend and regime,GBPUSD,GBPUSD,20,20,-20.37,-29.28,13.44,-42.72,False,False,1.0,81,0,0,0,0,21.27,20.31,0,0,False
+152,Regime side switches between range and thrust,Conditional trend and regime,NZDUSD,NZDUSD,23,23,-19.14,-27.66,-3.27,-24.39,False,False,1.0,81,0,0,0,0,12.06,10.32,0,0,False
+153,Drift reentry after quote liquidity declines,Conditional trend and regime,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+153,Drift reentry after quote liquidity declines,Conditional trend and regime,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+153,Drift reentry after quote liquidity declines,Conditional trend and regime,GBPUSD,GBPUSD,1,1,-4.98,-5.28,0.0,-5.28,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+153,Drift reentry after quote liquidity declines,Conditional trend and regime,NZDUSD,NZDUSD,1,1,-0.39,-0.72,0.0,-0.72,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+154,First week session opening reversal,Conditional trend and regime,AUDUSD,AUDUSD,5,5,-9.3,-11.07,1.41,-12.48,False,False,1.0,343,0,0,0,0,4.23,3.87,0,0,False
+154,First week session opening reversal,Conditional trend and regime,EURUSD,EURUSD,1,1,-0.24,-0.57,-0.57,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+154,First week session opening reversal,Conditional trend and regime,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+154,First week session opening reversal,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+155,Month-end opposing prior drift,Conditional trend and regime,AUDUSD,AUDUSD,3,3,-18.27,-19.14,0.0,-19.14,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+155,Month-end opposing prior drift,Conditional trend and regime,EURUSD,EURUSD,1,1,-1.56,-1.95,-1.95,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+155,Month-end opposing prior drift,Conditional trend and regime,GBPUSD,GBPUSD,3,3,-21.27,-21.81,-21.81,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+155,Month-end opposing prior drift,Conditional trend and regime,NZDUSD,NZDUSD,3,3,4.26,3.18,0.0,3.18,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+156,Midmonth guarded channel break,Conditional trend and regime,AUDUSD,AUDUSD,5,5,-21.9,-23.13,-19.56,-3.57,False,False,1.0,343,0,0,0,0,4.05,3.78,0,0,False
+156,Midmonth guarded channel break,Conditional trend and regime,EURUSD,EURUSD,3,3,1.26,0.18,0.0,0.18,False,False,1.0,16,0,0,0,0,5.4,5.04,0,0,False
+156,Midmonth guarded channel break,Conditional trend and regime,GBPUSD,GBPUSD,7,7,-3.12,-5.28,-2.67,-2.61,False,False,1.0,81,0,0,0,0,29.13,28.44,0,0,False
+156,Midmonth guarded channel break,Conditional trend and regime,NZDUSD,NZDUSD,6,6,11.34,8.97,2.55,6.42,False,True,1.0,81,0,0,0,0,3.9,3.54,0,0,False
+157,Weekday spread pulse fade,Conditional trend and regime,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+157,Weekday spread pulse fade,Conditional trend and regime,EURUSD,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+157,Weekday spread pulse fade,Conditional trend and regime,GBPUSD,GBPUSD,1,1,17.58,17.58,17.58,0.0,False,False,1.0,81,0,0,0,0,17.58,17.58,0,0,False
+157,Weekday spread pulse fade,Conditional trend and regime,NZDUSD,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+158,Thin day prior-close rotation,Conditional trend and regime,AUDUSD,AUDUSD,13,13,-6.42,-10.77,0.0,-10.77,False,False,1.0,343,0,0,0,0,9.36,7.89,0,0,False
+158,Thin day prior-close rotation,Conditional trend and regime,EURUSD,EURUSD,4,4,-8.88,-10.2,-4.41,-5.79,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+158,Thin day prior-close rotation,Conditional trend and regime,GBPUSD,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+158,Thin day prior-close rotation,Conditional trend and regime,NZDUSD,NZDUSD,6,6,0.24,-2.04,1.56,-3.6,False,False,1.0,81,0,0,0,0,4.26,3.42,0,0,False
+159,Branch time-varying liquidity response,Conditional trend and regime,AUDUSD,AUDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,343,0,0,0,0,0.0,0.0,0,0,False
+159,Branch time-varying liquidity response,Conditional trend and regime,EURUSD,EURUSD,15,15,-18.42,-23.34,-14.37,-8.97,False,False,1.0,16,0,0,0,0,5.4,5.04,0,0,False
+159,Branch time-varying liquidity response,Conditional trend and regime,GBPUSD,GBPUSD,14,14,-49.77,-53.1,-41.73,-11.37,False,False,1.0,81,0,0,0,0,8.58,8.25,0,0,False
+159,Branch time-varying liquidity response,Conditional trend and regime,NZDUSD,NZDUSD,1,1,-2.55,-2.94,-2.94,0.0,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+160,Quiet broader window prior range rejection,Conditional trend and regime,AUDUSD,AUDUSD,12,12,-1.74,-6.0,-3.69,-2.31,False,False,1.0,343,0,0,0,0,11.76,10.38,0,0,False
+160,Quiet broader window prior range rejection,Conditional trend and regime,EURUSD,EURUSD,7,7,-15.03,-17.07,-14.25,-2.82,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+160,Quiet broader window prior range rejection,Conditional trend and regime,GBPUSD,GBPUSD,8,8,-16.68,-18.99,-19.38,0.39,False,False,1.0,81,0,0,0,0,0.0,0.0,0,0,False
+160,Quiet broader window prior range rejection,Conditional trend and regime,NZDUSD,NZDUSD,4,4,3.96,2.61,-2.01,4.62,False,False,1.0,81,0,0,0,0,1.11,0.78,0,0,False
+161,Follower lags two agreeing peers,Cross-market relative moves,Cross FX,EURUSD,14,14,-42.51,-46.92,-44.64,-2.28,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+161,Follower lags two agreeing peers,Cross-market relative moves,Cross FX,GBPUSD,12,12,-58.74,-62.55,-37.8,-24.75,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+161,Follower lags two agreeing peers,Cross-market relative moves,Cross FX,NZDUSD,11,11,-9.39,-13.44,-9.39,-4.05,False,False,1.0,16,0,0,0,0,7.59,6.96,0,0,False
+162,Decoupled outlier with quiet peers,Cross-market relative moves,Cross FX,EURUSD,3,3,3.6,2.19,4.83,-2.64,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+162,Decoupled outlier with quiet peers,Cross-market relative moves,Cross FX,GBPUSD,4,4,-9.0,-10.2,-1.8,-8.4,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+162,Decoupled outlier with quiet peers,Cross-market relative moves,Cross FX,NZDUSD,11,11,-4.56,-8.37,-9.51,1.14,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+163,Peer-relative spread compression reverses,Cross-market relative moves,Cross FX,EURUSD,5,5,-0.81,-2.91,-5.94,3.03,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+163,Peer-relative spread compression reverses,Cross-market relative moves,Cross FX,GBPUSD,7,7,1.8,-1.65,-4.92,3.27,False,False,1.0,16,0,0,0,0,3.21,2.64,0,0,False
+163,Peer-relative spread compression reverses,Cross-market relative moves,Cross FX,NZDUSD,9,9,-21.33,-24.96,-15.06,-9.9,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+164,Lead pair reversal transfer,Cross-market relative moves,Cross FX,EURUSD,12,12,0.06,-4.5,6.54,-11.04,False,False,1.0,16,0,0,0,0,14.28,12.99,0,0,False
+164,Lead pair reversal transfer,Cross-market relative moves,Cross FX,GBPUSD,17,17,40.44,34.65,59.16,-24.51,False,False,1.0,16,0,0,0,0,29.34,28.56,0,0,False
+164,Lead pair reversal transfer,Cross-market relative moves,Cross FX,NZDUSD,17,17,-1.44,-7.44,8.7,-16.14,False,False,1.0,16,0,0,0,0,11.04,10.53,0,0,False
+165,Cross-market wick confirmed reversal,Cross-market relative moves,Cross FX,EURUSD,4,4,-7.47,-8.1,0.0,-8.1,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+165,Cross-market wick confirmed reversal,Cross-market relative moves,Cross FX,GBPUSD,3,3,-4.26,-5.13,0.0,-5.13,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+165,Cross-market wick confirmed reversal,Cross-market relative moves,Cross FX,NZDUSD,2,2,-2.13,-2.79,-6.12,3.33,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+166,Wider peer dispersion weakens local drift,Cross-market relative moves,Cross FX,EURUSD,11,11,-25.08,-28.2,-11.1,-17.1,False,False,1.0,16,0,0,0,0,6.03,5.79,0,0,False
+166,Wider peer dispersion weakens local drift,Cross-market relative moves,Cross FX,GBPUSD,7,7,-1.08,-2.97,2.64,-5.61,False,False,1.0,16,0,0,0,0,8.82,8.19,0,0,False
+166,Wider peer dispersion weakens local drift,Cross-market relative moves,Cross FX,NZDUSD,9,9,-10.29,-13.41,-3.18,-10.23,False,False,1.0,16,0,0,0,0,1.56,1.05,0,0,False
+167,Cross-market early clearing,Cross-market relative moves,Cross FX,EURUSD,1,1,0.99,0.63,0.0,0.63,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+167,Cross-market early clearing,Cross-market relative moves,Cross FX,GBPUSD,1,1,-1.83,-2.19,0.0,-2.19,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+167,Cross-market early clearing,Cross-market relative moves,Cross FX,NZDUSD,4,4,-3.27,-4.53,-1.95,-2.58,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+168,Lag between strong peer and anchor,Cross-market relative moves,Cross FX,EURUSD,7,7,3.99,1.68,8.16,-6.48,False,False,1.0,16,0,0,0,0,8.7,7.53,0,0,False
+168,Lag between strong peer and anchor,Cross-market relative moves,Cross FX,GBPUSD,3,3,-10.44,-11.37,-9.21,-2.16,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+168,Lag between strong peer and anchor,Cross-market relative moves,Cross FX,NZDUSD,11,11,-0.3,-4.17,-1.77,-2.4,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+169,Pair leading means return to peer range,Cross-market relative moves,Cross FX,EURUSD,5,5,8.58,6.51,13.29,-6.78,False,False,1.0,16,0,0,0,0,8.88,8.46,0,0,False
+169,Pair leading means return to peer range,Cross-market relative moves,Cross FX,GBPUSD,3,3,1.08,0.0,13.17,-13.17,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+169,Pair leading means return to peer range,Cross-market relative moves,Cross FX,NZDUSD,4,4,2.7,1.47,4.23,-2.76,False,False,1.0,16,0,0,0,0,4.47,4.23,0,0,False
+170,Peer-confirmed local acceleration,Cross-market relative moves,Cross FX,EURUSD,40,40,-56.49,-69.33,-34.35,-34.98,False,False,1.0,16,0,0,0,0,12.72,11.43,0,0,False
+170,Peer-confirmed local acceleration,Cross-market relative moves,Cross FX,GBPUSD,44,44,-72.39,-86.19,-70.74,-15.45,False,False,1.0,16,0,0,0,0,11.46,11.07,0,0,False
+170,Peer-confirmed local acceleration,Cross-market relative moves,Cross FX,NZDUSD,47,47,-56.19,-72.24,-33.12,-39.12,False,False,1.0,16,0,0,0,0,3.6,3.06,0,0,False
+171,Relative London overlap taper,Cross-market relative moves,Cross FX,EURUSD,12,12,-15.81,-19.44,-8.91,-10.53,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+171,Relative London overlap taper,Cross-market relative moves,Cross FX,GBPUSD,13,13,-12.9,-17.58,-7.92,-9.66,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+171,Relative London overlap taper,Cross-market relative moves,Cross FX,NZDUSD,17,17,-35.88,-41.85,-33.81,-8.04,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+172,Opposite short drift reveals broader leader,Cross-market relative moves,Cross FX,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+172,Opposite short drift reveals broader leader,Cross-market relative moves,Cross FX,GBPUSD,1,1,-2.4,-2.76,0.0,-2.76,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+172,Opposite short drift reveals broader leader,Cross-market relative moves,Cross FX,NZDUSD,2,2,-1.44,-2.04,0.0,-2.04,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+173,Three pairs compress with one break,Cross-market relative moves,Cross FX,EURUSD,4,4,-13.53,-14.58,-12.87,-1.71,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+173,Three pairs compress with one break,Cross-market relative moves,Cross FX,GBPUSD,5,5,-7.86,-9.12,-3.12,-6.0,False,False,1.0,16,0,0,0,0,0.12,0.15,0,0,False
+173,Three pairs compress with one break,Cross-market relative moves,Cross FX,NZDUSD,7,7,6.33,3.96,3.96,0.0,False,False,1.0,16,0,0,0,0,6.42,6.12,0,0,False
+174,Peer path efficiency validates local lag,Cross-market relative moves,Cross FX,EURUSD,1,1,2.1,1.74,0.0,1.74,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+174,Peer path efficiency validates local lag,Cross-market relative moves,Cross FX,GBPUSD,1,1,6.9,6.24,6.24,0.0,False,False,1.0,16,0,0,0,0,6.9,6.24,0,0,False
+174,Peer path efficiency validates local lag,Cross-market relative moves,Cross FX,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+175,Relative sign flips after shared session,Cross-market relative moves,Cross FX,EURUSD,26,26,11.01,2.16,13.14,-10.98,False,False,1.0,16,0,0,0,0,18.36,16.35,0,0,False
+175,Relative sign flips after shared session,Cross-market relative moves,Cross FX,GBPUSD,26,26,42.03,32.88,46.41,-13.53,False,False,1.0,16,0,0,0,0,34.08,32.88,0,0,False
+175,Relative sign flips after shared session,Cross-market relative moves,Cross FX,NZDUSD,26,26,0.21,-8.64,11.73,-20.37,False,False,1.0,16,0,0,0,0,15.99,14.34,0,0,False
+176,Cross-market bid and ask impulse,Cross-market relative moves,Cross FX,EURUSD,16,16,-14.43,-19.26,5.67,-24.93,False,False,1.0,16,0,0,0,0,2.25,2.1,0,0,False
+176,Cross-market bid and ask impulse,Cross-market relative moves,Cross FX,GBPUSD,22,22,-19.14,-26.22,-21.96,-4.26,False,False,1.0,16,0,0,0,0,13.32,12.81,0,0,False
+176,Cross-market bid and ask impulse,Cross-market relative moves,Cross FX,NZDUSD,23,23,-14.7,-22.59,-11.28,-11.31,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+177,Benchmark pair loses momentum rotation,Cross-market relative moves,Cross FX,EURUSD,4,4,13.41,11.91,8.19,3.72,False,True,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+177,Benchmark pair loses momentum rotation,Cross-market relative moves,Cross FX,GBPUSD,3,3,-9.78,-10.68,0.0,-10.68,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+177,Benchmark pair loses momentum rotation,Cross-market relative moves,Cross FX,NZDUSD,1,1,-2.55,-2.91,0.0,-2.91,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+178,Two peers quiet and local break begins,Cross-market relative moves,Cross FX,EURUSD,4,4,-12.78,-14.22,-3.06,-11.16,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+178,Two peers quiet and local break begins,Cross-market relative moves,Cross FX,GBPUSD,6,6,-20.25,-22.29,-7.95,-14.34,False,False,1.0,16,0,0,0,0,4.47,4.11,0,0,False
+178,Two peers quiet and local break begins,Cross-market relative moves,Cross FX,NZDUSD,5,5,-12.42,-16.77,-10.77,-6.0,False,False,1.0,16,0,0,0,0,1.44,1.11,0,0,False
+179,Cross-market drift agreement then quiet retrace,Cross-market relative moves,Cross FX,EURUSD,4,4,14.07,12.84,12.78,0.06,False,True,1.0,16,0,0,0,0,14.52,13.92,0,0,False
+179,Cross-market drift agreement then quiet retrace,Cross-market relative moves,Cross FX,GBPUSD,2,2,-8.73,-9.48,0.0,-9.48,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+179,Cross-market drift agreement then quiet retrace,Cross-market relative moves,Cross FX,NZDUSD,3,3,-9.21,-10.59,-10.59,0.0,False,False,1.0,16,0,0,0,0,0.81,0.51,0,0,False
+180,Largest peer jump offset by second,Cross-market relative moves,Cross FX,EURUSD,21,21,-19.74,-27.12,-12.54,-14.58,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+180,Largest peer jump offset by second,Cross-market relative moves,Cross FX,GBPUSD,18,18,-34.68,-41.13,-42.21,1.08,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+180,Largest peer jump offset by second,Cross-market relative moves,Cross FX,NZDUSD,13,13,0.9,-3.99,1.41,-5.4,False,False,1.0,16,0,0,0,0,8.31,7.41,0,0,False
+181,Three-pair broad reversal with no prior agreement,Cross-market regimes,Cross FX,EURUSD,5,5,-10.72,-12.68,-23.36,10.68,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+181,Three-pair broad reversal with no prior agreement,Cross-market regimes,Cross FX,GBPUSD,9,9,-35.8,-40.28,-45.0,4.72,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+181,Three-pair broad reversal with no prior agreement,Cross-market regimes,Cross FX,NZDUSD,3,3,-8.0,-9.16,-9.16,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+182,Peer variance skew diverges local drift,Cross-market regimes,Cross FX,EURUSD,2,2,12.08,11.2,3.44,7.76,False,True,1.0,16,0,0,0,0,4.04,3.44,0,0,False
+182,Peer variance skew diverges local drift,Cross-market regimes,Cross FX,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+182,Peer variance skew diverges local drift,Cross-market regimes,Cross FX,NZDUSD,2,2,-4.16,-5.2,-5.2,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+183,Liquidity shock in both peers fades local move,Cross-market regimes,Cross FX,EURUSD,8,8,-1.96,-5.76,-0.68,-5.08,False,False,1.0,16,0,0,0,0,7.12,6.56,0,0,False
+183,Liquidity shock in both peers fades local move,Cross-market regimes,Cross FX,GBPUSD,5,5,-5.52,-12.64,-12.04,-0.6,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+183,Liquidity shock in both peers fades local move,Cross-market regimes,Cross FX,NZDUSD,14,14,-31.4,-38.16,-22.64,-15.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+184,Direction follows quiet peer in split,Cross-market regimes,Cross FX,EURUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+184,Direction follows quiet peer in split,Cross-market regimes,Cross FX,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+184,Direction follows quiet peer in split,Cross-market regimes,Cross FX,NZDUSD,1,1,6.0,5.56,5.56,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+185,Local midpoint escape with dispersed peers,Cross-market regimes,Cross FX,EURUSD,7,7,-36.16,-39.04,-23.44,-15.6,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+185,Local midpoint escape with dispersed peers,Cross-market regimes,Cross FX,GBPUSD,12,12,-40.48,-45.88,-27.76,-18.12,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+185,Local midpoint escape with dispersed peers,Cross-market regimes,Cross FX,NZDUSD,7,7,-14.32,-17.84,-14.2,-3.64,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+186,Forecast from prior day unanimous gaps,Cross-market regimes,Cross FX,EURUSD,34,34,-30.84,-46.2,-46.64,0.44,False,False,1.0,16,0,0,0,0,30.4,26.6,0,0,False
+186,Forecast from prior day unanimous gaps,Cross-market regimes,Cross FX,GBPUSD,41,41,-39.04,-56.28,-36.2,-20.08,False,False,1.0,16,0,0,0,0,38.52,36.28,0,0,False
+186,Forecast from prior day unanimous gaps,Cross-market regimes,Cross FX,NZDUSD,37,37,-61.88,-79.52,-54.16,-25.36,False,False,1.0,16,0,0,0,0,4.28,3.8,0,0,False
+187,Previous day outcomes opposite prior Asia,Cross-market regimes,Cross FX,EURUSD,9,9,13.24,8.28,8.56,-0.28,False,False,1.0,16,0,0,0,0,10.64,9.72,0,0,False
+187,Previous day outcomes opposite prior Asia,Cross-market regimes,Cross FX,GBPUSD,9,9,29.76,25.92,8.44,17.48,False,True,1.0,16,0,0,0,0,12.52,11.52,0,0,False
+187,Previous day outcomes opposite prior Asia,Cross-market regimes,Cross FX,NZDUSD,17,17,-10.44,-18.28,-9.12,-9.16,False,False,1.0,16,0,0,0,0,5.6,5.2,0,0,False
+188,Common prior range extremes unwind,Cross-market regimes,Cross FX,EURUSD,16,16,-27.88,-34.52,-23.52,-11.0,False,False,1.0,16,0,0,0,0,12.52,9.8,0,0,False
+188,Common prior range extremes unwind,Cross-market regimes,Cross FX,GBPUSD,13,13,-8.44,-13.68,-14.48,0.8,False,False,1.0,16,0,0,0,0,9.08,8.52,0,0,False
+188,Common prior range extremes unwind,Cross-market regimes,Cross FX,NZDUSD,14,14,11.56,4.4,-2.4,6.8,False,False,1.0,16,0,0,0,0,14.12,12.8,0,0,False
+189,Divergent fitted trends choose local median,Cross-market regimes,Cross FX,EURUSD,1,1,-0.6,-1.0,-1.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+189,Divergent fitted trends choose local median,Cross-market regimes,Cross FX,GBPUSD,1,1,-0.4,-0.88,0.0,-0.88,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+189,Divergent fitted trends choose local median,Cross-market regimes,Cross FX,NZDUSD,2,2,-7.32,-7.96,-7.96,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+190,Peer displacement saturates then wick fade,Cross-market regimes,Cross FX,EURUSD,14,14,-16.04,-22.92,-4.28,-18.64,False,False,1.0,16,0,0,0,0,8.2,6.16,0,0,False
+190,Peer displacement saturates then wick fade,Cross-market regimes,Cross FX,GBPUSD,16,16,2.92,-4.92,4.08,-9.0,False,False,1.0,16,0,0,0,0,15.04,13.6,0,0,False
+190,Peer displacement saturates then wick fade,Cross-market regimes,Cross FX,NZDUSD,17,17,-33.36,-41.28,-28.04,-13.24,False,False,1.0,16,0,0,0,0,1.72,1.28,0,0,False
+191,Macro direction despite spread repair,Cross-market regimes,Cross FX,EURUSD,1,1,-4.44,-5.0,-5.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+191,Macro direction despite spread repair,Cross-market regimes,Cross FX,GBPUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+191,Macro direction despite spread repair,Cross-market regimes,Cross FX,NZDUSD,0,0,0.0,0.0,0.0,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+192,Dual quiet pair sign majority in high local vol,Cross-market regimes,Cross FX,EURUSD,1,1,0.28,-0.44,-0.44,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+192,Dual quiet pair sign majority in high local vol,Cross-market regimes,Cross FX,GBPUSD,2,2,4.04,3.24,3.24,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+192,Dual quiet pair sign majority in high local vol,Cross-market regimes,Cross FX,NZDUSD,5,5,16.4,13.64,11.92,1.72,False,True,1.0,16,0,0,0,0,0.48,0.0,0,0,False
+193,Local range rejection while peers trend,Cross-market regimes,Cross FX,EURUSD,2,2,-4.28,-5.48,-0.44,-5.04,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+193,Local range rejection while peers trend,Cross-market regimes,Cross FX,GBPUSD,6,6,-17.16,-20.08,-14.12,-5.96,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+193,Local range rejection while peers trend,Cross-market regimes,Cross FX,NZDUSD,4,4,-13.88,-15.88,-14.76,-1.12,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+194,Cross quote spread mean strengthens price trend,Cross-market regimes,Cross FX,EURUSD,13,13,-38.16,-43.24,-21.08,-22.16,False,False,1.0,16,0,0,0,0,24.52,22.32,0,0,False
+194,Cross quote spread mean strengthens price trend,Cross-market regimes,Cross FX,GBPUSD,10,10,-7.8,-12.92,12.32,-25.24,False,False,1.0,16,0,0,0,0,20.24,20.24,0,0,False
+194,Cross quote spread mean strengthens price trend,Cross-market regimes,Cross FX,NZDUSD,14,14,-23.88,-30.2,-17.32,-12.88,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+195,Consensus unreliable when quotes accelerate,Cross-market regimes,Cross FX,EURUSD,5,5,-17.24,-19.44,-13.2,-6.24,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+195,Consensus unreliable when quotes accelerate,Cross-market regimes,Cross FX,GBPUSD,2,2,1.48,0.52,0.0,0.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+195,Consensus unreliable when quotes accelerate,Cross-market regimes,Cross FX,NZDUSD,4,4,-13.24,-15.12,-11.6,-3.52,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+196,Price-location regime spreads through peers,Cross-market regimes,Cross FX,EURUSD,6,6,-11.64,-14.12,-6.68,-7.44,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+196,Price-location regime spreads through peers,Cross-market regimes,Cross FX,GBPUSD,6,6,-14.88,-16.88,-11.16,-5.72,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+196,Price-location regime spreads through peers,Cross-market regimes,Cross FX,NZDUSD,7,7,-21.84,-25.0,-7.2,-17.8,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+197,Opposite peer session distributions call reversal,Cross-market regimes,Cross FX,EURUSD,2,2,-2.68,-3.56,-3.56,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+197,Opposite peer session distributions call reversal,Cross-market regimes,Cross FX,GBPUSD,3,3,3.76,2.68,-4.88,7.56,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+197,Opposite peer session distributions call reversal,Cross-market regimes,Cross FX,NZDUSD,2,2,0.6,-0.36,0.0,-0.36,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+198,Peer body count disagrees with shared price move,Cross-market regimes,Cross FX,EURUSD,1,1,-11.12,-11.64,-11.64,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+198,Peer body count disagrees with shared price move,Cross-market regimes,Cross FX,GBPUSD,1,1,-11.08,-11.6,0.0,-11.6,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+198,Peer body count disagrees with shared price move,Cross-market regimes,Cross FX,NZDUSD,1,1,-11.12,-11.76,-11.76,0.0,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+199,Calendar-day breadth rotation,Cross-market regimes,Cross FX,EURUSD,3,3,-10.72,-12.12,-3.96,-8.16,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+199,Calendar-day breadth rotation,Cross-market regimes,Cross FX,GBPUSD,3,3,-1.6,-3.28,-11.44,8.16,False,False,1.0,16,0,0,0,0,0.0,0.0,0,0,False
+199,Calendar-day breadth rotation,Cross-market regimes,Cross FX,NZDUSD,5,5,5.64,3.0,-3.92,6.92,False,False,1.0,16,0,0,0,0,10.52,9.92,0,0,False
+200,End-of-month shared open reversal,Cross-market regimes,Cross FX,EURUSD,10,10,-32.16,-35.88,-25.68,-10.2,False,False,1.0,16,0,0,0,0,11.48,10.84,0,0,False
+200,End-of-month shared open reversal,Cross-market regimes,Cross FX,GBPUSD,10,10,-38.92,-41.88,-30.52,-11.36,False,False,1.0,16,0,0,0,0,25.84,25.48,0,0,False
+200,End-of-month shared open reversal,Cross-market regimes,Cross FX,NZDUSD,10,10,-27.0,-31.8,-25.56,-6.24,False,False,1.0,16,0,0,0,0,4.8,3.8,0,0,False

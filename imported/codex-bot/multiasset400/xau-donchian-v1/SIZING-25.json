@@ -1,0 +1,65 @@
+{
+  "kind": "sizing-only; no returns or benchmark scored",
+  "candidate": "XAU-DONCHIAN-V1",
+  "risk_cap_usd": 25.0,
+  "lots": {
+    "minimum": 0.01,
+    "step": 0.01,
+    "status": "assumption from owner register until actual account is verified"
+  },
+  "contract_oz_per_lot": 100.0,
+  "owner_constraints": {
+    "equity_floor_usd": 4700,
+    "daily_loss_usd": 100,
+    "aggregate_open_risk_usd": 50,
+    "gross_notional_cap_usd": 10000.0,
+    "margin_cap_usd": 1250.0
+  },
+  "margin_leverage_assumption": 25.0,
+  "fee_primary": "0.0018% per side",
+  "fee_sensitivity": "0.0016% of opening notional once",
+  "blocks": [
+    {
+      "start": "2015-01-01",
+      "end": "2017-12-31",
+      "weekdays": 782,
+      "raw_signals": 180,
+      "size_infeasible_count": 172,
+      "size_infeasible_share_all_signals": 0.9555555555555556,
+      "size_infeasible_share_with_entry_and_spread_pass": 0.9555555555555556,
+      "spread_skip": 0,
+      "missing_entry_quote": 0,
+      "account_cap_skip": 0,
+      "sized_fills": 8,
+      "sized_fills_per_180_weekdays": 1.8414322250639388,
+      "hurdle_usd_per_projected_fill": 217.2222222222222,
+      "sized_at_minimum_count": 8,
+      "max_minimum_lot_notional_usd": 1303.428,
+      "max_minimum_lot_margin_usd_at_1_25": 52.13712,
+      "alternate_fee_sized_count": 8
+    },
+    {
+      "start": "2018-01-01",
+      "end": "2020-12-31",
+      "weekdays": 784,
+      "raw_signals": 181,
+      "size_infeasible_count": 128,
+      "size_infeasible_share_all_signals": 0.7071823204419889,
+      "size_infeasible_share_with_entry_and_spread_pass": 0.7111111111111111,
+      "spread_skip": 0,
+      "missing_entry_quote": 1,
+      "account_cap_skip": 0,
+      "sized_fills": 52,
+      "sized_fills_per_180_weekdays": 11.938775510204083,
+      "hurdle_usd_per_projected_fill": 33.5042735042735,
+      "sized_at_minimum_count": 52,
+      "max_minimum_lot_notional_usd": 1342.028,
+      "max_minimum_lot_margin_usd_at_1_25": 53.68112,
+      "alternate_fee_sized_count": 52
+    }
+  ],
+  "slower_block_projected_fills_per_180_weekdays": 1.8414322250639388,
+  "shared_hurdle_usd_per_trade": 217.2222222222222,
+  "close_condition_met": true,
+  "closure_label": "structurally infeasible at 0.01 lot on a $5k account"
+}

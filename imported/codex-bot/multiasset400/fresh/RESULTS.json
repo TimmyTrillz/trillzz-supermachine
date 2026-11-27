@@ -1,0 +1,537 @@
+{
+  "cutoff": "1795647600000",
+  "prospective": true,
+  "primary_start": "2026-11-02",
+  "calendar_available": true,
+  "counts": {
+    "warmup_only": 1,
+    "no_signal": 14,
+    "signal": 4
+  },
+  "checks": [
+    {
+      "date": "2026-10-30",
+      "status": "warmup_only",
+      "prior_close_saved": true
+    },
+    {
+      "date": "2026-11-02",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-03",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-04",
+      "status": "signal",
+      "side": 1,
+      "median_range": 130.84999999999854,
+      "previous_close": 28164.65,
+      "previous_session": "2026-11-03",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "status": "signal",
+      "side": -1,
+      "median_range": 184.9499999999989,
+      "previous_close": 28435.95,
+      "previous_session": "2026-11-04",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "signal",
+      "side": 1,
+      "median_range": 68.85000000000036,
+      "previous_close": 26970.15,
+      "previous_session": "2026-11-06",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-16",
+      "status": "signal",
+      "side": -1,
+      "median_range": 90.45000000000073,
+      "previous_close": 27946.55,
+      "previous_session": "2026-11-13",
+      "news_blocked": false,
+      "filled_modes": [
+        "base",
+        "stress"
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-18",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-19",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-23",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-24",
+      "status": "no_signal"
+    },
+    {
+      "date": "2026-11-25",
+      "status": "no_signal"
+    }
+  ],
+  "quotes": 2319880,
+  "sources": [
+    {
+      "file": "202610.tkc",
+      "symbol": "USTEC",
+      "sha256": "637d8f19e20188349e45b639cf3362694008eaa61bfbf521ada0808af1125d32",
+      "blocks": 22,
+      "raw_records": 6351005,
+      "sessions": 1
+    },
+    {
+      "file": "202611.tkc",
+      "symbol": "USTEC",
+      "sha256": "dd5986b791f0d1d1c90c9b13f447e1139b7e1abd6aef94ea83931027a19b0e24",
+      "blocks": 37,
+      "raw_records": 6166458,
+      "sessions": 18
+    }
+  ],
+  "rules": {
+    "collect.py": "a167c6c0e78ee93a8d5ea070a1e9a415b7eba687bacd12df5739bfacade35bac",
+    "score.py": "2a2a026f41e573263bc893cbb203edc593c95e4b57624fd4e3e57c4d844cdb58",
+    "tkc.py": "66b4294051d4c766574b763e339cc75e798b104ed292952b2f3be8c1ed20e664"
+  },
+  "sensitivity": [
+    {
+      "variant": "without_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 69.85,
+      "eligible_at_50": 4,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 4997.09,
+        "net": -2.91,
+        "lowest_equity": 4949.96,
+        "worst_intraday_pnl": -36.71,
+        "trades": [
+          {
+            "date": "2026-11-04",
+            "lot": 0.02,
+            "pnl": -36.352,
+            "balance": 4963.648,
+            "low": -36.352
+          },
+          {
+            "date": "2026-11-05",
+            "lot": 0.01,
+            "pnl": 31.754,
+            "balance": 4995.402,
+            "low": -13.688
+          },
+          {
+            "date": "2026-11-09",
+            "lot": 0.04,
+            "pnl": 38.096,
+            "balance": 5033.498,
+            "low": -7.632
+          },
+          {
+            "date": "2026-11-16",
+            "lot": 0.03,
+            "pnl": -36.408,
+            "balance": 4997.09,
+            "low": -36.714
+          }
+        ]
+      }
+    },
+    {
+      "variant": "without_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 0.0,
+      "eligible_at_50": 0,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 5000.0,
+        "net": 0.0,
+        "lowest_equity": 5000.0,
+        "worst_intraday_pnl": 0.0,
+        "trades": []
+      }
+    },
+    {
+      "variant": "without_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 68.87,
+      "eligible_at_50": 4,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 4998.53,
+        "net": -1.47,
+        "lowest_equity": 4950.01,
+        "worst_intraday_pnl": -36.76,
+        "trades": [
+          {
+            "date": "2026-11-04",
+            "lot": 0.02,
+            "pnl": -36.032,
+            "balance": 4963.968,
+            "low": -36.146
+          },
+          {
+            "date": "2026-11-05",
+            "lot": 0.01,
+            "pnl": 31.134,
+            "balance": 4995.102,
+            "low": -13.953
+          },
+          {
+            "date": "2026-11-09",
+            "lot": 0.04,
+            "pnl": 37.736,
+            "balance": 5032.838,
+            "low": -7.892
+          },
+          {
+            "date": "2026-11-16",
+            "lot": 0.03,
+            "pnl": -34.308,
+            "balance": 4998.53,
+            "low": -36.759
+          }
+        ]
+      }
+    },
+    {
+      "variant": "without_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 0.0,
+      "eligible_at_50": 0,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 5000.0,
+        "net": 0.0,
+        "lowest_equity": 5000.0,
+        "worst_intraday_pnl": 0.0,
+        "trades": []
+      }
+    }
+  ],
+  "exact": [
+    {
+      "variant": "original_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 69.85,
+      "eligible_at_50": 4,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 4997.09,
+        "net": -2.91,
+        "lowest_equity": 4949.96,
+        "worst_intraday_pnl": -36.71,
+        "trades": [
+          {
+            "date": "2026-11-04",
+            "lot": 0.02,
+            "pnl": -36.352,
+            "balance": 4963.648,
+            "low": -36.352
+          },
+          {
+            "date": "2026-11-05",
+            "lot": 0.01,
+            "pnl": 31.754,
+            "balance": 4995.402,
+            "low": -13.688
+          },
+          {
+            "date": "2026-11-09",
+            "lot": 0.04,
+            "pnl": 38.096,
+            "balance": 5033.498,
+            "low": -7.632
+          },
+          {
+            "date": "2026-11-16",
+            "lot": 0.03,
+            "pnl": -36.408,
+            "balance": 4997.09,
+            "low": -36.714
+          }
+        ]
+      }
+    },
+    {
+      "variant": "original_calendar_filter",
+      "mode": "base",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 0.0,
+      "eligible_at_50": 0,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 5000.0,
+        "net": 0.0,
+        "lowest_equity": 5000.0,
+        "worst_intraday_pnl": 0.0,
+        "trades": []
+      }
+    },
+    {
+      "variant": "original_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.01,
+      "full_risk_gain_ceiling": 68.87,
+      "eligible_at_50": 4,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 4998.53,
+        "net": -1.47,
+        "lowest_equity": 4950.01,
+        "worst_intraday_pnl": -36.76,
+        "trades": [
+          {
+            "date": "2026-11-04",
+            "lot": 0.02,
+            "pnl": -36.032,
+            "balance": 4963.968,
+            "low": -36.146
+          },
+          {
+            "date": "2026-11-05",
+            "lot": 0.01,
+            "pnl": 31.134,
+            "balance": 4995.102,
+            "low": -13.953
+          },
+          {
+            "date": "2026-11-09",
+            "lot": 0.04,
+            "pnl": 37.736,
+            "balance": 5032.838,
+            "low": -7.892
+          },
+          {
+            "date": "2026-11-16",
+            "lot": 0.03,
+            "pnl": -34.308,
+            "balance": 4998.53,
+            "low": -36.759
+          }
+        ]
+      }
+    },
+    {
+      "variant": "original_calendar_filter",
+      "mode": "stress",
+      "minimum_lot": 0.1,
+      "full_risk_gain_ceiling": 0.0,
+      "eligible_at_50": 0,
+      "starts": 18,
+      "passes": 0,
+      "date_separated_hits": [],
+      "primary": {
+        "status": "sample_ended",
+        "end_balance": 5000.0,
+        "net": 0.0,
+        "lowest_equity": 5000.0,
+        "worst_intraday_pnl": 0.0,
+        "trades": []
+      }
+    }
+  ],
+  "trades_before_calendar": [
+    {
+      "date": "2026-11-04",
+      "mode": "base",
+      "pnl": -1817.6000000000204,
+      "low": -1817.6000000000204,
+      "risk": 1991.0519999999985,
+      "margin_per_lot": 28688.879999999997,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1793813400264,
+      "exit_ms": 1793814408169,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-11-04",
+      "mode": "stress",
+      "pnl": -1801.600000000035,
+      "low": -1807.300000000032,
+      "risk": 1991.0519999999985,
+      "margin_per_lot": 28688.030000000006,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1793813401017,
+      "exit_ms": 1793814408975,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-11-05",
+      "mode": "base",
+      "pnl": 3175.400000000016,
+      "low": -1368.7999999999738,
+      "risk": 2809.0439999999535,
+      "margin_per_lot": 27090.22,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1793899800315,
+      "exit_ms": 1793914200279,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-11-05",
+      "mode": "stress",
+      "pnl": 3113.4000000000633,
+      "low": -1395.299999999952,
+      "risk": 2809.0439999999535,
+      "margin_per_lot": 27087.57,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1793899801124,
+      "exit_ms": 1793914201065,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-11-09",
+      "mode": "base",
+      "pnl": 952.3999999999796,
+      "low": -190.80000000001746,
+      "risk": 1053.612000000026,
+      "margin_per_lot": 27735.68,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1794245400420,
+      "exit_ms": 1794259800327,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-11-09",
+      "mode": "stress",
+      "pnl": 943.3999999999651,
+      "low": -197.30000000003201,
+      "risk": 1053.612000000026,
+      "margin_per_lot": 27736.330000000005,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": 1,
+      "entry_ms": 1794245401031,
+      "exit_ms": 1794259801130,
+      "quick": false,
+      "reason": "time"
+    },
+    {
+      "date": "2026-11-16",
+      "mode": "base",
+      "pnl": -1213.5999999999985,
+      "low": -1223.8000000000102,
+      "risk": 1380.2039999999806,
+      "margin_per_lot": 27292.52,
+      "fee": 0.0,
+      "spread": 0.8999999999978172,
+      "side": -1,
+      "entry_ms": 1794850200440,
+      "exit_ms": 1794851254642,
+      "quick": false,
+      "reason": "stop"
+    },
+    {
+      "date": "2026-11-16",
+      "mode": "stress",
+      "pnl": -1143.6000000000422,
+      "low": -1225.3000000000247,
+      "risk": 1380.2040000000316,
+      "margin_per_lot": 27293.169999999995,
+      "fee": 0.0,
+      "spread": 0.9000000000014552,
+      "side": -1,
+      "entry_ms": 1794850201067,
+      "exit_ms": 1794851283747,
+      "quick": false,
+      "reason": "stop"
+    }
+  ],
+  "calendar_sha256": "a6997ca30b312f026df0f10ef1a633222f998b4a9798d531b9a7e0dfb2cb8994"
+}

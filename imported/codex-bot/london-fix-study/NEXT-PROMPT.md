@@ -1,0 +1,5 @@
+# Next copy-paste prompt
+
+Read london-fix-study/RESULTS.md and keep the earlier work archived. Test one new EUR/USD mechanism using the broker bid/ask ticks we have. Ask whether a sustained imbalance of midpoint changes inside the second half of a fixed London morning formation window predicts direction beyond the signed midpoint move over the full window. Match controls at the same clock and on the full-window signed move, including small moves, to avoid mixing different news and liquidity windows. Treat midpoint updates as broker quote behavior and make no inference about trade volume or aggressor side.
+
+First verify from the archived protocols that this exact incremental comparison is new. Freeze one imbalance definition, threshold, entry, horizon, news filter, costs and matching rule. Before opening forward returns, require at least 50 stressed dates in each observed year and 60% matched coverage. Retain the archived after-cost and clustered uncertainty gates. Keep November 2026 onward sealed and preserve the original $12.50 planned risk and Stellar Lite gates. Deliver the logs, verdict and next copy-paste prompt.

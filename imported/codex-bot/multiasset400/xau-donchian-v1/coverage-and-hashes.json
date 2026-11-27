@@ -1,0 +1,807 @@
+{
+  "data_source": "Dukascopy XAUUSD hourly candles; BID/ASK",
+  "period_utc": "2015-01-01 to 2020-12-31",
+  "files": 144,
+  "bar_count_bid": 52608,
+  "bar_count_ask": 52608,
+  "paired_hours": 52608,
+  "zero_volume_hours_bid_or_ask": 17037,
+  "zero_volume_examples_utc": [
+    "2015-01-01T00:00:00+00:00",
+    "2015-01-01T01:00:00+00:00",
+    "2015-01-01T02:00:00+00:00",
+    "2015-01-01T03:00:00+00:00",
+    "2015-01-01T04:00:00+00:00",
+    "2015-01-01T05:00:00+00:00",
+    "2015-01-01T06:00:00+00:00",
+    "2015-01-01T07:00:00+00:00",
+    "2015-01-01T08:00:00+00:00",
+    "2015-01-01T09:00:00+00:00",
+    "2015-01-01T10:00:00+00:00",
+    "2015-01-01T11:00:00+00:00",
+    "2015-01-01T12:00:00+00:00",
+    "2015-01-01T13:00:00+00:00",
+    "2015-01-01T14:00:00+00:00",
+    "2015-01-01T15:00:00+00:00",
+    "2015-01-01T16:00:00+00:00",
+    "2015-01-01T17:00:00+00:00",
+    "2015-01-01T18:00:00+00:00",
+    "2015-01-01T19:00:00+00:00",
+    "2015-01-01T20:00:00+00:00",
+    "2015-01-01T21:00:00+00:00",
+    "2015-01-01T22:00:00+00:00",
+    "2015-01-02T22:00:00+00:00",
+    "2015-01-02T23:00:00+00:00",
+    "2015-01-03T00:00:00+00:00",
+    "2015-01-03T01:00:00+00:00",
+    "2015-01-03T02:00:00+00:00",
+    "2015-01-03T03:00:00+00:00",
+    "2015-01-03T04:00:00+00:00"
+  ],
+  "missing_bid_hours": 0,
+  "missing_ask_hours": 0,
+  "missing_hour_lattice_count": 0,
+  "missing_hour_lattice_examples_utc": [],
+  "missing_paired_examples_utc": [],
+  "download_errors": [],
+  "download_retries": [
+    {
+      "file": "2017-09-BID.bi5",
+      "status": 503,
+      "retry": 1,
+      "backoff_seconds": 3
+    },
+    {
+      "file": "2017-09-BID.bi5",
+      "status": 503,
+      "retry": 2,
+      "backoff_seconds": 6
+    },
+    {
+      "file": "2017-09-BID.bi5",
+      "status": 503,
+      "retry": 3,
+      "backoff_seconds": 12
+    }
+  ],
+  "daily_bars_16ny": 1503,
+  "weekdays_expected": 1566,
+  "daily_bars_missing_or_incomplete": 63,
+  "sha256": [
+    {
+      "file": "2015-01-ASK.bi5",
+      "sha256": "f9a8d15ff9052bee629a29ba1b197bd354a0d571a24c237ff511152d4e1965f1",
+      "bytes": 7097
+    },
+    {
+      "file": "2015-01-BID.bi5",
+      "sha256": "cfa5b3924f8a013e8f90c8fbabfa8bfa3f1b2da07b48887cd64a30b9b55e1459",
+      "bytes": 7206
+    },
+    {
+      "file": "2015-02-ASK.bi5",
+      "sha256": "4093e9e84f8497538116fa547fc145f4f3668c940fb0df12e44358846ab8235d",
+      "bytes": 6658
+    },
+    {
+      "file": "2015-02-BID.bi5",
+      "sha256": "ce0f47c060cefae3ff2642b7ef9e3d2d1da74516cf563c03ea2f0a4ef0ecf1fd",
+      "bytes": 6657
+    },
+    {
+      "file": "2015-03-ASK.bi5",
+      "sha256": "3b1b5e9efd819b5f482c936245fb3bc1e80d801b1fc362195088bf5d9c090980",
+      "bytes": 7396
+    },
+    {
+      "file": "2015-03-BID.bi5",
+      "sha256": "e88084cf44fbd0761037ede66ab7d0a857591becf6168cd7766cf784f77c1171",
+      "bytes": 7387
+    },
+    {
+      "file": "2015-04-ASK.bi5",
+      "sha256": "abbadcec9ff760a5fa44f8c9f570327aba8217a3f9575bed9d4b725f1fa2012f",
+      "bytes": 7081
+    },
+    {
+      "file": "2015-04-BID.bi5",
+      "sha256": "25bfdeb40e2767e2674ed83200c1c90b37aa8e37c40ef3c198ccd63a332030cb",
+      "bytes": 7072
+    },
+    {
+      "file": "2015-05-ASK.bi5",
+      "sha256": "2b0978ef6d5142d3bb85287d32239bb770f3ccfec46faf45398441649ce1db02",
+      "bytes": 7133
+    },
+    {
+      "file": "2015-05-BID.bi5",
+      "sha256": "7a144ca8a983439c0073b6d58541817d9fd1459a72b6b70e4e6b8c4d7d211cbf",
+      "bytes": 7084
+    },
+    {
+      "file": "2015-06-ASK.bi5",
+      "sha256": "4adbf29b2e9bbe270a6f31b994aa692db2afed39e663a8ed59d1eabb7fe464bd",
+      "bytes": 7317
+    },
+    {
+      "file": "2015-06-BID.bi5",
+      "sha256": "ef6dca4a59fe5bd01d3363bddffc168129dca06514b3387eb3a5d56d534a18b8",
+      "bytes": 7365
+    },
+    {
+      "file": "2015-07-ASK.bi5",
+      "sha256": "bd97dd03c7ffed669d6223baf3a5fb204d7a11f8e502eada952ffdb1a7dcb974",
+      "bytes": 7502
+    },
+    {
+      "file": "2015-07-BID.bi5",
+      "sha256": "b448b310ab3d6a5a6286217b9cddc8cde3749054a8f0bea1afdec16666b3c2c7",
+      "bytes": 7446
+    },
+    {
+      "file": "2015-08-ASK.bi5",
+      "sha256": "3be3ac53a78fee7f9831b8e1be0ed5b4cf42e405001240a86b6e9337c2c96160",
+      "bytes": 7106
+    },
+    {
+      "file": "2015-08-BID.bi5",
+      "sha256": "5dae0eea6930e66adedc2b27bdc46a54327db524b089a350f6fbfdd6adba9763",
+      "bytes": 7115
+    },
+    {
+      "file": "2015-09-ASK.bi5",
+      "sha256": "d5c26ff3bb7c3dda1c0cea32e046f8cabc1a5cf9c7093beade84bf40c7e36996",
+      "bytes": 7189
+    },
+    {
+      "file": "2015-09-BID.bi5",
+      "sha256": "7f7778e804439312acf52e987062986f7aeea7631f7e83ea2cbfeb88a0863f74",
+      "bytes": 7203
+    },
+    {
+      "file": "2015-10-ASK.bi5",
+      "sha256": "98a8e7bb04e5a8bb8b0a7587ee24852f4cab7496336efffa607c8e95ae9b0e50",
+      "bytes": 7393
+    },
+    {
+      "file": "2015-10-BID.bi5",
+      "sha256": "6b59c5506f694d059bfe380f58db414f48860c9093cf1fc3480d3cb9fa13a46d",
+      "bytes": 7462
+    },
+    {
+      "file": "2015-11-ASK.bi5",
+      "sha256": "3180825c1c3832a3251ad4cea7a6a3d0c64ffe6eaa1810692a1eb04277ee80fa",
+      "bytes": 6931
+    },
+    {
+      "file": "2015-11-BID.bi5",
+      "sha256": "857c25aaa3835188f277b91bb548d76a05048600d6218f42ef0552ce4a3560da",
+      "bytes": 6928
+    },
+    {
+      "file": "2015-12-ASK.bi5",
+      "sha256": "5b54dbe4ee3c0bf9cec1089bb71e56a13c383b6ba865660a48d2b574b7befca8",
+      "bytes": 7129
+    },
+    {
+      "file": "2015-12-BID.bi5",
+      "sha256": "c3e500d3e57efd2e369428100ab68cfdcac04373b2d212ab460117a3a4baac82",
+      "bytes": 7143
+    },
+    {
+      "file": "2016-01-ASK.bi5",
+      "sha256": "8eddecd517496073ae5fadecfc25137881ff8cf16f1e029d2976c68973e3a3f6",
+      "bytes": 6748
+    },
+    {
+      "file": "2016-01-BID.bi5",
+      "sha256": "9f2cecaa51850999525ddd498f851d0cff7a2207672a5bde61063c6a137ad994",
+      "bytes": 6781
+    },
+    {
+      "file": "2016-02-ASK.bi5",
+      "sha256": "08590be89753eab943cea8255a451a80e9b8a40a3df3e9f680c5478932bda850",
+      "bytes": 6984
+    },
+    {
+      "file": "2016-02-BID.bi5",
+      "sha256": "cb8e056c1f2dd4271e3607e028c8b976cc2c4a59edd4f96c040581c654aaea1a",
+      "bytes": 6979
+    },
+    {
+      "file": "2016-03-ASK.bi5",
+      "sha256": "b243f35818d649196f5781652f301e6bfc44eb9b8d678591765db57177250d55",
+      "bytes": 7460
+    },
+    {
+      "file": "2016-03-BID.bi5",
+      "sha256": "9404b09ec8e3c9a713a57efdcbf7f5bd40bac4370d4056170c484c2cffde5c89",
+      "bytes": 7498
+    },
+    {
+      "file": "2016-04-ASK.bi5",
+      "sha256": "7745076d392ec2235f5b892ed68a41cb28a691b7d4328d6356df5334bb74b6f4",
+      "bytes": 7005
+    },
+    {
+      "file": "2016-04-BID.bi5",
+      "sha256": "e4c6f891785290429957889e16fe6f41e868c8ab05f0628b47348c42fba4a568",
+      "bytes": 6973
+    },
+    {
+      "file": "2016-05-ASK.bi5",
+      "sha256": "bc6f15f767181009548ab2a78cbe7834d8b3f28b96258600f624decfe9c191c3",
+      "bytes": 7380
+    },
+    {
+      "file": "2016-05-BID.bi5",
+      "sha256": "dec963ea8e50855cfac237cf4f2572d5f2a1fdaf97319bc55e680a5d7fc07292",
+      "bytes": 7328
+    },
+    {
+      "file": "2016-06-ASK.bi5",
+      "sha256": "236b55cd4a32c0e25f733badcf586b09216ceac445f4ccca1a7dc563ec26580e",
+      "bytes": 7292
+    },
+    {
+      "file": "2016-06-BID.bi5",
+      "sha256": "ddd831c1891f24e5379f49869b9620493519810c1bb2008a801f6ae2d6bfd923",
+      "bytes": 7301
+    },
+    {
+      "file": "2016-07-ASK.bi5",
+      "sha256": "a50e38aa207d4d66ecf6208de1f82c12aa41a3065bfc4f4f59daabfbbecf8444",
+      "bytes": 7015
+    },
+    {
+      "file": "2016-07-BID.bi5",
+      "sha256": "fb940a77a28fc4cec651e612a7676675a159621e10db137eb324688000850e14",
+      "bytes": 7046
+    },
+    {
+      "file": "2016-08-ASK.bi5",
+      "sha256": "28797ce18bf86551e1b0ecac4af010eb4447c43866491a5db888d5ce461689a9",
+      "bytes": 7546
+    },
+    {
+      "file": "2016-08-BID.bi5",
+      "sha256": "e3ab145f8c3990d521b6d5617ca5d8dbd7eef3a7b4b626dcf2d5f0f850233080",
+      "bytes": 7562
+    },
+    {
+      "file": "2016-09-ASK.bi5",
+      "sha256": "626e1d3a91e4bd694573f677e9a8c474c4ab255f77cf268ff82daa031261b2e7",
+      "bytes": 7263
+    },
+    {
+      "file": "2016-09-BID.bi5",
+      "sha256": "bbcd35633737047f7764d6f6c6884b39f2c0ee2b6070eaaae36f48348ed64e21",
+      "bytes": 7198
+    },
+    {
+      "file": "2016-10-ASK.bi5",
+      "sha256": "2324d535193ae3b5967024151a949026f0b68b3da69281a5b6a65ad7a5305388",
+      "bytes": 7043
+    },
+    {
+      "file": "2016-10-BID.bi5",
+      "sha256": "7bd351f17f17e1ade7155609dfbb318866401fb940aa0f3d36a9652f36ef84a8",
+      "bytes": 7166
+    },
+    {
+      "file": "2016-11-ASK.bi5",
+      "sha256": "c4e6145b1a1cffbc16fc27f3e61f729d18fcfaab6be74e3422d82d653cc34777",
+      "bytes": 7359
+    },
+    {
+      "file": "2016-11-BID.bi5",
+      "sha256": "4b47bf6b5141d75b7c2b9b87c21bbbf7ca90b0c6b777a9007b408f328015b713",
+      "bytes": 7328
+    },
+    {
+      "file": "2016-12-ASK.bi5",
+      "sha256": "9385a52821f5d169db224bd3e656c246444e731773736e4da778e0b58e42a7e0",
+      "bytes": 7068
+    },
+    {
+      "file": "2016-12-BID.bi5",
+      "sha256": "683745dc5197cce95af2887cffbf0585a8a42b80dd8d7536d04301411b843019",
+      "bytes": 7175
+    },
+    {
+      "file": "2017-01-ASK.bi5",
+      "sha256": "3431199ce69ff84d4fabaff10b1086481a6efe844c1b5618c6e818befdb2c369",
+      "bytes": 7173
+    },
+    {
+      "file": "2017-01-BID.bi5",
+      "sha256": "ae9bc5d5af8b66b18d0fa74b3a06ac232d7b17cafbd1ec9f9149da2ce190985f",
+      "bytes": 7127
+    },
+    {
+      "file": "2017-02-ASK.bi5",
+      "sha256": "7b02c601e040a9d47c74068df798432acc56e1c45877980170fce989cd8e47b9",
+      "bytes": 6585
+    },
+    {
+      "file": "2017-02-BID.bi5",
+      "sha256": "886ef055773a60068c6f70b232d15ba6c2098f4ce474ca8cd0cc77936192b65c",
+      "bytes": 6708
+    },
+    {
+      "file": "2017-03-ASK.bi5",
+      "sha256": "db7f8cc961a45c63ee2f4843445a77abfd49902b64bb299fee8c1cd7b8feca05",
+      "bytes": 7556
+    },
+    {
+      "file": "2017-03-BID.bi5",
+      "sha256": "310b16803503284ff7c614374b24a3c0d47e6b689fd3c3710009d3ddaa1aeb10",
+      "bytes": 7720
+    },
+    {
+      "file": "2017-04-ASK.bi5",
+      "sha256": "e071f7d5c18a87352865a50c282fad31c823a21901cf3fe6a115fd761c84e88c",
+      "bytes": 6430
+    },
+    {
+      "file": "2017-04-BID.bi5",
+      "sha256": "ba99f20c5c748b7984bb2f06c73665fb7598553c738ac1cf711b1fb36d172387",
+      "bytes": 6561
+    },
+    {
+      "file": "2017-05-ASK.bi5",
+      "sha256": "36903b6f00bd7f0cb3f2d7a497eb9d01c261ac9862a913bd1072f4065fd1f285",
+      "bytes": 7455
+    },
+    {
+      "file": "2017-05-BID.bi5",
+      "sha256": "5500a4e4fcb95f1f8ca4f18a9bcd64848be2632f705f76387946492154f5623f",
+      "bytes": 7364
+    },
+    {
+      "file": "2017-06-ASK.bi5",
+      "sha256": "03ff7b04d6b140aca684a350ea3014d243062a87d1177ea517fb8b16877ec0df",
+      "bytes": 7206
+    },
+    {
+      "file": "2017-06-BID.bi5",
+      "sha256": "27d1ded70a81ec0a5f8cf1e87ef3a10e2e6a1a2002ad2b7f06fcbfa1671804fc",
+      "bytes": 7223
+    },
+    {
+      "file": "2017-07-ASK.bi5",
+      "sha256": "7886cd41e2b3b7c0ed961633ddae224fd4a791f5ee3a7d08f619f3a78b5c27c7",
+      "bytes": 6972
+    },
+    {
+      "file": "2017-07-BID.bi5",
+      "sha256": "49d7f964623e7a165172c1c54e5aa949277f0859866e5c4b440c84d15a4bed85",
+      "bytes": 6957
+    },
+    {
+      "file": "2017-08-ASK.bi5",
+      "sha256": "d37a1e2db1450f0033110d643913c342de7763e90e957e808632e859b4b47ddd",
+      "bytes": 7463
+    },
+    {
+      "file": "2017-08-BID.bi5",
+      "sha256": "4b6cc8a9de133001c853824003ad6ace756298cf4e19eef16edf460aca046b81",
+      "bytes": 7454
+    },
+    {
+      "file": "2017-09-ASK.bi5",
+      "sha256": "6df04c0e6d3d5f8af9af675895965ee7720b5436b0449c3f354d8741ce7cf9c6",
+      "bytes": 6884
+    },
+    {
+      "file": "2017-09-BID.bi5",
+      "sha256": "6351ebf578271cba03ff14ce3570f14df97747f3f128eb3ce45a7db1469e3f07",
+      "bytes": 6914
+    },
+    {
+      "file": "2017-10-ASK.bi5",
+      "sha256": "a0bac7eebfdf63b56e9d55f6ed0a3cb3061d0a1e17c6e6c80591cbb54429d4a1",
+      "bytes": 7216
+    },
+    {
+      "file": "2017-10-BID.bi5",
+      "sha256": "de81286dfadaca563245037ac8b2015461a5a7963daa26c9be0002a8f6eb8f85",
+      "bytes": 7305
+    },
+    {
+      "file": "2017-11-ASK.bi5",
+      "sha256": "cf85194b08f77852ea2a4b92c047c4a18589cba21229787ef754fbdef0532a18",
+      "bytes": 7162
+    },
+    {
+      "file": "2017-11-BID.bi5",
+      "sha256": "747022830bd5be1713fc4dade757546ad1885859a3b48b8f233d423645a40f0e",
+      "bytes": 7095
+    },
+    {
+      "file": "2017-12-ASK.bi5",
+      "sha256": "a1025cd03975cedebca163d71512dac18fe4e7c282f81052f24f484363554857",
+      "bytes": 6734
+    },
+    {
+      "file": "2017-12-BID.bi5",
+      "sha256": "65d4c0e102691b37eaef28bfa3fa62a37c3659ff7ad81c2c5c9040ce9b23d117",
+      "bytes": 6691
+    },
+    {
+      "file": "2018-01-ASK.bi5",
+      "sha256": "b2a0542750724deb1abcbaf84ad6eff88db094e08808f402b4136761e23835e4",
+      "bytes": 7225
+    },
+    {
+      "file": "2018-01-BID.bi5",
+      "sha256": "76768fbe95829974d79fd6cb46d7b3be02a3734cde4b6eacff03c8d06c4e69c2",
+      "bytes": 7180
+    },
+    {
+      "file": "2018-02-ASK.bi5",
+      "sha256": "27438319c859d795b8665315517f55f5b4a2aa6f1e629349448c7e68a9597cc4",
+      "bytes": 6571
+    },
+    {
+      "file": "2018-02-BID.bi5",
+      "sha256": "985018e5d54a82e3d3be7f176293f2d7698dc6c1225447e543c173e3e8d102dc",
+      "bytes": 6580
+    },
+    {
+      "file": "2018-03-ASK.bi5",
+      "sha256": "7278b89501a3fa5d5da8b49504a6ef77adc9cbbc41d4210f68d413c9710bfd0b",
+      "bytes": 6995
+    },
+    {
+      "file": "2018-03-BID.bi5",
+      "sha256": "f635f6d16e36cfce6fe1db9a163a3e7b939229a5ea3cf9f2d8eacee52f340c23",
+      "bytes": 7029
+    },
+    {
+      "file": "2018-04-ASK.bi5",
+      "sha256": "46d8abe225039892f8947b53f91b00276ef43511c876f604da4e390e262e9705",
+      "bytes": 7122
+    },
+    {
+      "file": "2018-04-BID.bi5",
+      "sha256": "34b0d3ac25462138002726412c55cae9dde5ad457f2afe3371d82672f308fbd0",
+      "bytes": 7070
+    },
+    {
+      "file": "2018-05-ASK.bi5",
+      "sha256": "d9d4282ec5ab93b9a144625266cd7f9363cd76ee78f00e03c9bd25c4a650c28f",
+      "bytes": 7608
+    },
+    {
+      "file": "2018-05-BID.bi5",
+      "sha256": "3034637e18c1bbdb09bca154f15565c2c74a750d58b173a2e44b99b54cb43203",
+      "bytes": 7473
+    },
+    {
+      "file": "2018-06-ASK.bi5",
+      "sha256": "1a2c3701d7360313169207d1be6384d48513743034f597b6ffbde0628f45595b",
+      "bytes": 6849
+    },
+    {
+      "file": "2018-06-BID.bi5",
+      "sha256": "ee2c7fa5c61d2f58d40bf5f099257a26d367007ea7c92fc11af208668e522585",
+      "bytes": 6846
+    },
+    {
+      "file": "2018-07-ASK.bi5",
+      "sha256": "7633bc3dbaf9e110960857ae9397e94724c721e6abfe831d61db9475c7754edf",
+      "bytes": 7184
+    },
+    {
+      "file": "2018-07-BID.bi5",
+      "sha256": "4cac97daa86517b9ea4097e2cb7e5d9699fea309a6af56d7a740b4a539873a9e",
+      "bytes": 7192
+    },
+    {
+      "file": "2018-08-ASK.bi5",
+      "sha256": "9f83485f7d078ac9ab5d286cba52573d3e29ef7f393c3949d2bd8856eb5ac476",
+      "bytes": 7490
+    },
+    {
+      "file": "2018-08-BID.bi5",
+      "sha256": "cf135dea856fbf1d8b942970501a17c3750987e852f556762ba1da0a39010745",
+      "bytes": 7554
+    },
+    {
+      "file": "2018-09-ASK.bi5",
+      "sha256": "e0904604091aa91d842568547f5b1c7d1a570066911b102692b8bddad4c594c0",
+      "bytes": 6637
+    },
+    {
+      "file": "2018-09-BID.bi5",
+      "sha256": "41f5413398901fb5c07891e3803c7f292f9b6111282a959c1d74e418ec49c7ab",
+      "bytes": 6666
+    },
+    {
+      "file": "2018-10-ASK.bi5",
+      "sha256": "48ca55b2abe8fe36dfd35c990ae80ddf7d9a9690a99095a493ef9e062b8fb4eb",
+      "bytes": 7524
+    },
+    {
+      "file": "2018-10-BID.bi5",
+      "sha256": "ed7a0dc940f2708202df3bdfa27b5467b4fecedefeb5c01893398668195356ff",
+      "bytes": 7417
+    },
+    {
+      "file": "2018-11-ASK.bi5",
+      "sha256": "50c9159ffcf0833f61ba25a78d1856cd9556db7f369ff658c41f7a87c132d551",
+      "bytes": 7156
+    },
+    {
+      "file": "2018-11-BID.bi5",
+      "sha256": "f209019adb29370faef292996353d9bf543a5a32f24cd35100cd7be397a5411c",
+      "bytes": 7074
+    },
+    {
+      "file": "2018-12-ASK.bi5",
+      "sha256": "fd2bb1456675416ccd1c3fd86b8697cd75e2bbf908671c78cfd761641df53a60",
+      "bytes": 6816
+    },
+    {
+      "file": "2018-12-BID.bi5",
+      "sha256": "ced13e052a2cf272d3a039dfbcf93458d911fdea1befa73d7be9ecc080d59e1f",
+      "bytes": 6744
+    },
+    {
+      "file": "2019-01-ASK.bi5",
+      "sha256": "b89c9a22c4f59ccf465de932cb34766a7fa4c40c54a6ee819bad5c15dc0d2042",
+      "bytes": 7095
+    },
+    {
+      "file": "2019-01-BID.bi5",
+      "sha256": "d2bfd571d3f900ffdead3ab26375a88b09d36b489406dc75a6a397b0d292efbc",
+      "bytes": 7196
+    },
+    {
+      "file": "2019-02-ASK.bi5",
+      "sha256": "0d4ba06f2a9ee273a9c69979a5bb7d5b35ae70e311bdf6184a7551cbc5d19744",
+      "bytes": 6590
+    },
+    {
+      "file": "2019-02-BID.bi5",
+      "sha256": "6863d0a3b49fcc358c7c6fc357b6396bc9d8e51692d17a85ef9b0139288b4490",
+      "bytes": 6597
+    },
+    {
+      "file": "2019-03-ASK.bi5",
+      "sha256": "75ead7bdf685ec5b2e0c64246c689534966bac79c48f67d49e448f15f142d323",
+      "bytes": 7030
+    },
+    {
+      "file": "2019-03-BID.bi5",
+      "sha256": "c754676200cb205d870331af2c9f418a78b3424298843f7f6b749dc7d257f43e",
+      "bytes": 7078
+    },
+    {
+      "file": "2019-04-ASK.bi5",
+      "sha256": "777000da87177ce931bf4fc433a7f2f78a1258499e585016f7ec350b985ccada",
+      "bytes": 6897
+    },
+    {
+      "file": "2019-04-BID.bi5",
+      "sha256": "4928b56beeecd8517acf653b76dcc9f74b50a3331d0db2f44799f7a8ea74764a",
+      "bytes": 6877
+    },
+    {
+      "file": "2019-05-ASK.bi5",
+      "sha256": "f35538ddcc644725273e77751767b8e1faf0535a9faf05c13c96314a7019de80",
+      "bytes": 7362
+    },
+    {
+      "file": "2019-05-BID.bi5",
+      "sha256": "33aea25f18b0dc92ab0b7011bb1aeb9271ae08f653302b899b4ffde74389c40b",
+      "bytes": 7446
+    },
+    {
+      "file": "2019-06-ASK.bi5",
+      "sha256": "88ed7357e94934b204e534fd5b49e061bea3efcaa3670abc4ff3659eb9e1ae24",
+      "bytes": 6892
+    },
+    {
+      "file": "2019-06-BID.bi5",
+      "sha256": "1bd9e9b0eaa230f3722476132c1ef50dc1abd19e53c93b93fbd79d9549a0055a",
+      "bytes": 6890
+    },
+    {
+      "file": "2019-07-ASK.bi5",
+      "sha256": "968eb0a23a764f413922cdf1357a3c53b1d8dec7744e388484a0d9b1ab0f29dc",
+      "bytes": 7644
+    },
+    {
+      "file": "2019-07-BID.bi5",
+      "sha256": "134c8976870b99620ffb892d99d16d75d14990882dd44625391955a80cdc4197",
+      "bytes": 7630
+    },
+    {
+      "file": "2019-08-ASK.bi5",
+      "sha256": "0ceebf2017ec031bbedf98f74747d758418a3f407d7e38b5eb3e1aa39e8df526",
+      "bytes": 7513
+    },
+    {
+      "file": "2019-08-BID.bi5",
+      "sha256": "5b04655d21c942ca7a178fb1a3dd4dab1d16a3410a5b7a4218e11780903c2649",
+      "bytes": 7560
+    },
+    {
+      "file": "2019-09-ASK.bi5",
+      "sha256": "989a833a70254c22c375bae6cdc53f55cae159b2f4c17b2ede1dc48fe709882c",
+      "bytes": 7147
+    },
+    {
+      "file": "2019-09-BID.bi5",
+      "sha256": "041eb25811d3ec5fc7a29a0d46a27b74292f7c69a904be8d8bbe7bd9b521668a",
+      "bytes": 7151
+    },
+    {
+      "file": "2019-10-ASK.bi5",
+      "sha256": "06e7ea812dd6b937d80776129e6a9bc42972959c0a665875be75f6afc92bcf3f",
+      "bytes": 7691
+    },
+    {
+      "file": "2019-10-BID.bi5",
+      "sha256": "916c6e0b26f50c0e26bca0a8b7da9b86d191c94a5bccfe3eba9c89eac43e4afe",
+      "bytes": 7746
+    },
+    {
+      "file": "2019-11-ASK.bi5",
+      "sha256": "2f16bc6b4be32f05546bfef27087dd24d3aae923e50614e1ae72f74e6ccf5adc",
+      "bytes": 6950
+    },
+    {
+      "file": "2019-11-BID.bi5",
+      "sha256": "267e2be255588c90f0a0acad40b47d6db137593f685c5699931da3a0ceae03c2",
+      "bytes": 6930
+    },
+    {
+      "file": "2019-12-ASK.bi5",
+      "sha256": "e07bb4b726a0bb0a3348d83df90f7c1c9e4baead8dc5b1fa84bac54ad8342d6b",
+      "bytes": 7045
+    },
+    {
+      "file": "2019-12-BID.bi5",
+      "sha256": "dd5613eaedce525cba1edd5fffcc479416b34780c602be246ab4473f7477d144",
+      "bytes": 7192
+    },
+    {
+      "file": "2020-01-ASK.bi5",
+      "sha256": "cf99129120004cf8a0c80f95458c1582440393316721017d340bef2649a467f3",
+      "bytes": 7331
+    },
+    {
+      "file": "2020-01-BID.bi5",
+      "sha256": "3d70f485267ca8a9a9fe85b27ae067fdcc0ee207dc31faea45b6279f75e34d8f",
+      "bytes": 7392
+    },
+    {
+      "file": "2020-02-ASK.bi5",
+      "sha256": "4f788838b3c918e98fbc559f58d40e3fc2d59c380a3d8248e7817911536b8cd6",
+      "bytes": 6852
+    },
+    {
+      "file": "2020-02-BID.bi5",
+      "sha256": "19338d649b61f8a2215e45a55a1e2706fa59c7bad5be36f2e49c92d8d8f33f30",
+      "bytes": 6801
+    },
+    {
+      "file": "2020-03-ASK.bi5",
+      "sha256": "0e108a8147d5a84f19ee40c73e6f7895397071089cbdac0ca244943a9d94a249",
+      "bytes": 7679
+    },
+    {
+      "file": "2020-03-BID.bi5",
+      "sha256": "892fb35cc6e24fb3356a5de9e00fdc773593bbdd93064ce530d01a021e687dd2",
+      "bytes": 7758
+    },
+    {
+      "file": "2020-04-ASK.bi5",
+      "sha256": "9a538629604aaa020e3bcb7bc3bed0e4b83c9eea2162e8eefe7923ec451d88ea",
+      "bytes": 7316
+    },
+    {
+      "file": "2020-04-BID.bi5",
+      "sha256": "9fc8cd76daa3223dc36cfcded3721b6d96bdd7b9d2635043f957267e10c9251b",
+      "bytes": 7178
+    },
+    {
+      "file": "2020-05-ASK.bi5",
+      "sha256": "6e89a4f57795efdd47173b399792afd354534efdea817a1b056f93b8a1bcff16",
+      "bytes": 7240
+    },
+    {
+      "file": "2020-05-BID.bi5",
+      "sha256": "4d6a94789e7c3bf2c2c10d974495b08ef050b108c486f881dc26fb12926add18",
+      "bytes": 7239
+    },
+    {
+      "file": "2020-06-ASK.bi5",
+      "sha256": "5691eb0e4a8caf553ea1f0f7115af90b46321bb13148b533ce5b2bbc8e7d0f02",
+      "bytes": 7400
+    },
+    {
+      "file": "2020-06-BID.bi5",
+      "sha256": "caff966303656ad7f8193c02fde1a857d8744847b95b61887b1b765597c19f91",
+      "bytes": 7459
+    },
+    {
+      "file": "2020-07-ASK.bi5",
+      "sha256": "374f78a3748d6e0104fc507e80665421a50da310b7defe5e070d5e0cee81d2e6",
+      "bytes": 7603
+    },
+    {
+      "file": "2020-07-BID.bi5",
+      "sha256": "2a4cce37324f62eb4a93a2a5968a34f7315069d120428a250cfbacba06141c43",
+      "bytes": 7622
+    },
+    {
+      "file": "2020-08-ASK.bi5",
+      "sha256": "d46b7f4e9bafbbe31d568ab1b6b58b39dbbdbddc1e48032cbdfc80018fa96576",
+      "bytes": 7405
+    },
+    {
+      "file": "2020-08-BID.bi5",
+      "sha256": "e546c1f69ecb1e617756e701f0a78f5d26d0c1402be93e132ccc1cc7f6ad0ac6",
+      "bytes": 7417
+    },
+    {
+      "file": "2020-09-ASK.bi5",
+      "sha256": "143218b07d103ab04020151c247069d0a815c4cfdcca42643df8a4ae287db8df",
+      "bytes": 7461
+    },
+    {
+      "file": "2020-09-BID.bi5",
+      "sha256": "b863766ab7aecdb5bcea3d414fe26f45c7b78bef4afdbb4baaa8ee6f50a9cf44",
+      "bytes": 7413
+    },
+    {
+      "file": "2020-10-ASK.bi5",
+      "sha256": "6d94c073b9d9f60d9dcf7883996270974854ef7bc4817618ac4ed0b57e34206c",
+      "bytes": 7624
+    },
+    {
+      "file": "2020-10-BID.bi5",
+      "sha256": "aca251567d02383677cc0fd0307b44a248346d69c377f7205fdb2792b71a9de4",
+      "bytes": 7614
+    },
+    {
+      "file": "2020-11-ASK.bi5",
+      "sha256": "959e2272516faf6e95d6fdbca5c8f2f983ffe16408a355eec75ed202944ea38b",
+      "bytes": 7224
+    },
+    {
+      "file": "2020-11-BID.bi5",
+      "sha256": "b4bc2a70e293a43b09739907df6a004132c602d9ffaaf44bf6a9cb618ad54f95",
+      "bytes": 7251
+    },
+    {
+      "file": "2020-12-ASK.bi5",
+      "sha256": "3c9a4d064ac867618e40c5737e8e3dd3f3e4f65f598268ff702bfe48620560b8",
+      "bytes": 7518
+    },
+    {
+      "file": "2020-12-BID.bi5",
+      "sha256": "f29cfa0132cd043c6fc1d645b095315bd595772ba4c3c488d8cfd603933012e1",
+      "bytes": 7507
+    }
+  ],
+  "assumptions": {
+    "swap": "6% p.a. of notional long and short; Wednesday triple; 1x and 2x; user-approved assumption, not FundedNext or demo spec",
+    "contract_oz_per_lot": 100.0,
+    "minimum_and_step_lots": [
+      0.01,
+      0.01
+    ],
+    "entry_resolution": "H1 candle open first timestamp >=16:05 NY (normally 17:00); exact 16:05 quote unavailable in hourly data",
+    "stress_slippage": "max($0.05/oz, 0.70 x observed entry spread) per side",
+    "spread_gate": "spread <= 25% of 2x ATR stop distance",
+    "fee_models": {
+      "published": "0.0018% per side",
+      "alternate": "0.0016% of opening notional once"
+    }
+  }
+}

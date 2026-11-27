@@ -1,0 +1,5 @@
+# Next copy-paste prompt
+
+Continue my EUR/USD MT5 project. Read event-study/RESULTS.md and event-study/PROTOCOL.md. Keep v1 through v4 and this event study archived. At the primary 30-minute horizon, fading a large range break lost 3.12 pips under stress and trailed its matched control by 2.03 pips on average. Frequency was adequate, and the matched result covered only part of the event population.
+
+Run one distinct development-only event study of directional continuation after a named, scheduled US macro release, with entry after the existing news embargo. Freeze the release family, direction definition, exact entry and matched non-release controls, cost model, and one primary horizon before viewing returns. Verify dated release times from a primary source and assess event frequency before interpreting outcomes. Report gross and net returns, matched increment, excursions, overlap and clustered uncertainty. Preserve November 2026 onward and the original $12.50 planned risk and Stellar Lite gates. Advance only with a credible after-cost edge, credible controls and a feasible path to 100 fresh observations. Deliver the data, verdict and next copy-paste prompt.

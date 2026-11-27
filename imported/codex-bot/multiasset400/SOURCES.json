@@ -1,0 +1,906 @@
+{
+  "server": "MetaQuotes-Demo",
+  "files": [
+    {
+      "file": "202301.tkc",
+      "symbol": "USTEC",
+      "sha256": "e3fe67d6af0c1c3602ba897316c1fe263862af77ae188c034fb74e2b7360a6c9",
+      "blocks": 21,
+      "raw_records": 2338795,
+      "sessions": 20
+    },
+    {
+      "file": "202301.tkc",
+      "symbol": "US500",
+      "sha256": "7fdafa71da61ede410c573b6218a0ca9fdbf0d3cf1aa534f7ab5096c9c02295b",
+      "blocks": 21,
+      "raw_records": 736207,
+      "sessions": 20
+    },
+    {
+      "file": "202302.tkc",
+      "symbol": "USTEC",
+      "sha256": "020f5596d62268bd2b6a8fd75b3a652f3420ff3ed91a5261c5f03b602e9994e6",
+      "blocks": 20,
+      "raw_records": 2308162,
+      "sessions": 19
+    },
+    {
+      "file": "202302.tkc",
+      "symbol": "US500",
+      "sha256": "b1e6cd6931695fccbfe7cc0d8e91f2efe5a32cdbc18f6ab49a7f4d9d747a7b56",
+      "blocks": 20,
+      "raw_records": 710419,
+      "sessions": 19
+    },
+    {
+      "file": "202303.tkc",
+      "symbol": "USTEC",
+      "sha256": "09a218000734c3980f8682ec8950be5d765fce41eb02d695c5746a4eb9d5c9d3",
+      "blocks": 23,
+      "raw_records": 2845680,
+      "sessions": 23
+    },
+    {
+      "file": "202303.tkc",
+      "symbol": "US500",
+      "sha256": "da1cf4ed868fbaa3cf2f5bcc488b9ff3553feb017851c2a0fac33f501044dbde",
+      "blocks": 23,
+      "raw_records": 967435,
+      "sessions": 23
+    },
+    {
+      "file": "202304.tkc",
+      "symbol": "USTEC",
+      "sha256": "f3d7ed1b2bb6b9834ac96e4ec769fb5d3b40d04f5fae5eb6530af9be7181a5ab",
+      "blocks": 19,
+      "raw_records": 1944533,
+      "sessions": 19
+    },
+    {
+      "file": "202304.tkc",
+      "symbol": "US500",
+      "sha256": "6d59184302fb8719e4cc0380a4f35554d3bbc732ed3f070439d6182f49121265",
+      "blocks": 19,
+      "raw_records": 380335,
+      "sessions": 19
+    },
+    {
+      "file": "202305.tkc",
+      "symbol": "USTEC",
+      "sha256": "a934b3baecf5cfc8447b1411a95c71e31764f354c510a47268ea8810f63ee74a",
+      "blocks": 23,
+      "raw_records": 2264358,
+      "sessions": 22
+    },
+    {
+      "file": "202305.tkc",
+      "symbol": "US500",
+      "sha256": "1fb21bb8c21687bda39b778b76e391e0fc6f6c997b8f55e408c63d0a8fdda1bd",
+      "blocks": 23,
+      "raw_records": 495213,
+      "sessions": 22
+    },
+    {
+      "file": "202306.tkc",
+      "symbol": "USTEC",
+      "sha256": "9653092301c41e31863619c30bde20a9d4a6acebd5630aac1985aea09737928e",
+      "blocks": 22,
+      "raw_records": 2260795,
+      "sessions": 21
+    },
+    {
+      "file": "202306.tkc",
+      "symbol": "US500",
+      "sha256": "388e84e5b410ab237ca29fc3c46c291f3700774922ef64ce47f2bdaa68f7866a",
+      "blocks": 22,
+      "raw_records": 485113,
+      "sessions": 21
+    },
+    {
+      "file": "202307.tkc",
+      "symbol": "USTEC",
+      "sha256": "1172a2000cbb811a3d134db2062c3f05178c1c7b52bf6b7a95687ee61d6d7970",
+      "blocks": 21,
+      "raw_records": 2038143,
+      "sessions": 20
+    },
+    {
+      "file": "202307.tkc",
+      "symbol": "US500",
+      "sha256": "84471511723259c8209a939b899e5c064b93890053cb2237f0a5a92f5c5ece09",
+      "blocks": 21,
+      "raw_records": 344402,
+      "sessions": 20
+    },
+    {
+      "file": "202308.tkc",
+      "symbol": "USTEC",
+      "sha256": "94aabaf40cf75a55780afd8e5224b565544f960648986858a5f64d1c6c623480",
+      "blocks": 23,
+      "raw_records": 2660629,
+      "sessions": 23
+    },
+    {
+      "file": "202308.tkc",
+      "symbol": "US500",
+      "sha256": "4d52ccdb909b7c602a039d7f28e61d50a68313ac88bd99855b9d9776577c11bf",
+      "blocks": 23,
+      "raw_records": 607581,
+      "sessions": 23
+    },
+    {
+      "file": "202309.tkc",
+      "symbol": "USTEC",
+      "sha256": "b2c46677fc8572fd6bfce31fd3542e0c1f955b970a3242bb456267d08c14b7f4",
+      "blocks": 21,
+      "raw_records": 2261410,
+      "sessions": 20
+    },
+    {
+      "file": "202309.tkc",
+      "symbol": "US500",
+      "sha256": "887341a6de52d10166736625d4c83d71d3d25b625868e0bf77e27be5c5bb56d5",
+      "blocks": 21,
+      "raw_records": 487838,
+      "sessions": 20
+    },
+    {
+      "file": "202310.tkc",
+      "symbol": "USTEC",
+      "sha256": "735ef57b713b21e85fade5c4359b4bdefa43a6d24f944c87d5b39ddbe8712bc9",
+      "blocks": 22,
+      "raw_records": 2841038,
+      "sessions": 22
+    },
+    {
+      "file": "202310.tkc",
+      "symbol": "US500",
+      "sha256": "b62cd5d3d5df6643e78f7e303a5b5c0fecf3d067551f6f59b8ba61291c3367bd",
+      "blocks": 22,
+      "raw_records": 728063,
+      "sessions": 22
+    },
+    {
+      "file": "202311.tkc",
+      "symbol": "USTEC",
+      "sha256": "a750f9ad9884fe27954bf57849968a1c899bf9a06ac8ff30932ccbbaa90e09d1",
+      "blocks": 22,
+      "raw_records": 2193629,
+      "sessions": 21
+    },
+    {
+      "file": "202311.tkc",
+      "symbol": "US500",
+      "sha256": "538ec8a04a5680ba8db090e214f298ca0452dd888a8b61402e96d11c6458b75f",
+      "blocks": 22,
+      "raw_records": 386914,
+      "sessions": 21
+    },
+    {
+      "file": "202312.tkc",
+      "symbol": "USTEC",
+      "sha256": "5832a4591d48377add32c74444e8cd2820ec873fe40a71140eeb9787a2b4c6ba",
+      "blocks": 20,
+      "raw_records": 1950332,
+      "sessions": 20
+    },
+    {
+      "file": "202312.tkc",
+      "symbol": "US500",
+      "sha256": "e4383ded2eeaf00dd6d0ff9d6374436cc8514df8618dcf07ac38e4e82e84f621",
+      "blocks": 20,
+      "raw_records": 319202,
+      "sessions": 20
+    },
+    {
+      "file": "202401.tkc",
+      "symbol": "USTEC",
+      "sha256": "1cd387ab8f1bd86cceb820772fe86fea625785ae95b62acedb71c168eafeabc5",
+      "blocks": 22,
+      "raw_records": 2477847,
+      "sessions": 21
+    },
+    {
+      "file": "202401.tkc",
+      "symbol": "US500",
+      "sha256": "c0407fdd4d36f44413633f68c2adf1064bf6617540dcd12da673ccf29c8ba3f9",
+      "blocks": 22,
+      "raw_records": 448702,
+      "sessions": 21
+    },
+    {
+      "file": "202402.tkc",
+      "symbol": "USTEC",
+      "sha256": "205b7f0868916072dc4b73d880cacf6f517979becff54a1ef03866d08820f313",
+      "blocks": 21,
+      "raw_records": 2269408,
+      "sessions": 20
+    },
+    {
+      "file": "202402.tkc",
+      "symbol": "US500",
+      "sha256": "b11ba301945eb565d60fbd72efbbc0199336d37d87fcbca041595dd497f80669",
+      "blocks": 21,
+      "raw_records": 394813,
+      "sessions": 20
+    },
+    {
+      "file": "202403.tkc",
+      "symbol": "USTEC",
+      "sha256": "f97d61036e51bf6adcf380abb7c1bc78affffe2a5b0a00f6c7bbef830d9c8784",
+      "blocks": 20,
+      "raw_records": 3337996,
+      "sessions": 20
+    },
+    {
+      "file": "202403.tkc",
+      "symbol": "US500",
+      "sha256": "0d850b411b3ae543f8193d4b3245bfb82840605fdb84c55347b4f3e2e70fe27d",
+      "blocks": 20,
+      "raw_records": 582795,
+      "sessions": 20
+    },
+    {
+      "file": "202404.tkc",
+      "symbol": "USTEC",
+      "sha256": "1e2e9b2b6c100e6c71770e5acdf08fe0c348970d4f3fa79273f22dd2b4d28394",
+      "blocks": 22,
+      "raw_records": 4353691,
+      "sessions": 22
+    },
+    {
+      "file": "202404.tkc",
+      "symbol": "US500",
+      "sha256": "befccb8859957518c8c481b108636f372325cd11e9d0a81985588a68d7bc4ce8",
+      "blocks": 22,
+      "raw_records": 939637,
+      "sessions": 22
+    },
+    {
+      "file": "202405.tkc",
+      "symbol": "USTEC",
+      "sha256": "269c0f234d259c4c01894b287896d5f0c981a58057fcc870686dc0ce28487102",
+      "blocks": 23,
+      "raw_records": 3574745,
+      "sessions": 22
+    },
+    {
+      "file": "202405.tkc",
+      "symbol": "US500",
+      "sha256": "2eb8a25d6858c97c8a4aa077fbaad79241753922eb8676c8ee227c90e4e8616c",
+      "blocks": 23,
+      "raw_records": 526889,
+      "sessions": 22
+    },
+    {
+      "file": "202406.tkc",
+      "symbol": "USTEC",
+      "sha256": "1d83eabeea457ff00100133425f1ef3f687a56f239ebf34968ef3c03b2c38968",
+      "blocks": 20,
+      "raw_records": 3682059,
+      "sessions": 19
+    },
+    {
+      "file": "202406.tkc",
+      "symbol": "US500",
+      "sha256": "4e54982d72f040158dcccaf4259d2ba73ca9376c9d15a886d6a5dfb26fda9c53",
+      "blocks": 20,
+      "raw_records": 630563,
+      "sessions": 19
+    },
+    {
+      "file": "202407.tkc",
+      "symbol": "USTEC",
+      "sha256": "afd74b0dd918614d92caf8b09aec60c05eac391c81e1ce9be7968179f466ed76",
+      "blocks": 23,
+      "raw_records": 5027581,
+      "sessions": 22
+    },
+    {
+      "file": "202407.tkc",
+      "symbol": "US500",
+      "sha256": "afea696440277ec3379a8d23d3d872c0aa241bbcb89d614fd23446251b0f9a8d",
+      "blocks": 23,
+      "raw_records": 947391,
+      "sessions": 22
+    },
+    {
+      "file": "202408.tkc",
+      "symbol": "USTEC",
+      "sha256": "d50c9cb929089210659780fc9e9192c08f912be784cb90a3d6e1e638d3b8e551",
+      "blocks": 22,
+      "raw_records": 5750901,
+      "sessions": 22
+    },
+    {
+      "file": "202408.tkc",
+      "symbol": "US500",
+      "sha256": "3605726b585cff74081b308e333410eafcd214b3f976564e66d43258892f7835",
+      "blocks": 22,
+      "raw_records": 1836304,
+      "sessions": 22
+    },
+    {
+      "file": "202409.tkc",
+      "symbol": "USTEC",
+      "sha256": "83abff07218814155f246a3b28677b3eabb5e6bd26aab898c7514abe4077b99c",
+      "blocks": 21,
+      "raw_records": 4786570,
+      "sessions": 20
+    },
+    {
+      "file": "202409.tkc",
+      "symbol": "US500",
+      "sha256": "b7f6725ec828676221c3dea0f8613a3206d0b889f7bc679011b1aecd7b52f7cc",
+      "blocks": 21,
+      "raw_records": 1394606,
+      "sessions": 20
+    },
+    {
+      "file": "202410.tkc",
+      "symbol": "USTEC",
+      "sha256": "2a52b460908f789d8d0dac6dbdb26ed9c9a8e9d57997543faaa2b918d846293c",
+      "blocks": 23,
+      "raw_records": 59650748,
+      "sessions": 23
+    },
+    {
+      "file": "202410.tkc",
+      "symbol": "US500",
+      "sha256": "e5ec4d58da010bdc4f2f0c95774bb0fbba7b070c0a99a277e20ca1d8d890e6c8",
+      "blocks": 23,
+      "raw_records": 43387159,
+      "sessions": 23
+    },
+    {
+      "file": "202411.tkc",
+      "symbol": "USTEC",
+      "sha256": "1a8a334b39650b3c8629d751e1364388424b1d029e732397afe4286e113dacfb",
+      "blocks": 20,
+      "raw_records": 80702968,
+      "sessions": 19
+    },
+    {
+      "file": "202411.tkc",
+      "symbol": "US500",
+      "sha256": "c3200d76be343bc5a6b8b8c05f6848de80025775119f4a57c888f04c19731548",
+      "blocks": 21,
+      "raw_records": 50845818,
+      "sessions": 20
+    },
+    {
+      "file": "202412.tkc",
+      "symbol": "USTEC",
+      "sha256": "f25079035792a6402dfc6ed2b03388766f69784097380f4ff24b9734e7912c2f",
+      "blocks": 21,
+      "raw_records": 94472465,
+      "sessions": 21
+    },
+    {
+      "file": "202412.tkc",
+      "symbol": "US500",
+      "sha256": "6f086755dcb9c3bc0e9f2d7fb5b02c889cf19feb407725e799160ecb76478d81",
+      "blocks": 21,
+      "raw_records": 71564525,
+      "sessions": 21
+    },
+    {
+      "file": "202501.tkc",
+      "symbol": "USTEC",
+      "sha256": "f0c8359e7c9c59a2802f3915e345853c7d8a28231d7896fbdf98dc33efc11786",
+      "blocks": 23,
+      "raw_records": 98277338,
+      "sessions": 20
+    },
+    {
+      "file": "202501.tkc",
+      "symbol": "US500",
+      "sha256": "7bc487fb062ee37bbc4c340a5dd103e1999e38bfc9eaffd1d5c142ee1813bc8a",
+      "blocks": 23,
+      "raw_records": 23094101,
+      "sessions": 20
+    },
+    {
+      "file": "202502.tkc",
+      "symbol": "USTEC",
+      "sha256": "8fc6ff4cb65b947f99e94af10fc9c4078d4c2cee872d86de77e9385392a90439",
+      "blocks": 20,
+      "raw_records": 5480747,
+      "sessions": 19
+    },
+    {
+      "file": "202502.tkc",
+      "symbol": "US500",
+      "sha256": "ddc3328e8c4451d56855bd315826ab86335719772b4be6b43bdac57b6e9b8874",
+      "blocks": 20,
+      "raw_records": 1412624,
+      "sessions": 19
+    },
+    {
+      "file": "202503.tkc",
+      "symbol": "USTEC",
+      "sha256": "e6ce775fadcea071461cd4fe3f37852f592f80cfe8da9ca4960a331b53948f94",
+      "blocks": 21,
+      "raw_records": 8523684,
+      "sessions": 21
+    },
+    {
+      "file": "202503.tkc",
+      "symbol": "US500",
+      "sha256": "bb324a977a3e592278909b280d74661007d89e351fa80c3b989a79e644e5f7e1",
+      "blocks": 21,
+      "raw_records": 4065245,
+      "sessions": 21
+    },
+    {
+      "file": "202504.tkc",
+      "symbol": "USTEC",
+      "sha256": "7a70c8e3edac8a3a33ef9f6fc7e2f3a1a36362a5ce24137d6d1b76136e42d239",
+      "blocks": 21,
+      "raw_records": 10411226,
+      "sessions": 21
+    },
+    {
+      "file": "202504.tkc",
+      "symbol": "US500",
+      "sha256": "8e5d0de858c6b0e66d9db317c1477377cc62449ec894f35451e05bbe4cf204af",
+      "blocks": 21,
+      "raw_records": 7968500,
+      "sessions": 21
+    },
+    {
+      "file": "202505.tkc",
+      "symbol": "USTEC",
+      "sha256": "8c29bb8f64e75580e1c6fe5e031ce1d0f7f726f76e2a4bf6da1a8470a2bb1628",
+      "blocks": 22,
+      "raw_records": 9321753,
+      "sessions": 21
+    },
+    {
+      "file": "202505.tkc",
+      "symbol": "US500",
+      "sha256": "08f0b5efadb44879a18d69ab58dee8b2b46e9b784c2a35544d0ff5ed0f00cc1b",
+      "blocks": 22,
+      "raw_records": 6046726,
+      "sessions": 21
+    },
+    {
+      "file": "202505.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "b270776d004fdb7267963cb275575b848eca9174cfa08a076e18e05da6c0454e",
+      "blocks": 4,
+      "raw_records": 352726,
+      "sessions": 4
+    },
+    {
+      "file": "202506.tkc",
+      "symbol": "USTEC",
+      "sha256": "a7275cf986b21a9e64b1ef8538f697814ef130bf6f5c95f7729d48a0e4354664",
+      "blocks": 21,
+      "raw_records": 7096700,
+      "sessions": 20
+    },
+    {
+      "file": "202506.tkc",
+      "symbol": "US500",
+      "sha256": "191c7414bf3dcf08fe5a631b7e6f870a31cc514d1ee67886d7941a5d04027aa0",
+      "blocks": 21,
+      "raw_records": 3348338,
+      "sessions": 20
+    },
+    {
+      "file": "202506.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "0a18743db82a4d8e94a0006dd6248a64aa08703afeee60c6817af5a7c2f249e6",
+      "blocks": 21,
+      "raw_records": 1840991,
+      "sessions": 21
+    },
+    {
+      "file": "202507.tkc",
+      "symbol": "USTEC",
+      "sha256": "a71635061baba7f7833d91430a545633f2c45cf31b41910ca4b67114907b9534",
+      "blocks": 12,
+      "raw_records": 2489612,
+      "sessions": 10
+    },
+    {
+      "file": "202507.tkc",
+      "symbol": "US500",
+      "sha256": "3846aefcdf3c1d6c0b590524a3d083c841a533b71ecfc657bbc485a238e958db",
+      "blocks": 12,
+      "raw_records": 456884,
+      "sessions": 10
+    },
+    {
+      "file": "202507.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "f96d0b6516230880e686fd751da8003d1cb38975e83af47f8630e8b35b9aaaed",
+      "blocks": 23,
+      "raw_records": 1731535,
+      "sessions": 23
+    },
+    {
+      "symbol": "USTEC",
+      "file": "202508.tkc",
+      "missing": true
+    },
+    {
+      "symbol": "US500",
+      "file": "202508.tkc",
+      "missing": true
+    },
+    {
+      "file": "202508.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "86bd032c488d6d606ccba1d4332baa5666601f0e28fe9702a44a88de12437130",
+      "blocks": 21,
+      "raw_records": 1613347,
+      "sessions": 21
+    },
+    {
+      "file": "202509.tkc",
+      "symbol": "USTEC",
+      "sha256": "776a983ab4e6fde397b74ab2b31a1162878aeeacf0882a6d2504d34375f9f7d8",
+      "blocks": 16,
+      "raw_records": 3901458,
+      "sessions": 16
+    },
+    {
+      "file": "202509.tkc",
+      "symbol": "US500",
+      "sha256": "3c230d060085db722fab55701baea4b0744085c680dd7fd09c5fa47fc30f6d2a",
+      "blocks": 16,
+      "raw_records": 730545,
+      "sessions": 16
+    },
+    {
+      "file": "202509.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "d83a72427049c43180fec838fe88dd3fed12343a899a49c29d039f3c4ff1641b",
+      "blocks": 22,
+      "raw_records": 2149043,
+      "sessions": 22
+    },
+    {
+      "file": "202510.tkc",
+      "symbol": "USTEC",
+      "sha256": "845fe82c22892a7a9b26e5eb2a615d119a3b537dd0ae80aaaf13ee32944c4ada",
+      "blocks": 23,
+      "raw_records": 7285119,
+      "sessions": 23
+    },
+    {
+      "file": "202510.tkc",
+      "symbol": "US500",
+      "sha256": "f9fb36625b10cdfa9b0311a1472d5d3073f441d1950d6ffcdcba34b24a9df28d",
+      "blocks": 23,
+      "raw_records": 1895856,
+      "sessions": 23
+    },
+    {
+      "file": "202510.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "13916c25abf1f3a63b17abf7fe584231dc778fb2fbc1f498b12503f11dacef7a",
+      "blocks": 23,
+      "raw_records": 2622575,
+      "sessions": 23
+    },
+    {
+      "file": "202511.tkc",
+      "symbol": "USTEC",
+      "sha256": "4449bf013b776b84c891700b4bf5d0d10ba3ff8c410821a84e0c7afe00c204be",
+      "blocks": 20,
+      "raw_records": 8051730,
+      "sessions": 19
+    },
+    {
+      "file": "202511.tkc",
+      "symbol": "US500",
+      "sha256": "74c9be6580b4fc7ed8549a217a0804b6f0597bd59e15203ef43cd4eb1d8a0a32",
+      "blocks": 20,
+      "raw_records": 2635169,
+      "sessions": 19
+    },
+    {
+      "file": "202511.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "ac8c25c4c22584d47e8c6f8f93923afee2419230273b0e28bf028bcd58449f8d",
+      "blocks": 20,
+      "raw_records": 2188701,
+      "sessions": 20
+    },
+    {
+      "file": "202512.tkc",
+      "symbol": "USTEC",
+      "sha256": "7cc8281e9dd68732b73b770c8c96c16840990ba6ea0905be391542e321165ccf",
+      "blocks": 22,
+      "raw_records": 6657920,
+      "sessions": 22
+    },
+    {
+      "file": "202512.tkc",
+      "symbol": "US500",
+      "sha256": "d2751eda6e5c05370c41dcc342d3a4c8608a4198539a348b6dca633820ee2b10",
+      "blocks": 22,
+      "raw_records": 1557467,
+      "sessions": 22
+    },
+    {
+      "file": "202512.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "cd1c5403cdb5243acba24898d41833f27eedb793830f20778382cffb4d608e4f",
+      "blocks": 22,
+      "raw_records": 12439607,
+      "sessions": 22
+    },
+    {
+      "file": "202601.tkc",
+      "symbol": "USTEC",
+      "sha256": "1827e3bf5be1325e223cdb976f23a1958d1dfcff3d0f809682d10f47d16207e7",
+      "blocks": 21,
+      "raw_records": 7419199,
+      "sessions": 20
+    },
+    {
+      "file": "202601.tkc",
+      "symbol": "US500",
+      "sha256": "f73c8a3e2de971c0a28e8f6cdb7f135e7741e1edb474cd5c2ab4903f1eec799a",
+      "blocks": 21,
+      "raw_records": 1717417,
+      "sessions": 20
+    },
+    {
+      "file": "202601.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "e4554e272d7fd8890d5f777a85119bcdf3aa1c386848a74bad12571dd0141ed5",
+      "blocks": 21,
+      "raw_records": 18446803,
+      "sessions": 21
+    },
+    {
+      "file": "202602.tkc",
+      "symbol": "USTEC",
+      "sha256": "4484b5276f2a43f2fd8e636cc289090a59bdd1d11959e2f3d556f3d57a1961d4",
+      "blocks": 20,
+      "raw_records": 8505763,
+      "sessions": 19
+    },
+    {
+      "file": "202602.tkc",
+      "symbol": "US500",
+      "sha256": "235f6fb61fff98c5e3dc903946e18200e36bc8d32f54f2494f209adbf5509fad",
+      "blocks": 20,
+      "raw_records": 2762207,
+      "sessions": 19
+    },
+    {
+      "file": "202602.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "8c07f4fbe751a232814e119f700b9f519d8feaea2206a963915fcbbd20580002",
+      "blocks": 20,
+      "raw_records": 17121862,
+      "sessions": 20
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "USTEC",
+      "sha256": "271e20813a67e2502937ae466698323ffc5dbec20f1f1c53c0f89eec9473fd6d",
+      "blocks": 22,
+      "raw_records": 10333010,
+      "sessions": 22
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "US500",
+      "sha256": "9f608a03a3754cd0ff8fd50871f726cdb5f57ba5bd6f09595c5253e735c8b184",
+      "blocks": 22,
+      "raw_records": 3267536,
+      "sessions": 22
+    },
+    {
+      "file": "202603.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "bc82d5b14e10e327217d3d817523014acca0cc87448e47c9cfd672a3ae21d89e",
+      "blocks": 22,
+      "raw_records": 15769883,
+      "sessions": 22
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "USTEC",
+      "sha256": "bb91e88867a105f58890c5b1227e45ca59563e79a237dfb65ca7a0a7a00557d6",
+      "blocks": 22,
+      "raw_records": 5280858,
+      "sessions": 21
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "US500",
+      "sha256": "e6c552b249af4bc7ddc172d5485766b8dcb0dfadc0d748eff68da936560982ec",
+      "blocks": 22,
+      "raw_records": 1754013,
+      "sessions": 21
+    },
+    {
+      "file": "202604.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "c32629895c084b8c9e63c820ed9a22db7ebe3785aedb077ea077f6119ed83aaf",
+      "blocks": 21,
+      "raw_records": 10945070,
+      "sessions": 21
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "USTEC",
+      "sha256": "f9b3e368bd4d8da9580717ec157db9eb8b38cf4febeae0db8870b47dbcf177f1",
+      "blocks": 21,
+      "raw_records": 5487181,
+      "sessions": 20
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "US500",
+      "sha256": "46a9dfd7dd3d8e2e0b4db753053657bc857f40e275251e72e42f6ac5ecd68814",
+      "blocks": 21,
+      "raw_records": 1632600,
+      "sessions": 20
+    },
+    {
+      "file": "202605.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "f3cd41b47f23052794eb02e1ec120c913ac339c55aa886476086c435f29cd729",
+      "blocks": 21,
+      "raw_records": 10279114,
+      "sessions": 21
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "USTEC",
+      "sha256": "360c6144066ef92e30717ea66e60daad0c1c59239bc9223dacbe0bafd0ee74ae",
+      "blocks": 22,
+      "raw_records": 6242772,
+      "sessions": 21
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "US500",
+      "sha256": "4fa9d298093043c7f38da74ad0c4f02516febd025b68faace4adf73cef38c2fc",
+      "blocks": 22,
+      "raw_records": 2581124,
+      "sessions": 21
+    },
+    {
+      "file": "202606.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "38af906af9572b9892b6d91e3be2e6e64c991a8ba8b7ab70649fc89de1b16c29",
+      "blocks": 22,
+      "raw_records": 13047453,
+      "sessions": 22
+    },
+    {
+      "file": "202607.tkc",
+      "symbol": "USTEC",
+      "sha256": "e078072c4d3be46b789fe7daddd3f152a4857586ef4f0b79354fe7b2dcefaa7c",
+      "blocks": 23,
+      "raw_records": 6618334,
+      "sessions": 22
+    },
+    {
+      "file": "202607.tkc",
+      "symbol": "US500",
+      "sha256": "a56f1fab5bbaf69f5e5683da9da048bd64217481d0cdb7eb61cb6177c9202cbb",
+      "blocks": 23,
+      "raw_records": 2337184,
+      "sessions": 22
+    },
+    {
+      "file": "202607.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "d3ffd8973bf1ca6d3adb487a8b175e0db8a8ea09f6c7420cc99431484bf89936",
+      "blocks": 23,
+      "raw_records": 13131847,
+      "sessions": 23
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "USTEC",
+      "sha256": "2e47377d5e1b8bcfbd47d27f98cda95ea1bb0099bc942cc9e887a4d2a81b0c2e",
+      "blocks": 21,
+      "raw_records": 5496035,
+      "sessions": 21
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "US500",
+      "sha256": "ad50f2fcb95cbc3b9588395db5f643c11b00c21b9c5b1e91d4476ed9d405bbbb",
+      "blocks": 21,
+      "raw_records": 1268907,
+      "sessions": 21
+    },
+    {
+      "file": "202608.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "bdede521f61f49a81e51f34845d899e83de41c06173b25366513de302844ee82",
+      "blocks": 21,
+      "raw_records": 10992856,
+      "sessions": 21
+    },
+    {
+      "file": "202609.tkc",
+      "symbol": "USTEC",
+      "sha256": "68d497b6ae43bea1a7661eb1fdc068c2861a894567a82a5cfc29064391461d04",
+      "blocks": 22,
+      "raw_records": 5636333,
+      "sessions": 21
+    },
+    {
+      "file": "202609.tkc",
+      "symbol": "US500",
+      "sha256": "4eefb902e3333266c8c0f8070115a93899adf0f5f1cb682f46f3609d2618b63d",
+      "blocks": 22,
+      "raw_records": 1422585,
+      "sessions": 21
+    },
+    {
+      "file": "202609.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "778a53f65d384fd6d6e5253767d3cd32664c97adb79ebbc886b657aa075d73a0",
+      "blocks": 22,
+      "raw_records": 10667469,
+      "sessions": 22
+    },
+    {
+      "file": "202610.tkc",
+      "symbol": "USTEC",
+      "sha256": "637d8f19e20188349e45b639cf3362694008eaa61bfbf521ada0808af1125d32",
+      "blocks": 22,
+      "raw_records": 6351005,
+      "sessions": 22
+    },
+    {
+      "file": "202610.tkc",
+      "symbol": "US500",
+      "sha256": "a2af129adc8c3bf1859139bfb2fdf495067b50f0e132fb721f47270d16194a64",
+      "blocks": 22,
+      "raw_records": 1820963,
+      "sessions": 22
+    },
+    {
+      "file": "202610.tkc",
+      "symbol": "XAUUSD",
+      "sha256": "9140881478f08daf0bac2d81900e97d123e7820d86a87fda29f8af5b16bc5736",
+      "blocks": 22,
+      "raw_records": 9581549,
+      "sessions": 22
+    }
+  ],
+  "counts": {
+    "USTEC": {
+      "ticks": 190213357,
+      "days": 922,
+      "empty": 39,
+      "opens": 912
+    },
+    "US500": {
+      "ticks": 101855303,
+      "days": 923,
+      "empty": 38,
+      "opens": 915
+    },
+    "XAUUSD": {
+      "ticks": 113458005,
+      "days": 371,
+      "empty": 21,
+      "opens": 370
+    }
+  },
+  "start": {
+    "USTEC": "2023-01-01",
+    "US500": "2023-01-01",
+    "XAUUSD": "2025-05-01"
+  },
+  "end": "2026-11-01",
+  "holdout_opened": false
+}

@@ -1,0 +1,211 @@
+# One explicit decision expression per rule. Its sign is the entry direction.
+[Structure]
+Stepped channel retest|d if hshift*d>0 and lshift*d>0 and a*d<0 and abs(a)<abs(d)/3 else 0
+Opposing impulse absorbed|g if f*g<0 and abs(g)>abs(f) and e*g>0 else 0
+Failed swing migration|-hshift if hshift>0 and lshift<0 and pos<-.55 else -lshift if hshift>0 and lshift<0 and pos>.55 else 0
+Ascending lows rejection|1 if lshift>0 and hi>ch and last<ch else -1 if hshift<0 and lo<cl and last>cl else 0
+Internal range rotation|-midgap if hh*ll<0 and abs(midgap)>.25*med and size<=med else 0
+Midline refusal|d if d*midgap>0 and body*d<0 and wick*d>0 else 0
+One-sided widening continuation|hshift if hshift>0 and lshift>=0 and hshift>2*abs(lshift) and pos>.25 else lshift if lshift<0 and hshift<=0 and abs(lshift)>2*abs(hshift) and pos<-.25 else 0
+Flat boundary compression|d if min(abs(hshift),abs(lshift))<.5 and max(abs(hshift),abs(lshift))>med and width<6*med else 0
+Late polarity regain|body if g*e<0 and f*g>0 and body*e>0 and abs(body)>med/2 else 0
+Overlapping hour rotation|-c if e*c<0 and abs(c)<abs(e) and hshift*lshift<=0 else 0
+Close and slope disagreement|-mean_gap if mean_gap*slope<0 and abs(mean_gap)>med*.5 else 0
+Higher-high lower-close divergence|-1 if hshift>med and d<0 and a<0 else 1 if lshift<-med and d>0 and a>0 else 0
+Trend recovers from inside bar|d if inside and a*d>0 else 0
+Prior hour body renewal|body if outside and body*e>0 and c*e<0 and abs(body)>.6*size else 0
+Forked swing drift|d if hh*ll>0 and hh*d<0 and pos*d>.35*abs(d) else 0
+Range midpoint slope confluence|slope if slope*midgap>0 and b*slope<0 and wick*slope>0 else 0
+Fitted trend flattening fade|-slope if slope*slope2<0 and abs(slope2)>abs(slope) and jumpshare<.45 else 0
+Countertrend wick trap|d if wick*d>0 and u+l>1.5*abs(body) and a*d<0 and eff>.4 else 0
+Serial pullback deterioration|-d if d*e>0 and c*d<0 and abs(c)>.8*abs(e) and vol>3*med else 0
+Boundary convergence snap|-mean_gap if hshift<0 and lshift>0 and abs(mean_gap)>.25*med else 0
+[Failed auction]
+Last-bar lower-range trap|1 if breach_lo>1 and last>cl and body>0 and l>u else -1 if breach_hi>1 and last<ch and body<0 and u>l else 0
+Dual-edge escape follow|body if outside and (over>0 or under<0) and body*(last-(ch+cl)/2)>0 else 0
+Old high defended fade|-1 if hi>ch and last<ch-med/2 and wick<-med/2 else 1 if lo<cl and last>cl+med/2 and wick>med/2 else 0
+One-tick overshoot stall|-d if ((0<over<1.5 and d>0) or (-1.5<under<0 and d<0)) and abs(body)<.65*size else 0
+Range acceptance after rejection|body if ((breach_lo>0 and last>cl and l>u and body>0) or (breach_hi>0 and last<ch and u>l and body<0)) else 0
+Previous-day high vacuum|1 if last>ph and op<ph and pos>.5 and med<5 else -1 if last<pl and op>pl and pos<-.5 and med<5 else 0
+Prior-day sweep fade|-1 if hi>ph and last<ph and u>2*l else 1 if lo<pl and last>pl and l>2*u else 0
+Prior-day failed continuation|-pr if pr*d>0 and ((pr>0 and hi>ph and last<ph) or (pr<0 and lo<pl and last>pl)) else 0
+Early book top rejection|-1 if hi>earlyh and last<earlyh and c>0 and wick<0 else 1 if lo<earlyl and last>earlyl and c<0 and wick>0 else 0
+Early range landing continuation|body if ((op<earlyl and last>earlyl) or (op>earlyh and last<earlyh)) and body*d>0 else 0
+Wick sweep against short trend|d if d*body<0 and ((d>0 and breach_lo>1 and under>0) or (d<0 and breach_hi>1 and over<0)) else 0
+Last close loses prior day value|-d if priorpos<.8 and priorpos>.2 and d*pr>0 and abs(d)>med and inside else 0
+Double-range contact then balance|-midgap if outside and (breach_hi>0 or breach_lo>0) and abs(body)<size/2 and cl<last<ch else 0
+Overshoot with waning range|-body if rngchg<.8 and abs(body)>med and ((over>0 and pos>.5) or (under<0 and pos<-.5)) else 0
+Exhausted day outside then return|wick if abs(pr)>2*med and body*pr<0 and wick*body>0 and .1<priorpos<.9 else 0
+Inverted late bar return|body if ((over<0<breach_hi and op>ch) or (under>0<breach_lo and op<cl)) else 0
+Prior close liquidity reversal|-a if (op-pc)*(last-pc)<0 and abs(a)>med and abs(gap)>med and a*gap<0 else 0
+Rejected auction rotation follow|body if (breach_hi>1 or breach_lo>1) and wick*body>0 and abs(wick)>abs(body) and body*f>0 else 0
+Unconfirmed channel close reversal|-pos if size>1.4*med and .12<abs(pos)<.65 and (breach_hi>0 or breach_lo>0) else 0
+Day-range reversal with asymmetric quote|qimb if (priorpos<.1 or priorpos>.9) and qimb*midgap<0 and wick*qimb>0 else 0
+[Volatility state]
+Quiet push from inside bar|d if narrow<1 and inside and pos*d>0 else 0
+Compression aligns long channel|body if narrow<.75 and hshift*lshift>0 and body*hshift>0 and abs(body)>.7*size else 0
+Violent range ineffective|-jump if rngchg>1.35 and jumpshare>.5 and abs(net)<.6*vol else 0
+Rising dispersion reversal|-midgap if rngchg>1.5 and flip>=4 and abs(midgap)>med else 0
+Shrink with unresolved excursion|wick if rngchg<.65 and body*wick<0 and abs(wick)>.4*size else 0
+Range jump directional follow|body if size>2*prior_size and outside and abs(body)>.65*size and body*e<0 else 0
+Narrow prior session clock drift|early if earlyr<5*med and early*d>0 and qstreak>.52 else 0
+Prior-range expansion fade|-d if width>1.15*(ph-pl) and eff<.4 and abs(d)>med/2 else 0
+Imbalance net-volatility disagreement|-sem if sem*d<0 and rngchg>1.2 and abs(midgap)>med/2 else 0
+Volatility compresses plus serial run|up-dn if rngchg<.75 and max(up,dn)>=6 and abs(d)>1.2*med else 0
+Volatility expands on dominant tail|tail if rngchg>1.3 and tail*slope>0 and jumpshare<.4 else 0
+Fast-range stall despite quote speed|-qfirst if qfreq>1.4 and abs(qlast)<.25*abs(qfirst) and abs(qfirst)>med else 0
+Fading pressure quiet-to-loud|-flow if rngchg>1.4 and flow*pos<0 and abs(flow)>1.4 else 0
+Quote speed compression release|body if qfreq<.9 and narrow<1 and abs(body)>.55*size and size>med else 0
+Morning range reset|c if earlyr>8*med and width<3*med and c*early<0 else 0
+Dispersion closes near midpoint|net if dispersion>med*.6 and abs(midgap)<.3*med and net*median_r>0 else 0
+Alternating surge mean reversion|-a if flip>=5 and size>1.5*med and a*wick<0 else 0
+Broad channel trend admission|hshift+lshift if rngchg>1 and hshift*lshift>0 and abs(hshift-lshift)<med else 0
+Declining range release veto|median_r if rngchg<.7 and min(abs(over),abs(under))>.5*med and median_r*d<0 else 0
+Opposite dispersion halves fade|-slope2 if rngchg>1.5 and slope2*e<0 and c*d>0 else 0
+[Distribution and path]
+Sign breadth against largest jump|up-dn if (up-dn)*jump<0 and abs(up-dn)>=2 and jumpshare>.4 else 0
+Skew pressure contraction|-skew if skew*a>0 and abs(skew)>2.2 and rngchg<1 else 0
+Median return persists after gap|median_r if abs(gap)>med and median_r*gap<0 and a*median_r>0 else 0
+Asymmetric path variance rebound|body if sem*body<0 and abs(sem)>med**2 and dispersion>1 and abs(body)>abs(a)/2 else 0
+Last return opposes both halves|-a if a*e<0 and a*f<0 and abs(a)>med and eff<.45 else 0
+Serial up closes but negative bodies|-net if net*flow<0 and abs(flow)>.35 else 0
+Cluster skew with no trend|skew if abs(d)<med and abs(skew)>2 and median_r*skew<0 and wick*skew>0 else 0
+Net return follows wick flow|wick8 if wick8*net>0 and abs(wick8)>2*med and rngchg<1.2 else 0
+Large positive body weak location|-body if abs(body)>1.1*med and abs(pos)<.35 and body*e>0 else 0
+Tail and breadth oppose early trend|tail if tail*e<0 and tail*(up-dn)>0 and abs(e)>1.2*med else 0
+Mean and median divergence fade|-net if net*median_r<0 and abs(net)>1.2*med and sign(jump)!=sign(median_r) else 0
+Strong last close with skew alignment|pos if abs(pos)>.75 and pos*skew>0 and pos*flow<0 else 0
+Tight churn close sign|body if dispersion<med*.4 and flip>=4 and abs(body)>med*.5 and body*a>0 else 0
+Path acceleration against breadth|-slope2 if slope2*(up-dn)<0 and abs(slope2)>med*.5 and slope2*tail>0 else 0
+Net displacement defeats return variance|net if net*sem<0 and abs(net)>.35*dispersion else 0
+Balanced sign drift continuation|median_r if up==dn and abs(median_r)>med*.25 and median_r*net>0 else 0
+Paired bodies overcome heavy tail|g if g*f>0 and g*jump<0 and abs(g+f)>abs(jump) else 0
+Reversal after alternating extremes|-d if flip>=5 and abs(d)>med and d*jump<0 else 0
+Smoothed median displacement|medgap if medgap*median_r>0 and abs(medgap)>.5*med and median_r*wick>0 else 0
+Minority body last candle rejects|body if body*(up-dn)<0 and abs(body)>.85*size and abs(up-dn)>=2 else 0
+[Session handoff]
+Quiet London morning turns at overlap|late if morn*late<0 and abs(late)>.6*abs(morn) and mornr<8*med else 0
+Three sessions agree with brief retrace|early if early*morn>0 and morn*late>0 and d*late<0 and abs(d)<abs(late) else 0
+Asia versus London range dominance|morn if early*morn<0 and mornr>1.3*earlyr and abs(morn)>med else 0
+Overlap completes Asia displacement|early if early*late>0 and early*morn<0 and abs(late)>abs(morn)/2 else 0
+Morning drift without opening confirmation|-morn if open*morn<0 and morn*late>0 and pos*morn<0 else 0
+Open and overlap strong opposite|late if open*late<0 and morn*open>0 and abs(late)>abs(open) else 0
+Persistent quiet Asia selloff correction|-early if early*open<0 and abs(early)>2*med and morn*early>0 and late*early<0 else 0
+London breakout held retest|morn if ((morn>0 and last>mornh and lo<mornh) or (morn<0 and last<mornl and hi>mornl)) else 0
+Lunch overlap handoff imbalance|late if later<.65*mornr and abs(late)>.75*later and d*late>0 else 0
+Open-range reclaim delayed|open if late*open<0 and body*open>0 and ((open>0 and op<openh<last) or (open<0 and op>openl>last)) else 0
+Overlap impulse rejected at prior boundaries|-late if late*pr>0 and (priorpos<.12 or priorpos>.88) and body*late<0 else 0
+Large London range and weak overlap|-morn if mornr>1.5*earlyr and abs(late)<abs(morn)*.25 and wick*morn<0 else 0
+Indecisive sessions open trap|-open if abs(morn)<.35*mornr and abs(late)<.35*later and abs(open)>med and pos*open>0 else 0
+Late range smaller but cleaner|late if later<mornr and abs(late)/max(1,later)>.8 and abs(morn)/max(1,mornr)<.4 else 0
+Morning little follow-through from Asia|-early if abs(morn)<abs(early)/3 and early*late<0 and width>med*3 else 0
+Prior afternoon continuation with session pivot|ppm if ppm*late>0 and ppm*morn<0 and gap*ppm<0 else 0
+Session turnover favors stalled open|qimb if qimb*open<0 and morn*open>0 and abs(late)<1.5*med and qfreq>1.2 else 0
+London and overlap match previous close trend|pr if pr*morn>0 and pr*late>0 and abs(pr)<ph-pl and gap*pr<0 else 0
+Early high traded then session fade|-morn if morn>0 and mornh>earlyh and last<earlyh else -morn if morn<0 and mornl<earlyl and last>earlyl else 0
+Late hold beyond both earlier ranges|late if ((late>0 and last>max(earlyh,mornh) and lateh>mornh) or (late<0 and last<min(earlyl,mornl) and latel<mornl)) else 0
+[Previous session and opening gap]
+Gap fades while prior close holds|gap if gap*pr<0 and open*gap<0 and (last-pc)*gap>0 and abs(gap)>2 else 0
+Weak opening gap erodes|-gap if gap*open<0 and abs(open)>abs(gap)*.65 and abs(gap)>=med else 0
+Opening gap accelerates against day|gap if gap*pr<0 and gap*open>0 and abs(open)>.6*abs(gap) else 0
+Gap with prior range escape|gap if (priorpos>1 or priorpos<0) and (last-pc)*gap>0 and abs(gap)>med else 0
+Previous tight range break|body if ph-pl<5*med and ((last>ph and op<ph) or (last<pl and op>pl)) else 0
+Large prior day compressed open|-pr if abs(pr)>4*med and openr<3*med and open*pr>0 else 0
+Previous midday reversal continues|ppm if paw*ppm<0 and abs(ppm)>abs(paw) and open*ppm>0 else 0
+Prior session polarity flips on open|open if paw*ppm>0 and pr*open<0 and abs(open)>.3*abs(pr) else 0
+Gap and wick mean revert|wick if wick*gap<0 and abs(wick)>med/2 and abs(gap)>2 and open*gap>0 else 0
+Gap toward previous midpoint then acceleration|open if .2<priorpos<.8 and gap*open>0 and abs(open)>2*abs(gap) and abs(gap)>2 else 0
+Previous low rebuilt as support|1 if pl<last and lo<pl and gap<0 and pos>.5 else -1 if ph>last and hi>ph and gap>0 and pos<-.5 else 0
+Thin gap into old day extreme|-gap if abs(gap)<med and (priorpos>.9 or priorpos<.1) and open*gap>0 else 0
+Opening burst against old body|body if body*pr<0 and abs(body)>med and open*body>0 and abs(pr)<2*med else 0
+Previous close anchors near London open|open if abs(last-pc)<med*.4 and open*gap<0 and d*open>0 else 0
+Prior afternoon failure invalidates gap|-gap if gap*ppm<0 and gap*open>0 and abs(ppm)>2*abs(gap) and abs(gap)>2 else 0
+Overnight disequilibrium minimal follow-through|-early if early*gap>0 and open*early<0 and abs(early)>3*med and abs(gap)<abs(early)/2 else 0
+Narrow history strong overnight|early if ph-pl<6*med and abs(early)>2*med and open*early>0 and gap*early<0 else 0
+Midpoint cross inside old value|open if (op-(ph+pl)/2)*(last-(ph+pl)/2)<0 and abs(gap)<med and open*body>0 else 0
+Prior range edge and orderly open|pr if pr*open>0 and eff>.5 and ((pr>0 and priorpos>.7) or (pr<0 and priorpos<.3)) else 0
+Displacement away from yesterday open|-pr if (last-po)*pr<0 and abs(last-po)>med and qmag*pr<0 else 0
+[Quote mechanics]
+Quote-count majority versus net move|qimb if abs(qimb)>.002 and qimb*qmag<0 else 0
+Spread widening with price rejection|wick if qsp>1.02*qspold and wick*qmag<0 and abs(wick)>.25*med else 0
+Spread repair follows midpoint pressure|qmag if qsp<.98*qspold and qfirst*qlast>0 else 0
+Fast quote streak fade|-qlast if qfreq>1.4 and qstreak>.56 and qlast*qfirst>0 else 0
+One large quote against consensus|qimb if qjump*qimb<0 and abs(qjump)>2*qvol and abs(qimb)>.05 else 0
+Bid and ask updates disagree|qup-qask if (qup-.5)*(qask-.5)<0 and abs(qup-qask)>.003 else 0
+Large quote breadth outvotes small|qlarge if qlarge*qimb<0 and abs(qlarge)>.001 else 0
+Dislocated spread tail mean reversion|-qmag if qtail>1.08*qsp and abs(qmag)>.005 else 0
+Thin book under one-sided climb|-qmag if qfreq<.85 and (qpos>.7 or qpos<.3) else 0
+Quote imbalance linked to candle extremes|qimb if abs(qimb)>.004 and pos*qimb>0 and flow*qimb<0 else 0
+Price drifts despite alternating updates|qmag if qstreak<.48 and qlast*qmag>0 else 0
+Quiet price with spread recovery|qimb if qvol<.22 and qsp<qspold and abs(qimb)>.002 else 0
+Bid ask joint repricing|qup+qask-1 if abs(qup+qask-1)>.008 and (qup-.5)*(qask-.5)>0 else 0
+Faster quiet quotes precede move|qlast if qfreq>1.3 and abs(qfirst)<1 and abs(qlast)>1.8 and qsp<qspold else 0
+Depth proxy wick exhaustion|-qfirst if abs(qfirst)>2 and qfirst*qlast<0 and qfreq<.8 and wick*qfirst<0 else 0
+Extreme plot normalizes to center|.5-qpos if (qpos<.1 or qpos>.9) and qlast*qfirst<0 and abs(qlast)>1.5 else 0
+Quote frequency and apparent gap recovery|-qjump if abs(qjump)>3 and qfreq<.75 and abs(qmag)<.15 and qjump*body<0 else 0
+Last-half imbalance offsets body|qlast if qlast*body<0 and qlast*qmag>0 and abs(qlast)>.35*med else 0
+Price pressure lags quote direction|qimb if abs(qimb)>.003 and abs(qfirst+qlast)<3 and qlast*qimb<0 else 0
+Update imbalance with limited tails|qlarge if qtail<1.5 and qsp<.8 and qlarge*qmag>0 and qlarge*qimb<0 else 0
+[Conditional trend and regime]
+Conditional weekday trend persistence|d if wd in (1,2) and abs(d)>1.4*med and eff>.5 and d*pr>0 else 0
+First weekday gap toward prior afternoon|ppm if wd==0 and gap*ppm>0 and open*ppm<0 and abs(ppm)>med else 0
+Friday closing-liquidity reversion|-open if wd==4 and open*morn>0 and abs(morn)>1.8*med and abs(qimb)>.04 else 0
+Midweek compression to prior trend|pr if wd in (1,2,3) and rngchg<.65 and d*pr<0 and abs(d)<abs(pr)*.3 else 0
+Conditional trend by old session quality|d if abs(pr)/(max(1,ph-pl))>.65 and abs(d)>med and d*pr<0 and g*d>0 else 0
+Chop regime favors wick versus trend|wick4 if eff<.25 and flip>=4 and abs(wick4)>med else flow if eff>.65 and pos*flow>0 else 0
+High volatility late impulse plus gap|g if rngchg>1.5 and g*gap<0 and g*e>0 else 0
+Cross-session asset conditional early momentum|early if early*open>0 and qsp<.75 and abs(gap)<2 and abs(open)>1 else 0
+Narrow prior bar conditional path rotation|-prevbar if inside and size<.65*prior_size and d*prevbar<0 and abs(prevbar)>med else 0
+Mean reversal blocked by larger direction|-midgap if abs(midgap)>med and midgap*recent>0 and abs(recent)<4*med and qsp<1 else 0
+Prior day continuation after late early fade|pr if pr*early<0 and pr*morn>0 and qstreak>.52 and abs(gap)<med else 0
+Regime side switches between range and thrust|-midgap if eff<.2 and abs(midgap)>.55*med else body if eff>.7 and abs(body)>med and body*d>0 else 0
+Drift reentry after quote liquidity declines|d if qfreq<.75 and qvol<.2 and body*d<0 and eff>.45 else 0
+First week session opening reversal|-open if dom<=7 and abs(open)>2*med and open*pr>0 and pos*open<0 else 0
+Month-end opposing prior drift|d if dom>=26 and abs(d)>2*med and d*pr<0 and d*qmag>0 else 0
+Midmonth guarded channel break|over if 8<=dom<=24 and over>0 and early>0 and rngchg>1.05 else under if 8<=dom<=24 and under<0 and early<0 and rngchg>1.05 else 0
+Weekday spread pulse fade|-c if wd in (0,4) and qsp>1.25*qspold and qfirst*c>0 and qlast*c<0 else 0
+Thin day prior-close rotation|gap if med<4 and abs(gap)>1 and .2<priorpos<.8 and gap*wick4>0 else 0
+Branch time-varying liquidity response|qmag if qfreq>=1.3 and qsp<.8 and qmag*b>0 else -b if qfreq<.7 and abs(b)>med else 0
+Quiet broader window prior range rejection|-pr if recentr<.5*(ph-pl) and recent*pr>0 and d*recent<0 else 0
+[Cross-market relative moves]
+Follower lags two agreeing peers|x_rd+y_rd if x_rd*y_rd>0 and abs(x_rd+y_rd)>10 and abs(rd)<.35*min(abs(x_rd),abs(y_rd)) else 0
+Decoupled outlier with quiet peers|-rd if max(abs(x_rd),abs(y_rd))<3 and abs(rd)>max(abs(x_rd),abs(y_rd))+.8 else 0
+Peer-relative spread compression reverses|rd if rd*x_rd<0 and rd*y_rd<0 and x_rc*y_rc>0 and rb*rd>0 else 0
+Lead pair reversal transfer|x_rb if x_rd*x_rb<0 and abs(x_rb)>2 and abs(x_rb)>.6*abs(x_rd) and y_rd*x_rd>0 else 0
+Cross-market wick confirmed reversal|wick if wick*x_rc>0 and wick*y_rc>0 and wick*body<0 and abs(wick)>med/2 else 0
+Wider peer dispersion weakens local drift|-rd if abs(x_rd-y_rd)>10 and x_rd*y_rd<0 and abs(rd)>4 and eff<.45 else 0
+Cross-market early clearing|early if early*x_early<0 and early*y_early<0 and early*morn>0 and abs(early)>med else 0
+Lag between strong peer and anchor|x_rd if abs(x_rd)>1.6*abs(y_rd) and abs(x_rd)>3 and rd*x_rd<0 else 0
+Pair leading means return to peer range|-rd if abs(rd)>1.8*max(abs(x_rd),abs(y_rd)) and rd*x_rd>0 and rd*y_rd>0 and pos*rd<0 else 0
+Peer-confirmed local acceleration|slope2 if slope2*x_slope2>0 and slope2*y_slope2>0 and slope2*d<0 and abs(slope2)>.35*med else 0
+Relative London overlap taper|-late if late*x_late<0 and late*y_late<0 and rd*late>0 and abs(late)<later*.7 else 0
+Opposite short drift reveals broader leader|x_rd if x_rd*y_rd>0 and x_rc*y_rc<0 and rd*x_rd<0 and abs(x_rd)>5 and rb*x_rd>0 else 0
+Three pairs compress with one break|body if x_rngchg<1 and y_rngchg<1 and narrow<1 and size>med and body*rd>0 else 0
+Peer path efficiency validates local lag|x_rd+y_rd if x_eff>.65 and y_eff>.65 and x_rd*y_rd>0 and eff<.3 and rb*(x_rd+y_rd)<0 else 0
+Relative sign flips after shared session|rb if x_rb*y_rb>0 and rb*x_rb>0 and x_rd*y_rd>0 and rb*x_rd<0 and rd*rb<0 else 0
+Cross-market bid and ask impulse|qimb if qimb*x_qmag>0 and qimb*y_qmag>0 and abs(qimb)>.002 and rd*qimb<0 else 0
+Benchmark pair loses momentum rotation|y_rd if abs(y_rd)>6 and y_rd*x_rd<0 and y_rd*x_rb>0 and rd*y_rd>0 else 0
+Two peers quiet and local break begins|body if max(x_width/x_med,y_width/y_med)<3.5 and (over>0 or under<0) and abs(body)>.6*size and rngchg>1.2 else 0
+Cross-market drift agreement then quiet retrace|rd if rd*x_rd>0 and rd*y_rd>0 and rc*rd<0 and abs(rc)<.4*abs(rd) and qfreq<.9 else 0
+Largest peer jump offset by second|y_rb if x_rjump*y_rb<0 and abs(x_rjump)>3 and abs(y_rb)>.7*abs(x_rjump) and y_rb*rd<0 else 0
+[Cross-market regimes]
+Three-pair broad reversal with no prior agreement|rb if rb*x_rb>0 and rb*y_rb>0 and x_rd*y_rd<0 and rb*rd<0 and abs(rb)>2 else 0
+Peer variance skew diverges local drift|sem if sem*x_sem<0 and sem*y_sem<0 and sem*flow<0 and abs(sem)>med**2 else 0
+Liquidity shock in both peers fades local move|-rd if x_qsp>1.02*x_qspold and y_qsp>1.02*y_qspold and abs(rd)>2 else 0
+Direction follows quiet peer in split|x_rd if x_qvol<.8*y_qvol and x_rd*y_rd<0 and rd*y_rd>0 else 0
+Local midpoint escape with dispersed peers|body if abs(x_rd-y_rd)>6 and d*body>0 and abs(body)>.7*size and abs(midgap)>med else 0
+Forecast from prior day unanimous gaps|gap if gap*x_gap>0 and gap*y_gap>0 and open*gap<0 and abs(gap)>med else 0
+Previous day outcomes opposite prior Asia|pr if pr*x_pr>0 and pr*y_pr>0 and early*pr<0 and abs(early)>.5*abs(pr) else 0
+Common prior range extremes unwind|-pr if abs(pr)>2*med and pr*x_pr>0 and pr*y_pr>0 and (priorpos>.85 or priorpos<.15) and body*pr<0 else 0
+Divergent fitted trends choose local median|median_r if x_slope*y_slope<0 and median_r*net<0 and abs(median_r)>=med*.25 else 0
+Peer displacement saturates then wick fade|wick if x_eff>.4 and y_eff>.4 and x_rd*y_rd>0 and wick*x_rd<0 else 0
+Macro direction despite spread repair|rb if rb*x_rd>0 and rb*y_rd>0 and qsp<.8*qspold and abs(rb)>2 else 0
+Dual quiet pair sign majority in high local vol|x_rd+y_rd if x_rd*y_rd>0 and rngchg>max(x_rngchg,y_rngchg)*1.18 and rd*x_rd<0 else 0
+Local range rejection while peers trend|-midgap if x_rd*y_rd>0 and x_eff>.3 and y_eff>.3 and midgap*x_rd<0 else 0
+Cross quote spread mean strengthens price trend|d if x_qsp<x_qspold and y_qsp<y_qspold and d*x_d>0 and d*y_d>0 and eff>.42 else 0
+Consensus unreliable when quotes accelerate|-flow if x_qfreq>1 and y_qfreq>1 and x_qimb*y_qimb<0 and abs(flow)>.6 else 0
+Price-location regime spreads through peers|pos if pos*x_pos>0 and pos*y_pos>0 and min(abs(x_pos),abs(y_pos))>.55 and abs(pos)>.55 and pos*d<0 else 0
+Opposite peer session distributions call reversal|-morn if x_morn*y_morn<0 and morn*x_morn>0 and early*morn<0 and abs(morn)>1.2*med else 0
+Peer body count disagrees with shared price move|x_up+y_up-x_dn-y_dn if x_rd*y_rd>0 and (x_up+y_up-x_dn-y_dn)*x_rd<0 and max(x_eff,y_eff)>.5 else 0
+Calendar-day breadth rotation|x_rd+y_rd if wd in (1,2,3) and x_rd*y_rd>0 and rd*x_rd<0 and abs(rd)<3 else 0
+End-of-month shared open reversal|-open if dom>=25 and x_open*y_open>0 and open*x_open>0 and open*body<0 else 0

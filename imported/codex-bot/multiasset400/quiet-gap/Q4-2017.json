@@ -1,0 +1,1707 @@
+{
+  "year": 2017,
+  "dates": [
+    "2017-10-02",
+    "2017-10-03",
+    "2017-10-04",
+    "2017-10-05",
+    "2017-10-06",
+    "2017-10-09",
+    "2017-10-10",
+    "2017-10-11",
+    "2017-10-12",
+    "2017-10-13",
+    "2017-10-16",
+    "2017-10-17",
+    "2017-10-18",
+    "2017-10-19",
+    "2017-10-20",
+    "2017-10-23",
+    "2017-10-24",
+    "2017-10-25",
+    "2017-10-26",
+    "2017-10-27",
+    "2017-10-30",
+    "2017-10-31",
+    "2017-11-01",
+    "2017-11-02",
+    "2017-11-03",
+    "2017-11-06",
+    "2017-11-07",
+    "2017-11-08",
+    "2017-11-09",
+    "2017-11-10",
+    "2017-11-13",
+    "2017-11-14",
+    "2017-11-15",
+    "2017-11-16",
+    "2017-11-17",
+    "2017-11-20",
+    "2017-11-21",
+    "2017-11-22",
+    "2017-11-27",
+    "2017-11-28",
+    "2017-11-29",
+    "2017-11-30",
+    "2017-12-01",
+    "2017-12-04",
+    "2017-12-05",
+    "2017-12-06",
+    "2017-12-07",
+    "2017-12-08",
+    "2017-12-11",
+    "2017-12-12",
+    "2017-12-13",
+    "2017-12-14",
+    "2017-12-15",
+    "2017-12-18",
+    "2017-12-19",
+    "2017-12-20",
+    "2017-12-21",
+    "2017-12-22",
+    "2017-12-26",
+    "2017-12-27",
+    "2017-12-28",
+    "2017-12-29"
+  ],
+  "quotes": [
+    {
+      "file": "NSXUSD_201708.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201708.csv",
+      "raw_records": 902529,
+      "sha256": "79d126a76cfa9dcfda81d4051924b45220d3b6934cf3e1a0d2df637f5c10fd60"
+    },
+    {
+      "file": "NSXUSD_201709.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201709.csv",
+      "raw_records": 715421,
+      "sha256": "4c073c819cf93dc18d4325a2bb03c2ab4e4ea21a127ce0ccffb1110234134459"
+    },
+    {
+      "file": "NSXUSD_201710.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201710.csv",
+      "raw_records": 617086,
+      "sha256": "598fd129f29a9f31cccae2872c0cb7fbcd025e1c337268e12702bc97468f7856"
+    },
+    {
+      "file": "NSXUSD_201711.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201711.csv",
+      "raw_records": 758839,
+      "sha256": "7ca5ac8563735deb5566c9d487395ae3a48580957fb13786738071c1afb29e2d"
+    },
+    {
+      "file": "NSXUSD_201712.zip",
+      "member": "DAT_ASCII_NSXUSD_T_201712.csv",
+      "raw_records": 749831,
+      "sha256": "d66041a5ae64490bda20fe7a445f4a22c3bde885bf84869b50ae6cdb76d770d3"
+    }
+  ],
+  "coverage": {
+    "router": {
+      "observed": 56,
+      "incomplete_signal_bars": 6
+    },
+    "missing_prior_vol": [],
+    "candidate": {
+      "signal": 8,
+      "no_signal": 4,
+      "ineligible": 50
+    },
+    "uncertain_replays": []
+  },
+  "logs": [
+    {
+      "date": "2017-10-02",
+      "route": "fade",
+      "vol": 0.006372976768966387,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "filled"
+      }
+    },
+    {
+      "date": "2017-10-03",
+      "route": "fade",
+      "vol": 0.006375181287939694,
+      "frozen_state": "observed",
+      "candidate_state": "no_signal",
+      "turn": true,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-04",
+      "route": "fade",
+      "vol": 0.005834343815863897,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "frozen": "filled",
+        "turn_of_month": "filled"
+      }
+    },
+    {
+      "date": "2017-10-05",
+      "route": "fade",
+      "vol": 0.005743991403076496,
+      "frozen_state": "incomplete_signal_bars",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-06",
+      "route": "fade",
+      "vol": 0.006081567417676984,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-09",
+      "route": "fade",
+      "vol": 0.005694140379031119,
+      "frozen_state": "incomplete_signal_bars",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-10",
+      "route": "fade",
+      "vol": 0.0053206444961017355,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {
+        "frozen": "filled"
+      }
+    },
+    {
+      "date": "2017-10-11",
+      "route": "fade",
+      "vol": 0.005329249863078184,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-12",
+      "route": "fade",
+      "vol": 0.0053161618052528494,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-13",
+      "route": "fade",
+      "vol": 0.005256632168487122,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-16",
+      "route": "fade",
+      "vol": 0.005282165609261897,
+      "frozen_state": "incomplete_signal_bars",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-17",
+      "route": "fade",
+      "vol": 0.005228342150333219,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-18",
+      "route": "fade",
+      "vol": 0.005221414296339662,
+      "frozen_state": "incomplete_signal_bars",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-19",
+      "route": "fade",
+      "vol": 0.004952220951920157,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {
+        "frozen": "filled"
+      }
+    },
+    {
+      "date": "2017-10-20",
+      "route": "fade",
+      "vol": 0.005223786790332823,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-23",
+      "route": "fade",
+      "vol": 0.005176056694626577,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-24",
+      "route": "fade",
+      "vol": 0.00411966624307882,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-25",
+      "route": "fade",
+      "vol": 0.004025462993488699,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-26",
+      "route": "fade",
+      "vol": 0.003909545943275526,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {
+        "frozen": "filled"
+      }
+    },
+    {
+      "date": "2017-10-27",
+      "route": "fade",
+      "vol": 0.0038033031398179476,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-30",
+      "route": "fade",
+      "vol": 0.0069008672865623205,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-10-31",
+      "route": "fade",
+      "vol": 0.006899045490670703,
+      "frozen_state": "incomplete_signal_bars",
+      "candidate_state": "no_signal",
+      "turn": true,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-01",
+      "route": "fade",
+      "vol": 0.0069220141222941,
+      "frozen_state": "incomplete_signal_bars",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "blocked"
+      }
+    },
+    {
+      "date": "2017-11-02",
+      "route": "fade",
+      "vol": 0.006951541610139156,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "filled"
+      }
+    },
+    {
+      "date": "2017-11-03",
+      "route": "fade",
+      "vol": 0.006781245392871375,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "filled"
+      }
+    },
+    {
+      "date": "2017-11-06",
+      "route": "fade",
+      "vol": 0.007027880557836007,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-07",
+      "route": "fade",
+      "vol": 0.007028099812405577,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-08",
+      "route": "fade",
+      "vol": 0.007003044112973721,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-09",
+      "route": "fade",
+      "vol": 0.007018144820099526,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-10",
+      "route": "fade",
+      "vol": 0.007216200915326841,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-13",
+      "route": "fade",
+      "vol": 0.007215746257390673,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-14",
+      "route": "fade",
+      "vol": 0.007216825504008933,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-15",
+      "route": "fade",
+      "vol": 0.007306965222654356,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-16",
+      "route": "fade",
+      "vol": 0.007446701921221658,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-17",
+      "route": "fade",
+      "vol": 0.007673721852547469,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-20",
+      "route": "fade",
+      "vol": 0.00776717134414405,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-21",
+      "route": "fade",
+      "vol": 0.007678412103844526,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-22",
+      "route": "fade",
+      "vol": 0.007896642917937038,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-27",
+      "route": "fade",
+      "vol": 0.007676748114052643,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {
+        "frozen": "filled"
+      }
+    },
+    {
+      "date": "2017-11-28",
+      "route": "fade",
+      "vol": 0.007648479891171908,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-29",
+      "route": "fade",
+      "vol": 0.0050403867470165745,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-11-30",
+      "route": "fade",
+      "vol": 0.006622133591278515,
+      "frozen_state": "observed",
+      "candidate_state": "no_signal",
+      "turn": true,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-01",
+      "route": "fade",
+      "vol": 0.006778698795524883,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "filled"
+      }
+    },
+    {
+      "date": "2017-12-04",
+      "route": "fade",
+      "vol": 0.006861798641449451,
+      "frozen_state": "observed",
+      "candidate_state": "no_signal",
+      "turn": true,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-05",
+      "route": "fade",
+      "vol": 0.007392110489934989,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "filled"
+      }
+    },
+    {
+      "date": "2017-12-06",
+      "route": "fade",
+      "vol": 0.007051044690228262,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-07",
+      "route": "fade",
+      "vol": 0.007081969912484792,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-08",
+      "route": "fade",
+      "vol": 0.007128165314870172,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-11",
+      "route": "fade",
+      "vol": 0.007123349862085403,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-12",
+      "route": "fade",
+      "vol": 0.007210748785482943,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-13",
+      "route": "fade",
+      "vol": 0.007221737272035441,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-14",
+      "route": "fade",
+      "vol": 0.0072256740691991304,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-15",
+      "route": "fade",
+      "vol": 0.007171516722506204,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-18",
+      "route": "fade",
+      "vol": 0.007596438070322879,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-19",
+      "route": "fade",
+      "vol": 0.007301757392719811,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-20",
+      "route": "fade",
+      "vol": 0.007376369051649553,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-21",
+      "route": "fade",
+      "vol": 0.007382717077169804,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {
+        "frozen": "filled"
+      }
+    },
+    {
+      "date": "2017-12-22",
+      "route": "fade",
+      "vol": 0.007046011334479085,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-26",
+      "route": "fade",
+      "vol": 0.007052661513293746,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-27",
+      "route": "fade",
+      "vol": 0.007130736437741715,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-28",
+      "route": "fade",
+      "vol": 0.007124792279093678,
+      "frozen_state": "observed",
+      "candidate_state": "ineligible",
+      "turn": false,
+      "outcomes": {}
+    },
+    {
+      "date": "2017-12-29",
+      "route": "fade",
+      "vol": 0.005783679284085377,
+      "frozen_state": "observed",
+      "candidate_state": "signal",
+      "turn": true,
+      "outcomes": {
+        "turn_of_month": "filled"
+      }
+    }
+  ],
+  "ledger": {
+    "frozen": [
+      {
+        "date": "2017-10-04",
+        "leg": "fade",
+        "time": 625,
+        "prior_vol": 0.005834343815863897,
+        "stop": 8.0,
+        "pnl": -79.00000000000364,
+        "low": -81.00000000000364,
+        "risk": 95.6,
+        "margin_per_lot": 5985.929999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1507137902833,
+        "exit_ms": 1507138522080,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2017-10-10",
+        "leg": "fade",
+        "time": 650,
+        "prior_vol": 0.0053206444961017355,
+        "stop": 11.0875,
+        "pnl": 243.925,
+        "low": -11.300000000001091,
+        "risk": 131.18,
+        "margin_per_lot": 6076.9,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": -1,
+        "entry_ms": 1507657801783,
+        "exit_ms": 1507659617503,
+        "quick": false,
+        "reason": "target"
+      },
+      {
+        "date": "2017-10-19",
+        "leg": "fade",
+        "time": 635,
+        "prior_vol": 0.004952220951920157,
+        "stop": 13.46525000000006,
+        "pnl": -34.00000000000364,
+        "low": -90.70000000000618,
+        "risk": 156.81080000000068,
+        "margin_per_lot": 6078.179999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1508434501113,
+        "exit_ms": 1508448601007,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2017-10-26",
+        "leg": "fade",
+        "time": 605,
+        "prior_vol": 0.003909545943275526,
+        "stop": 8.0,
+        "pnl": -88.5,
+        "low": -88.5,
+        "risk": 96.6,
+        "margin_per_lot": 6058.85,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1509037505567,
+        "exit_ms": 1509039086307,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2017-11-27",
+        "leg": "fade",
+        "time": 675,
+        "prior_vol": 0.007676748114052643,
+        "stop": 13.54524999999926,
+        "pnl": 25.999999999996362,
+        "low": -31.000000000003638,
+        "risk": 157.70679999999172,
+        "margin_per_lot": 6410.929999999999,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": -1,
+        "entry_ms": 1511806501223,
+        "exit_ms": 1511818201197,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2017-12-21",
+        "leg": "fade",
+        "time": 640,
+        "prior_vol": 0.007382717077169804,
+        "stop": 17.51875,
+        "pnl": 34.79999999999745,
+        "low": -97.20000000000255,
+        "risk": 202.21000000000004,
+        "margin_per_lot": 6500.2,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": 1,
+        "entry_ms": 1513878004963,
+        "exit_ms": 1513891801680,
+        "quick": false,
+        "reason": "time"
+      }
+    ],
+    "turn_of_month": [
+      {
+        "date": "2017-10-02",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.006372976768966387,
+        "stop": 18.0,
+        "pnl": 45.99999999999636,
+        "low": -22.299999999995634,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 5975.58,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1506976201163,
+        "exit_ms": 1506984901857,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2017-10-04",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.005834343815863897,
+        "stop": 18.0,
+        "pnl": -192.79999999999563,
+        "low": -192.79999999999563,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 6010.58,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1507149002257,
+        "exit_ms": 1507152971957,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2017-11-02",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.006951541610139156,
+        "stop": 18.0,
+        "pnl": 50.99999999999636,
+        "low": -106.00000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 6226.33,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1509654601493,
+        "exit_ms": 1509663302227,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2017-11-03",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.006781245392871375,
+        "stop": 18.0,
+        "pnl": 191.20000000000073,
+        "low": -47.299999999995634,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 6271.58,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1509741001820,
+        "exit_ms": 1509749703803,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2017-12-01",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.006778698795524883,
+        "stop": 31.974750000000544,
+        "pnl": 165.299999999992,
+        "low": -96.200000000008,
+        "risk": 365.11720000000605,
+        "margin_per_lot": 6325.35,
+        "fee": 0.0,
+        "spread": 0.5,
+        "side": 1,
+        "entry_ms": 1512160203933,
+        "exit_ms": 1512168901163,
+        "quick": false,
+        "reason": "time"
+      },
+      {
+        "date": "2017-12-05",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.007392110489934989,
+        "stop": 18.0,
+        "pnl": -184.00000000000364,
+        "low": -184.00000000000364,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 6308.83,
+        "fee": 0.0,
+        "spread": 0.3000000000001819,
+        "side": 1,
+        "entry_ms": 1512505801073,
+        "exit_ms": 1512508680067,
+        "quick": false,
+        "reason": "stop"
+      },
+      {
+        "date": "2017-12-29",
+        "leg": "turn_of_month",
+        "time": 810,
+        "prior_vol": 0.005783679284085377,
+        "stop": 18.0,
+        "pnl": -186.49999999999454,
+        "low": -186.49999999999454,
+        "risk": 207.60000000000002,
+        "margin_per_lot": 6432.7,
+        "fee": 0.0,
+        "spread": 0.2999999999992724,
+        "side": 1,
+        "entry_ms": 1514579407753,
+        "exit_ms": 1514587816730,
+        "quick": false,
+        "reason": "stop"
+      }
+    ]
+  },
+  "accounts": {
+    "0.01": {
+      "frozen": {
+        "status": "sample_ended",
+        "start": "2017-10-02",
+        "end": "2017-12-29",
+        "outcome_date": "2017-12-29",
+        "stopped_leg": null,
+        "net": 12.35,
+        "lowest_equity": 4954.63,
+        "worst_intraday": -45.14,
+        "peak": 51.61,
+        "peak_date": "2017-10-10",
+        "maximum_gap": {
+          "start": "2017-10-26",
+          "end": "2017-11-27",
+          "days": 32
+        },
+        "last_fill": "2017-12-21",
+        "trade_days": 6,
+        "trades": [
+          {
+            "date": "2017-10-04",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -41.08,
+            "balance": 4958.92,
+            "entry_ms": 1507137902833,
+            "exit_ms": 1507138522080,
+            "day_low": -42.12,
+            "equity_low": 4957.88
+          },
+          {
+            "date": "2017-10-10",
+            "leg": "fade",
+            "lot": 0.38,
+            "pnl": 92.6915,
+            "balance": 5051.6115,
+            "entry_ms": 1507657801783,
+            "exit_ms": 1507659617503,
+            "day_low": -4.294,
+            "equity_low": 4954.626
+          },
+          {
+            "date": "2017-10-19",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": -10.54,
+            "balance": 5041.0715,
+            "entry_ms": 1508434501113,
+            "exit_ms": 1508448601007,
+            "day_low": -28.117,
+            "equity_low": 5023.4945
+          },
+          {
+            "date": "2017-10-26",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -45.135,
+            "balance": 4995.9365,
+            "entry_ms": 1509037505567,
+            "exit_ms": 1509039086307,
+            "day_low": -45.135,
+            "equity_low": 4995.9365
+          },
+          {
+            "date": "2017-11-27",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": 8.06,
+            "balance": 5003.9965,
+            "entry_ms": 1511806501223,
+            "exit_ms": 1511818201197,
+            "day_low": -9.61,
+            "equity_low": 4986.3265
+          },
+          {
+            "date": "2017-12-21",
+            "leg": "fade",
+            "lot": 0.24,
+            "pnl": 8.352,
+            "balance": 5012.3485,
+            "entry_ms": 1513878004963,
+            "exit_ms": 1513891801680,
+            "day_low": -23.328,
+            "equity_low": 4980.6685
+          }
+        ],
+        "skipped": []
+      },
+      "turn_of_month": {
+        "status": "sample_ended",
+        "start": "2017-10-02",
+        "end": "2017-12-29",
+        "outcome_date": "2017-12-29",
+        "stopped_leg": null,
+        "net": -44.54,
+        "lowest_equity": 4939.33,
+        "worst_intraday": -46.27,
+        "peak": 44.39,
+        "peak_date": "2017-12-01",
+        "maximum_gap": {
+          "start": "2017-10-04",
+          "end": "2017-11-02",
+          "days": 29
+        },
+        "last_fill": "2017-12-29",
+        "trade_days": 7,
+        "trades": [
+          {
+            "date": "2017-10-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 11.04,
+            "balance": 5011.04,
+            "entry_ms": 1506976201163,
+            "exit_ms": 1506984901857,
+            "day_low": -5.352,
+            "equity_low": 4994.648
+          },
+          {
+            "date": "2017-10-04",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -46.272,
+            "balance": 4964.768,
+            "entry_ms": 1507149002257,
+            "exit_ms": 1507152971957,
+            "day_low": -46.272,
+            "equity_low": 4964.768
+          },
+          {
+            "date": "2017-11-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 12.24,
+            "balance": 4977.008,
+            "entry_ms": 1509654601493,
+            "exit_ms": 1509663302227,
+            "day_low": -25.44,
+            "equity_low": 4939.328
+          },
+          {
+            "date": "2017-11-03",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 45.888,
+            "balance": 5022.896,
+            "entry_ms": 1509741001820,
+            "exit_ms": 1509749703803,
+            "day_low": -11.352,
+            "equity_low": 4965.656
+          },
+          {
+            "date": "2017-12-01",
+            "leg": "turn_of_month",
+            "lot": 0.13,
+            "pnl": 21.489,
+            "balance": 5044.385,
+            "entry_ms": 1512160203933,
+            "exit_ms": 1512168901163,
+            "day_low": -12.506,
+            "equity_low": 5010.39
+          },
+          {
+            "date": "2017-12-05",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.16,
+            "balance": 5000.225,
+            "entry_ms": 1512505801073,
+            "exit_ms": 1512508680067,
+            "day_low": -44.16,
+            "equity_low": 5000.225
+          },
+          {
+            "date": "2017-12-29",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.76,
+            "balance": 4955.465,
+            "entry_ms": 1514579407753,
+            "exit_ms": 1514587816730,
+            "day_low": -44.76,
+            "equity_low": 4955.465
+          }
+        ],
+        "skipped": []
+      },
+      "combined": {
+        "status": "sample_ended",
+        "start": "2017-10-02",
+        "end": "2017-12-29",
+        "outcome_date": "2017-12-29",
+        "stopped_leg": null,
+        "net": -16.76,
+        "lowest_equity": 4934.82,
+        "worst_intraday": -71.93,
+        "peak": 63.81,
+        "peak_date": "2017-12-01",
+        "maximum_gap": {
+          "start": "2017-11-03",
+          "end": "2017-11-27",
+          "days": 24
+        },
+        "last_fill": "2017-12-29",
+        "trade_days": 12,
+        "trades": [
+          {
+            "date": "2017-10-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 11.04,
+            "balance": 5011.04,
+            "entry_ms": 1506976201163,
+            "exit_ms": 1506984901857,
+            "day_low": -5.352,
+            "equity_low": 4994.648
+          },
+          {
+            "date": "2017-10-04",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -41.08,
+            "balance": 4969.96,
+            "entry_ms": 1507137902833,
+            "exit_ms": 1507138522080,
+            "day_low": -42.12,
+            "equity_low": 4968.92
+          },
+          {
+            "date": "2017-10-04",
+            "leg": "turn_of_month",
+            "lot": 0.16,
+            "pnl": -30.848,
+            "balance": 4939.112,
+            "entry_ms": 1507149002257,
+            "exit_ms": 1507152971957,
+            "day_low": -71.928,
+            "equity_low": 4939.112
+          },
+          {
+            "date": "2017-10-10",
+            "leg": "fade",
+            "lot": 0.38,
+            "pnl": 92.6915,
+            "balance": 5031.8035,
+            "entry_ms": 1507657801783,
+            "exit_ms": 1507659617503,
+            "day_low": -4.294,
+            "equity_low": 4934.818
+          },
+          {
+            "date": "2017-10-19",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": -10.54,
+            "balance": 5021.2635,
+            "entry_ms": 1508434501113,
+            "exit_ms": 1508448601007,
+            "day_low": -28.117,
+            "equity_low": 5003.6865
+          },
+          {
+            "date": "2017-10-26",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -45.135,
+            "balance": 4976.1285,
+            "entry_ms": 1509037505567,
+            "exit_ms": 1509039086307,
+            "day_low": -45.135,
+            "equity_low": 4976.1285
+          },
+          {
+            "date": "2017-11-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 12.24,
+            "balance": 4988.3685,
+            "entry_ms": 1509654601493,
+            "exit_ms": 1509663302227,
+            "day_low": -25.44,
+            "equity_low": 4950.6885
+          },
+          {
+            "date": "2017-11-03",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 45.888,
+            "balance": 5034.2565,
+            "entry_ms": 1509741001820,
+            "exit_ms": 1509749703803,
+            "day_low": -11.352,
+            "equity_low": 4977.0165
+          },
+          {
+            "date": "2017-11-27",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": 8.06,
+            "balance": 5042.3165,
+            "entry_ms": 1511806501223,
+            "exit_ms": 1511818201197,
+            "day_low": -9.61,
+            "equity_low": 5024.6465
+          },
+          {
+            "date": "2017-12-01",
+            "leg": "turn_of_month",
+            "lot": 0.13,
+            "pnl": 21.489,
+            "balance": 5063.8055,
+            "entry_ms": 1512160203933,
+            "exit_ms": 1512168901163,
+            "day_low": -12.506,
+            "equity_low": 5029.8105
+          },
+          {
+            "date": "2017-12-05",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.16,
+            "balance": 5019.6455,
+            "entry_ms": 1512505801073,
+            "exit_ms": 1512508680067,
+            "day_low": -44.16,
+            "equity_low": 5019.6455
+          },
+          {
+            "date": "2017-12-21",
+            "leg": "fade",
+            "lot": 0.24,
+            "pnl": 8.352,
+            "balance": 5027.9975,
+            "entry_ms": 1513878004963,
+            "exit_ms": 1513891801680,
+            "day_low": -23.328,
+            "equity_low": 4996.3175
+          },
+          {
+            "date": "2017-12-29",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.76,
+            "balance": 4983.2375,
+            "entry_ms": 1514579407753,
+            "exit_ms": 1514587816730,
+            "day_low": -44.76,
+            "equity_low": 4983.2375
+          }
+        ],
+        "skipped": []
+      },
+      "fills_inside_frozen_gap": [
+        {
+          "date": "2017-11-02",
+          "leg": "turn_of_month",
+          "lot": 0.24,
+          "pnl": 12.24,
+          "balance": 4988.3685,
+          "entry_ms": 1509654601493,
+          "exit_ms": 1509663302227,
+          "day_low": -25.44,
+          "equity_low": 4950.6885
+        },
+        {
+          "date": "2017-11-03",
+          "leg": "turn_of_month",
+          "lot": 0.24,
+          "pnl": 45.888,
+          "balance": 5034.2565,
+          "entry_ms": 1509741001820,
+          "exit_ms": 1509749703803,
+          "day_low": -11.352,
+          "equity_low": 4977.0165
+        }
+      ],
+      "combined_first_expiry": null
+    },
+    "0.10": {
+      "frozen": {
+        "status": "sample_ended",
+        "start": "2017-10-02",
+        "end": "2017-12-29",
+        "outcome_date": "2017-12-29",
+        "stopped_leg": null,
+        "net": 12.35,
+        "lowest_equity": 4954.63,
+        "worst_intraday": -45.14,
+        "peak": 51.61,
+        "peak_date": "2017-10-10",
+        "maximum_gap": {
+          "start": "2017-10-26",
+          "end": "2017-11-27",
+          "days": 32
+        },
+        "last_fill": "2017-12-21",
+        "trade_days": 6,
+        "trades": [
+          {
+            "date": "2017-10-04",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -41.08,
+            "balance": 4958.92,
+            "entry_ms": 1507137902833,
+            "exit_ms": 1507138522080,
+            "day_low": -42.12,
+            "equity_low": 4957.88
+          },
+          {
+            "date": "2017-10-10",
+            "leg": "fade",
+            "lot": 0.38,
+            "pnl": 92.6915,
+            "balance": 5051.6115,
+            "entry_ms": 1507657801783,
+            "exit_ms": 1507659617503,
+            "day_low": -4.294,
+            "equity_low": 4954.626
+          },
+          {
+            "date": "2017-10-19",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": -10.54,
+            "balance": 5041.0715,
+            "entry_ms": 1508434501113,
+            "exit_ms": 1508448601007,
+            "day_low": -28.117,
+            "equity_low": 5023.4945
+          },
+          {
+            "date": "2017-10-26",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -45.135,
+            "balance": 4995.9365,
+            "entry_ms": 1509037505567,
+            "exit_ms": 1509039086307,
+            "day_low": -45.135,
+            "equity_low": 4995.9365
+          },
+          {
+            "date": "2017-11-27",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": 8.06,
+            "balance": 5003.9965,
+            "entry_ms": 1511806501223,
+            "exit_ms": 1511818201197,
+            "day_low": -9.61,
+            "equity_low": 4986.3265
+          },
+          {
+            "date": "2017-12-21",
+            "leg": "fade",
+            "lot": 0.24,
+            "pnl": 8.352,
+            "balance": 5012.3485,
+            "entry_ms": 1513878004963,
+            "exit_ms": 1513891801680,
+            "day_low": -23.328,
+            "equity_low": 4980.6685
+          }
+        ],
+        "skipped": []
+      },
+      "turn_of_month": {
+        "status": "sample_ended",
+        "start": "2017-10-02",
+        "end": "2017-12-29",
+        "outcome_date": "2017-12-29",
+        "stopped_leg": null,
+        "net": -44.54,
+        "lowest_equity": 4939.33,
+        "worst_intraday": -46.27,
+        "peak": 44.39,
+        "peak_date": "2017-12-01",
+        "maximum_gap": {
+          "start": "2017-10-04",
+          "end": "2017-11-02",
+          "days": 29
+        },
+        "last_fill": "2017-12-29",
+        "trade_days": 7,
+        "trades": [
+          {
+            "date": "2017-10-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 11.04,
+            "balance": 5011.04,
+            "entry_ms": 1506976201163,
+            "exit_ms": 1506984901857,
+            "day_low": -5.352,
+            "equity_low": 4994.648
+          },
+          {
+            "date": "2017-10-04",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -46.272,
+            "balance": 4964.768,
+            "entry_ms": 1507149002257,
+            "exit_ms": 1507152971957,
+            "day_low": -46.272,
+            "equity_low": 4964.768
+          },
+          {
+            "date": "2017-11-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 12.24,
+            "balance": 4977.008,
+            "entry_ms": 1509654601493,
+            "exit_ms": 1509663302227,
+            "day_low": -25.44,
+            "equity_low": 4939.328
+          },
+          {
+            "date": "2017-11-03",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 45.888,
+            "balance": 5022.896,
+            "entry_ms": 1509741001820,
+            "exit_ms": 1509749703803,
+            "day_low": -11.352,
+            "equity_low": 4965.656
+          },
+          {
+            "date": "2017-12-01",
+            "leg": "turn_of_month",
+            "lot": 0.13,
+            "pnl": 21.489,
+            "balance": 5044.385,
+            "entry_ms": 1512160203933,
+            "exit_ms": 1512168901163,
+            "day_low": -12.506,
+            "equity_low": 5010.39
+          },
+          {
+            "date": "2017-12-05",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.16,
+            "balance": 5000.225,
+            "entry_ms": 1512505801073,
+            "exit_ms": 1512508680067,
+            "day_low": -44.16,
+            "equity_low": 5000.225
+          },
+          {
+            "date": "2017-12-29",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.76,
+            "balance": 4955.465,
+            "entry_ms": 1514579407753,
+            "exit_ms": 1514587816730,
+            "day_low": -44.76,
+            "equity_low": 4955.465
+          }
+        ],
+        "skipped": []
+      },
+      "combined": {
+        "status": "sample_ended",
+        "start": "2017-10-02",
+        "end": "2017-12-29",
+        "outcome_date": "2017-12-29",
+        "stopped_leg": null,
+        "net": -16.76,
+        "lowest_equity": 4934.82,
+        "worst_intraday": -71.93,
+        "peak": 63.81,
+        "peak_date": "2017-12-01",
+        "maximum_gap": {
+          "start": "2017-11-03",
+          "end": "2017-11-27",
+          "days": 24
+        },
+        "last_fill": "2017-12-29",
+        "trade_days": 12,
+        "trades": [
+          {
+            "date": "2017-10-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 11.04,
+            "balance": 5011.04,
+            "entry_ms": 1506976201163,
+            "exit_ms": 1506984901857,
+            "day_low": -5.352,
+            "equity_low": 4994.648
+          },
+          {
+            "date": "2017-10-04",
+            "leg": "fade",
+            "lot": 0.52,
+            "pnl": -41.08,
+            "balance": 4969.96,
+            "entry_ms": 1507137902833,
+            "exit_ms": 1507138522080,
+            "day_low": -42.12,
+            "equity_low": 4968.92
+          },
+          {
+            "date": "2017-10-04",
+            "leg": "turn_of_month",
+            "lot": 0.16,
+            "pnl": -30.848,
+            "balance": 4939.112,
+            "entry_ms": 1507149002257,
+            "exit_ms": 1507152971957,
+            "day_low": -71.928,
+            "equity_low": 4939.112
+          },
+          {
+            "date": "2017-10-10",
+            "leg": "fade",
+            "lot": 0.38,
+            "pnl": 92.6915,
+            "balance": 5031.8035,
+            "entry_ms": 1507657801783,
+            "exit_ms": 1507659617503,
+            "day_low": -4.294,
+            "equity_low": 4934.818
+          },
+          {
+            "date": "2017-10-19",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": -10.54,
+            "balance": 5021.2635,
+            "entry_ms": 1508434501113,
+            "exit_ms": 1508448601007,
+            "day_low": -28.117,
+            "equity_low": 5003.6865
+          },
+          {
+            "date": "2017-10-26",
+            "leg": "fade",
+            "lot": 0.51,
+            "pnl": -45.135,
+            "balance": 4976.1285,
+            "entry_ms": 1509037505567,
+            "exit_ms": 1509039086307,
+            "day_low": -45.135,
+            "equity_low": 4976.1285
+          },
+          {
+            "date": "2017-11-02",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 12.24,
+            "balance": 4988.3685,
+            "entry_ms": 1509654601493,
+            "exit_ms": 1509663302227,
+            "day_low": -25.44,
+            "equity_low": 4950.6885
+          },
+          {
+            "date": "2017-11-03",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": 45.888,
+            "balance": 5034.2565,
+            "entry_ms": 1509741001820,
+            "exit_ms": 1509749703803,
+            "day_low": -11.352,
+            "equity_low": 4977.0165
+          },
+          {
+            "date": "2017-11-27",
+            "leg": "fade",
+            "lot": 0.31,
+            "pnl": 8.06,
+            "balance": 5042.3165,
+            "entry_ms": 1511806501223,
+            "exit_ms": 1511818201197,
+            "day_low": -9.61,
+            "equity_low": 5024.6465
+          },
+          {
+            "date": "2017-12-01",
+            "leg": "turn_of_month",
+            "lot": 0.13,
+            "pnl": 21.489,
+            "balance": 5063.8055,
+            "entry_ms": 1512160203933,
+            "exit_ms": 1512168901163,
+            "day_low": -12.506,
+            "equity_low": 5029.8105
+          },
+          {
+            "date": "2017-12-05",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.16,
+            "balance": 5019.6455,
+            "entry_ms": 1512505801073,
+            "exit_ms": 1512508680067,
+            "day_low": -44.16,
+            "equity_low": 5019.6455
+          },
+          {
+            "date": "2017-12-21",
+            "leg": "fade",
+            "lot": 0.24,
+            "pnl": 8.352,
+            "balance": 5027.9975,
+            "entry_ms": 1513878004963,
+            "exit_ms": 1513891801680,
+            "day_low": -23.328,
+            "equity_low": 4996.3175
+          },
+          {
+            "date": "2017-12-29",
+            "leg": "turn_of_month",
+            "lot": 0.24,
+            "pnl": -44.76,
+            "balance": 4983.2375,
+            "entry_ms": 1514579407753,
+            "exit_ms": 1514587816730,
+            "day_low": -44.76,
+            "equity_low": 4983.2375
+          }
+        ],
+        "skipped": []
+      },
+      "fills_inside_frozen_gap": [
+        {
+          "date": "2017-11-02",
+          "leg": "turn_of_month",
+          "lot": 0.24,
+          "pnl": 12.24,
+          "balance": 4988.3685,
+          "entry_ms": 1509654601493,
+          "exit_ms": 1509663302227,
+          "day_low": -25.44,
+          "equity_low": 4950.6885
+        },
+        {
+          "date": "2017-11-03",
+          "leg": "turn_of_month",
+          "lot": 0.24,
+          "pnl": 45.888,
+          "balance": 5034.2565,
+          "entry_ms": 1509741001820,
+          "exit_ms": 1509749703803,
+          "day_low": -11.352,
+          "equity_low": 4977.0165
+        }
+      ],
+      "combined_first_expiry": null
+    }
+  },
+  "qualifies": false,
+  "provenance": {
+    "NEWS-2017Q4.csv": "eb41d99130c8b38e9d9c43633a023bac47353ca73160478b73fe15e7df239fbd",
+    "replay_quiet.py": "841948be3b5b2661708380fc9db83ff51e1ba0eac6ef9e4b9e603c3df1ff961c",
+    "PROTOCOL.md": "6f9b4d9e94ae35053b263b0f508fce1ba1515b57a04faf607d10f3b262994030",
+    "collect.py": "58a036f0119d07bc631a636b6a7ebe4f5010272485dfffd01ccc5a6f0439bc19",
+    "replay_regime.py": "2837fc882517f08bd452b2329a7c7936e5f2bdc344bb0a449101a8853aba37c3"
+  }
+}

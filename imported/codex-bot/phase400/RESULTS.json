@@ -1,0 +1,600 @@
+{
+  "holdout_opened": false,
+  "lot": 0.04,
+  "sources": [
+    {
+      "archive": "EURUSD_202511.zip",
+      "sha256": "3e2b099ea6e94657b27c03ae64f4238d13ece34748289148b3675c250b0e65ae",
+      "member": "DAT_ASCII_EURUSD_T_202511.csv",
+      "raw_rows": 1242212,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "GBPUSD_202511.zip",
+      "sha256": "960aff134df0a9e5cc0a774c8e0951364f6772c4ab69f55ebd125024db3422ab",
+      "member": "DAT_ASCII_GBPUSD_T_202511.csv",
+      "raw_rows": 1675253,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "NZDUSD_202511.zip",
+      "sha256": "1f121c455206bfee83b7228ea33fff96d718e4792fa293818e1a03aaa62945f0",
+      "member": "DAT_ASCII_NZDUSD_T_202511.csv",
+      "raw_rows": 961698,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202512.zip",
+      "sha256": "05a79fad8637861c997e7ab5e9854aa8a5d6030aee4d6b448f9fa52b915911a5",
+      "member": "DAT_ASCII_EURUSD_T_202512.csv",
+      "raw_rows": 1283104,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "GBPUSD_202512.zip",
+      "sha256": "2e4babc75c0749ad617bf89ea73475705761ff9b1b6620c64ece375e38c83910",
+      "member": "DAT_ASCII_GBPUSD_T_202512.csv",
+      "raw_rows": 1623208,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "NZDUSD_202512.zip",
+      "sha256": "dcb13d8633dac624b2df3161316c7a7346fe0e94886104212c0143bd8f225a11",
+      "member": "DAT_ASCII_NZDUSD_T_202512.csv",
+      "raw_rows": 876772,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202602.zip",
+      "sha256": "b5fc20a90f4ecc91d72671392710a152d9fd9e2bbd7f362a8ec0d8d36d6cac9d",
+      "member": "DAT_ASCII_EURUSD_T_202602.csv",
+      "raw_rows": 1330124,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "GBPUSD_202602.zip",
+      "sha256": "02505c92d460de9dab12bea54beec99203d55540794097196b8ec50fcac7a21b",
+      "member": "DAT_ASCII_GBPUSD_T_202602.csv",
+      "raw_rows": 1631274,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "NZDUSD_202602.zip",
+      "sha256": "c594b5e48a726b75237d09958a83657f62aba242ca9cf38657d9d0e2139c9dd6",
+      "member": "DAT_ASCII_NZDUSD_T_202602.csv",
+      "raw_rows": 1224200,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202603.zip",
+      "sha256": "fd53760021a387149aec3c6b0debb961eafff066e9ee7ebcf494c913e6632968",
+      "member": "DAT_ASCII_EURUSD_T_202603.csv",
+      "raw_rows": 2639808,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "GBPUSD_202603.zip",
+      "sha256": "5bbf28d0b23d62422e676b45e7bfc7d50e8fbaea0ea7e5676ed102f9768dc9ab",
+      "member": "DAT_ASCII_GBPUSD_T_202603.csv",
+      "raw_rows": 3206939,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "NZDUSD_202603.zip",
+      "sha256": "a021c14e034233e2558792fd196b9c862015cf5390900575ec60a68004f0378f",
+      "member": "DAT_ASCII_NZDUSD_T_202603.csv",
+      "raw_rows": 2039861,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202604.zip",
+      "sha256": "0d5652e4b8e335233be4f0c2cae93b34e78dd0d113851a5e73bb90757220f34e",
+      "member": "DAT_ASCII_EURUSD_T_202604.csv",
+      "raw_rows": 1913533,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "GBPUSD_202604.zip",
+      "sha256": "9f468d5dd915f42557dcf370835d6d136f075568323233e5011379af9b9d759e",
+      "member": "DAT_ASCII_GBPUSD_T_202604.csv",
+      "raw_rows": 2377655,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "NZDUSD_202604.zip",
+      "sha256": "9eb623e5df04877a392e45a39b58eae46d14e9c19a1b5770f93e7cd467583be7",
+      "member": "DAT_ASCII_NZDUSD_T_202604.csv",
+      "raw_rows": 1212478,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202605.zip",
+      "sha256": "e07d491a3401e678bc9de37632a915d82fe57a82213f17cf7016303e68f30ac4",
+      "member": "DAT_ASCII_EURUSD_T_202605.csv",
+      "raw_rows": 1443885,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "GBPUSD_202605.zip",
+      "sha256": "c379fe387e71a30feed3ecef88d77de2f2a1b88eab02a2ac9cda60d22de7a37c",
+      "member": "DAT_ASCII_GBPUSD_T_202605.csv",
+      "raw_rows": 1907551,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "NZDUSD_202605.zip",
+      "sha256": "56c0dd24c95961cd2e79fafb2cf965c8f7c5d51ddd5992800b633e52b9e5299d",
+      "member": "DAT_ASCII_NZDUSD_T_202605.csv",
+      "raw_rows": 1207026,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0
+    },
+    {
+      "archive": "EURUSD_202606.zip",
+      "sha256": "5aab06309fe390d711a2b547258228b7c12fa0c5151a931ff3701a1792cab79d",
+      "member": "DAT_ASCII_EURUSD_T_202606.csv",
+      "raw_rows": 1420993,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 2
+    },
+    {
+      "archive": "GBPUSD_202606.zip",
+      "sha256": "4d94cbbc562185b74699a0e8bfc591f1b757191933843fbdfa7fdfabd463ebdc",
+      "member": "DAT_ASCII_GBPUSD_T_202606.csv",
+      "raw_rows": 1995283,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 6
+    },
+    {
+      "archive": "NZDUSD_202606.zip",
+      "sha256": "5aee2d7ac3092540d9b4f1048d756eaf19b8f1d739c528e3a73c874636c6d6c7",
+      "member": "DAT_ASCII_NZDUSD_T_202606.csv",
+      "raw_rows": 1352277,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 2
+    },
+    {
+      "archive": "EURUSD_202607.zip",
+      "sha256": "ba434e57730d953d2d434ed606cdd6f98d313aa58c50f80af8f52da00de3592d",
+      "member": "DAT_ASCII_EURUSD_T_202607.csv",
+      "raw_rows": 1380788,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 203
+    },
+    {
+      "archive": "GBPUSD_202607.zip",
+      "sha256": "914ddd248215f0c15a65066da3ead6334bad171e982669df4c83bd93d0cbc766",
+      "member": "DAT_ASCII_GBPUSD_T_202607.csv",
+      "raw_rows": 2214539,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 319
+    },
+    {
+      "archive": "NZDUSD_202607.zip",
+      "sha256": "21218f29bdc3c548fc0c8d7488f9b3148f7b74593faeb183d7679014a2bcf81c",
+      "member": "DAT_ASCII_NZDUSD_T_202607.csv",
+      "raw_rows": 1439180,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 76
+    },
+    {
+      "archive": "EURUSD_202608.zip",
+      "sha256": "09f1c164d36433e4a73958d0dcf153f9654488122ac397e2350f6c48b9df7b7a",
+      "member": "DAT_ASCII_EURUSD_T_202608.csv",
+      "raw_rows": 1052845,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 58
+    },
+    {
+      "archive": "GBPUSD_202608.zip",
+      "sha256": "66a1ab6820d1fc293c1f480c2e4b53d866abbb29aebd2328d86f3e9285c55f56",
+      "member": "DAT_ASCII_GBPUSD_T_202608.csv",
+      "raw_rows": 1616415,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 141
+    },
+    {
+      "archive": "NZDUSD_202608.zip",
+      "sha256": "0bf4d301641c0863aad32656f976316e0f489e626edfbd1f28279d1f61f1529e",
+      "member": "DAT_ASCII_NZDUSD_T_202608.csv",
+      "raw_rows": 1165669,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 103
+    },
+    {
+      "archive": "EURUSD_202609.zip",
+      "sha256": "8e78067d18012478815e9beff3a2c3caa68782b3416cc623113a629ce97045df",
+      "member": "DAT_ASCII_EURUSD_T_202609.csv",
+      "raw_rows": 1389506,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 81
+    },
+    {
+      "archive": "GBPUSD_202609.zip",
+      "sha256": "b7393423f0a309153dc716a30d8dad057ecb2c7aa828e0320569404d05b7841b",
+      "member": "DAT_ASCII_GBPUSD_T_202609.csv",
+      "raw_rows": 1942965,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 200
+    },
+    {
+      "archive": "NZDUSD_202609.zip",
+      "sha256": "545b16ce90738862e8c522c4b2bafd53e2cdb549f94c3b07d52e588693ca3089",
+      "member": "DAT_ASCII_NZDUSD_T_202609.csv",
+      "raw_rows": 1400346,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 96
+    },
+    {
+      "archive": "EURUSD_202610.zip",
+      "sha256": "27c2a6612ac230086ccbc40fe8127db036f93eed0831f84559463c63aa8268f0",
+      "member": "DAT_ASCII_EURUSD_T_202610.csv",
+      "raw_rows": 1805682,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 111
+    },
+    {
+      "archive": "GBPUSD_202610.zip",
+      "sha256": "0fe49cacd34d3534f187486cc2bc897e3220bd4ebc468b63875e701d1bd12737",
+      "member": "DAT_ASCII_GBPUSD_T_202610.csv",
+      "raw_rows": 2077198,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 167
+    },
+    {
+      "archive": "NZDUSD_202610.zip",
+      "sha256": "0308c3b77dd59987054b394e90fa473795a582f6df0e0c3e625c5b804517d35e",
+      "member": "DAT_ASCII_NZDUSD_T_202610.csv",
+      "raw_rows": 1548753,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 163
+    }
+  ],
+  "months": [
+    {
+      "month": "2025-11",
+      "missing": []
+    },
+    {
+      "month": "2025-12",
+      "missing": []
+    },
+    {
+      "month": "2026-02",
+      "missing": []
+    },
+    {
+      "month": "2026-03",
+      "missing": []
+    },
+    {
+      "month": "2026-04",
+      "missing": []
+    },
+    {
+      "month": "2026-05",
+      "missing": []
+    },
+    {
+      "month": "2026-06",
+      "missing": []
+    },
+    {
+      "month": "2026-07",
+      "missing": []
+    },
+    {
+      "month": "2026-08",
+      "missing": []
+    },
+    {
+      "month": "2026-09",
+      "missing": []
+    },
+    {
+      "month": "2026-10",
+      "missing": []
+    }
+  ],
+  "coverage": {
+    "2025-11": {
+      "windows": 40,
+      "news_or_uncovered": 6,
+      "below_threshold": 7
+    },
+    "2025-12": {
+      "windows": 46,
+      "news_or_uncovered": 8,
+      "below_threshold": 10,
+      "stale_anchor": 2
+    },
+    "2026-02": {
+      "windows": 40,
+      "news_or_uncovered": 10,
+      "below_threshold": 10
+    },
+    "2026-03": {
+      "windows": 44,
+      "news_or_uncovered": 13,
+      "below_threshold": 4
+    },
+    "2026-04": {
+      "windows": 44,
+      "news_or_uncovered": 7,
+      "below_threshold": 8
+    },
+    "2026-05": {
+      "windows": 42,
+      "below_threshold": 12,
+      "news_or_uncovered": 6,
+      "stale_anchor": 4
+    },
+    "2026-06": {
+      "windows": 44,
+      "below_threshold": 16,
+      "news_or_uncovered": 10
+    },
+    "2026-07": {
+      "windows": 46,
+      "news_or_uncovered": 9,
+      "below_threshold": 10
+    },
+    "2026-08": {
+      "windows": 42,
+      "news_or_uncovered": 7,
+      "below_threshold": 12
+    },
+    "2026-09": {
+      "windows": 44,
+      "news_or_uncovered": 9,
+      "below_threshold": 11
+    },
+    "2026-10": {
+      "windows": 44,
+      "news_or_uncovered": 10,
+      "below_threshold": 8
+    }
+  },
+  "arms": {
+    "continuation": {
+      "metrics": {
+        "base": {
+          "first": {
+            "trades": 149,
+            "net": -293.04,
+            "expectancy": -1.96671,
+            "pf": 0.43324,
+            "drawdown": 307.92,
+            "without_top5": -342.64,
+            "control_uplift": -236.28
+          },
+          "second": {
+            "trades": 118,
+            "net": -97.28,
+            "expectancy": -0.82441,
+            "pf": 0.64151,
+            "drawdown": 121.48,
+            "without_top5": -156.64,
+            "control_uplift": 60.84
+          },
+          "all": {
+            "trades": 267,
+            "net": -390.32,
+            "expectancy": -1.46187,
+            "pf": 0.50492,
+            "drawdown": 392.76,
+            "without_top5": -455.08,
+            "control_uplift": -175.44
+          }
+        },
+        "stress": {
+          "first": {
+            "trades": 149,
+            "net": -367.64,
+            "expectancy": -2.46738,
+            "pf": 0.3532,
+            "drawdown": 381.28,
+            "without_top5": -414.84,
+            "control_uplift": -239.56
+          },
+          "second": {
+            "trades": 118,
+            "net": -152.88,
+            "expectancy": -1.29559,
+            "pf": 0.49967,
+            "drawdown": 170.68,
+            "without_top5": -210.08,
+            "control_uplift": 58.24
+          },
+          "all": {
+            "trades": 267,
+            "net": -520.52,
+            "expectancy": -1.94951,
+            "pf": 0.40441,
+            "drawdown": 522.04,
+            "without_top5": -582.96,
+            "control_uplift": -181.32
+          }
+        }
+      },
+      "gates": {
+        "sample": true,
+        "positive": false,
+        "profit_factor": false,
+        "stress_excluding_top5": false
+      },
+      "advances": false,
+      "challenge": {
+        "base": {
+          "30": {
+            "starts": 81,
+            "outcomes": {
+              "inactivity": 81
+            },
+            "max_booked_pnl": 5.8,
+            "median_booked_pnl": -31.16
+          },
+          "60": {
+            "starts": 81,
+            "outcomes": {
+              "inactivity": 77,
+              "unfinished": 4
+            },
+            "max_booked_pnl": -247.12,
+            "median_booked_pnl": -248.03
+          }
+        },
+        "stress": {
+          "30": {
+            "starts": 81,
+            "outcomes": {
+              "inactivity": 81
+            },
+            "max_booked_pnl": 2.4,
+            "median_booked_pnl": -56.96
+          },
+          "60": {
+            "starts": 81,
+            "outcomes": {
+              "inactivity": 81
+            },
+            "max_booked_pnl": -247.13,
+            "median_booked_pnl": -247.73
+          }
+        }
+      }
+    },
+    "reversal": {
+      "metrics": {
+        "base": {
+          "first": {
+            "trades": 149,
+            "net": -56.76,
+            "expectancy": -0.38094,
+            "pf": 0.85962,
+            "drawdown": 103.76,
+            "without_top5": -138.0,
+            "control_uplift": 236.28
+          },
+          "second": {
+            "trades": 118,
+            "net": -158.12,
+            "expectancy": -1.34,
+            "pf": 0.49573,
+            "drawdown": 169.68,
+            "without_top5": -213.08,
+            "control_uplift": -60.84
+          },
+          "all": {
+            "trades": 267,
+            "net": -214.88,
+            "expectancy": -0.80479,
+            "pf": 0.70067,
+            "drawdown": 233.68,
+            "without_top5": -297.72,
+            "control_uplift": 175.44
+          }
+        },
+        "stress": {
+          "first": {
+            "trades": 149,
+            "net": -128.08,
+            "expectancy": -0.8596,
+            "pf": 0.71221,
+            "drawdown": 141.8,
+            "without_top5": -208.52,
+            "control_uplift": 239.56
+          },
+          "second": {
+            "trades": 118,
+            "net": -211.12,
+            "expectancy": -1.78915,
+            "pf": 0.39004,
+            "drawdown": 218.4,
+            "without_top5": -263.56,
+            "control_uplift": -58.24
+          },
+          "all": {
+            "trades": 267,
+            "net": -339.2,
+            "expectancy": -1.27041,
+            "pf": 0.57126,
+            "drawdown": 352.0,
+            "without_top5": -421.04,
+            "control_uplift": 181.32
+          }
+        }
+      },
+      "gates": {
+        "sample": true,
+        "positive": false,
+        "profit_factor": false,
+        "stress_excluding_top5": false
+      },
+      "advances": false,
+      "challenge": {
+        "base": {
+          "30": {
+            "starts": 81,
+            "outcomes": {
+              "inactivity": 45,
+              "unfinished": 36
+            },
+            "max_booked_pnl": 0.0,
+            "median_booked_pnl": -65.92
+          },
+          "60": {
+            "starts": 81,
+            "outcomes": {
+              "unfinished": 81
+            },
+            "max_booked_pnl": -71.36,
+            "median_booked_pnl": -106.72
+          }
+        },
+        "stress": {
+          "30": {
+            "starts": 81,
+            "outcomes": {
+              "inactivity": 45,
+              "unfinished": 36
+            },
+            "max_booked_pnl": 0.0,
+            "median_booked_pnl": -90.08
+          },
+          "60": {
+            "starts": 81,
+            "outcomes": {
+              "unfinished": 81
+            },
+            "max_booked_pnl": -151.6,
+            "median_booked_pnl": -190.48
+          }
+        }
+      }
+    }
+  },
+  "hashes": {
+    "run.py": "c0bb0e3fb8c59bb720dca1488c71753eaa074eccbf4094fa62af7b6b639c6baa",
+    "screen.py": "de416b79f8350a0c1fec639109a03dfb559f6390914843ed76198e3ce5e0b41d",
+    "stellar-news.csv": "106ba954803d9bf6ca24dac65368155946ec22571e955fe42d5866e0a7e8607f",
+    "PROTOCOL.md": "e7b5a02305459d30f528efca8590fc2c894efe4db258567d0844db1049ac1302"
+  }
+}

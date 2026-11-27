@@ -1,0 +1,77 @@
+Preflight 200/961 cash opens
+Preflight 400/961 cash opens
+Preflight 600/961 cash opens
+Preflight 800/961 cash opens
+{
+  "hashes": {
+    "preflight.csv": "61da5e3acef2484aea9dae3c6871fe780a6a12e578073fe028b939eac36fd0e4",
+    "frozen-matches.csv": "87f531cf99e76de323327b9a9256027df08883f85f811b9ce9024d520d702d56"
+  },
+  "calendar_dates": 961,
+  "fx_endpoint_dates": 955,
+  "index_endpoint_dates": 911,
+  "both_endpoint_dates": 907,
+  "overall_coverage": 0.9438085327783559,
+  "coverage_by_year": {
+    "2023": {
+      "dates": 250,
+      "both_endpoints": 248,
+      "rate": 0.992
+    },
+    "2024": {
+      "dates": 252,
+      "both_endpoints": 244,
+      "rate": 0.9682539682539683
+    },
+    "2025": {
+      "dates": 250,
+      "both_endpoints": 208,
+      "rate": 0.832
+    },
+    "2026": {
+      "dates": 209,
+      "both_endpoints": 207,
+      "rate": 0.9904306220095693
+    }
+  },
+  "maximum_start_skew_ms": 9025,
+  "maximum_end_skew_ms": 9884,
+  "scenarios": {
+    "baseline": {
+      "event_entries": 171,
+      "control_entries": 235,
+      "pairs": 114,
+      "match_rate": 0.6666666666666666,
+      "annualized_event_entries": 44.64365082201572,
+      "status_counts": {
+        "eligible": 406,
+        "eur_move_below_two": 268,
+        "high_impact_news": 107,
+        "opposing_index": 125,
+        "insufficient_endpoints": 54,
+        "entry_quote_missing": 1
+      }
+    },
+    "stress": {
+      "event_entries": 163,
+      "control_entries": 230,
+      "pairs": 112,
+      "match_rate": 0.6871165644171779,
+      "annualized_event_entries": 42.55505897069335,
+      "status_counts": {
+        "eligible": 393,
+        "eur_move_below_two": 268,
+        "high_impact_news": 107,
+        "opposing_index": 125,
+        "insufficient_endpoints": 54,
+        "entry_quote_missing": 14
+      }
+    }
+  },
+  "gates": {
+    "coverage_90_percent_overall_and_85_each_year": false,
+    "stress_at_least_50_events_per_year": false,
+    "both_match_rates_at_least_60_percent": true
+  },
+  "open_outcome_windows": false
+}

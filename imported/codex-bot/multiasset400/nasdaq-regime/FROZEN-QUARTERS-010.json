@@ -1,0 +1,230 @@
+{
+  "lot": "0.10",
+  "quarters": [
+    {
+      "year": 2015,
+      "provenance": "Fresh to router",
+      "fills": 9,
+      "net": -172.43,
+      "marked_drawdown": 213.42,
+      "closed_drawdown": 192.25,
+      "maximum_gap": 22,
+      "expiry": null,
+      "peak": 0.0,
+      "quotes_with_no_route": 7,
+      "source": "quiet-gap\\Q4-2015.json",
+      "source_sha256": "8114c2055da010ac06ba9a57bf05c67c046e3accd2aaa708b7a4ca225dccdba1",
+      "wins_removed_in_quarter": 2,
+      "net_without_quarter_top_five": -242.27,
+      "net_without_global_top_five": -172.43
+    },
+    {
+      "year": 2016,
+      "provenance": "Fresh to router",
+      "fills": 6,
+      "net": 144.41,
+      "marked_drawdown": 129.6,
+      "closed_drawdown": 129.6,
+      "maximum_gap": 31,
+      "expiry": "2016-12-11",
+      "peak": 274.02,
+      "quotes_with_no_route": 0,
+      "source": "nasdaq-regime\\Q4-2016.json",
+      "source_sha256": "ff71f7781f5cb27c45f12b746e70eadff475834208ba16f72a1d574e4763b9da",
+      "wins_removed_in_quarter": 3,
+      "net_without_quarter_top_five": -129.61,
+      "net_without_global_top_five": 144.41
+    },
+    {
+      "year": 2017,
+      "provenance": "Fresh to router",
+      "fills": 6,
+      "net": 12.35,
+      "marked_drawdown": 70.94,
+      "closed_drawdown": 55.68,
+      "maximum_gap": 32,
+      "expiry": "2017-11-25",
+      "peak": 51.61,
+      "quotes_with_no_route": 0,
+      "source": "quiet-gap\\Q4-2017.json",
+      "source_sha256": "4a8eee516e064172079a76d5a908b89a15983f8a8ff985757c6245da98f9365e",
+      "wins_removed_in_quarter": 3,
+      "net_without_quarter_top_five": -96.75,
+      "net_without_global_top_five": -80.34
+    },
+    {
+      "year": 2018,
+      "provenance": "Fresh to router",
+      "fills": 16,
+      "net": 117.04,
+      "marked_drawdown": 251.99,
+      "closed_drawdown": 216.24,
+      "maximum_gap": 16,
+      "expiry": null,
+      "peak": 242.19,
+      "quotes_with_no_route": 0,
+      "source": "nasdaq-regime\\Q4-2018.json",
+      "source_sha256": "1a3322bad53baba4b9457e53cd99b5a8f4da1735cd0d9b9ee575a720d62af304",
+      "wins_removed_in_quarter": 5,
+      "net_without_quarter_top_five": -346.97,
+      "net_without_global_top_five": -164.4
+    },
+    {
+      "year": 2019,
+      "provenance": "Development diagnostic",
+      "fills": 11,
+      "net": -123.69,
+      "marked_drawdown": 246.7,
+      "closed_drawdown": 212.19,
+      "maximum_gap": 27,
+      "expiry": null,
+      "peak": 0.0,
+      "quotes_with_no_route": 0,
+      "source": "nasdaq-regime\\Q4-2019.json",
+      "source_sha256": "107115e88cc741365226c84374f6bd16e55ca1359fa0f50a18a1b45d5af79335",
+      "wins_removed_in_quarter": 3,
+      "net_without_quarter_top_five": -325.85,
+      "net_without_global_top_five": -123.69
+    },
+    {
+      "year": 2020,
+      "provenance": "Development diagnostic, partial",
+      "fills": 7,
+      "net": 353.82,
+      "marked_drawdown": 69.42,
+      "closed_drawdown": 41.86,
+      "maximum_gap": 38,
+      "expiry": "2020-12-23",
+      "peak": 353.82,
+      "quotes_with_no_route": 21,
+      "source": "nasdaq-regime\\Q4-2020.json",
+      "source_sha256": "e338f5103bc460eace202f1809994e3f8f62434a926ba0399a2c4810e3616a48",
+      "wins_removed_in_quarter": 5,
+      "net_without_quarter_top_five": -81.87,
+      "net_without_global_top_five": 260.72
+    }
+  ],
+  "global_top_five": [
+    {
+      "year": 2018,
+      "index": 7,
+      "date": "2018-11-07",
+      "leg": "drive",
+      "pnl": 95.2256
+    },
+    {
+      "year": 2018,
+      "index": 0,
+      "date": "2018-10-15",
+      "leg": "drive",
+      "pnl": 93.1095
+    },
+    {
+      "year": 2018,
+      "index": 5,
+      "date": "2018-10-30",
+      "leg": "drive",
+      "pnl": 93.1036
+    },
+    {
+      "year": 2020,
+      "index": 3,
+      "date": "2020-10-29",
+      "leg": "drive",
+      "pnl": 93.1015
+    },
+    {
+      "year": 2017,
+      "index": 1,
+      "date": "2017-10-10",
+      "leg": "fade",
+      "pnl": 92.6915
+    }
+  ],
+  "aggregates": {
+    "all": {
+      "fills": 55,
+      "net": 331.5,
+      "net_without_top_five": -135.73,
+      "removed": [
+        {
+          "year": 2018,
+          "index": 7,
+          "date": "2018-11-07",
+          "leg": "drive",
+          "pnl": 95.2256
+        },
+        {
+          "year": 2018,
+          "index": 0,
+          "date": "2018-10-15",
+          "leg": "drive",
+          "pnl": 93.1095
+        },
+        {
+          "year": 2018,
+          "index": 5,
+          "date": "2018-10-30",
+          "leg": "drive",
+          "pnl": 93.1036
+        },
+        {
+          "year": 2020,
+          "index": 3,
+          "date": "2020-10-29",
+          "leg": "drive",
+          "pnl": 93.1015
+        },
+        {
+          "year": 2017,
+          "index": 1,
+          "date": "2017-10-10",
+          "leg": "fade",
+          "pnl": 92.6915
+        }
+      ]
+    },
+    "fresh": {
+      "fills": 37,
+      "net": 101.37,
+      "net_without_top_five": -364.28,
+      "removed": [
+        {
+          "year": 2018,
+          "index": 7,
+          "date": "2018-11-07",
+          "leg": "drive",
+          "pnl": 95.2256
+        },
+        {
+          "year": 2018,
+          "index": 0,
+          "date": "2018-10-15",
+          "leg": "drive",
+          "pnl": 93.1095
+        },
+        {
+          "year": 2018,
+          "index": 5,
+          "date": "2018-10-30",
+          "leg": "drive",
+          "pnl": 93.1036
+        },
+        {
+          "year": 2017,
+          "index": 1,
+          "date": "2017-10-10",
+          "leg": "fade",
+          "pnl": 92.6915
+        },
+        {
+          "year": 2016,
+          "index": 1,
+          "date": "2016-10-06",
+          "leg": "fade",
+          "pnl": 91.52
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1837 @@
+{
+  "window": {
+    "start": "2025-01-01",
+    "end_exclusive": "2026-11-01"
+  },
+  "classification": "development",
+  "candidate_audit_directory": "ipc",
+  "comparisons": {
+    "v1": {
+      "baseline": {
+        "trades": 250,
+        "net_usd": -596.16,
+        "expectancy_usd": -2.3846,
+        "profit_factor": 0.6132,
+        "win_rate": 0.332,
+        "intraday_drawdown_usd": 616.05,
+        "consecutive_losses": 8,
+        "top_five_gross_win_fraction": 0.1068,
+        "net_without_top_five_usd": -697.11,
+        "years": {
+          "2025": {
+            "trades": 153,
+            "net_usd": -409.97,
+            "expectancy_usd": -2.6795,
+            "profit_factor": 0.5812,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 422.49,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.1733,
+            "net_without_top_five_usd": -508.54
+          },
+          "2026": {
+            "trades": 97,
+            "net_usd": -186.19,
+            "expectancy_usd": -1.9195,
+            "profit_factor": 0.6691,
+            "win_rate": 0.3299,
+            "intraday_drawdown_usd": 200.71,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.2586,
+            "net_without_top_five_usd": -283.52
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 33,
+            "net_usd": -88.76,
+            "expectancy_usd": -2.6897,
+            "profit_factor": 0.5772,
+            "win_rate": 0.3636,
+            "intraday_drawdown_usd": 119.78,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.7373,
+            "net_without_top_five_usd": -178.09
+          },
+          "2025-Q2": {
+            "trades": 41,
+            "net_usd": -142.81,
+            "expectancy_usd": -3.4832,
+            "profit_factor": 0.5376,
+            "win_rate": 0.2439,
+            "intraday_drawdown_usd": 194.25,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.5937,
+            "net_without_top_five_usd": -241.38
+          },
+          "2025-Q3": {
+            "trades": 45,
+            "net_usd": -22.76,
+            "expectancy_usd": -0.5058,
+            "profit_factor": 0.8938,
+            "win_rate": 0.4667,
+            "intraday_drawdown_usd": 90.77,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.4535,
+            "net_without_top_five_usd": -109.6
+          },
+          "2025-Q4": {
+            "trades": 34,
+            "net_usd": -155.64,
+            "expectancy_usd": -4.5776,
+            "profit_factor": 0.3669,
+            "win_rate": 0.2353,
+            "intraday_drawdown_usd": 155.64,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.858,
+            "net_without_top_five_usd": -233.01
+          },
+          "2026-Q1": {
+            "trades": 37,
+            "net_usd": -83.58,
+            "expectancy_usd": -2.2589,
+            "profit_factor": 0.635,
+            "win_rate": 0.2973,
+            "intraday_drawdown_usd": 96.66,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.6467,
+            "net_without_top_five_usd": -177.61
+          },
+          "2026-Q2": {
+            "trades": 32,
+            "net_usd": -86.83,
+            "expectancy_usd": -2.7134,
+            "profit_factor": 0.5534,
+            "win_rate": 0.25,
+            "intraday_drawdown_usd": 115.68,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.8346,
+            "net_without_top_five_usd": -176.63
+          },
+          "2026-Q3": {
+            "trades": 15,
+            "net_usd": 13.37,
+            "expectancy_usd": 0.8913,
+            "profit_factor": 1.2298,
+            "win_rate": 0.5333,
+            "intraday_drawdown_usd": 57.88,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.8977,
+            "net_without_top_five_usd": -50.86
+          },
+          "2026-Q4": {
+            "trades": 13,
+            "net_usd": -29.15,
+            "expectancy_usd": -2.2423,
+            "profit_factor": 0.6402,
+            "win_rate": 0.3846,
+            "intraday_drawdown_usd": 68.99,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -81.02
+          }
+        },
+        "directions": {
+          "long": {
+            "trades": 130,
+            "net_usd": -405.41,
+            "expectancy_usd": -3.1185,
+            "profit_factor": 0.514,
+            "win_rate": 0.3077,
+            "intraday_drawdown_usd": 409.49,
+            "consecutive_losses": 9,
+            "top_five_gross_win_fraction": 0.2208,
+            "net_without_top_five_usd": -500.08
+          },
+          "short": {
+            "trades": 120,
+            "net_usd": -190.75,
+            "expectancy_usd": -1.5896,
+            "profit_factor": 0.7303,
+            "win_rate": 0.3583,
+            "intraday_drawdown_usd": 243.8,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.195,
+            "net_without_top_five_usd": -291.43
+          }
+        },
+        "exits": {
+          "stop": 119,
+          "target": 36,
+          "ea_exit": 95
+        },
+        "exit_breakdown": {
+          "stop": {
+            "trades": 119,
+            "net_usd": -1360.8,
+            "expectancy_usd": -11.4353,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 1364.16,
+            "consecutive_losses": 119,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -1360.8
+          },
+          "target": {
+            "trades": 36,
+            "net_usd": 651.39,
+            "expectancy_usd": 18.0942,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 21.63,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.155,
+            "net_without_top_five_usd": 550.44
+          },
+          "ea_exit": {
+            "trades": 95,
+            "net_usd": 113.25,
+            "expectancy_usd": 1.1921,
+            "profit_factor": 1.627,
+            "win_rate": 0.4947,
+            "intraday_drawdown_usd": 42.12,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.2534,
+            "net_without_top_five_usd": 38.77
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": -237.06,
+        "audit_counts": {
+          "order": 250,
+          "closed": 250,
+          "skip": 884,
+          "exit_request": 95
+        },
+        "skip_reasons": {
+          "stop_distance": 70,
+          "opening_range": 814
+        },
+        "disruptions": null
+      },
+      "stress": {
+        "trades": 194,
+        "net_usd": -696.415,
+        "expectancy_usd": -3.5898,
+        "profit_factor": 0.4469,
+        "win_rate": 0.2887,
+        "intraday_drawdown_usd": 698.935,
+        "consecutive_losses": 9,
+        "top_five_gross_win_fraction": 0.1516,
+        "net_without_top_five_usd": -781.715,
+        "years": {
+          "2025": {
+            "trades": 97,
+            "net_usd": -430.9,
+            "expectancy_usd": -4.4423,
+            "profit_factor": 0.3594,
+            "win_rate": 0.268,
+            "intraday_drawdown_usd": 433.42,
+            "consecutive_losses": 9,
+            "top_five_gross_win_fraction": 0.3331,
+            "net_without_top_five_usd": -511.445
+          },
+          "2026": {
+            "trades": 97,
+            "net_usd": -265.515,
+            "expectancy_usd": -2.7373,
+            "profit_factor": 0.5472,
+            "win_rate": 0.3093,
+            "intraday_drawdown_usd": 270.865,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.259,
+            "net_without_top_five_usd": -348.595
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 30,
+            "net_usd": -106.85,
+            "expectancy_usd": -3.5617,
+            "profit_factor": 0.4434,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 128.36,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.8087,
+            "net_without_top_five_usd": -175.68
+          },
+          "2025-Q2": {
+            "trades": 15,
+            "net_usd": -118.18,
+            "expectancy_usd": -7.8787,
+            "profit_factor": 0.1048,
+            "win_rate": 0.1333,
+            "intraday_drawdown_usd": 118.18,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -132.01
+          },
+          "2025-Q3": {
+            "trades": 18,
+            "net_usd": -28.4,
+            "expectancy_usd": -1.5778,
+            "profit_factor": 0.713,
+            "win_rate": 0.3889,
+            "intraday_drawdown_usd": 67.585,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 0.9243,
+            "net_without_top_five_usd": -93.62
+          },
+          "2025-Q4": {
+            "trades": 34,
+            "net_usd": -177.47,
+            "expectancy_usd": -5.2197,
+            "profit_factor": 0.2894,
+            "win_rate": 0.2059,
+            "intraday_drawdown_usd": 177.47,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.8741,
+            "net_without_top_five_usd": -240.64
+          },
+          "2026-Q1": {
+            "trades": 37,
+            "net_usd": -104.305,
+            "expectancy_usd": -2.8191,
+            "profit_factor": 0.5565,
+            "win_rate": 0.2973,
+            "intraday_drawdown_usd": 120.29,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.619,
+            "net_without_top_five_usd": -185.32
+          },
+          "2026-Q2": {
+            "trades": 32,
+            "net_usd": -117.255,
+            "expectancy_usd": -3.6642,
+            "profit_factor": 0.4324,
+            "win_rate": 0.25,
+            "intraday_drawdown_usd": 139.16,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.8679,
+            "net_without_top_five_usd": -194.765
+          },
+          "2026-Q3": {
+            "trades": 15,
+            "net_usd": -4.975,
+            "expectancy_usd": -0.3317,
+            "profit_factor": 0.919,
+            "win_rate": 0.4667,
+            "intraday_drawdown_usd": 63.54,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.9131,
+            "net_without_top_five_usd": -56.485
+          },
+          "2026-Q4": {
+            "trades": 13,
+            "net_usd": -38.98,
+            "expectancy_usd": -2.9985,
+            "profit_factor": 0.5315,
+            "win_rate": 0.3077,
+            "intraday_drawdown_usd": 71.43,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -83.2
+          }
+        },
+        "directions": {
+          "long": {
+            "trades": 97,
+            "net_usd": -378.85,
+            "expectancy_usd": -3.9057,
+            "profit_factor": 0.3968,
+            "win_rate": 0.2887,
+            "intraday_drawdown_usd": 381.37,
+            "consecutive_losses": 9,
+            "top_five_gross_win_fraction": 0.3233,
+            "net_without_top_five_usd": -459.43
+          },
+          "short": {
+            "trades": 97,
+            "net_usd": -317.565,
+            "expectancy_usd": -3.2739,
+            "profit_factor": 0.4967,
+            "win_rate": 0.2887,
+            "intraday_drawdown_usd": 355.27,
+            "consecutive_losses": 12,
+            "top_five_gross_win_fraction": 0.2686,
+            "net_without_top_five_usd": -401.725
+          }
+        },
+        "exits": {
+          "stop": 93,
+          "target": 27,
+          "ea_exit": 74
+        },
+        "exit_breakdown": {
+          "stop": {
+            "trades": 93,
+            "net_usd": -1075.28,
+            "expectancy_usd": -11.5622,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 1077.8,
+            "consecutive_losses": 93,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -1075.28
+          },
+          "target": {
+            "trades": 27,
+            "net_usd": 409.27,
+            "expectancy_usd": 15.1581,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 18.48,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.2084,
+            "net_without_top_five_usd": 323.97
+          },
+          "ea_exit": {
+            "trades": 74,
+            "net_usd": -30.405,
+            "expectancy_usd": -0.4109,
+            "profit_factor": 0.8345,
+            "win_rate": 0.3919,
+            "intraday_drawdown_usd": 83.46,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.3637,
+            "net_without_top_five_usd": -86.17
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": -231.29,
+        "audit_counts": {
+          "order": 194,
+          "closed": 194,
+          "skip": 879,
+          "exit_request": 74
+        },
+        "skip_reasons": {
+          "stop_distance": 65,
+          "opening_range": 814
+        },
+        "disruptions": null
+      },
+      "stress_missed_fills": {
+        "trades": 182,
+        "net_usd": -623.535,
+        "expectancy_usd": -3.426,
+        "profit_factor": 0.4656,
+        "win_rate": 0.3022,
+        "intraday_drawdown_usd": 626.055,
+        "consecutive_losses": 9,
+        "top_five_gross_win_fraction": 0.157,
+        "net_without_top_five_usd": -708.835,
+        "years": {
+          "2025": {
+            "trades": 90,
+            "net_usd": -370.5,
+            "expectancy_usd": -4.1167,
+            "profit_factor": 0.3907,
+            "win_rate": 0.2889,
+            "intraday_drawdown_usd": 373.02,
+            "consecutive_losses": 9,
+            "top_five_gross_win_fraction": 0.339,
+            "net_without_top_five_usd": -451.045
+          },
+          "2026": {
+            "trades": 92,
+            "net_usd": -253.035,
+            "expectancy_usd": -2.7504,
+            "profit_factor": 0.547,
+            "win_rate": 0.3152,
+            "intraday_drawdown_usd": 258.385,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.2719,
+            "net_without_top_five_usd": -336.115
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 28,
+            "net_usd": -91.85,
+            "expectancy_usd": -3.2804,
+            "profit_factor": 0.481,
+            "win_rate": 0.3571,
+            "intraday_drawdown_usd": 113.36,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.8087,
+            "net_without_top_five_usd": -160.68
+          },
+          "2025-Q2": {
+            "trades": 14,
+            "net_usd": -106.1,
+            "expectancy_usd": -7.5786,
+            "profit_factor": 0.1153,
+            "win_rate": 0.1429,
+            "intraday_drawdown_usd": 106.1,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -119.93
+          },
+          "2025-Q3": {
+            "trades": 16,
+            "net_usd": -6.0,
+            "expectancy_usd": -0.375,
+            "profit_factor": 0.9216,
+            "win_rate": 0.4375,
+            "intraday_drawdown_usd": 56.21,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 0.9243,
+            "net_without_top_five_usd": -71.22
+          },
+          "2025-Q4": {
+            "trades": 32,
+            "net_usd": -166.55,
+            "expectancy_usd": -5.2047,
+            "profit_factor": 0.2901,
+            "win_rate": 0.2188,
+            "intraday_drawdown_usd": 166.55,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.8663,
+            "net_without_top_five_usd": -225.52
+          },
+          "2026-Q1": {
+            "trades": 34,
+            "net_usd": -72.965,
+            "expectancy_usd": -2.146,
+            "profit_factor": 0.6421,
+            "win_rate": 0.3235,
+            "intraday_drawdown_usd": 88.95,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 0.619,
+            "net_without_top_five_usd": -153.98
+          },
+          "2026-Q2": {
+            "trades": 31,
+            "net_usd": -136.395,
+            "expectancy_usd": -4.3998,
+            "profit_factor": 0.3519,
+            "win_rate": 0.2258,
+            "intraday_drawdown_usd": 145.94,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.9179,
+            "net_without_top_five_usd": -204.385
+          },
+          "2026-Q3": {
+            "trades": 15,
+            "net_usd": -4.975,
+            "expectancy_usd": -0.3317,
+            "profit_factor": 0.919,
+            "win_rate": 0.4667,
+            "intraday_drawdown_usd": 63.54,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.9131,
+            "net_without_top_five_usd": -56.485
+          },
+          "2026-Q4": {
+            "trades": 12,
+            "net_usd": -38.7,
+            "expectancy_usd": -3.225,
+            "profit_factor": 0.5333,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 71.15,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -82.92
+          }
+        },
+        "directions": {
+          "long": {
+            "trades": 90,
+            "net_usd": -351.275,
+            "expectancy_usd": -3.9031,
+            "profit_factor": 0.3955,
+            "win_rate": 0.3,
+            "intraday_drawdown_usd": 353.795,
+            "consecutive_losses": 9,
+            "top_five_gross_win_fraction": 0.3493,
+            "net_without_top_five_usd": -431.555
+          },
+          "short": {
+            "trades": 92,
+            "net_usd": -272.26,
+            "expectancy_usd": -2.9593,
+            "profit_factor": 0.5351,
+            "win_rate": 0.3043,
+            "intraday_drawdown_usd": 309.965,
+            "consecutive_losses": 10,
+            "top_five_gross_win_fraction": 0.2686,
+            "net_without_top_five_usd": -356.42
+          }
+        },
+        "exits": {
+          "stop": 86,
+          "target": 26,
+          "ea_exit": 70
+        },
+        "exit_breakdown": {
+          "stop": {
+            "trades": 86,
+            "net_usd": -995.315,
+            "expectancy_usd": -11.5734,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 997.835,
+            "consecutive_losses": 86,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -995.315
+          },
+          "target": {
+            "trades": 26,
+            "net_usd": 389.83,
+            "expectancy_usd": 14.9935,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 18.48,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.2188,
+            "net_without_top_five_usd": 304.53
+          },
+          "ea_exit": {
+            "trades": 70,
+            "net_usd": -18.05,
+            "expectancy_usd": -0.2579,
+            "profit_factor": 0.8947,
+            "win_rate": 0.4143,
+            "intraday_drawdown_usd": 74.655,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.3637,
+            "net_without_top_five_usd": -73.815
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": -178.15,
+        "audit_counts": {
+          "order": 194,
+          "closed": 194,
+          "skip": 879,
+          "exit_request": 74
+        },
+        "skip_reasons": {
+          "stop_distance": 65,
+          "opening_range": 814
+        },
+        "disruptions": {
+          "missed_entries": 12,
+          "gap_or_delayed_exits": 3
+        }
+      },
+      "verdict": "reject"
+    },
+    "pullback": {
+      "baseline": {
+        "trades": 80,
+        "net_usd": -93.87,
+        "expectancy_usd": -1.1734,
+        "profit_factor": 0.7742,
+        "win_rate": 0.3875,
+        "intraday_drawdown_usd": 140.64,
+        "consecutive_losses": 7,
+        "top_five_gross_win_fraction": 0.3065,
+        "net_without_top_five_usd": -192.49,
+        "years": {
+          "2025": {
+            "trades": 50,
+            "net_usd": -94.94,
+            "expectancy_usd": -1.8988,
+            "profit_factor": 0.6851,
+            "win_rate": 0.38,
+            "intraday_drawdown_usd": 140.64,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 0.4707,
+            "net_without_top_five_usd": -192.15
+          },
+          "2026": {
+            "trades": 30,
+            "net_usd": 1.07,
+            "expectancy_usd": 0.0357,
+            "profit_factor": 1.0094,
+            "win_rate": 0.4,
+            "intraday_drawdown_usd": 47.63,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.672,
+            "net_without_top_five_usd": -76.38
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 14,
+            "net_usd": -1.71,
+            "expectancy_usd": -0.1221,
+            "profit_factor": 0.9773,
+            "win_rate": 0.5,
+            "intraday_drawdown_usd": 62.86,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 0.9687,
+            "net_without_top_five_usd": -72.93
+          },
+          "2025-Q2": {
+            "trades": 12,
+            "net_usd": -36.65,
+            "expectancy_usd": -3.0542,
+            "profit_factor": 0.5355,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 65.34,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -78.9
+          },
+          "2025-Q3": {
+            "trades": 13,
+            "net_usd": -24.67,
+            "expectancy_usd": -1.8977,
+            "profit_factor": 0.6538,
+            "win_rate": 0.3846,
+            "intraday_drawdown_usd": 80.72,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -71.26
+          },
+          "2025-Q4": {
+            "trades": 11,
+            "net_usd": -31.91,
+            "expectancy_usd": -2.9009,
+            "profit_factor": 0.5805,
+            "win_rate": 0.2727,
+            "intraday_drawdown_usd": 42.26,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -76.06
+          },
+          "2026-Q1": {
+            "trades": 6,
+            "net_usd": 36.83,
+            "expectancy_usd": 6.1383,
+            "profit_factor": 12.1606,
+            "win_rate": 0.8333,
+            "intraday_drawdown_usd": 12.24,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -3.3
+          },
+          "2026-Q2": {
+            "trades": 15,
+            "net_usd": -6.63,
+            "expectancy_usd": -0.442,
+            "profit_factor": 0.893,
+            "win_rate": 0.4,
+            "intraday_drawdown_usd": 47.63,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.993,
+            "net_without_top_five_usd": -61.56
+          },
+          "2026-Q3": {
+            "trades": 7,
+            "net_usd": -13.77,
+            "expectancy_usd": -1.9671,
+            "profit_factor": 0.5898,
+            "win_rate": 0.1429,
+            "intraday_drawdown_usd": 28.91,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -33.57
+          },
+          "2026-Q4": {
+            "trades": 2,
+            "net_usd": -15.36,
+            "expectancy_usd": -7.68,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 29.1,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -15.36
+          }
+        },
+        "directions": {
+          "short": {
+            "trades": 39,
+            "net_usd": 7.26,
+            "expectancy_usd": 0.1862,
+            "profit_factor": 1.0445,
+            "win_rate": 0.4872,
+            "intraday_drawdown_usd": 103.37,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.5448,
+            "net_without_top_five_usd": -85.55
+          },
+          "long": {
+            "trades": 41,
+            "net_usd": -101.13,
+            "expectancy_usd": -2.4666,
+            "profit_factor": 0.5995,
+            "win_rate": 0.2927,
+            "intraday_drawdown_usd": 144.94,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.6278,
+            "net_without_top_five_usd": -196.18
+          }
+        },
+        "exits": {
+          "target": 11,
+          "stop": 28,
+          "ea_exit": 41
+        },
+        "exit_breakdown": {
+          "target": {
+            "trades": 11,
+            "net_usd": 204.36,
+            "expectancy_usd": 18.5782,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 15.48,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.4826,
+            "net_without_top_five_usd": 105.74
+          },
+          "stop": {
+            "trades": 28,
+            "net_usd": -325.66,
+            "expectancy_usd": -11.6307,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 335.74,
+            "consecutive_losses": 28,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -325.66
+          },
+          "ea_exit": {
+            "trades": 41,
+            "net_usd": 27.43,
+            "expectancy_usd": 0.669,
+            "profit_factor": 1.3049,
+            "win_rate": 0.4878,
+            "intraday_drawdown_usd": 38.7,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.4676,
+            "net_without_top_five_usd": -27.47
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": 9.31,
+        "audit_counts": {
+          "signal": 85,
+          "order": 80,
+          "closed": 80,
+          "exit_request": 41,
+          "skip": 5
+        },
+        "skip_reasons": {
+          "stop_distance": 5
+        },
+        "disruptions": null
+      },
+      "stress": {
+        "trades": 60,
+        "net_usd": -73.44,
+        "expectancy_usd": -1.224,
+        "profit_factor": 0.7527,
+        "win_rate": 0.3667,
+        "intraday_drawdown_usd": 96.12,
+        "consecutive_losses": 7,
+        "top_five_gross_win_fraction": 0.3875,
+        "net_without_top_five_usd": -160.055,
+        "years": {
+          "2025": {
+            "trades": 30,
+            "net_usd": -46.69,
+            "expectancy_usd": -1.5563,
+            "profit_factor": 0.7313,
+            "win_rate": 0.3667,
+            "intraday_drawdown_usd": 69.37,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.641,
+            "net_without_top_five_usd": -128.165
+          },
+          "2026": {
+            "trades": 30,
+            "net_usd": -26.75,
+            "expectancy_usd": -0.8917,
+            "profit_factor": 0.7828,
+            "win_rate": 0.3667,
+            "intraday_drawdown_usd": 61.13,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.6971,
+            "net_without_top_five_usd": -93.95
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 12,
+            "net_usd": -32.915,
+            "expectancy_usd": -2.7429,
+            "profit_factor": 0.5549,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 55.595,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -73.945
+          },
+          "2025-Q2": {
+            "trades": 3,
+            "net_usd": 1.14,
+            "expectancy_usd": 0.38,
+            "profit_factor": 1.0638,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 26.17,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -17.88
+          },
+          "2025-Q3": {
+            "trades": 4,
+            "net_usd": 27.235,
+            "expectancy_usd": 6.8087,
+            "profit_factor": 9.0103,
+            "win_rate": 0.75,
+            "intraday_drawdown_usd": 19.22,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -3.4
+          },
+          "2025-Q4": {
+            "trades": 11,
+            "net_usd": -42.15,
+            "expectancy_usd": -3.8318,
+            "profit_factor": 0.4635,
+            "win_rate": 0.2727,
+            "intraday_drawdown_usd": 51.555,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -78.565
+          },
+          "2026-Q1": {
+            "trades": 6,
+            "net_usd": 30.06,
+            "expectancy_usd": 5.01,
+            "profit_factor": 10.0406,
+            "win_rate": 0.8333,
+            "intraday_drawdown_usd": 10.775,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -3.325
+          },
+          "2026-Q2": {
+            "trades": 15,
+            "net_usd": -20.965,
+            "expectancy_usd": -1.3977,
+            "profit_factor": 0.688,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 48.92,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -67.185
+          },
+          "2026-Q3": {
+            "trades": 7,
+            "net_usd": -20.185,
+            "expectancy_usd": -2.8836,
+            "profit_factor": 0.4542,
+            "win_rate": 0.1429,
+            "intraday_drawdown_usd": 31.605,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -36.985
+          },
+          "2026-Q4": {
+            "trades": 2,
+            "net_usd": -15.66,
+            "expectancy_usd": -7.83,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 28.8,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -15.66
+          }
+        },
+        "directions": {
+          "short": {
+            "trades": 28,
+            "net_usd": 34.765,
+            "expectancy_usd": 1.2416,
+            "profit_factor": 1.3945,
+            "win_rate": 0.5,
+            "intraday_drawdown_usd": 53.035,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.6268,
+            "net_without_top_five_usd": -42.265
+          },
+          "long": {
+            "trades": 32,
+            "net_usd": -108.205,
+            "expectancy_usd": -3.3814,
+            "profit_factor": 0.4818,
+            "win_rate": 0.25,
+            "intraday_drawdown_usd": 136.25,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.7963,
+            "net_without_top_five_usd": -188.325
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 19,
+          "ea_exit": 31
+        },
+        "exit_breakdown": {
+          "target": {
+            "trades": 10,
+            "net_usd": 157.15,
+            "expectancy_usd": 15.715,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 15.345,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.5512,
+            "net_without_top_five_usd": 70.535
+          },
+          "stop": {
+            "trades": 19,
+            "net_usd": -219.775,
+            "expectancy_usd": -11.5671,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 227.575,
+            "consecutive_losses": 19,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -219.775
+          },
+          "ea_exit": {
+            "trades": 31,
+            "net_usd": -10.815,
+            "expectancy_usd": -0.3489,
+            "profit_factor": 0.8599,
+            "win_rate": 0.3871,
+            "intraday_drawdown_usd": 50.885,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.6024,
+            "net_without_top_five_usd": -50.785
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": 57.56,
+        "audit_counts": {
+          "signal": 88,
+          "order": 60,
+          "closed": 60,
+          "exit_request": 31,
+          "skip": 3
+        },
+        "skip_reasons": {
+          "stop_distance": 3
+        },
+        "disruptions": null
+      },
+      "stress_missed_fills": {
+        "trades": 55,
+        "net_usd": -27.04,
+        "expectancy_usd": -0.4916,
+        "profit_factor": 0.8906,
+        "win_rate": 0.4,
+        "intraday_drawdown_usd": 63.115,
+        "consecutive_losses": 5,
+        "top_five_gross_win_fraction": 0.3887,
+        "net_without_top_five_usd": -112.64,
+        "years": {
+          "2025": {
+            "trades": 28,
+            "net_usd": -33.89,
+            "expectancy_usd": -1.2104,
+            "profit_factor": 0.7851,
+            "win_rate": 0.3929,
+            "intraday_drawdown_usd": 63.115,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.6475,
+            "net_without_top_five_usd": -114.045
+          },
+          "2026": {
+            "trades": 27,
+            "net_usd": 6.85,
+            "expectancy_usd": 0.2537,
+            "profit_factor": 1.0765,
+            "win_rate": 0.4074,
+            "intraday_drawdown_usd": 38.605,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.6971,
+            "net_without_top_five_usd": -60.35
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 12,
+            "net_usd": -32.915,
+            "expectancy_usd": -2.7429,
+            "profit_factor": 0.5549,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 55.595,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -73.945
+          },
+          "2025-Q2": {
+            "trades": 2,
+            "net_usd": 5.9,
+            "expectancy_usd": 2.95,
+            "profit_factor": 1.4497,
+            "win_rate": 0.5,
+            "intraday_drawdown_usd": 20.08,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -13.12
+          },
+          "2025-Q3": {
+            "trades": 4,
+            "net_usd": 27.235,
+            "expectancy_usd": 6.8087,
+            "profit_factor": 9.0103,
+            "win_rate": 0.75,
+            "intraday_drawdown_usd": 19.22,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -3.4
+          },
+          "2025-Q4": {
+            "trades": 10,
+            "net_usd": -34.11,
+            "expectancy_usd": -3.411,
+            "profit_factor": 0.4926,
+            "win_rate": 0.3,
+            "intraday_drawdown_usd": 43.515,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -67.225
+          },
+          "2026-Q1": {
+            "trades": 6,
+            "net_usd": 30.06,
+            "expectancy_usd": 5.01,
+            "profit_factor": 10.0406,
+            "win_rate": 0.8333,
+            "intraday_drawdown_usd": 10.775,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -3.325
+          },
+          "2026-Q2": {
+            "trades": 14,
+            "net_usd": -9.985,
+            "expectancy_usd": -0.7132,
+            "profit_factor": 0.8223,
+            "win_rate": 0.3571,
+            "intraday_drawdown_usd": 37.94,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -56.205
+          },
+          "2026-Q3": {
+            "trades": 6,
+            "net_usd": -9.265,
+            "expectancy_usd": -1.5442,
+            "profit_factor": 0.6445,
+            "win_rate": 0.1667,
+            "intraday_drawdown_usd": 30.225,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -26.065
+          },
+          "2026-Q4": {
+            "trades": 1,
+            "net_usd": -3.96,
+            "expectancy_usd": -3.96,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 20.88,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -3.96
+          }
+        },
+        "directions": {
+          "short": {
+            "trades": 28,
+            "net_usd": 31.465,
+            "expectancy_usd": 1.1237,
+            "profit_factor": 1.3571,
+            "win_rate": 0.5,
+            "intraday_drawdown_usd": 53.035,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.6165,
+            "net_without_top_five_usd": -42.265
+          },
+          "long": {
+            "trades": 27,
+            "net_usd": -58.505,
+            "expectancy_usd": -2.1669,
+            "profit_factor": 0.6323,
+            "win_rate": 0.2963,
+            "intraday_drawdown_usd": 109.17,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 0.7963,
+            "net_without_top_five_usd": -138.625
+          }
+        },
+        "exits": {
+          "target": 10,
+          "stop": 15,
+          "ea_exit": 30
+        },
+        "exit_breakdown": {
+          "target": {
+            "trades": 10,
+            "net_usd": 153.85,
+            "expectancy_usd": 15.385,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 18.645,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.5564,
+            "net_without_top_five_usd": 68.25
+          },
+          "stop": {
+            "trades": 15,
+            "net_usd": -174.835,
+            "expectancy_usd": -11.6557,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 182.635,
+            "consecutive_losses": 15,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -174.835
+          },
+          "ea_exit": {
+            "trades": 30,
+            "net_usd": -6.055,
+            "expectancy_usd": -0.2018,
+            "profit_factor": 0.9164,
+            "win_rate": 0.4,
+            "intraday_drawdown_usd": 50.885,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.6024,
+            "net_without_top_five_usd": -46.025
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": 95.99,
+        "audit_counts": {
+          "signal": 88,
+          "order": 60,
+          "closed": 60,
+          "exit_request": 31,
+          "skip": 3
+        },
+        "skip_reasons": {
+          "stop_distance": 3
+        },
+        "disruptions": {
+          "missed_entries": 5,
+          "gap_or_delayed_exits": 1
+        }
+      },
+      "verdict": "reject"
+    },
+    "reversal": {
+      "baseline": {
+        "trades": 96,
+        "net_usd": -331.16,
+        "expectancy_usd": -3.4496,
+        "profit_factor": 0.5293,
+        "win_rate": 0.3229,
+        "intraday_drawdown_usd": 341.27,
+        "consecutive_losses": 13,
+        "top_five_gross_win_fraction": 0.2567,
+        "net_without_top_five_usd": -426.76,
+        "years": {
+          "2025": {
+            "trades": 66,
+            "net_usd": -272.67,
+            "expectancy_usd": -4.1314,
+            "profit_factor": 0.4547,
+            "win_rate": 0.303,
+            "intraday_drawdown_usd": 283.84,
+            "consecutive_losses": 13,
+            "top_five_gross_win_fraction": 0.3948,
+            "net_without_top_five_usd": -362.45
+          },
+          "2026": {
+            "trades": 30,
+            "net_usd": -58.49,
+            "expectancy_usd": -1.9497,
+            "profit_factor": 0.7126,
+            "win_rate": 0.3667,
+            "intraday_drawdown_usd": 97.81,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.6361,
+            "net_without_top_five_usd": -150.75
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 17,
+            "net_usd": -25.73,
+            "expectancy_usd": -1.5135,
+            "profit_factor": 0.7503,
+            "win_rate": 0.4706,
+            "intraday_drawdown_usd": 60.45,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.8582,
+            "net_without_top_five_usd": -92.08
+          },
+          "2025-Q2": {
+            "trades": 20,
+            "net_usd": -120.83,
+            "expectancy_usd": -6.0415,
+            "profit_factor": 0.287,
+            "win_rate": 0.2,
+            "intraday_drawdown_usd": 128.35,
+            "consecutive_losses": 10,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -169.47
+          },
+          "2025-Q3": {
+            "trades": 15,
+            "net_usd": -50.9,
+            "expectancy_usd": -3.3933,
+            "profit_factor": 0.569,
+            "win_rate": 0.2667,
+            "intraday_drawdown_usd": 83.16,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -118.09
+          },
+          "2025-Q4": {
+            "trades": 14,
+            "net_usd": -75.21,
+            "expectancy_usd": -5.3721,
+            "profit_factor": 0.3129,
+            "win_rate": 0.2857,
+            "intraday_drawdown_usd": 80.83,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -109.46
+          },
+          "2026-Q1": {
+            "trades": 12,
+            "net_usd": -10.15,
+            "expectancy_usd": -0.8458,
+            "profit_factor": 0.8779,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 49.47,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -83.15
+          },
+          "2026-Q2": {
+            "trades": 10,
+            "net_usd": -30.42,
+            "expectancy_usd": -3.042,
+            "profit_factor": 0.5926,
+            "win_rate": 0.3,
+            "intraday_drawdown_usd": 72.17,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -74.67
+          },
+          "2026-Q3": {
+            "trades": 3,
+            "net_usd": 1.57,
+            "expectancy_usd": 0.5233,
+            "profit_factor": 1.1384,
+            "win_rate": 0.6667,
+            "intraday_drawdown_usd": 16.66,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -11.34
+          },
+          "2026-Q4": {
+            "trades": 5,
+            "net_usd": -19.49,
+            "expectancy_usd": -3.898,
+            "profit_factor": 0.4329,
+            "win_rate": 0.4,
+            "intraday_drawdown_usd": 29.2,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -34.37
+          }
+        },
+        "directions": {
+          "long": {
+            "trades": 55,
+            "net_usd": -180.61,
+            "expectancy_usd": -3.2838,
+            "profit_factor": 0.5754,
+            "win_rate": 0.3091,
+            "intraday_drawdown_usd": 187.05,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.3876,
+            "net_without_top_five_usd": -275.49
+          },
+          "short": {
+            "trades": 41,
+            "net_usd": -150.55,
+            "expectancy_usd": -3.672,
+            "profit_factor": 0.4589,
+            "win_rate": 0.3415,
+            "intraday_drawdown_usd": 198.34,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.635,
+            "net_without_top_five_usd": -231.62
+          }
+        },
+        "exits": {
+          "stop": 59,
+          "ea_exit": 21,
+          "target": 16
+        },
+        "exit_breakdown": {
+          "stop": {
+            "trades": 59,
+            "net_usd": -682.67,
+            "expectancy_usd": -11.5707,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 689.11,
+            "consecutive_losses": 59,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -682.67
+          },
+          "ea_exit": {
+            "trades": 21,
+            "net_usd": 69.28,
+            "expectancy_usd": 3.299,
+            "profit_factor": 4.3117,
+            "win_rate": 0.7143,
+            "intraday_drawdown_usd": 28.94,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 0.5826,
+            "net_without_top_five_usd": 16.73
+          },
+          "target": {
+            "trades": 16,
+            "net_usd": 282.23,
+            "expectancy_usd": 17.6394,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 13.32,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.3387,
+            "net_without_top_five_usd": 186.63
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": -174.22,
+        "audit_counts": {
+          "signal": 178,
+          "order": 96,
+          "closed": 96,
+          "skip": 78,
+          "exit_request": 21
+        },
+        "skip_reasons": {
+          "stop_distance": 78
+        },
+        "disruptions": null
+      },
+      "stress": {
+        "trades": 72,
+        "net_usd": -282.195,
+        "expectancy_usd": -3.9194,
+        "profit_factor": 0.4485,
+        "win_rate": 0.3194,
+        "intraday_drawdown_usd": 287.76,
+        "consecutive_losses": 8,
+        "top_five_gross_win_fraction": 0.3648,
+        "net_without_top_five_usd": -365.905,
+        "years": {
+          "2025": {
+            "trades": 42,
+            "net_usd": -198.99,
+            "expectancy_usd": -4.7379,
+            "profit_factor": 0.348,
+            "win_rate": 0.2857,
+            "intraday_drawdown_usd": 204.555,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.6598,
+            "net_without_top_five_usd": -269.065
+          },
+          "2026": {
+            "trades": 30,
+            "net_usd": -83.205,
+            "expectancy_usd": -2.7735,
+            "profit_factor": 0.5971,
+            "win_rate": 0.3667,
+            "intraday_drawdown_usd": 115.295,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.6696,
+            "net_without_top_five_usd": -165.76
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 17,
+            "net_usd": -43.23,
+            "expectancy_usd": -2.5429,
+            "profit_factor": 0.5878,
+            "win_rate": 0.4118,
+            "intraday_drawdown_usd": 66.27,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.8844,
+            "net_without_top_five_usd": -97.755
+          },
+          "2025-Q2": {
+            "trades": 4,
+            "net_usd": -22.93,
+            "expectancy_usd": -5.7325,
+            "profit_factor": 0.1731,
+            "win_rate": 0.25,
+            "intraday_drawdown_usd": 30.08,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -27.73
+          },
+          "2025-Q3": {
+            "trades": 7,
+            "net_usd": -49.24,
+            "expectancy_usd": -7.0343,
+            "profit_factor": 0.2097,
+            "win_rate": 0.1429,
+            "intraday_drawdown_usd": 72.66,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -62.305
+          },
+          "2025-Q4": {
+            "trades": 14,
+            "net_usd": -83.59,
+            "expectancy_usd": -5.9707,
+            "profit_factor": 0.242,
+            "win_rate": 0.2143,
+            "intraday_drawdown_usd": 86.615,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -110.275
+          },
+          "2026-Q1": {
+            "trades": 12,
+            "net_usd": -17.895,
+            "expectancy_usd": -1.4913,
+            "profit_factor": 0.7868,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 49.985,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -83.93
+          },
+          "2026-Q2": {
+            "trades": 10,
+            "net_usd": -39.225,
+            "expectancy_usd": -3.9225,
+            "profit_factor": 0.4805,
+            "win_rate": 0.3,
+            "intraday_drawdown_usd": 72.535,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -75.505
+          },
+          "2026-Q3": {
+            "trades": 3,
+            "net_usd": -2.615,
+            "expectancy_usd": -0.8717,
+            "profit_factor": 0.7802,
+            "win_rate": 0.6667,
+            "intraday_drawdown_usd": 15.54,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -11.895
+          },
+          "2026-Q4": {
+            "trades": 5,
+            "net_usd": -23.47,
+            "expectancy_usd": -4.694,
+            "profit_factor": 0.3325,
+            "win_rate": 0.4,
+            "intraday_drawdown_usd": 29.17,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -35.16
+          }
+        },
+        "directions": {
+          "long": {
+            "trades": 39,
+            "net_usd": -162.18,
+            "expectancy_usd": -4.1585,
+            "profit_factor": 0.4604,
+            "win_rate": 0.2821,
+            "intraday_drawdown_usd": 167.745,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.5966,
+            "net_without_top_five_usd": -244.735
+          },
+          "short": {
+            "trades": 33,
+            "net_usd": -120.015,
+            "expectancy_usd": -3.6368,
+            "profit_factor": 0.4315,
+            "win_rate": 0.3636,
+            "intraday_drawdown_usd": 153.26,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.6965,
+            "net_without_top_five_usd": -183.475
+          }
+        },
+        "exits": {
+          "stop": 42,
+          "ea_exit": 19,
+          "target": 11
+        },
+        "exit_breakdown": {
+          "stop": {
+            "trades": 42,
+            "net_usd": -490.51,
+            "expectancy_usd": -11.6788,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 496.075,
+            "consecutive_losses": 42,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -490.51
+          },
+          "ea_exit": {
+            "trades": 19,
+            "net_usd": 41.385,
+            "expectancy_usd": 2.1782,
+            "profit_factor": 2.9544,
+            "win_rate": 0.6316,
+            "intraday_drawdown_usd": 29.245,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.6268,
+            "net_without_top_five_usd": 2.175
+          },
+          "target": {
+            "trades": 11,
+            "net_usd": 166.93,
+            "expectancy_usd": 15.1755,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 13.365,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.5015,
+            "net_without_top_five_usd": 83.22
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": -91.83,
+        "audit_counts": {
+          "signal": 184,
+          "order": 72,
+          "closed": 72,
+          "skip": 71,
+          "exit_request": 19
+        },
+        "skip_reasons": {
+          "stop_distance": 71
+        },
+        "disruptions": null
+      },
+      "stress_missed_fills": {
+        "trades": 66,
+        "net_usd": -240.66,
+        "expectancy_usd": -3.6464,
+        "profit_factor": 0.4733,
+        "win_rate": 0.3333,
+        "intraday_drawdown_usd": 248.525,
+        "consecutive_losses": 7,
+        "top_five_gross_win_fraction": 0.387,
+        "net_without_top_five_usd": -324.37,
+        "years": {
+          "2025": {
+            "trades": 39,
+            "net_usd": -192.175,
+            "expectancy_usd": -4.9276,
+            "profit_factor": 0.3261,
+            "win_rate": 0.2821,
+            "intraday_drawdown_usd": 197.74,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.7206,
+            "net_without_top_five_usd": -259.195
+          },
+          "2026": {
+            "trades": 27,
+            "net_usd": -48.485,
+            "expectancy_usd": -1.7957,
+            "profit_factor": 0.7177,
+            "win_rate": 0.4074,
+            "intraday_drawdown_usd": 82.875,
+            "consecutive_losses": 6,
+            "top_five_gross_win_fraction": 0.6696,
+            "net_without_top_five_usd": -131.04
+          }
+        },
+        "quarters": {
+          "2025-Q1": {
+            "trades": 16,
+            "net_usd": -31.67,
+            "expectancy_usd": -1.9794,
+            "profit_factor": 0.6606,
+            "win_rate": 0.4375,
+            "intraday_drawdown_usd": 66.27,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.8844,
+            "net_without_top_five_usd": -86.195
+          },
+          "2025-Q2": {
+            "trades": 4,
+            "net_usd": -22.93,
+            "expectancy_usd": -5.7325,
+            "profit_factor": 0.1731,
+            "win_rate": 0.25,
+            "intraday_drawdown_usd": 30.08,
+            "consecutive_losses": 2,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -27.73
+          },
+          "2025-Q3": {
+            "trades": 6,
+            "net_usd": -40.79,
+            "expectancy_usd": -6.7983,
+            "profit_factor": 0.2426,
+            "win_rate": 0.1667,
+            "intraday_drawdown_usd": 64.21,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -53.855
+          },
+          "2025-Q4": {
+            "trades": 13,
+            "net_usd": -96.785,
+            "expectancy_usd": -7.445,
+            "profit_factor": 0.1223,
+            "win_rate": 0.1538,
+            "intraday_drawdown_usd": 99.81,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -110.275
+          },
+          "2026-Q1": {
+            "trades": 11,
+            "net_usd": -6.455,
+            "expectancy_usd": -0.5868,
+            "profit_factor": 0.911,
+            "win_rate": 0.3636,
+            "intraday_drawdown_usd": 38.545,
+            "consecutive_losses": 4,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -72.49
+          },
+          "2026-Q2": {
+            "trades": 9,
+            "net_usd": -27.125,
+            "expectancy_usd": -3.0139,
+            "profit_factor": 0.5722,
+            "win_rate": 0.3333,
+            "intraday_drawdown_usd": 60.435,
+            "consecutive_losses": 5,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -63.405
+          },
+          "2026-Q3": {
+            "trades": 3,
+            "net_usd": -2.615,
+            "expectancy_usd": -0.8717,
+            "profit_factor": 0.7802,
+            "win_rate": 0.6667,
+            "intraday_drawdown_usd": 15.54,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -11.895
+          },
+          "2026-Q4": {
+            "trades": 4,
+            "net_usd": -12.29,
+            "expectancy_usd": -3.0725,
+            "profit_factor": 0.4875,
+            "win_rate": 0.5,
+            "intraday_drawdown_usd": 20.58,
+            "consecutive_losses": 1,
+            "top_five_gross_win_fraction": 1.0,
+            "net_without_top_five_usd": -23.98
+          }
+        },
+        "directions": {
+          "long": {
+            "trades": 37,
+            "net_usd": -141.82,
+            "expectancy_usd": -3.833,
+            "profit_factor": 0.4939,
+            "win_rate": 0.2973,
+            "intraday_drawdown_usd": 147.385,
+            "consecutive_losses": 8,
+            "top_five_gross_win_fraction": 0.5966,
+            "net_without_top_five_usd": -224.375
+          },
+          "short": {
+            "trades": 29,
+            "net_usd": -98.84,
+            "expectancy_usd": -3.4083,
+            "profit_factor": 0.4408,
+            "win_rate": 0.3793,
+            "intraday_drawdown_usd": 143.265,
+            "consecutive_losses": 7,
+            "top_five_gross_win_fraction": 0.7388,
+            "net_without_top_five_usd": -156.405
+          }
+        },
+        "exits": {
+          "stop": 37,
+          "ea_exit": 19,
+          "target": 10
+        },
+        "exit_breakdown": {
+          "stop": {
+            "trades": 37,
+            "net_usd": -435.78,
+            "expectancy_usd": -11.7778,
+            "profit_factor": 0.0,
+            "win_rate": 0.0,
+            "intraday_drawdown_usd": 441.345,
+            "consecutive_losses": 37,
+            "top_five_gross_win_fraction": null,
+            "net_without_top_five_usd": -435.78
+          },
+          "ea_exit": {
+            "trades": 19,
+            "net_usd": 41.385,
+            "expectancy_usd": 2.1782,
+            "profit_factor": 2.9544,
+            "win_rate": 0.6316,
+            "intraday_drawdown_usd": 29.245,
+            "consecutive_losses": 3,
+            "top_five_gross_win_fraction": 0.6268,
+            "net_without_top_five_usd": 2.175
+          },
+          "target": {
+            "trades": 10,
+            "net_usd": 153.735,
+            "expectancy_usd": 15.3735,
+            "profit_factor": null,
+            "win_rate": 1.0,
+            "intraday_drawdown_usd": 13.365,
+            "consecutive_losses": 0,
+            "top_five_gross_win_fraction": 0.5445,
+            "net_without_top_five_usd": 70.025
+          }
+        },
+        "historical_price_pnl_before_modeled_fees_usd": -63.54,
+        "audit_counts": {
+          "signal": 184,
+          "order": 72,
+          "closed": 72,
+          "skip": 71,
+          "exit_request": 19
+        },
+        "skip_reasons": {
+          "stop_distance": 71
+        },
+        "disruptions": {
+          "missed_entries": 6,
+          "gap_or_delayed_exits": 1
+        }
+      },
+      "verdict": "reject"
+    }
+  }
+}

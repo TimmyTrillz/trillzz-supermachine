@@ -1,0 +1,84 @@
+{
+  "years": {
+    "2022": {
+      "coverage": true,
+      "regular": 43,
+      "covered": 43,
+      "controls": 97,
+      "eligible_signals": 13,
+      "matched": 7,
+      "event_o": 0.33288,
+      "control_o": 0.326189,
+      "uplift_o": 0.006691,
+      "spread_blocked": 0,
+      "costs": {
+        "14_0.01": {
+          "net": -107.17,
+          "fills": 13,
+          "max_gap": {
+            "start": "2022-01-12",
+            "end": "2022-03-23",
+            "days": 70
+          },
+          "equity_low": 4788.38,
+          "daily_low": -54.52,
+          "outcome": "sample_ended"
+        },
+        "14_0.10": {
+          "net": -107.17,
+          "fills": 13,
+          "max_gap": {
+            "start": "2022-01-12",
+            "end": "2022-03-23",
+            "days": 70
+          },
+          "equity_low": 4788.38,
+          "daily_low": -54.52,
+          "outcome": "sample_ended"
+        },
+        "7_0.01": {
+          "net": -56.63,
+          "fills": 13,
+          "max_gap": {
+            "start": "2022-01-12",
+            "end": "2022-03-23",
+            "days": 70
+          },
+          "equity_low": 4814.7,
+          "daily_low": -54.5,
+          "outcome": "sample_ended"
+        },
+        "7_0.10": {
+          "net": -56.63,
+          "fills": 13,
+          "max_gap": {
+            "start": "2022-01-12",
+            "end": "2022-03-23",
+            "days": 70
+          },
+          "equity_low": 4814.7,
+          "daily_low": -54.5,
+          "outcome": "sample_ended"
+        }
+      },
+      "profit": false,
+      "frequency": false
+    },
+    "2023": {
+      "coverage": false,
+      "regular": 41,
+      "covered": 20,
+      "controls": 46
+    }
+  },
+  "pooled": {
+    "pairs": 7,
+    "uplift_o": 0.006691,
+    "interval90": [
+      -0.318441,
+      0.256372
+    ]
+  },
+  "directional_gate": false,
+  "earned_holdouts": false
+}

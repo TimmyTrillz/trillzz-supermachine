@@ -1,0 +1,19 @@
+# New York afternoon gold pullback
+
+**Rejected on costs and gap coverage.** The gold leg lost after stressed costs under both fee models in both fresh screens. Each observed combined gap in those screens stayed under 30 days because the frozen Nasdaq route already did. Gold added no fills to either longest gap, and it left the original quiet 2016 inactivity breach in place. Both $400 challenge windows stayed sealed.
+
+The frozen setup uses an efficient 12:30–14:15 New York gold impulse, a 25%–60% pullback and a directional recovery candle. Earliest entry is 14:45, after the frozen Nasdaq 14:30 exit arm, and the time exit is 16:30. Gold can qualify on a day when Nasdaq has no trade. Actual time stamps confirmed zero overlap with the saved Nasdaq fills. Entries depend on price and existing execution checks, with no inactivity-driven entries. [Frozen rules](PROTOCOL.md)
+
+| XAUUSD screen | Gold fills | Gold net with 0.0018% per side | Gold net with 0.0016% at open | Combined net by fee, per side / at open | Longest combined gap by either fee |
+|---|---:|---:|---:|---:|---:|
+| Oct–Dec 2015, fresh | 2 | −$84.46 | −$83.64 | −$256.89 / −$256.07 | 22 days, unchanged |
+| Oct–Dec 2018, fresh | 1 | −$28.56 | −$28.34 | +$88.47 / +$88.69 | 16 days, unchanged |
+| Oct–Dec 2016, original gap audit | 2 | −$33.51 | −$32.72 | +$110.91 / +$111.69 | 31 days, unchanged |
+
+- **2015.** October 2 and November 10 both stopped out. The November 4 signal had a usable entry quote and no observed stop or target, but lacked the timed-exit quote required by the fixed replay. There was no signal or fill inside the December 9–31 baseline gap. The saved Nasdaq reference could not route seven late-December sessions because its prior close history was incomplete.
+- **2018.** The executable November 14 trade exited at 16:30 for a loss. The four other confirmed signals failed the frozen spread cap. Every gold signal could be evaluated and its entry disposition determined in this window. The December 12–28 baseline gap had no gold fills. At a 0.10 minimum, the lone executable trade sized too small, so the combined result reverted to the archived +$117.04 Nasdaq net. The 2015 and 2016 results were the same at both volume minimums.
+- **2016.** The October 4 and October 19 fills occurred before the November 11–December 12 quiet gap. No candle qualified inside the gap. A December 14 signal came after the inactivity cutoff and lacked a 16:30 exit quote or an earlier executable bracket exit. Under the 30-day gate the account would have expired December 11. The table shows full-window diagnostics through later fills.
+
+Six newly downloaded HistData XAUUSD monthly tick archives supplied bid and ask for the fresh gold windows. Nasdaq used its immutable saved fill streams for those dates. The replay retained the $5,000 balance, $50 planned risk cap, $75 internal daily guard and $4,700 internal floor. The lowest combined marks with the higher fee were $4,742.77 (2015), $4,961.64 (2018) and $4,974.12 (2016). Worst combined daily marks were −$44.16, −$46.19 and −$43.52. None hit the modeled loss limits. Both fee arms use the same stressed executable quotes and slippage, including a one-second delay. No swap applies because positions close intraday. Historical proxy quotes and the assumed lot step do not verify the FundedNext account's actual fills. [Stellar Lite fee and leverage](https://fundednext.com/general-rules/cfds/symbols-and-conditions) · [Alternate opening-notional formula](https://help.fundednext.com/en/articles/10701368-what-are-the-commission-charges-for-stellar-challenges-and-fundednext-accounts) · [30-day rule](https://help.fundednext.com/en/articles/8019664-is-there-an-inactivity-period-for-my-accounts-in-fundednext-cfd)
+
+The JSON ledgers record all entry decisions, costs, fees and gap dates. The four existing replay regression tests passed.

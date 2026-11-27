@@ -1,0 +1,1388 @@
+{
+  "sealed_from": "2026-11-01",
+  "calendar_dates": 961,
+  "windows_log_sha256": "e20761373a67e416e3f46b6b7f061ed1e0f04c17ccbcbbfeb42aae5577798cbc",
+  "windows": {
+    "09:00": {
+      "baseline": {
+        "pooled": {
+          "scheduled": 961,
+          "usable": 843,
+          "usable_rate": 0.8772112382934444,
+          "statuses": {
+            "high_impact_news": 106,
+            "usable": 843,
+            "entry_quote_missing": 2,
+            "path_gap_over_60s": 5,
+            "exit_quote_missing": 2,
+            "entry_spread_ineligible": 3
+          },
+          "entry_spread_pips": {
+            "p25": 0.0,
+            "median": 0.2,
+            "p75": 0.4
+          },
+          "exit_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "break_even_pips": {
+            "p25": 1.4249999999999998,
+            "median": 1.55,
+            "p75": 1.8
+          },
+          "absolute_midpoint_move_pips": {
+            "p25": 2.25,
+            "median": 4.55,
+            "p75": 8.05
+          },
+          "move_to_cost": {
+            "p25": 1.3157894736842106,
+            "median": 2.7222222222222223,
+            "p75": 4.8
+          },
+          "at_least_one_cost": {
+            "count": 695,
+            "rate": 0.8244365361803084
+          },
+          "at_least_two_cost": {
+            "count": 534,
+            "rate": 0.6334519572953736
+          }
+        },
+        "by_year": {
+          "2023": {
+            "scheduled": 250,
+            "usable": 216,
+            "usable_rate": 0.864,
+            "statuses": {
+              "high_impact_news": 30,
+              "usable": 216,
+              "entry_quote_missing": 1,
+              "path_gap_over_60s": 1,
+              "exit_quote_missing": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "break_even_pips": {
+              "p25": 1.4,
+              "median": 1.4,
+              "p75": 1.5
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.3,
+              "median": 4.625,
+              "p75": 8.225
+            },
+            "move_to_cost": {
+              "p25": 1.6284843205574913,
+              "median": 3.0,
+              "p75": 5.87012987012987
+            },
+            "at_least_one_cost": {
+              "count": 182,
+              "rate": 0.8425925925925926
+            },
+            "at_least_two_cost": {
+              "count": 147,
+              "rate": 0.6805555555555556
+            }
+          },
+          "2024": {
+            "scheduled": 252,
+            "usable": 224,
+            "usable_rate": 0.8888888888888888,
+            "statuses": {
+              "usable": 224,
+              "high_impact_news": 26,
+              "path_gap_over_60s": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 1.5,
+              "median": 1.6,
+              "p75": 1.85
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.3,
+              "median": 4.35,
+              "p75": 7.6125
+            },
+            "move_to_cost": {
+              "p25": 1.337568058076225,
+              "median": 2.6958525345622117,
+              "p75": 4.816666666666666
+            },
+            "at_least_one_cost": {
+              "count": 183,
+              "rate": 0.8169642857142857
+            },
+            "at_least_two_cost": {
+              "count": 140,
+              "rate": 0.625
+            }
+          },
+          "2025": {
+            "scheduled": 250,
+            "usable": 220,
+            "usable_rate": 0.88,
+            "statuses": {
+              "usable": 220,
+              "high_impact_news": 27,
+              "entry_quote_missing": 1,
+              "path_gap_over_60s": 1,
+              "entry_spread_ineligible": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.4,
+              "p75": 1.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.4,
+              "p75": 1.3
+            },
+            "break_even_pips": {
+              "p25": 1.5,
+              "median": 1.8,
+              "p75": 2.6
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.575,
+              "median": 4.9,
+              "p75": 9.0
+            },
+            "move_to_cost": {
+              "p25": 1.2481132075471697,
+              "median": 2.626086956521739,
+              "p75": 4.47877358490566
+            },
+            "at_least_one_cost": {
+              "count": 182,
+              "rate": 0.8272727272727273
+            },
+            "at_least_two_cost": {
+              "count": 134,
+              "rate": 0.6090909090909091
+            }
+          },
+          "2026": {
+            "scheduled": 209,
+            "usable": 183,
+            "usable_rate": 0.8755980861244019,
+            "statuses": {
+              "usable": 183,
+              "high_impact_news": 23,
+              "path_gap_over_60s": 1,
+              "entry_spread_ineligible": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "break_even_pips": {
+              "p25": 1.45,
+              "median": 1.5,
+              "p75": 1.625
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.85,
+              "median": 4.0,
+              "p75": 6.5
+            },
+            "move_to_cost": {
+              "p25": 1.1952380952380952,
+              "median": 2.533333333333333,
+              "p75": 4.242647058823529
+            },
+            "at_least_one_cost": {
+              "count": 148,
+              "rate": 0.8087431693989071
+            },
+            "at_least_two_cost": {
+              "count": 113,
+              "rate": 0.6174863387978142
+            }
+          }
+        }
+      },
+      "stress": {
+        "pooled": {
+          "scheduled": 961,
+          "usable": 780,
+          "usable_rate": 0.8116545265348595,
+          "statuses": {
+            "high_impact_news": 106,
+            "usable": 780,
+            "entry_quote_missing": 2,
+            "path_gap_over_60s": 5,
+            "exit_quote_missing": 3,
+            "entry_spread_ineligible": 65
+          },
+          "entry_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "exit_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.3
+          },
+          "break_even_pips": {
+            "p25": 2.4,
+            "median": 2.6,
+            "p75": 2.9
+          },
+          "absolute_midpoint_move_pips": {
+            "p25": 2.1875,
+            "median": 4.425000000000001,
+            "p75": 7.825
+          },
+          "move_to_cost": {
+            "p25": 0.7936507936507936,
+            "median": 1.6333333333333333,
+            "p75": 2.9805357142857143
+          },
+          "at_least_one_cost": {
+            "count": 540,
+            "rate": 0.6923076923076923
+          },
+          "at_least_two_cost": {
+            "count": 327,
+            "rate": 0.41923076923076924
+          }
+        },
+        "by_year": {
+          "2023": {
+            "scheduled": 250,
+            "usable": 216,
+            "usable_rate": 0.864,
+            "statuses": {
+              "high_impact_news": 30,
+              "usable": 216,
+              "entry_quote_missing": 1,
+              "path_gap_over_60s": 1,
+              "exit_quote_missing": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "break_even_pips": {
+              "p25": 2.4,
+              "median": 2.4,
+              "p75": 2.5125
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.3,
+              "median": 4.625,
+              "p75": 8.225
+            },
+            "move_to_cost": {
+              "p25": 0.9583333333333334,
+              "median": 1.721774193548387,
+              "p75": 3.3757183908045976
+            },
+            "at_least_one_cost": {
+              "count": 159,
+              "rate": 0.7361111111111112
+            },
+            "at_least_two_cost": {
+              "count": 99,
+              "rate": 0.4583333333333333
+            }
+          },
+          "2024": {
+            "scheduled": 252,
+            "usable": 224,
+            "usable_rate": 0.8888888888888888,
+            "statuses": {
+              "usable": 224,
+              "high_impact_news": 26,
+              "path_gap_over_60s": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 2.55,
+              "median": 2.725,
+              "p75": 3.05
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.3,
+              "median": 4.35,
+              "p75": 7.6125
+            },
+            "move_to_cost": {
+              "p25": 0.7953514739229025,
+              "median": 1.5827114427860696,
+              "p75": 2.8333333333333335
+            },
+            "at_least_one_cost": {
+              "count": 150,
+              "rate": 0.6696428571428571
+            },
+            "at_least_two_cost": {
+              "count": 89,
+              "rate": 0.39732142857142855
+            }
+          },
+          "2025": {
+            "scheduled": 250,
+            "usable": 157,
+            "usable_rate": 0.628,
+            "statuses": {
+              "usable": 157,
+              "high_impact_news": 27,
+              "entry_quote_missing": 1,
+              "entry_spread_ineligible": 63,
+              "path_gap_over_60s": 1,
+              "exit_quote_missing": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.5
+            },
+            "break_even_pips": {
+              "p25": 2.55,
+              "median": 2.65,
+              "p75": 3.05
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.2,
+              "median": 4.6,
+              "p75": 8.85
+            },
+            "move_to_cost": {
+              "p25": 0.7843137254901961,
+              "median": 1.690909090909091,
+              "p75": 3.033333333333333
+            },
+            "at_least_one_cost": {
+              "count": 112,
+              "rate": 0.7133757961783439
+            },
+            "at_least_two_cost": {
+              "count": 66,
+              "rate": 0.42038216560509556
+            }
+          },
+          "2026": {
+            "scheduled": 209,
+            "usable": 183,
+            "usable_rate": 0.8755980861244019,
+            "statuses": {
+              "usable": 183,
+              "high_impact_news": 23,
+              "path_gap_over_60s": 1,
+              "entry_spread_ineligible": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "break_even_pips": {
+              "p25": 2.5,
+              "median": 2.6,
+              "p75": 2.725
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.85,
+              "median": 4.0,
+              "p75": 6.5
+            },
+            "move_to_cost": {
+              "p25": 0.7071078431372549,
+              "median": 1.5084745762711864,
+              "p75": 2.522417153996101
+            },
+            "at_least_one_cost": {
+              "count": 119,
+              "rate": 0.6502732240437158
+            },
+            "at_least_two_cost": {
+              "count": 73,
+              "rate": 0.3989071038251366
+            }
+          }
+        },
+        "gates": {
+          "min_50_usable_every_year": true,
+          "pooled_min_50_percent_at_two_cost": false,
+          "each_year_min_40_percent_at_two_cost": false
+        },
+        "clears_feasibility": false
+      }
+    },
+    "12:00": {
+      "baseline": {
+        "pooled": {
+          "scheduled": 961,
+          "usable": 907,
+          "usable_rate": 0.9438085327783559,
+          "statuses": {
+            "usable": 907,
+            "high_impact_news": 31,
+            "exit_quote_missing": 18,
+            "entry_quote_missing": 1,
+            "path_gap_over_60s": 1,
+            "entry_spread_ineligible": 3
+          },
+          "entry_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "exit_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "break_even_pips": {
+            "p25": 1.4,
+            "median": 1.5,
+            "p75": 1.8
+          },
+          "absolute_midpoint_move_pips": {
+            "p25": 1.875,
+            "median": 3.9,
+            "p75": 6.7
+          },
+          "move_to_cost": {
+            "p25": 1.1403940886699506,
+            "median": 2.3333333333333335,
+            "p75": 4.177927927927929
+          },
+          "at_least_one_cost": {
+            "count": 716,
+            "rate": 0.7894156560088202
+          },
+          "at_least_two_cost": {
+            "count": 512,
+            "rate": 0.5644983461962514
+          }
+        },
+        "by_year": {
+          "2023": {
+            "scheduled": 250,
+            "usable": 242,
+            "usable_rate": 0.968,
+            "statuses": {
+              "usable": 242,
+              "high_impact_news": 5,
+              "exit_quote_missing": 3
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "break_even_pips": {
+              "p25": 1.4,
+              "median": 1.4,
+              "p75": 1.4
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.9249999999999998,
+              "median": 4.05,
+              "p75": 7.225
+            },
+            "move_to_cost": {
+              "p25": 1.375,
+              "median": 2.7857142857142856,
+              "p75": 5.041666666666666
+            },
+            "at_least_one_cost": {
+              "count": 197,
+              "rate": 0.8140495867768595
+            },
+            "at_least_two_cost": {
+              "count": 151,
+              "rate": 0.6239669421487604
+            }
+          },
+          "2024": {
+            "scheduled": 252,
+            "usable": 235,
+            "usable_rate": 0.9325396825396826,
+            "statuses": {
+              "usable": 235,
+              "entry_quote_missing": 1,
+              "high_impact_news": 8,
+              "exit_quote_missing": 8
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 1.5,
+              "median": 1.6,
+              "p75": 1.8
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.8,
+              "median": 3.4,
+              "p75": 5.525
+            },
+            "move_to_cost": {
+              "p25": 1.0963203463203461,
+              "median": 2.0526315789473686,
+              "p75": 3.4690496948561464
+            },
+            "at_least_one_cost": {
+              "count": 183,
+              "rate": 0.7787234042553192
+            },
+            "at_least_two_cost": {
+              "count": 120,
+              "rate": 0.5106382978723404
+            }
+          },
+          "2025": {
+            "scheduled": 250,
+            "usable": 232,
+            "usable_rate": 0.928,
+            "statuses": {
+              "usable": 232,
+              "exit_quote_missing": 7,
+              "high_impact_news": 8,
+              "path_gap_over_60s": 1,
+              "entry_spread_ineligible": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.5,
+              "p75": 1.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.4,
+              "p75": 1.2
+            },
+            "break_even_pips": {
+              "p25": 1.5,
+              "median": 1.85,
+              "p75": 2.6
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.0374999999999996,
+              "median": 4.225,
+              "p75": 7.6125
+            },
+            "move_to_cost": {
+              "p25": 1.0639794168096055,
+              "median": 2.0823529411764707,
+              "p75": 3.771668219944082
+            },
+            "at_least_one_cost": {
+              "count": 178,
+              "rate": 0.7672413793103449
+            },
+            "at_least_two_cost": {
+              "count": 121,
+              "rate": 0.521551724137931
+            }
+          },
+          "2026": {
+            "scheduled": 209,
+            "usable": 198,
+            "usable_rate": 0.9473684210526315,
+            "statuses": {
+              "usable": 198,
+              "high_impact_news": 10,
+              "entry_spread_ineligible": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.2,
+              "p75": 0.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "break_even_pips": {
+              "p25": 1.45,
+              "median": 1.5750000000000002,
+              "p75": 1.65
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.725,
+              "median": 3.95,
+              "p75": 6.7
+            },
+            "move_to_cost": {
+              "p25": 1.1475659229208925,
+              "median": 2.5735930735930737,
+              "p75": 4.38579734219269
+            },
+            "at_least_one_cost": {
+              "count": 158,
+              "rate": 0.797979797979798
+            },
+            "at_least_two_cost": {
+              "count": 120,
+              "rate": 0.6060606060606061
+            }
+          }
+        }
+      },
+      "stress": {
+        "pooled": {
+          "scheduled": 961,
+          "usable": 825,
+          "usable_rate": 0.858480749219563,
+          "statuses": {
+            "usable": 825,
+            "high_impact_news": 31,
+            "exit_quote_missing": 16,
+            "entry_quote_missing": 1,
+            "entry_spread_ineligible": 87,
+            "path_gap_over_60s": 1
+          },
+          "entry_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.3
+          },
+          "exit_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.3
+          },
+          "break_even_pips": {
+            "p25": 2.4,
+            "median": 2.55,
+            "p75": 2.85
+          },
+          "absolute_midpoint_move_pips": {
+            "p25": 1.85,
+            "median": 3.85,
+            "p75": 6.7
+          },
+          "move_to_cost": {
+            "p25": 0.7037037037037037,
+            "median": 1.4528301886792452,
+            "p75": 2.5416666666666665
+          },
+          "at_least_one_cost": {
+            "count": 538,
+            "rate": 0.6521212121212121
+          },
+          "at_least_two_cost": {
+            "count": 302,
+            "rate": 0.3660606060606061
+          }
+        },
+        "by_year": {
+          "2023": {
+            "scheduled": 250,
+            "usable": 242,
+            "usable_rate": 0.968,
+            "statuses": {
+              "usable": 242,
+              "high_impact_news": 5,
+              "exit_quote_missing": 3
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "break_even_pips": {
+              "p25": 2.4,
+              "median": 2.4,
+              "p75": 2.4
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.9249999999999998,
+              "median": 4.05,
+              "p75": 7.225
+            },
+            "move_to_cost": {
+              "p25": 0.8020833333333333,
+              "median": 1.625,
+              "p75": 3.0041666666666664
+            },
+            "at_least_one_cost": {
+              "count": 165,
+              "rate": 0.6818181818181818
+            },
+            "at_least_two_cost": {
+              "count": 105,
+              "rate": 0.43388429752066116
+            }
+          },
+          "2024": {
+            "scheduled": 252,
+            "usable": 235,
+            "usable_rate": 0.9325396825396826,
+            "statuses": {
+              "usable": 235,
+              "entry_quote_missing": 1,
+              "high_impact_news": 8,
+              "exit_quote_missing": 8
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 2.55,
+              "median": 2.7,
+              "p75": 3.0
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.8,
+              "median": 3.4,
+              "p75": 5.525
+            },
+            "move_to_cost": {
+              "p25": 0.6500292740046838,
+              "median": 1.2333333333333334,
+              "p75": 2.0813061872025385
+            },
+            "at_least_one_cost": {
+              "count": 142,
+              "rate": 0.6042553191489362
+            },
+            "at_least_two_cost": {
+              "count": 63,
+              "rate": 0.2680851063829787
+            }
+          },
+          "2025": {
+            "scheduled": 250,
+            "usable": 150,
+            "usable_rate": 0.6,
+            "statuses": {
+              "usable": 150,
+              "exit_quote_missing": 5,
+              "high_impact_news": 8,
+              "entry_spread_ineligible": 86,
+              "path_gap_over_60s": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.1,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.1,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 2.5,
+              "median": 2.55,
+              "p75": 3.05
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.9249999999999998,
+              "median": 4.074999999999999,
+              "p75": 7.6
+            },
+            "move_to_cost": {
+              "p25": 0.7450980392156863,
+              "median": 1.5357142857142856,
+              "p75": 2.692619047619048
+            },
+            "at_least_one_cost": {
+              "count": 98,
+              "rate": 0.6533333333333333
+            },
+            "at_least_two_cost": {
+              "count": 58,
+              "rate": 0.38666666666666666
+            }
+          },
+          "2026": {
+            "scheduled": 209,
+            "usable": 198,
+            "usable_rate": 0.9473684210526315,
+            "statuses": {
+              "usable": 198,
+              "high_impact_news": 10,
+              "entry_spread_ineligible": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.2,
+              "p75": 0.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "break_even_pips": {
+              "p25": 2.45,
+              "median": 2.7,
+              "p75": 2.75
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 1.725,
+              "median": 3.95,
+              "p75": 6.7
+            },
+            "move_to_cost": {
+              "p25": 0.6754385964912281,
+              "median": 1.5219298245614035,
+              "p75": 2.625
+            },
+            "at_least_one_cost": {
+              "count": 133,
+              "rate": 0.6717171717171717
+            },
+            "at_least_two_cost": {
+              "count": 76,
+              "rate": 0.3838383838383838
+            }
+          }
+        },
+        "gates": {
+          "min_50_usable_every_year": true,
+          "pooled_min_50_percent_at_two_cost": false,
+          "each_year_min_40_percent_at_two_cost": false
+        },
+        "clears_feasibility": false
+      }
+    },
+    "15:00": {
+      "baseline": {
+        "pooled": {
+          "scheduled": 961,
+          "usable": 745,
+          "usable_rate": 0.7752341311134235,
+          "statuses": {
+            "usable": 745,
+            "high_impact_news": 202,
+            "path_gap_over_60s": 6,
+            "exit_quote_missing": 5,
+            "entry_quote_missing": 1,
+            "entry_spread_ineligible": 2
+          },
+          "entry_spread_pips": {
+            "p25": 0.0,
+            "median": 0.2,
+            "p75": 0.4
+          },
+          "exit_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "break_even_pips": {
+            "p25": 1.45,
+            "median": 1.55,
+            "p75": 1.8
+          },
+          "absolute_midpoint_move_pips": {
+            "p25": 2.7,
+            "median": 5.8,
+            "p75": 10.6
+          },
+          "move_to_cost": {
+            "p25": 1.6666666666666667,
+            "median": 3.5714285714285716,
+            "p75": 6.354838709677419
+          },
+          "at_least_one_cost": {
+            "count": 638,
+            "rate": 0.8563758389261745
+          },
+          "at_least_two_cost": {
+            "count": 527,
+            "rate": 0.7073825503355705
+          }
+        },
+        "by_year": {
+          "2023": {
+            "scheduled": 250,
+            "usable": 198,
+            "usable_rate": 0.792,
+            "statuses": {
+              "usable": 198,
+              "high_impact_news": 50,
+              "path_gap_over_60s": 1,
+              "exit_quote_missing": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.3
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "break_even_pips": {
+              "p25": 1.4,
+              "median": 1.4,
+              "p75": 1.65
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.925,
+              "median": 6.7,
+              "p75": 12.0
+            },
+            "move_to_cost": {
+              "p25": 2.017857142857143,
+              "median": 4.5285714285714285,
+              "p75": 7.782834101382488
+            },
+            "at_least_one_cost": {
+              "count": 179,
+              "rate": 0.9040404040404041
+            },
+            "at_least_two_cost": {
+              "count": 150,
+              "rate": 0.7575757575757576
+            }
+          },
+          "2024": {
+            "scheduled": 252,
+            "usable": 191,
+            "usable_rate": 0.7579365079365079,
+            "statuses": {
+              "usable": 191,
+              "high_impact_news": 53,
+              "path_gap_over_60s": 4,
+              "exit_quote_missing": 3,
+              "entry_quote_missing": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.3,
+              "p75": 0.5
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 1.5,
+              "median": 1.65,
+              "p75": 1.85
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.25,
+              "median": 5.2,
+              "p75": 10.15
+            },
+            "move_to_cost": {
+              "p25": 1.4052936311000828,
+              "median": 3.1333333333333333,
+              "p75": 6.183333333333334
+            },
+            "at_least_one_cost": {
+              "count": 156,
+              "rate": 0.8167539267015707
+            },
+            "at_least_two_cost": {
+              "count": 126,
+              "rate": 0.6596858638743456
+            }
+          },
+          "2025": {
+            "scheduled": 250,
+            "usable": 194,
+            "usable_rate": 0.776,
+            "statuses": {
+              "usable": 194,
+              "high_impact_news": 54,
+              "path_gap_over_60s": 1,
+              "exit_quote_missing": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.45,
+              "p75": 1.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.4,
+              "p75": 1.2
+            },
+            "break_even_pips": {
+              "p25": 1.5,
+              "median": 1.85,
+              "p75": 2.6
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 3.6625,
+              "median": 6.55,
+              "p75": 10.762500000000001
+            },
+            "move_to_cost": {
+              "p25": 1.9072398190045248,
+              "median": 3.3525641025641026,
+              "p75": 5.449557181363112
+            },
+            "at_least_one_cost": {
+              "count": 167,
+              "rate": 0.8608247422680413
+            },
+            "at_least_two_cost": {
+              "count": 143,
+              "rate": 0.7371134020618557
+            }
+          },
+          "2026": {
+            "scheduled": 209,
+            "usable": 162,
+            "usable_rate": 0.7751196172248804,
+            "statuses": {
+              "usable": 162,
+              "high_impact_news": 45,
+              "entry_spread_ineligible": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.15000000000000002,
+              "p75": 0.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "break_even_pips": {
+              "p25": 1.45,
+              "median": 1.5,
+              "p75": 1.6
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.225,
+              "median": 4.9,
+              "p75": 8.775
+            },
+            "move_to_cost": {
+              "p25": 1.5714285714285714,
+              "median": 3.1320346320346317,
+              "p75": 5.910714285714286
+            },
+            "at_least_one_cost": {
+              "count": 136,
+              "rate": 0.8395061728395061
+            },
+            "at_least_two_cost": {
+              "count": 108,
+              "rate": 0.6666666666666666
+            }
+          }
+        }
+      },
+      "stress": {
+        "pooled": {
+          "scheduled": 961,
+          "usable": 702,
+          "usable_rate": 0.7304890738813735,
+          "statuses": {
+            "usable": 702,
+            "high_impact_news": 202,
+            "path_gap_over_60s": 6,
+            "exit_quote_missing": 4,
+            "entry_quote_missing": 1,
+            "entry_spread_ineligible": 46
+          },
+          "entry_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "exit_spread_pips": {
+            "p25": 0.0,
+            "median": 0.1,
+            "p75": 0.4
+          },
+          "break_even_pips": {
+            "p25": 2.4,
+            "median": 2.6,
+            "p75": 3.0
+          },
+          "absolute_midpoint_move_pips": {
+            "p25": 2.6625,
+            "median": 5.8,
+            "p75": 10.55
+          },
+          "move_to_cost": {
+            "p25": 0.9852941176470588,
+            "median": 2.1525054466230937,
+            "p75": 3.821935483870968
+          },
+          "at_least_one_cost": {
+            "count": 526,
+            "rate": 0.7492877492877493
+          },
+          "at_least_two_cost": {
+            "count": 376,
+            "rate": 0.5356125356125356
+          }
+        },
+        "by_year": {
+          "2023": {
+            "scheduled": 250,
+            "usable": 198,
+            "usable_rate": 0.792,
+            "statuses": {
+              "usable": 198,
+              "high_impact_news": 50,
+              "path_gap_over_60s": 1,
+              "exit_quote_missing": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.3
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.0,
+              "p75": 0.0
+            },
+            "break_even_pips": {
+              "p25": 2.4,
+              "median": 2.4,
+              "p75": 2.8875
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.925,
+              "median": 6.7,
+              "p75": 12.0
+            },
+            "move_to_cost": {
+              "p25": 1.1770833333333335,
+              "median": 2.6867816091954024,
+              "p75": 4.53125
+            },
+            "at_least_one_cost": {
+              "count": 159,
+              "rate": 0.803030303030303
+            },
+            "at_least_two_cost": {
+              "count": 121,
+              "rate": 0.6111111111111112
+            }
+          },
+          "2024": {
+            "scheduled": 252,
+            "usable": 191,
+            "usable_rate": 0.7579365079365079,
+            "statuses": {
+              "usable": 191,
+              "high_impact_news": 53,
+              "path_gap_over_60s": 4,
+              "exit_quote_missing": 3,
+              "entry_quote_missing": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 0.4
+            },
+            "break_even_pips": {
+              "p25": 2.55,
+              "median": 2.75,
+              "p75": 3.05
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.275,
+              "median": 5.2,
+              "p75": 10.15
+            },
+            "move_to_cost": {
+              "p25": 0.8476052249637156,
+              "median": 1.8333333333333333,
+              "p75": 3.673529411764706
+            },
+            "at_least_one_cost": {
+              "count": 136,
+              "rate": 0.7120418848167539
+            },
+            "at_least_two_cost": {
+              "count": 94,
+              "rate": 0.49214659685863876
+            }
+          },
+          "2025": {
+            "scheduled": 250,
+            "usable": 151,
+            "usable_rate": 0.604,
+            "statuses": {
+              "usable": 151,
+              "high_impact_news": 54,
+              "entry_spread_ineligible": 44,
+              "path_gap_over_60s": 1
+            },
+            "entry_spread_pips": {
+              "p25": 0.1,
+              "median": 0.1,
+              "p75": 0.8
+            },
+            "exit_spread_pips": {
+              "p25": 0.1,
+              "median": 0.2,
+              "p75": 1.15
+            },
+            "break_even_pips": {
+              "p25": 2.55,
+              "median": 2.65,
+              "p75": 3.775
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 3.5999999999999996,
+              "median": 6.35,
+              "p75": 10.575
+            },
+            "move_to_cost": {
+              "p25": 1.239611809732094,
+              "median": 2.156862745098039,
+              "p75": 3.5371785077667433
+            },
+            "at_least_one_cost": {
+              "count": 116,
+              "rate": 0.7682119205298014
+            },
+            "at_least_two_cost": {
+              "count": 84,
+              "rate": 0.5562913907284768
+            }
+          },
+          "2026": {
+            "scheduled": 209,
+            "usable": 162,
+            "usable_rate": 0.7751196172248804,
+            "statuses": {
+              "usable": 162,
+              "high_impact_news": 45,
+              "entry_spread_ineligible": 2
+            },
+            "entry_spread_pips": {
+              "p25": 0.0,
+              "median": 0.15000000000000002,
+              "p75": 0.2
+            },
+            "exit_spread_pips": {
+              "p25": 0.0,
+              "median": 0.1,
+              "p75": 0.2
+            },
+            "break_even_pips": {
+              "p25": 2.45,
+              "median": 2.6,
+              "p75": 2.7
+            },
+            "absolute_midpoint_move_pips": {
+              "p25": 2.225,
+              "median": 4.9,
+              "p75": 8.775
+            },
+            "move_to_cost": {
+              "p25": 0.9166666666666666,
+              "median": 1.8466666666666667,
+              "p75": 3.447916666666667
+            },
+            "at_least_one_cost": {
+              "count": 115,
+              "rate": 0.7098765432098766
+            },
+            "at_least_two_cost": {
+              "count": 77,
+              "rate": 0.47530864197530864
+            }
+          }
+        },
+        "gates": {
+          "min_50_usable_every_year": true,
+          "pooled_min_50_percent_at_two_cost": true,
+          "each_year_min_40_percent_at_two_cost": true
+        },
+        "clears_feasibility": true
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+Baseline, sandboxed portable terminal:
+KS	2	11:25:51.216	Tester	tester not started because the account is not specified
+
+Baseline, isolated portable terminal with MetaQuotes-Demo authorized:
+PP	0	11:26:37.128	Tester	automatic testing started
+DG	0	11:26:37.236	AutoTesting	EURUSD: preliminary downloading of M1 history started
+LO	0	11:26:40.099	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:02.969
+Runner stopped the isolated instance at 90 seconds. No completed tester journal.
+
+Instrumented, isolated portable terminal with MetaQuotes-Demo authorized:
+ER	0	11:34:11.553	Tester	automatic testing started
+IE	0	11:34:11.896	AutoTesting	EURUSD: preliminary downloading of M1 history started
+CI	0	11:34:14.024	AutoTesting	EURUSD: preliminary downloading of M1 history completed in 0:00:02.469
+Runner stopped the isolated instance at 150 seconds. No completed tester journal.
+
+Instrumented, cache-only retry:
+HD	2	11:37:35.391	Tester	tester not started because terminal is not synchronized with the trade server [connect status 1, 100]
+Result: 0 errors, 0 warnings, 4982 ms elapsed, cpu='X64 Regular'
+
+Minimum-lot probe, preparation only:
+Result: 0 errors, 0 warnings, 4631 ms elapsed, cpu='X64 Regular'

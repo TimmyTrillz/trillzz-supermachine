@@ -1,0 +1,164 @@
+{
+  "decision": "NO QUALIFIED NEW LOCAL INPUT",
+  "scope": "Local archive and registry review; no price outcomes opened for a new rule.",
+  "coverage_map": {
+    "path": "C:\\Users\\joshp\\OneDrive\\Documents\\ChatGPT\\bot\\artifacts\\fx-development-clock-coverage.json",
+    "sha256": "408c18093d6724a0e4b963e270314c0fb1bdfd05b9bdbed01509e4c97c6461f3"
+  },
+  "inputs": {
+    "m31-funding-stress-preflight": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\outputs\\m31-funding-stress-preflight.json",
+      "sha256": "d0d992bab47e61f50ba18ec51c8ad898019f27a187068edf22fd8b8deae587e3",
+      "decision": "BLOCKED",
+      "unique_point_in_time_signal_observations": {
+        "2023": 0,
+        "2024": 3
+      }
+    },
+    "m23-sp500-preflight": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\outputs\\m23-sp500-preflight.json",
+      "sha256": "df07eaab411e95a64e1dd0198e27602e38fad8b56e916a21764795e759a95efa",
+      "decision": "BLOCKED",
+      "blockers": [
+        "No matching prior-day vintage receipt for any of the 506 decisions.",
+        "Only 29 of 40 required provisional signals have verified tick windows and provisional controls."
+      ]
+    },
+    "audusd-gold-eur-preflight": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\outputs\\audusd-gold-eur-preflight.json",
+      "sha256": "c553d1ebafb14bf4cf1bcbb986b8bcea0a8b684b26d2dbc661288113cb8a31b5",
+      "decision": "BLOCKED",
+      "matched_gold_input_days": {
+        "2023": 0,
+        "2024": 0
+      }
+    },
+    "vix-usdcad-development-results": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\outputs\\vix-usdcad-development-results.json",
+      "sha256": "8b6953e55ab9708d90e32b4fbbce9a22d420120e9b34d3abbdd0b4167e7b29d2",
+      "decision": "NO CANDIDATE",
+      "tradable_signal_dates": {
+        "jan_may": 10,
+        "jun_oct": 8
+      }
+    },
+    "audusd-tbill-calendar-preflight": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\outputs\\audusd-tbill-calendar-preflight.json",
+      "sha256": "1fc984071c336971ed2912d96b9f02cee29d455077ecd8c7f21939c0ce83a1d3",
+      "decision": "PREFLIGHT PASS",
+      "status": "Previously executed and rejected in both development years.",
+      "result_reference": {
+        "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\outputs\\audusd-tbill-calendar-results.json",
+        "sha256": "efc9c0432c4016eac6e7023778728ea7e07c1cb4c9d457a83d99a68cd7d9c801"
+      }
+    },
+    "forex_factory_historical_2007_2025.json": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-25\\new-chat\\outputs\\trillzz-autonomy-kit\\data\\calendar\\forex_factory_historical_2007_2025.json",
+      "sha256": "ea8bb4981c79eed6d957eb5c606d0dcb7f7e22a0c1321d2749363e4ba8254607",
+      "first_event_utc": "2007-01-01T20:29:59Z",
+      "last_event_utc": "2025-04-07T18:00:00Z",
+      "events_in_jan_oct_2026": 0
+    },
+    "showmytrades_forward.json": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-25\\new-chat\\outputs\\trillzz-autonomy-kit\\data\\calendar\\showmytrades_forward.json",
+      "sha256": "425a8546a5a4ce6fad8fa846874420db6d2c921a8970c42b19fbe953e70dd01d",
+      "first_event_utc": "2026-11-26T12:30:00Z",
+      "last_event_utc": "2026-12-25T20:30:00Z",
+      "events_in_jan_oct_2026": 0
+    },
+    "US official schedule": {
+      "path": "C:\\Users\\joshp\\Documents\\Codex\\2026-11-25\\new-chat\\outputs\\trillzz-autonomy-kit\\data\\calendar\\raw\\us-economic-release-calendar.csv",
+      "sha256": "7dc1700ea42611c2a48e905fa23b9666e8d28e60ff2b14570e0d77f1a41eaa1e",
+      "fields": [
+        "source",
+        "event_name",
+        "scheduled_at",
+        "period_label"
+      ],
+      "rows_jan_oct_2026": 214,
+      "claims_rows": 0
+    }
+  },
+  "missing_input": {
+    "pair": "USDCAD",
+    "series": "US initial unemployment insurance claims (seasonally adjusted headline weekly first print) and final pre-release survey median",
+    "period": "Jan–Oct 2026",
+    "fields": [
+      "reference week",
+      "original release UTC",
+      "first-print count",
+      "median forecast count",
+      "forecast first subscriber availability UTC",
+      "survey vintage or documented final pre-release status",
+      "provider and series ID"
+    ],
+    "endpoint_proxy": "Thursdays only. This does not verify the actual release dates, holiday shifts, quote path, ties or stop fills.",
+    "endpoint_counts": {
+      "Jan–May 2026": {
+        "calendar_thursdays": 22,
+        "covered_endpoints": 21,
+        "dates": [
+          "2026-01-08",
+          "2026-01-15",
+          "2026-01-22",
+          "2026-01-29",
+          "2026-02-05",
+          "2026-02-12",
+          "2026-02-19",
+          "2026-02-26",
+          "2026-03-05",
+          "2026-03-12",
+          "2026-03-19",
+          "2026-03-26",
+          "2026-04-02",
+          "2026-04-09",
+          "2026-04-16",
+          "2026-04-23",
+          "2026-04-30",
+          "2026-05-07",
+          "2026-05-14",
+          "2026-05-21",
+          "2026-05-28"
+        ]
+      },
+      "Jun–Oct 2026": {
+        "calendar_thursdays": 22,
+        "covered_endpoints": 22,
+        "dates": [
+          "2026-06-04",
+          "2026-06-11",
+          "2026-06-18",
+          "2026-06-25",
+          "2026-07-02",
+          "2026-07-09",
+          "2026-07-16",
+          "2026-07-23",
+          "2026-07-30",
+          "2026-08-06",
+          "2026-08-13",
+          "2026-08-20",
+          "2026-08-27",
+          "2026-09-03",
+          "2026-09-10",
+          "2026-09-17",
+          "2026-09-24",
+          "2026-10-01",
+          "2026-10-08",
+          "2026-10-15",
+          "2026-10-22",
+          "2026-10-29"
+        ]
+      }
+    }
+  },
+  "closed_rules_replayed": false,
+  "new_rule_replayed": false,
+  "holdout_opened": false,
+  "offline_flags": {
+    "enabled": false,
+    "live_trading": false,
+    "broker_access": false,
+    "demo_orders": false,
+    "paid_data": false
+  }
+}
