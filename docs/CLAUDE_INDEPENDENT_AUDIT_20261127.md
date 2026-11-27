@@ -91,3 +91,17 @@ Target: **1–2% a month** ($50–100/month on $5k; $400 phase 1 in ~4–8 month
 - Router recomputation from ledgers: matches reported per-quarter fills and net exactly; t-stats computed from per-fill P&L.
 - N2/S2 approximation from `TRADE-LEDGER.jsonl.gz` (pnl × 50 / risk per row).
 - `python -m unittest discover -s tests` on repo root: 20 tests OK.
+
+## 7. Addendum after `import/bot-organization` (35cab46): closest candidate and organisation
+
+**Closest candidate: CVM.** It is the only strategy across all workstreams that passed its own sealed test. Its FundedNext replay under v6 on 2010–2024 shows ~25% of attempts reaching phase 1, with a median of ~12 years. True Opus's S-MT2 (`outputs/multi_trend/fn25_result.json`, $25k account, 2011–2024) shows phase-1 passes from 59 of 156 start months (median 26 months), but it **failed its own sealed rule** (8 of 14 years positive vs 9 needed; 0.55%/yr vs 4%), its $3,324 worst drawdown is 13% of $25k (above the 8% firm limit), and USDJPY alone made more than the whole net ($2,815 of $1,908).
+
+**Next step that can prove or kill CVM quickly:** a frozen, preregistered out-of-sample replication on currencies CVM has never traded (for example SEK and NOK; free official sources to be confirmed), 2010–2024, same rules and stress costs, with the pass/kill line written before running. The demo forward test proves mechanics only (≈6 rebalances in 6 months).
+
+**Organisation problems found:**
+- Six parallel workstreams (OPUS 1, True Opus, Codex Chats 1–4) with overlapping lanes; three M-ID clashes in one day (`LANES.md`).
+- Several live risk policies at once (P0, Sleeve C $50/trade, ACCOUNT_C v1–v6, the owner's $25 table).
+- The owner's target is recorded six different ways in the chats' memory notes (1–2%/yr, 2%/month, "lower", 1–2%/month, $400/week, pass in 1–6 months).
+- `TRILLZZ_SHARED_REGISTRY/build_shared_registry.py` excludes OPUS_100 by design and rewrites `DO_NOT_RETEST.csv` (line 193), so a rebuild drops the rows OPUS 1 appended.
+- The "always end with a next prompt" rule (`CLAUDE_TRUE_OPUS.md` lines 61–64, OPUS 1 memory) makes every chat propose its own next experiment each turn, which drives the volume of trials.
+- Cross-project reading was authorised on 2026-11-26, so later "independent" replications are not independent.
