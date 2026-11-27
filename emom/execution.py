@@ -38,6 +38,8 @@ class InstrumentSpec:
     swap_long_pips: float
     swap_short_pips: float
     swap_source: str
+    price_scaled_costs: bool = False
+    fallback_swap: bool = False
     margin_rate: float = 0.01  # 1:100 modeled margin, per captured demo specification.
 
     def pip_value_usd(self, price: float, lots: float = LOT) -> float:
@@ -127,6 +129,8 @@ def make_instruments(swap_rates: Mapping[str, Mapping[str, float]] | None = None
             swap_long_pips=float(rates["long"]) if rates else -1.0,
             swap_short_pips=float(rates["short"]) if rates else -1.0,
             swap_source=source,
+            price_scaled_costs=symbol in {"USDSEK", "USDNOK"},
+            fallback_swap=rates is None,
         )
     return instruments
 
@@ -144,22 +148,50 @@ def _pair_side(currency_score_direction: int, spec: InstrumentSpec) -> str:
     return "long" if pair_long > 0 else "short"
 
 
+def _price_scale(spec: InstrumentSpec, price: float,
+                 eurusd_price: float | None) -> float:
+    if not spec.price_scaled_costs:
+        return 1.0
+    if eurusd_price is None or eurusd_price <= 0:
+        raise ValueError(f"{spec.symbol} pip costs require the same-date EURUSD price")
+    return price / eurusd_price
+
+
+def pip_cost_parameters(spec: InstrumentSpec, price: float,
+                        eurusd_price: float | None = None) -> dict[str, float]:
+    """Return spread/slippage/swap parameters in pair pips at the given prices."""
+    scale = _price_scale(spec, price, eurusd_price)
+    swap_scale = scale if spec.fallback_swap else 1.0
+    return {
+        "spread_pips": spec.spread_pips * scale,
+        "base_slippage_pips": BASE_SLIPPAGE_PIPS_PER_SIDE * scale,
+        "stop_slippage_pips": STOP_SLIPPAGE_PIPS * scale,
+        "swap_long_pips": spec.swap_long_pips * swap_scale,
+        "swap_short_pips": spec.swap_short_pips * swap_scale,
+    }
+
+
 def _stop_cost_reserve(spec: InstrumentSpec, pair_side: str,
-                       price: float, lots: float = LOT) -> float:
+                       price: float, lots: float = LOT,
+                       eurusd_price: float | None = None) -> float:
     pip_value = spec.pip_value_usd(price, lots)
     commission_pips = (COMMISSION_RT_PER_001 * lots / LOT) / pip_value
-    swap_pips = (spec.swap_long_pips if pair_side == "long"
-                 else spec.swap_short_pips)
+    params = pip_cost_parameters(spec, price, eurusd_price)
+    swap_pips = (params["swap_long_pips"] if pair_side == "long"
+                 else params["swap_short_pips"])
     # Reserve only adverse swap, stressed 2x, across a full calendar month.
     swap_reserve = max(-swap_pips, 0.0) * 2.0 * MAX_MONTHLY_SWAP_UNITS
-    return (spec.spread_pips + BASE_SLIPPAGE_PIPS_PER_SIDE + STOP_SLIPPAGE_PIPS
+    return (params["spread_pips"] + params["base_slippage_pips"]
+            + params["stop_slippage_pips"]
             + commission_pips + swap_reserve) * pip_value
 
 
 def make_position(currency: str, score: float, entry: float,
                   trailing_monthly_log_returns: Sequence[float],
                   instruments: Mapping[str, InstrumentSpec],
-                  lots: float = LOT) -> tuple[Position | None, str | None]:
+                  lots: float = LOT,
+                  eurusd_price: float | None = None
+                  ) -> tuple[Position | None, str | None]:
     """Create a 1.5-sigma 12-month close stop and stressed stop-risk estimate."""
     if currency not in PAIR_BY_CURRENCY or score == 0:
         return None, "unsupported_or_zero_score"
@@ -178,7 +210,7 @@ def make_position(currency: str, score: float, entry: float,
     stop = entry - distance if side == "long" else entry + distance
     pip_value = spec.pip_value_usd(entry, lots)
     stop_cash = distance / spec.pip_size * pip_value
-    risk = stop_cash + _stop_cost_reserve(spec, side, entry, lots)
+    risk = stop_cash + _stop_cost_reserve(spec, side, entry, lots, eurusd_price)
     if risk > RISK_LIMITS["per_position"]:
         return None, "size_infeasible"
     notional = spec.notional_usd(entry, lots)
@@ -226,25 +258,29 @@ def select_basket(scores: Mapping[str, float],
 
 
 def fill_cost(spec: InstrumentSpec, pair_side: str, price: float,
-              lots: float, fill: str) -> dict[str, float]:
+              lots: float, fill: str,
+              eurusd_price: float | None = None) -> dict[str, float]:
     """Cost for one execution fill; commission and half-spread charged each fill."""
     if fill not in {"entry", "exit", "stop_exit"}:
         raise ValueError("fill must be entry, exit, or stop_exit")
     pip_value = spec.pip_value_usd(price, lots)
-    slippage = (STOP_SLIPPAGE_PIPS if fill == "stop_exit"
-                else BASE_SLIPPAGE_PIPS_PER_SIDE)
+    params = pip_cost_parameters(spec, price, eurusd_price)
+    slippage = (params["stop_slippage_pips"] if fill == "stop_exit"
+                else params["base_slippage_pips"])
     return {
         "commission": COMMISSION_RT_PER_001 * lots / LOT / 2.0,
-        "spread": spec.spread_pips * pip_value / 2.0,
+        "spread": params["spread_pips"] * pip_value / 2.0,
         "slippage": slippage * pip_value,
         "swap": 0.0,
     }
 
 
 def swap_cost(spec: InstrumentSpec, pair_side: str, roll_dates: Sequence[date],
-              price: float, lots: float, multiple: float = 2.0) -> float:
+              price: float, lots: float, multiple: float = 2.0,
+              eurusd_price: float | None = None) -> float:
     """Signed cost (positive is paid); Wednesday roll is charged three times."""
-    rate = spec.swap_long_pips if pair_side == "long" else spec.swap_short_pips
+    params = pip_cost_parameters(spec, price, eurusd_price)
+    rate = params["swap_long_pips"] if pair_side == "long" else params["swap_short_pips"]
     units = sum(3 if day.weekday() == 2 else 1 for day in roll_dates)
     return -rate * units * multiple * spec.pip_value_usd(price, lots)
 
@@ -252,13 +288,14 @@ def swap_cost(spec: InstrumentSpec, pair_side: str, roll_dates: Sequence[date],
 def round_trip_costs(spec: InstrumentSpec, pair_side: str,
                      entry: float, exit_price: float, lots: float,
                      roll_dates: Sequence[date] = (), stopped: bool = False,
-                     swap_multiple: float = 2.0) -> dict[str, float]:
-    entry_cost = fill_cost(spec, pair_side, entry, lots, "entry")
+                     swap_multiple: float = 2.0,
+                     eurusd_price: float | None = None) -> dict[str, float]:
+    entry_cost = fill_cost(spec, pair_side, entry, lots, "entry", eurusd_price)
     exit_cost = fill_cost(spec, pair_side, exit_price, lots,
-                          "stop_exit" if stopped else "exit")
+                          "stop_exit" if stopped else "exit", eurusd_price)
     result = {key: entry_cost[key] + exit_cost[key] for key in entry_cost}
     result["swap"] = swap_cost(spec, pair_side, roll_dates, exit_price, lots,
-                               swap_multiple)
+                               swap_multiple, eurusd_price)
     result["total"] = sum(result.values())
     return result
 
@@ -325,9 +362,9 @@ def check_daily_stops(state: ExecutionState, closes: Mapping[str, float],
         if not triggered:
             continue
         spec = instruments[position.symbol]
-        exit_price = (close - spec.pip_size * STOP_SLIPPAGE_PIPS
-                      if position.pair_side == "long"
-                      else close + spec.pip_size * STOP_SLIPPAGE_PIPS)
+        # Slippage is represented once in round_trip_costs(stop=True); retain
+        # the observed close here as the execution reference price.
+        exit_price = close
         event = {"date": day.isoformat(), "currency": currency,
                  "symbol": position.symbol, "close": close,
                  "exit_price": exit_price, "reason": "protective_stop"}

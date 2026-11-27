@@ -4,7 +4,7 @@ from datetime import date
 from emom.execution import (
     ExecutionState, Position, aggregate_as_of, admit_positions, check_daily_stops,
     check_risk_limits, fill_cost, make_instruments, make_position,
-    round_trip_costs, select_basket,
+    pip_cost_parameters, round_trip_costs, select_basket,
 )
 
 
@@ -38,6 +38,27 @@ class ExecutionCostTests(unittest.TestCase):
         self.assertAlmostEqual(costs["total"], sum(
             costs[key] for key in ("commission", "spread", "slippage", "swap")))
 
+    def test_sek_nok_pip_costs_scale_by_same_date_price_ratio(self):
+        specs = make_instruments()
+        params = pip_cost_parameters(specs["USDSEK"], 10.50, 1.10)
+        ratio = 10.50 / 1.10
+        self.assertAlmostEqual(params["spread_pips"], 3.0 * ratio)
+        self.assertAlmostEqual(params["base_slippage_pips"], 0.3 * ratio)
+        self.assertAlmostEqual(params["stop_slippage_pips"], 1.0 * ratio)
+        self.assertAlmostEqual(params["swap_long_pips"], -1.0 * ratio)
+        costs_entry = fill_cost(specs["USDSEK"], "long", 10.50, 0.01,
+                                "entry", eurusd_price=1.10)
+        costs_exit = fill_cost(specs["USDSEK"], "long", 10.50, 0.01,
+                               "exit", eurusd_price=1.10)
+        self.assertAlmostEqual(costs_entry["spread"] + costs_exit["spread"],
+                               3.0 * 0.1 / 1.10)
+
+    def test_mt5_exported_sek_swap_is_not_price_scaled(self):
+        specs = make_instruments({"USDSEK": {"long": -5.4, "short": 1.2}})
+        params = pip_cost_parameters(specs["USDSEK"], 10.50, 1.10)
+        self.assertAlmostEqual(params["swap_long_pips"], -5.4)
+        self.assertAlmostEqual(params["swap_short_pips"], 1.2)
+
 
 class StopAndSizingTests(unittest.TestCase):
     def setUp(self):
@@ -54,6 +75,11 @@ class StopAndSizingTests(unittest.TestCase):
             self.instruments)
         self.assertEqual(len(events), 1)
         self.assertEqual(events[0]["reason"], "protective_stop")
+        self.assertAlmostEqual(events[0]["exit_price"], trade.stop - 0.0002)
+        stopped_costs = round_trip_costs(self.instruments["EURUSD"], "long",
+                                         trade.entry, events[0]["exit_price"],
+                                         trade.lots, stopped=True)
+        self.assertAlmostEqual(stopped_costs["slippage"], 0.13)
         self.assertIn("EUR", state.stopped_currencies)
         selected, _ = select_basket(
             {"EUR": 9, "JPY": 3, "GBP": 2, "CAD": -2, "CHF": -3, "AUD": -9},
