@@ -1,0 +1,7 @@
+- [TRILLZZ duel progress](trillzz-opus-duel-progress.md) — MT5 demo; 8 symbols exported 2010-24; multi-currency X1-X3 FAIL; ~28 hypotheses, nothing promotable
+- [TRILLZZ v13 registry](trillzz-v13-registry-reconciliation.md) — Arena D2 reconciled with S-series; D2-20 child of S008; 0 validated; gate + N7 value NOT_SUPPORTED; pandas venv path
+- [TRILLZZ shared registry](trillzz-shared-registry.md) — cross-project mechanism registry; owner OK to read; check DO_NOT_RETEST before any new gate
+- [TRILLZZ skills setup](trillzz-skills-setup.md) — 2026-11-26 CLAUDE.md + 4 skills (gate/costs/mt5/closeout); True Opus = home project; owner chose Sleeve C ($50/trade, TP>=3R); +status & forward-test skills
+- [Next-prompt rule](trillzz-next-prompt-rule.md) — always end replies with a copy-paste next prompt toward a profitable bot (honest, gate-respecting)
+- [OPUS 1 / CVM lead](trillzz-opus1-cvm-lead.md) — owner's 'autonomous bot chat'; CVM is the only sealed PASS; video triage done there; MT5 busy; demo has no BTCUSD
+- [Owner goal = funded fast](trillzz-owner-goal-speed.md) — pass challenge in 1-6 months; CVM too slow; skills team/idea-screen/challenge-math (2026-11-27)

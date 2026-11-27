@@ -1,0 +1,3 @@
+- [Always send next prompt](always-send-next-prompt.md) — end every TRILLZZ turn with a ready-to-paste next prompt (also outputs/NEXT_PROMPT.md)
+- [TRILLZZ project state](trillzz-project-state.md) — 4 projects, 0 validated edges, shared registry, 2010-24 export path, clock/commission/account facts
+- [Owner target: steady growth](owner-target-steady-growth.md) — 1-2%/yr over decades, backtest before deploy, never duplicate True Opus
