@@ -21,6 +21,10 @@
 > - Chat 4 does not design EMOM's signal and does not run the counted test.
 > Owner priority: a winning FX strategy first, crypto only after.
 > **Update (owner, 2026-11-27 late):** Chat 2's timing direction is **exhausted** (M82, M83 and M84 killed). Chat 2 now researches a **second FX strategy for BOT-3**, uncorrelated with EMOM/CVM (e.g. yield-curve slope, Taylor-rule fundamentals), on the $10k monthly-FX basis with the balanced-basket risk rule. It works in its own worktree and writes register rows to `research/register_additions/chat2.csv`.
+> **Update (owner, 2026-11-27 late):** Chat 1's index direction is **exhausted** too (NDX-TREND-VOL-V1 and the FOMC post-surprise idea killed). The FX search is split between them:
+> - **Chat 2: yield-curve slope** (Ang & Chen).
+> - **Chat 1: Taylor-rule fundamentals** (Molodtsova & Papell family).
+> Both are candidate additional strategies for BOT-3, on the $10k monthly-FX basis and balanced-basket rule. Chat 1 works in worktree `bot1-indices2` on branch `codex/bot1-indices-v2` and writes register rows to `research/register_additions/chat1.csv`.
 >
 > **Bot rules:**
 > - A bot's MQL5 EA is built only after its first sleeve gets a reviewer PASS.
