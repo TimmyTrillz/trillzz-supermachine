@@ -1,5 +1,9 @@
 # TRILLZZ roles and workflow (from 2026-11-27)
 
+> **Codex phase (owner, 2026-11-27 evening):** OPUS 1 and True Opus are paused until the owner's Claude usage resets.
+> Codex Chats 1–4 each run ONE avenue from `org/QUEUE.md` (items A–D), same target, different mechanism. The
+> independent reviewer approves each preregistration before its single test and checks each result after.
+
 **Owner-approved 2026-11-27** ("yes lock in"). This replaces the six parallel workstreams. The owner can reassign a role by editing this file.
 
 ## Three roles (plus one operator)

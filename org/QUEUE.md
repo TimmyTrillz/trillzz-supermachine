@@ -4,6 +4,10 @@ Statuses: `PROPOSED` → `APPROVED` (reviewer) → `OWNER-YES` → `RUNNING` →
 
 | # | Item | Role | Status | Notes |
 |---|---|---|---|---|
+| A | **IDX-VOLTREND** (Codex Chat 1): Nasdaq 100 long only when above its 100-day average and volatility is below its 1-year median (frozen NDX-TREND-VOL-V1) | Builder | PROPOSED | Equity risk premium, volatility-managed, multi-day holds |
+| B | **IDX-OVERNIGHT** (Codex Chat 2): US index CFDs held close→open | Builder | PROPOSED | Overnight equity premium; must beat real nightly financing |
+| C | **CVM-OOS** (Codex Chat 3) = item 1 below | Builder | PROPOSED | Prove or kill the only sealed pass |
+| D | **CB-PREDRIFT** (Codex Chat 4): index and FX drift in the 24h before scheduled central-bank decisions (Fed, ECB, BoE, BoJ, BoC, RBA, RBNZ, SNB) | Builder | PROPOSED | Pre-announcement premium across 8 banks for frequency |
 | 1 | **CVM-OOS**: run CVM's frozen rules, unchanged, on currencies it has never traded (e.g. SEK, NOK), 2010–2024, stress costs | Research lead (prereg), builder or research lead (run) | PROPOSED by reviewer | Kill line must be written before running, e.g. "net after stress ≤ 0, or twin p > 0.05 → CVM's post-2010 edge treated as not real". First confirm free official data exists for every input (rates, CPI, FX) with no 2025+ rows |
 | 2 | CVM demo forward test: report the 2026-12-01 rebalance | CVM demo operator | RUNNING | Mechanics check only; no profit claim from the forward test |
 | 3 | Owner decisions: (a) CVM risk exception or not; (b) pay for news-surprise data (~$69 check) or CLS order-flow quote | Owner | WAITING | Recorded in `risk/RISK_POLICY.md` and `docs/CLAUDE_INDEPENDENT_AUDIT_20261127.md` §6 |
