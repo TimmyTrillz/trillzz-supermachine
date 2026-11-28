@@ -68,3 +68,6 @@
 - A chat ends with a next prompt **only** when that prompt is the next `APPROVED` item in `org/QUEUE.md`, or when the owner asks for one.
 - Otherwise it ends with one line: **"Waiting for: <decision or item>"**.
 - "Nothing new until X is decided" is a valid and often correct answer.
+
+## Coordination rule (reviewer, 2026-11-28)
+Before choosing a new idea, a chat must `git fetch supermachine` and read the `research/register_additions/*.csv` on EVERY other chat's branch (`codex/bot1-indices-v2`, `codex/bot2-timing`, `codex/bot3-emom`), plus the main register on `claude/vibrant-keller-u7v0e5`. A "SCREENING" claim written only to a chat's own branch is invisible to the others. Chats 1 and 2 both screened M101 on 2026-11-28 because of this.
