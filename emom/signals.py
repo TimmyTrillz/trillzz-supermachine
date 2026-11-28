@@ -135,16 +135,17 @@ def build_scores(macro_by_country: Mapping[str, Mapping],
 
 
 def aggregate_scores(sub_strategy_weights: Mapping[str, Mapping[str, float]],
-                     daily_substrategy_returns: Mapping[str, Sequence[float]],
+                     daily_substrategy_returns: Mapping[str, Sequence[float | None]],
                      burn_in_days: int = 756,
                      decay: float = 0.94) -> tuple[dict[str, float], dict[str, float]]:
     """Inverse-EWMA-vol aggregate sub-strategy weights and return Score_c.
 
-    During the first ``burn_in_days`` observations, sub-strategies receive
-    equal weights. Thereafter, each strategy's daily return variance is
-    estimated recursively with RiskMetrics lambda ``decay``. Each input return
-    series is the daily return of that sub-strategy. The function returns
-    (strategy aggregation weights, currency Score_c).
+    A strategy is eligible only when it has a nonzero current signal and at
+    least one active-period daily return. ``None`` marks days before its signal
+    exists. Its EWMA variance is seeded by its first active return squared, then
+    updated over active returns only. During the global burn-in, eligible
+    strategies receive equal weights; afterward they receive inverse-EWMA-vol
+    weights. The function returns (strategy weights, currency Score_c).
     """
     strategies = sorted(sub_strategy_weights)
     if not strategies:
@@ -157,23 +158,30 @@ def aggregate_scores(sub_strategy_weights: Mapping[str, Mapping[str, float]],
     observations = lengths.pop()
     variances = {}
     for name in strategies:
-        values = daily_substrategy_returns[name]
-        if observations == 0:
-            variances[name] = 0.0
+        values = [float(value) for value in daily_substrategy_returns[name]
+                  if value is not None]
+        if not values:
+            variances[name] = None
             continue
-        initial_count = min(observations, burn_in_days)
-        variance = sum(float(value) ** 2 for value in values[:initial_count]) / initial_count
-        for value in values[initial_count:]:
-            variance = decay * variance + (1.0 - decay) * float(value) ** 2
+        variance = values[0] ** 2
+        for value in values[1:]:
+            variance = decay * variance + (1.0 - decay) * value ** 2
         variances[name] = variance
+    eligible = [name for name in strategies
+                if variances[name] is not None
+                and any(float(weight) != 0.0
+                        for weight in sub_strategy_weights[name].values())]
+    if not eligible:
+        return {}, {}
     if observations < burn_in_days:
-        aggregation = {name: 1.0 / len(strategies) for name in strategies}
+        aggregation = {name: 1.0 / len(eligible) for name in eligible}
     else:
-        inverse_vol = {name: (1.0 / math.sqrt(variance) if variance > 0 else 0.0)
-                       for name, variance in variances.items()}
+        inverse_vol = {name: (1.0 / math.sqrt(variances[name])
+                              if variances[name] > 0 else 0.0)
+                       for name in eligible}
         total = sum(inverse_vol.values())
         aggregation = ({name: value / total for name, value in inverse_vol.items()}
-                       if total else {name: 1.0 / len(strategies) for name in strategies})
+                       if total else {name: 1.0 / len(eligible) for name in eligible})
     score = {}
     for name, weight in aggregation.items():
         for country, country_weight in sub_strategy_weights[name].items():

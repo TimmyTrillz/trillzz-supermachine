@@ -116,6 +116,21 @@ class AggregationTests(unittest.TestCase):
                              {"low_vol": [0.1], "high_vol": [0.1, 0.2]},
                              burn_in_days=1)
 
+    def test_late_starter_seeds_from_first_active_return_without_zero_padding(self):
+        weights = {
+            "established": {"A": 1.0, "B": -1.0},
+            "late": {"A": -1.0, "B": 1.0},
+            "no_signal": {"A": 0.0, "B": 0.0},
+        }
+        returns = {
+            "established": [0.01] * 757,
+            "late": [None] * 756 + [0.01],
+            "no_signal": [0.001] * 757,
+        }
+        aggregation, _ = aggregate_scores(weights, returns, burn_in_days=756)
+        self.assertAlmostEqual(aggregation["late"], aggregation["established"])
+        self.assertNotIn("no_signal", aggregation)
+
 
 if __name__ == "__main__":
     unittest.main()

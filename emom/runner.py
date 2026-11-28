@@ -12,9 +12,10 @@ import hashlib
 import json
 import math
 from pathlib import Path
+import statistics
 
 from emom.data import (
-    forward_fill_spot_calendar, instrument_pair_prices, load_emom_pack,
+    common_spot_calendar, instrument_pair_prices, load_emom_pack,
     month_end_dates, usd_per_currency_rates,
 )
 from emom.execution import (
@@ -29,6 +30,7 @@ from emom.twins import (
 
 EXPECTED_PREREG_SHA256 = "ABE369B3B77988528385F89C0BC05C99BF118258A920E3BD3E6FDA41036D8747"
 EXPECTED_MANIFEST_SHA256 = "A207C31C3595D1EF81BE43D80CC164A464D7411827EF71944D0851429D8B56A6"
+EXPECTED_SWAP_EXPORT_SHA256 = "3EC94C194E31B4E32424928890670E03189527DC33A0BAD126735A5137B8C453"
 TWIN_COUNT = 10_000
 TWIN_SEED = 20261127
 DEFAULT_SWAP_SPEC = Path(
@@ -59,6 +61,13 @@ def verify_sealed_files(prereg_path: str | Path,
     manifest_hash = sha256_file(manifest_path)
     verify_hash_values(prereg_hash, manifest_hash)
     return prereg_hash, manifest_hash
+
+
+def verify_swap_export_hash(path: str | Path) -> str:
+    actual = sha256_file(path)
+    if actual != EXPECTED_SWAP_EXPORT_SHA256:
+        raise ValueError("Refusing to run: MT5 swap export SHA-256 mismatch")
+    return actual
 
 
 def _month_start(year: int, month: int) -> date:
@@ -182,14 +191,41 @@ def run_synthetic_pipeline(prereg_sha256: str,
     }
 
 
-def _business_calendar(first: date, last: date) -> list[date]:
+def _weekdays_between(entry: date, exit_day: date) -> list[date]:
+    """Broker rollover dates, including dropped DEX weekdays, before exit."""
     output = []
-    day = first
-    while day <= last:
+    day = entry
+    while day < exit_day:
         if day.weekday() < 5:
             output.append(day)
         day += timedelta(days=1)
     return output
+
+
+def _latest_marks(series: dict[date, float], dates: list[date]) -> dict[date, float]:
+    available = sorted(series)
+    result = {}
+    pointer = -1
+    for day in sorted(dates):
+        while pointer + 1 < len(available) and available[pointer + 1] <= day:
+            pointer += 1
+        if pointer < 0:
+            raise ValueError(f"No common quote available on or before swap date {day}")
+        result[day] = series[available[pointer]]
+    return result
+
+
+def simple_spot_return(current: float, previous: float) -> float:
+    return current / previous - 1.0
+
+
+def annualized_sharpe(monthly_returns: list[float]) -> float | None:
+    if len(monthly_returns) < 2:
+        return None
+    deviation = statistics.stdev(monthly_returns)
+    if deviation == 0:
+        return None
+    return statistics.mean(monthly_returns) / deviation * math.sqrt(12.0)
 
 
 def _percentile(values, p: float) -> float:
@@ -223,7 +259,8 @@ def effective_sample_size(values: list[float], max_lag: int = 12) -> float:
     return min(float(count), max(1.0, count / max(inflation, 1e-12)))
 
 
-def _period_summary(trades: list[dict], start_year: int, end_year: int) -> dict:
+def _period_summary(trades: list[dict], start_year: int, end_year: int,
+                    monthly_series: list[dict]) -> dict:
     selected = [row for row in trades if start_year <= row["exit_date"].year <= end_year]
     pnl = [float(row["net_usd"]) for row in selected]
     pnl_1x = [float(row.get("net_1x_swaps_usd", row["net_usd"])) for row in selected]
@@ -245,6 +282,9 @@ def _period_summary(trades: list[dict], start_year: int, end_year: int) -> dict:
             net_by_year.get(row["exit_date"].year, 0.0) + float(row["net_usd"]))
     costs = {name: sum(float(row["costs"][name]) for row in selected)
              for name in ("spread", "commission", "swap", "slippage")}
+    monthly_selected = [row for row in monthly_series
+                        if start_year <= date.fromisoformat(row["exit_date"]).year <= end_year]
+    monthly_returns = [float(row["net_usd"]) / 10_000.0 for row in monthly_selected]
     return {
         "years": f"{start_year}-{end_year}",
         "trade_count": len(selected),
@@ -259,6 +299,8 @@ def _period_summary(trades: list[dict], start_year: int, end_year: int) -> dict:
         "worst_drawdown_usd": max_drawdown,
         "annual_net_usd": net_by_year,
         "stressed_cost_breakdown_usd": costs,
+        "monthly_observation_count": len(monthly_returns),
+        "annualized_sharpe": annualized_sharpe(monthly_returns),
     }
 
 
@@ -272,16 +314,18 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
     if prereg_path is None or manifest_path is None:
         raise PermissionError("Real run requires sealed preregistration and manifest files")
     verify_sealed_files(prereg_path, manifest_path)
+    swap_hash = verify_swap_export_hash(swaps_csv)
     macro, fx_series = load_emom_pack(data_dir, EXPECTED_MANIFEST_SHA256,
                                      verify_series_hashes=True)
     observed_spot = usd_per_currency_rates(fx_series)
     observed_calendar = sorted(set().union(*(set(series) for series in observed_spot.values())))
     if not observed_calendar or observed_calendar[0] > date(2005, 1, 1):
         raise ValueError("FX warm-up does not reach 2005")
-    business_days = _business_calendar(observed_calendar[0], observed_calendar[-1])
-    calendar, spot = forward_fill_spot_calendar(observed_spot, business_days)
+    calendar, dropped_quote_dates, spot = common_spot_calendar(observed_spot)
+    if not calendar:
+        raise ValueError("No fully synchronized DEX dates")
     pair_prices = instrument_pair_prices(spot)
-    month_ends = month_end_dates(observed_calendar)
+    month_ends = month_end_dates(calendar)
     if any(day.year > 2024 for day in month_ends):
         raise ValueError("Refusing 2025+ FX dates")
     signal_weights = build_scores(macro, month_ends)
@@ -295,14 +339,17 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
     previous = None
     for day in calendar:
         if previous is not None and day >= date(2005, 1, 1):
-            currency_returns = {
-                currency: math.log(spot[currency][day] / spot[currency][previous])
-                for currency in spot
-            }
+            currency_returns = {currency: simple_spot_return(
+                                    spot[currency][day], spot[currency][previous])
+                               for currency in spot}
             for name in strategy_names:
-                daily_strategy_returns[name].append(sum(
-                    float(weight) * currency_returns.get(currency, 0.0)
-                    for currency, weight in active[name].items()))
+                current_weights = active[name]
+                if any(float(weight) != 0.0 for weight in current_weights.values()):
+                    daily_strategy_returns[name].append(sum(
+                        float(weight) * currency_returns[currency]
+                        for currency, weight in current_weights.items()))
+                else:
+                    daily_strategy_returns[name].append(None)
             strategy_return_dates.append(day)
         # The signal calculated at this close can only affect subsequent days.
         if day in signal_by_date:
@@ -335,11 +382,21 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
             continue
         if risk_halted:
             skips.append({"date": entry_day.isoformat(), "reason": "risk_stop"})
+            monthly_pnl.append({"entry_date": entry_day.isoformat(),
+                                "exit_date": exit_day.isoformat(),
+                                "exit_month": exit_day.strftime("%Y-%m"),
+                                "trade_count": 0, "net_usd": 0.0,
+                                "equity": equity})
             continue
         strat_weights = signal_weights[entry_day]
         return_count = return_index.get(entry_day, -1) + 1
         if return_count <= 0:
             skips.append({"date": entry_day.isoformat(), "reason": "no_daily_history"})
+            monthly_pnl.append({"entry_date": entry_day.isoformat(),
+                                "exit_date": exit_day.isoformat(),
+                                "exit_month": exit_day.strftime("%Y-%m"),
+                                "trade_count": 0, "net_usd": 0.0,
+                                "equity": equity})
             continue
         asof_returns = {name: values[:return_count]
                         for name, values in daily_strategy_returns.items()}
@@ -347,6 +404,11 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
                                      burn_in_days=756, decay=0.94)
         if entry_index < 12:
             skips.append({"date": entry_day.isoformat(), "reason": "stop_warmup"})
+            monthly_pnl.append({"entry_date": entry_day.isoformat(),
+                                "exit_date": exit_day.isoformat(),
+                                "exit_month": exit_day.strftime("%Y-%m"),
+                                "trade_count": 0, "net_usd": 0.0,
+                                "equity": equity})
             continue
         monthly_log_returns = {}
         for currency, prices in monthly_spot.items():
@@ -382,13 +444,14 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
         for item in risk_skips:
             skips.append({"date": entry_day.isoformat(), **item})
         price_dates = [day for day in calendar if entry_day <= day <= exit_day]
-        swap_roll_dates = [day for day in calendar
-                           if entry_day <= day < exit_day and day.weekday() < 5]
+        swap_roll_dates = _weekdays_between(entry_day, exit_day)
         month_rows = []
         for position in admitted:
             pair_path = {day: pair_prices[position.symbol][day]
                          for day in price_dates if day > entry_day}
             eur_path = {day: pair_prices["EURUSD"][day] for day in price_dates}
+            roll_pair_path = _latest_marks(pair_prices[position.symbol], swap_roll_dates)
+            roll_eur_path = _latest_marks(pair_prices["EURUSD"], swap_roll_dates)
             trade = {
                 "trade_id": f"{entry_day.isoformat()}-{position.currency}",
                 "currency": position.currency, "symbol": position.symbol,
@@ -399,6 +462,8 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
                 "month_end_date": exit_day,
                 "daily_closes": pair_path,
                 "eurusd_daily_closes": eur_path,
+                "roll_pair_prices": roll_pair_path,
+                "roll_eurusd_prices": roll_eur_path,
                 "swap_roll_dates": swap_roll_dates,
             }
             result = simulate_position_path(trade, position.pair_side, instruments)
@@ -448,12 +513,14 @@ def run_real_research(data_dir: str | Path, swaps_csv: str | Path,
         "run_type": "offline_real_data",
         "manifest_sha256": EXPECTED_MANIFEST_SHA256,
         "prereg_sha256": EXPECTED_PREREG_SHA256,
-        "primary": _period_summary(ledger, 2010, 2022),
-        "diagnostic": _period_summary(ledger, 2023, 2024),
+        "primary": _period_summary(ledger, 2010, 2022, monthly_pnl),
+        "diagnostic": _period_summary(ledger, 2023, 2024, monthly_pnl),
         "risk_breaches": risk_breaches,
         "risk_halted": risk_halted,
         "size_infeasible_share": (size_skips / size_candidates
                                    if size_candidates else 0.0),
+        "dropped_unsynchronized_dex_dates": dropped_quote_dates,
+        "swap_export_sha256": swap_hash,
         "primary_effective_sample_size": effective_sample_size(primary_monthly_returns),
         "primary_monthly_return_pct_on_10k": (
             primary_net / max(len(primary_monthly_returns), 1) / 100.0),

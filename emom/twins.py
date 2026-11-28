@@ -84,8 +84,12 @@ def simulate_position_path(trade: Mapping, side: str,
     pair_prices = {entry_date: entry}
     pair_prices.update({as_date(day): float(price)
                         for day, price in trade["daily_closes"].items()})
+    pair_prices.update({as_date(day): float(price)
+                        for day, price in trade.get("roll_pair_prices", {}).items()})
     fx_prices = {as_date(day): float(price)
                  for day, price in trade.get("eurusd_daily_closes", {}).items()}
+    fx_prices.update({as_date(day): float(price)
+                      for day, price in trade.get("roll_eurusd_prices", {}).items()})
     if entry_fx is not None:
         fx_prices[entry_date] = entry_fx
     costs = round_trip_costs(
@@ -112,6 +116,8 @@ def simulate_position_path(trade: Mapping, side: str,
         "margin_usd": spec.notional_usd(entry, lots) * spec.margin_rate,
         "daily_closes": trade["daily_closes"],
         "eurusd_daily_closes": trade.get("eurusd_daily_closes", {}),
+        "roll_pair_prices": trade.get("roll_pair_prices", {}),
+        "roll_eurusd_prices": trade.get("roll_eurusd_prices", {}),
         "swap_roll_dates": trade["swap_roll_dates"],
         "daily_close_path": close_path,
     }

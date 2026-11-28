@@ -88,6 +88,19 @@ def usd_per_currency_rates(fx_series: dict[str, dict[date, float]]) -> dict[str,
     return result
 
 
+def common_spot_calendar(spot_by_currency: dict[str, dict[date, float]]) -> tuple[list[date], int, dict[str, dict[date, float]]]:
+    """Keep only dates with valid observations for all nine DEX crosses."""
+    if not spot_by_currency:
+        return [], 0, {}
+    date_sets = [set(series) for series in spot_by_currency.values()]
+    union = set().union(*date_sets)
+    common = set.intersection(*date_sets)
+    calendar = sorted(common)
+    aligned = {currency: {day: values[day] for day in calendar}
+               for currency, values in spot_by_currency.items()}
+    return calendar, len(union - common), aligned
+
+
 def forward_fill_spot_calendar(spot_by_currency: dict[str, dict[date, float]],
                                calendar: list[date] | None = None
                                ) -> tuple[list[date], dict[str, dict[date, float]]]:

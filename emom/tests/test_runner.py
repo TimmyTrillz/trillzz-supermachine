@@ -1,9 +1,13 @@
 import unittest
+from datetime import date
+from pathlib import Path
+import tempfile
 
 from emom.runner import (
     EXPECTED_MANIFEST_SHA256, EXPECTED_PREREG_SHA256,
-    real_run_allowed, run_real_research, run_synthetic_pipeline,
-    verify_hash_values,
+    _latest_marks, real_run_allowed, run_real_research,
+    run_synthetic_pipeline, simple_spot_return, verify_hash_values,
+    verify_swap_export_hash,
 )
 
 
@@ -34,6 +38,19 @@ class RunnerIntegrationTests(unittest.TestCase):
         self.assertIsNone(real_run_allowed(True, True))
         with self.assertRaisesRegex(PermissionError, "--real-run-authorised"):
             run_real_research(None, None)
+
+    def test_swap_export_hash_is_required(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "synthetic-spec.csv"
+            path.write_text("synthetic only", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "swap export SHA-256 mismatch"):
+                verify_swap_export_hash(path)
+
+    def test_daily_strategy_return_is_simple_and_dropped_weekday_swap_uses_latest_mark(self):
+        self.assertAlmostEqual(simple_spot_return(1.1, 1.0), 0.1)
+        marks = {date(2020, 1, 6): 1.10, date(2020, 1, 8): 1.12}
+        result = _latest_marks(marks, [date(2020, 1, 7)])
+        self.assertEqual(result, {date(2020, 1, 7): 1.10})
 
 
 if __name__ == "__main__":
