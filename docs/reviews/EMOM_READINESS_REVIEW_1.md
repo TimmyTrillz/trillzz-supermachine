@@ -29,3 +29,16 @@ Any larger gap → investigate and fix before ANY verdict, with no re-run of a s
 
 ## Chat 4: blind runner
 Pending the ruling #7 update. Ruling #8 matches its current design (it drops dates and uses simple returns); it only needs to confirm.
+
+## Addendum: Chat 4 blind runner after ruling #7 (29/29 synthetic tests reported), 2026-11-28
+**Chat 4: READY.**
+- `trend_combo` builds each sub-strategy's EWMA only from its own active-period returns (`sub_strategy_returns` yields nothing for empty or zero weights), seeded with its first squared return.
+- The burn-in end = first return + 3 years, so weights are unequal at the Dec-2009 rebalance (tested).
+- A strategy with a signal but no return history yet gets weight 0 (tested).
+- The swap export is pinned to path + SHA-256 `3ec94c19…c453`, and leverage to 100 (tested).
+- Annualised Sharpe and monthly observation count are in both windows. Top-5 per closed position.
+- Ruling #8 is satisfied by design (`common_closes` drops incomplete dates; simple returns; weekday swaps accrue at the latest common mark).
+
+**Alignment note for Chat 3:** match this exact late-starter behaviour. A sub-strategy with a valid signal but no active daily return yet has weight 0; after its first active return its EWMA is seeded with that squared return.
+
+**Run order:** Chat 4 must NOT run yet. Both counted runs happen only after Chat 3 is also READY, so that no ruling is made after any real result has been seen. Neither chat sees the other's results until both are submitted.
