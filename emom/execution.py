@@ -186,6 +186,16 @@ def _stop_cost_reserve(spec: InstrumentSpec, pair_side: str,
             + commission_pips + swap_reserve) * pip_value
 
 
+def estimate_stop_risk(spec: InstrumentSpec, pair_side: str, entry: float,
+                       stop_distance: float, lots: float = LOT,
+                       eurusd_price: float | None = None) -> float:
+    """Stressed stop risk without applying the actual-run $50 skip rule."""
+    stop_cash = (stop_distance / spec.pip_size
+                 * spec.pip_value_usd(entry, lots))
+    return stop_cash + _stop_cost_reserve(spec, pair_side, entry, lots,
+                                          eurusd_price)
+
+
 def make_position(currency: str, score: float, entry: float,
                   trailing_monthly_log_returns: Sequence[float],
                   instruments: Mapping[str, InstrumentSpec],
@@ -277,25 +287,41 @@ def fill_cost(spec: InstrumentSpec, pair_side: str, price: float,
 
 def swap_cost(spec: InstrumentSpec, pair_side: str, roll_dates: Sequence[date],
               price: float, lots: float, multiple: float = 2.0,
-              eurusd_price: float | None = None) -> float:
+              eurusd_price: float | None = None,
+              price_by_roll_date: Mapping[date, float] | None = None,
+              eurusd_by_roll_date: Mapping[date, float] | None = None) -> float:
     """Signed cost (positive is paid); Wednesday roll is charged three times."""
-    params = pip_cost_parameters(spec, price, eurusd_price)
-    rate = params["swap_long_pips"] if pair_side == "long" else params["swap_short_pips"]
-    units = sum(3 if day.weekday() == 2 else 1 for day in roll_dates)
-    return -rate * units * multiple * spec.pip_value_usd(price, lots)
+    total = 0.0
+    for day in roll_dates:
+        day_price = (price_by_roll_date or {}).get(day, price)
+        day_eurusd = (eurusd_by_roll_date or {}).get(day, eurusd_price)
+        params = pip_cost_parameters(spec, day_price, day_eurusd)
+        rate = (params["swap_long_pips"] if pair_side == "long"
+                else params["swap_short_pips"])
+        units = 3 if day.weekday() == 2 else 1
+        total -= rate * units * multiple * spec.pip_value_usd(day_price, lots)
+    return total
 
 
 def round_trip_costs(spec: InstrumentSpec, pair_side: str,
                      entry: float, exit_price: float, lots: float,
                      roll_dates: Sequence[date] = (), stopped: bool = False,
                      swap_multiple: float = 2.0,
-                     eurusd_price: float | None = None) -> dict[str, float]:
-    entry_cost = fill_cost(spec, pair_side, entry, lots, "entry", eurusd_price)
+                     eurusd_price: float | None = None,
+                     entry_eurusd_price: float | None = None,
+                     exit_eurusd_price: float | None = None,
+                     price_by_roll_date: Mapping[date, float] | None = None,
+                     eurusd_by_roll_date: Mapping[date, float] | None = None
+                     ) -> dict[str, float]:
+    entry_fx = entry_eurusd_price if entry_eurusd_price is not None else eurusd_price
+    exit_fx = exit_eurusd_price if exit_eurusd_price is not None else eurusd_price
+    entry_cost = fill_cost(spec, pair_side, entry, lots, "entry", entry_fx)
     exit_cost = fill_cost(spec, pair_side, exit_price, lots,
-                          "stop_exit" if stopped else "exit", eurusd_price)
+                          "stop_exit" if stopped else "exit", exit_fx)
     result = {key: entry_cost[key] + exit_cost[key] for key in entry_cost}
     result["swap"] = swap_cost(spec, pair_side, roll_dates, exit_price, lots,
-                               swap_multiple, eurusd_price)
+                               swap_multiple, exit_fx, price_by_roll_date,
+                               eurusd_by_roll_date)
     result["total"] = sum(result.values())
     return result
 
