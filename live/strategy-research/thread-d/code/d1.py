@@ -2,7 +2,7 @@
 import sys, json, numpy as np, pandas as pd
 sys.path.insert(0,'/mnt/project-files/strategy-research/shared'); import challenge_sim as CS
 B='/mnt/project-files/strategy-research/thread-d'
-L=pd.concat([pd.read_csv(f'{B}/components/US13_components.csv'),pd.read_csv(f'{B}/components/EVENTS_K1_components.csv')])
+L=pd.concat([pd.read_csv(f'{B}/components/US13_components.csv'),pd.read_csv(f'{B}/components/EVENTS_K1_components.csv')],ignore_index=True)  # fixed 13:40: duplicate index labels made combine() return unaccepted rows
 L['entry']=pd.to_datetime(L.entry,format='mixed'); L['exit']=pd.to_datetime(L.exit,format='mixed')
 PRI={'K1_GAPFOLLOW':0,'E1_PREFOMC':1,'K2_PEAD':2,'K3_BRK100':3,'CTL_MON':3,'K3_BRK200':3}
 def combine(comps,cost,start,end,maxopen=4):

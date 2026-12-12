@@ -1,5 +1,18 @@
-"""Shared FundedNext Stellar Lite $5K challenge simulator, v3 (2026-12-12, after ChatGPT TB04 probes).
-v1 and v2 are kept in shared/archive/ for comparison (v2 sha 7485c52b...).
+"""Shared FundedNext Stellar Lite $5K challenge simulator, v4 (2026-12-12, after ChatGPT TB04 V3 review, TB-EXEC-003).
+v1, v2, v3 are kept in shared/archive/ (v2 sha 7485c52b..., v3 sha 2143cfaf...).
+
+v4 changes (regression tests in test_challenge_sim.py):
+  V3-01  three_day reward: each server date is processed exactly once (one day-end event per date), the day's P&L is the
+         net of every trade closed that date, and 3 DISTINCT qualifying dates are required.
+  V3-02  Floating equity uses only TIMESTAMPED observations: optional column 'obs' = list of (timestamp, floating R) per trade
+         (e.g. each bar's adverse extreme stamped inside that bar). An observation is applied only when the clock reaches
+         it, never before; observations after the window end or after the trade's exit are ignored. Positions still open
+         at the end are reported as censored (n_open_at_end, floating at last observation).
+         Lifetime 'mae' (one number per trade, timing unknown) is NO LONGER used for observed breaches. It feeds a separate
+         conservative STRESS BOUND (floating='mae_entry': whole-life MAE applied at entry) reported next to the observed result.
+         Without 'obs', intraday equity metrics are 'unknown' (closed-balance lower bounds only).
+  Inactivity scenarios are explicit: 'strict' (60-day rule, open positions don't count), 'exempt' (hypothetical: rule off),
+  'maintenance' (synthetic min-size trades inserted after 50 idle days, each costing cost_usd, failing with p_fail).
 
 Official rules used (help.fundednext.com 17253939, 10701585, 8019803; checked 2026-12-12):
   P1 +8% ($400), P2 +4% ($200), closed balance. No time limit. Daily loss <= $200 in a server day (realized + floating, net,
@@ -37,14 +50,25 @@ def _prep(tr):
 
 def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', maxopen=None, funded=False,
            reward='standard', open_is_active=False, keepalive=False, day_rule='both'):
+    """floating: 'auto' ('obs' if the ledger has timed observations, else 'none'), 'obs', 'none', 'stop' (stress: every open
+    trade at -1R), 'mae_entry' (stress: whole-life MAE applied at entry; the v3 behaviour)."""
     if start is not None: tr=tr[tr.entry>=start]
     if end is not None: tr=tr[tr.entry<end]
     tr=tr.reset_index(drop=True); E=tr.entry.values; X=tr.exit.values; R=tr.R.values.astype(float); M=tr.mae.values.astype(float)
-    if floating=='auto': floating='mae' if np.isfinite(M).any() else 'none'
+    OBS=tr['obs'].values if 'obs' in tr else [None]*len(tr)
+    has_obs=any(isinstance(o,(list,tuple)) and len(o) for o in OBS)
+    if floating=='auto': floating='obs' if has_obs else 'none'
+    if floating=='mae': floating='mae_entry'
     H=[]; seq=0
     def push(t,prio,kind,i):
         nonlocal seq; heapq.heappush(H,(pd.Timestamp(t),prio,seq,kind,i)); seq+=1
-    for i in range(len(tr)): push(X[i],1,'x',i); push(E[i],3,'e',i)
+    for i in range(len(tr)):
+        push(X[i],1,'x',i); push(E[i],3,'e',i)
+        if floating=='obs' and isinstance(OBS[i],(list,tuple)):
+            for (ot,orv) in OBS[i]:
+                ot=pd.Timestamp(ot)
+                if pd.Timestamp(E[i])<ot<pd.Timestamp(X[i]): push(ot,4,'o',(i,float(orv)))
+    curf={}; de_sched=set()
     bal=INIT; peak=INIT; maxdd=0.0; open_=set(); skipped=0; used=0; rewards=[]; floor_halt=False
     open_days=set(); close_days=set(); cur_day=None; dsb=INIT; max_dloss=0.0; min_eq=INIT
     last=pd.Timestamp(start) if start is not None else (pd.Timestamp(E[0]) if len(E) else None)
@@ -52,10 +76,12 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', 
     RW=REWARD[reward]
     def flo():
         if floating=='stop': return -risk*len(open_)
-        if floating=='mae': return sum((M[j] if np.isfinite(M[j]) else -1.0)*risk for j in open_)
+        if floating=='mae_entry': return sum((M[j] if np.isfinite(M[j]) else -1.0)*risk for j in open_)
+        if floating=='obs': return sum(min(0.0,curf.get(j,0.0))*risk for j in open_)
         return 0.0
     def out(res,t): return dict(result=res,t_end=t,maxdd=maxdd,skipped=skipped,trades=used,rewards=rewards,payouts=[(r['eligible'],r['amount']) for r in rewards],max_daily_loss=max_dloss,
-                               max_total_loss=INIT-min_eq,equity_known=(floating!='none'),first_trade=first_trade,
+                               max_total_loss=INIT-min_eq,equity_known=(floating not in ('none',)),floating_mode=floating,first_trade=first_trade,
+                               n_open_at_end=len(open_),censored_floating=sum(curf.get(j,0.0)*risk for j in open_),
                                days=len(close_days) if day_rule=='close' else len(open_days) if day_rule=='open' else min(len(open_days),len(close_days)))
     def tdays():
         return len(close_days) if day_rule=='close' else len(open_days) if day_rule=='open' else min(len(open_days),len(close_days))
@@ -74,7 +100,13 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', 
         if kind=='rw':                          # standard reward eligibility, own clock
             if bal>INIT: pay(t,bal-INIT)
             push(t+pd.offsets.BDay(RW['bdays']),2,'rw',-1); continue
-        if kind=='de':                          # day end (three_day option)
+        if kind=='o':                           # timed floating observation (never applied before its time)
+            j,orv=i
+            if j not in open_: continue
+            curf[j]=orv; eq=bal+flo(); max_dloss=max(max_dloss,dsb-eq); min_eq=min(min_eq,eq); maxdd=max(maxdd,peak-min(bal,eq))
+            if dsb-eq>DAILY or eq<FLOOR: return out('breach',t)
+            continue
+        if kind=='de':                          # day end (three_day option): each server date exactly once
             if day_pnl.get(i,0.0)>=RW['day_pct']*INIT: prof_days+=1
             if prof_days>=RW['days'] and bal>INIT and (last_reward is None or (t-last_reward).days>=RW['days']): pay(t,bal-INIT)
             continue
@@ -89,11 +121,11 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', 
                 if reward=='standard': push(t+pd.offsets.BDay(RW['bdays']),2,'rw',-1)
         else:
             if i not in open_: continue
-            open_.discard(i); pnl=R[i]*risk; bal+=pnl; last=t
+            open_.discard(i); curf.pop(i,None); pnl=R[i]*risk; bal+=pnl; last=t
             if abs(pnl)>1e-9: close_days.add(d); open_days.add(pd.Timestamp(E[i]).normalize())
             if funded:
                 day_pnl[d]=day_pnl.get(d,0.0)+pnl; since.append(pnl)
-                if reward=='three_day': push(d+pd.Timedelta(days=1),0,'de',d)
+                if reward=='three_day' and d not in de_sched: de_sched.add(d); push(d+pd.Timedelta(days=1),0,'de',d)
         eq=bal+flo(); max_dloss=max(max_dloss,dsb-eq); min_eq=min(min_eq,eq); peak=max(peak,bal); maxdd=max(maxdd,peak-min(bal,eq))
         if dsb-eq>DAILY or eq<FLOOR or bal<FLOOR: return out('breach',t)
         if kind=='x':
@@ -105,17 +137,22 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', 
         return out('halted' if floor_halt else 'inactive',last+pd.Timedelta(days=INACTIVE))
     return out('open',None)
 
-def run_challenge(tr, risk, start=None, end=None, funded_days=None, reward='standard', **kw):
+def run_challenge(tr, risk, start=None, end=None, funded_days=None, reward='standard', stress=True, **kw):
     tr=_prep(tr); start=pd.Timestamp(start) if start is not None else tr.entry.min()
+    sb=None
+    if stress and kw.get('floating','auto')!='mae_entry' and np.isfinite(tr.mae.values.astype(float)).any():
+        kws=dict(kw); kws['floating']='mae_entry'
+        sb=run_challenge(tr,risk,start,end,funded_days,reward,stress=False,**kws)['result']
     a=_phase(tr,risk,TARGETS[0],start,end,**kw)
     o=dict(result='P1_'+a['result'],p1=a['result'],p2=None,start=start,funded_at=None,days=None,first_funded_trade=None,
            first_reward_eligible=None,days_to_first_reward=None,reward_eligible_14d=False,reward_received_14d=None,
            cash=0.0,n_rewards=0,rewards=[],maxdd=a['maxdd'],max_daily_loss=a['max_daily_loss'],max_total_loss=a['max_total_loss'],
-           equity_known=a['equity_known'],skipped=a['skipped'])
+           equity_known=a['equity_known'],skipped=a['skipped'],stress_result=sb,n_open_at_end=a['n_open_at_end'])
     if a['result']!='pass': return o
     b=_phase(tr,risk,TARGETS[1],a['t_end']+pd.Timedelta(seconds=1),end,**kw)
     o.update(p2=b['result'],maxdd=max(a['maxdd'],b['maxdd']),max_daily_loss=max(a['max_daily_loss'],b['max_daily_loss']),
              max_total_loss=max(a['max_total_loss'],b['max_total_loss']),skipped=a['skipped']+b['skipped'])
+    o['n_open_at_end']=b['n_open_at_end']
     if b['result']!='pass': o['result']='P2_'+b['result']; return o
     o['result']='PASS'; o['funded_at']=b['t_end']; o['days']=(b['t_end']-start).days
     fe=end if funded_days is None else (b['t_end']+pd.Timedelta(days=funded_days) if end is None else min(end,b['t_end']+pd.Timedelta(days=funded_days)))
@@ -140,7 +177,10 @@ def resample(trades, horizon=365, block_months=3, rng=None, maxopen=None):
         k=rng.integers(0,max(1,len(allm)-block_months+1)); a=allm[k].start_time
         b=allm[k+block_months].start_time if k+block_months<len(allm) else allm[-1].end_time
         g=t[(t.entry>=a)&(t.entry<b)].copy(); off=(base+pd.DateOffset(months=j*block_months))-a
-        g['entry']+=off; g['exit']+=off; parts.append(g)
+        g['entry']+=off; g['exit']+=off
+        if 'obs' in g:                                                      # v4: timed observations move with their trade
+            g['obs']=[[(ts+off,v) for ts,v in o] if isinstance(o,(list,tuple)) else o for o in g['obs']]
+        parts.append(g)
     s=pd.concat(parts).sort_values('entry').reset_index(drop=True) if parts else t.iloc[:0]
     if maxopen is not None and len(s):
         keep=[]; busy=[]
@@ -149,6 +189,24 @@ def resample(trades, horizon=365, block_months=3, rng=None, maxopen=None):
             if len(busy)<maxopen: busy.append(r.exit); keep.append(r.Index)
         s=s.loc[keep].reset_index(drop=True)
     return s
+
+def add_maintenance(trades, start, end, every=50, cost_usd=0.50, risk=37.5, p_fail=0.0, rng=None, hold_min=2):
+    """Insert explicit maintenance trades (min lot, e.g. EURUSD 0.01) whenever `every` days pass with no entry or exit.
+    Each costs cost_usd (spread + commission + slippage) -> R = -cost_usd/risk; with probability p_fail it is not filled
+    (no activity recorded). Returns (ledger, n_inserted, n_failed). Starts counting from `start`."""
+    t=_prep(trades); rng=rng or np.random.default_rng(0); ev=sorted(list(t.entry)+list(t.exit)); add=[]; nf=0
+    last=pd.Timestamp(start); i=0; end=pd.Timestamp(end)
+    while True:
+        due=last+pd.Timedelta(days=every)
+        while i<len(ev) and ev[i]<=due:
+            last=max(last,ev[i]); i+=1; due=last+pd.Timedelta(days=every)
+        if due>=end: break
+        due=pd.bdate_range(due,periods=1)[0]+pd.Timedelta(hours=10)      # next business day, 10:00
+        if rng.random()<p_fail: nf+=1; last=due; continue                 # failed: no activity
+        add.append(dict(entry=due,exit=due+pd.Timedelta(minutes=hold_min),R=-cost_usd/risk,mae=np.nan)); last=due
+    m=pd.DataFrame(add) if add else t.iloc[:0][['entry','exit','R','mae']]
+    out=pd.concat([t,m],ignore_index=True).sort_values('entry').reset_index(drop=True)
+    return out,len(add),nf
 
 def wilson(k,n,z=1.96):
     if n==0: return (np.nan,np.nan)
@@ -163,15 +221,27 @@ def summarize(df):
            median_days_to_funded=float(df.days.dropna().median()) if df.days.notna().any() else np.nan,
            reward_eligible_14d=e14/n,reward_received_14d='unknown',
            exp_cash_if_rewards_paid=float(df.cash.mean()),exp_net_after_fee=float(df.cash.mean())-FEE,
-           max_daily_equity_loss_p95=float(df.max_daily_loss.quantile(0.95)),max_total_equity_loss_p95=float(df.max_total_loss.quantile(0.95)),
-           equity_metrics='mae-based' if bool(df.equity_known.all()) else 'closed-balance lower bound (no mae)')
+           max_daily_equity_loss_p95=(float(df.max_daily_loss.quantile(0.95)) if bool(df.equity_known.all()) else 'unknown'),
+           max_total_equity_loss_p95=(float(df.max_total_loss.quantile(0.95)) if bool(df.equity_known.all()) else 'unknown'),
+           closed_daily_loss_p95_lower_bound=float(df.max_daily_loss.quantile(0.95)),
+           equity_metrics='timed observations' if bool(df.equity_known.all()) else 'unknown (closed-balance lower bound only)')
+    if 'stress_result' in df and df.stress_result.notna().any():
+        sr=df.stress_result.astype(str); o['stress_combined_pass']=float((sr=='PASS').mean()); o['stress_breach']=float(sr.str.endswith('breach').mean())
+    if 'maint_trades' in df: o['mean_maint_trades']=float(df.maint_trades.mean()); o['mean_maint_failed']=float(df.maint_failed.mean())
+    if 'n_open_at_end' in df: o['censored_open_at_end']=float((df.n_open_at_end.fillna(0)>0).mean())
     return o
 
-def bootstrap(trades, risk, horizon=365, n=1000, seed=0, block_months=3, maxopen=None, raw=False, **kw):
+def bootstrap(trades, risk, horizon=365, n=1000, seed=0, block_months=3, maxopen=None, raw=False, inactivity='strict',
+              maint_cost=0.50, maint_fail=0.0, **kw):
+    """inactivity: 'strict' | 'exempt' (hypothetical, rule off) | 'maintenance' (explicit priced maintenance trades)."""
     rng=np.random.default_rng(seed); rows=[]
-    for _ in range(n):
+    if inactivity=='exempt': kw['keepalive']=True
+    for k in range(n):
         s=resample(trades,horizon,block_months,rng,maxopen); st=pd.Timestamp('2040-01-01')
+        nm=nf=0
+        if inactivity=='maintenance' and len(s): s,nm,nf=add_maintenance(s,st,st+pd.Timedelta(days=horizon),cost_usd=maint_cost,risk=risk,p_fail=maint_fail,rng=rng)
         rows.append(run_challenge(s,risk,st,st+pd.Timedelta(days=horizon),**kw) if len(s) else dict(result='no_trades',p1='no_trades',days=None,cash=0.0,reward_eligible_14d=False,max_daily_loss=0.0,max_total_loss=0.0,equity_known=False))
+        rows[-1].update(sim=k,maint_trades=nm,maint_failed=nf,inactivity_mode=inactivity)
     df=pd.DataFrame(rows); return df if raw else summarize(df)
 
 def trade_stats(trades):
@@ -182,14 +252,14 @@ def trade_stats(trades):
                 maxdd_R_closed=float((np.maximum.accumulate(np.cumsum(R[np.argsort(t.exit.values)]))-np.cumsum(R[np.argsort(t.exit.values)])).max()),
                 mae_available=bool(np.isfinite(t.mae.values.astype(float)).any()))
 
-def report(trades, risks=(25,37.5), horizons=(365,1095), n=600, maxopen=None, rewards=('standard',), **kw):
+def report(trades, risks=(25,37.5), horizons=(365,1095), n=600, maxopen=None, rewards=('standard',), inactivity='strict', **kw):
     """Mandatory TB-EXEC-002 table, one row per risk x horizon x reward option."""
     base=trade_stats(trades); rows=[]
     for r in risks:
         for h in horizons:
             for rw in rewards:
-                s=bootstrap(trades,r,h,n,maxopen=maxopen,reward=rw,**kw)
-                rows.append(dict(base,risk=r,horizon=h,reward_option=rw,net_usd_per_trade=base['mean_R']*r,**s))
+                s=bootstrap(trades,r,h,n,maxopen=maxopen,reward=rw,inactivity=inactivity,**kw)
+                rows.append(dict(base,risk=r,horizon=h,reward_option=rw,inactivity_mode=inactivity,net_usd_per_trade=base['mean_R']*r,**s))
     return pd.DataFrame(rows)
 
 def iid_check(edge=0.10, per_year=250, years=1, risk=25, n=500, seed=1, **kw):
