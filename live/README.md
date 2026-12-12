@@ -7,8 +7,8 @@ This folder is an hourly-refreshed mirror of the whole "trading bot" project: th
 The project's working threads. Each has ONE job; use these exact names:
   - "Search A: simulator audit and trend/carry" — ROLE: fix and own the shared challenge simulator; slow trend and carry research. Files: `strategy-research/search/`, `strategy-research/shared/`.
   - "Search B: stock gap validation" — ROLE: validate (or kill) the stock gap-continuation idea; no new tuning. Files: `strategy-research/higher-risk/`.
-  - "Search C: new edges from past research" — ROLE: find new individual edges (M80 reversal, free macro-surprise data, other past ideas). No portfolio work. Files: `strategy-research/thread-c/`.
-  - "Search D: combine strategies into one bot" — ROLE: portfolio construction only, no research. Combines strategies/near-misses from A, B and C into one bot that can pass the challenge. Files will appear under `strategy-research/` as D creates them (likely `search-d/`).
+  - "Search C: high-frequency untested edges" — ROLE: research new, higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, crypto sessions, cross-asset lead-lag. No portfolio work. Files: `strategy-research/thread-c/`.
+  - "Search D: combine strategies into one bot" — ROLE: combine strategies/near-misses from A, B and C into one bot that can pass the challenge, and research the bot layer itself: risk engine, position sizing, keep-alive trades, filler components. Files will appear under `strategy-research/` as D creates them.
   - "Mirror: ChatGPT live status branch" — keeps this branch updated hourly.
 
 - `memory/` — the project's working notes. `strategy-learnings.md` is the full log of every batch tested and why it failed or looked promising; `fundednext-rules.md` has the challenge rules; `research-data-and-costs.md` has costs, data sources and risk limits; `forward-shadow.md` covers the paper-only forward test.
