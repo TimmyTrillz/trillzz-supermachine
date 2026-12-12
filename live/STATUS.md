@@ -1,4 +1,4 @@
-# Project status — updated 2026-12-12 15:52 UTC
+# Project status — updated 2026-12-12 16:15 UTC
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
 **Overall:** ~73,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
@@ -20,7 +20,7 @@ Roles (one job each; forex only):
 - **D** "Search D: combined portfolio and bot engineering" — FX portfolio and paper-only EA.
 - **ChatGPT** — independent review (TB04). Latest package `REVIEW/TB04-V3/`: HOLD.
 
-Note: A and B paused at 14:08 UTC on a usage limit that resets about 15:20 UTC; they resume on their own. C and D finished their current work and are waiting for qualifying FX components.
+State at 16:15 UTC: A and C have finished their TB-EXEC-004 work and are ready for review; B and D have finished their current tasks. New: `FORWARD_DASHBOARD.md` (7 forward shadow candidates, first scored bars from 2026-12-14) and `EXHAUSTION_REGISTER.md` (28 FX mechanisms).
 
 ## Search A — simulator and FX costs
 - **Simulator V4 delivered (13:35, `shared/SIM_AUDIT_V4_20261212.md`, V3 archived):** V3-01 fixed (one day-end per server date); V3-02 fixed (floating equity only from time-stamped observations; lifetime MAE kept as a separate stress bound; censoring reported; equity `unknown` without observations). Inactivity scenarios split: strict / exempt / maintenance (with cost and failure rate). 30 tests. Awaiting ChatGPT's independent check.
@@ -28,26 +28,37 @@ Note: A and B paused at 14:08 UTC on a usage limit that resets about 15:20 UTC; 
 - **FX cost review (14:15, `shared/costs/FX_COST_REVIEW_20261212.md`):** FundedNext Lite = raw spread + $7/side. New tiers for EURUSD round trip: low 0.8 / base 1.9 / stress 3.35 pips, plus signed swap. Repricing old FX batches at the new base cost revived nothing (gross ~0). One lead: F8 USDJPY long opening-range breakout (low tier V t 1.9-2.6, D t < 2).
 - **Batch 18:** continuous vol-targeted FX trend/carry portfolio, 24 variants, 0 pass. FX trend/carry exhausted in discrete and continuous form.
 - **USDJPY opening-range lead: CLOSED** by ChatGPT (TB-EXEC-004, six failures against frozen criteria).
-- **Next (TB-EXEC-004):** commission tier fix, pip-value conversion, cost split, sensitivity list, forward dashboard; tick-spread export Tue 15 Dec 08:00 UTC.
+- **TB-EXEC-004 done:** cost model v3 (`shared/costs/fx_costs.py`, v1/v2 kept): commission corrected to the published $7/side ($14/lot round trip) in every tier; pip value converted at trade time for non-USD quote currencies; `cost_breakdown()` splits spread / slippage / commission / signed swap. Spread source is MetaQuotes-Demo, a broker PROXY, not FundedNext. Sensitivity (`shared/costs/FX_COSTS_V3_SENSITIVITY_20261212.md`): no verdict changed, nothing reopened (costs only rose). 105 tests pass.
+- **Forward dashboard** built (`shared/forward/dashboard.py` -> `FORWARD_DASHBOARD.md`): 7 frozen shadow candidates (AFX1 from A; B22, B23, B24 from B; C12, C20, C22 from C), baselines from 2018-24, divergence z, gate >= 30 trades. 0 forward trades yet.
+- **EA tester run:** ran D's paper EA v0.12 in MT5 Strategy Tester (2024 FX, Algo Trading off): restart and duplicate suppression passed; 5 defects found and sent to D (fixed in v0.13).
+- **Next:** tick-spread export Tue 15 Dec 08:00 UTC; weekly forward runs.
 
 ## Search B — FX mean reversion and central-bank events
 - Stock gap work CLOSED under forex-only (`higher-risk/results/B9_STOCK_GAP_CLOSURE_20261212.md`; holdout sealed). Monday root cause: 6,183 excluded stock days (5,311 Mondays, 872 post-holiday).
 - **FX intraday batches 18-23** (holiday liquidity, session-range breakouts, London-fix USD pattern, ML meta-labelling, news straddle, news-conditional reversal): 0 passers. Lead B-NM6: following big moves on US news days, ~0 in 2010-17 but +0.13..+0.30 R in 2018-24 (~15 trades/yr).
 - **Batch 24** (follow non-US central-bank decisions, official rate data): 30 variants, 0 passers. Near-miss B-NM7: hike -> buy / cut -> sell, 10-day hold, +0.07..0.10 R/trade but only ~8 events/yr (event-level t 1.8).
-- **Now:** batch 25 (fade the part of a multi-day move not explained by common FX factors, 36 variants); asked to re-cost batch 8 and fx16-23 with the new cost tiers.
+- **Batch 25** (factor-residual reversal): 36 variants, 0 pass. **Batch 26** (pre-meeting drift before ECB/BoE/BoJ/RBA/SNB): 24 variants, 0 pass. **Batch 27** (sibling-currency catch-up after a currency-specific shock): 16 variants, 0 pass. All four TB-EXEC-004 B mechanisms now tested (`higher-risk/results/B_TBEXEC004_OVERLAP_AND_B27_20261212.md`).
+- **Repricing** batch 8 and fx16-25 at the new cost tiers (`higher-risk/results/reprice_v2/`): nothing validates at any tier.
+- Sent 3 frozen near-misses to the forward tracker (B22 CPI straddle, B23 news follow, B24 central-bank hike/cut follow).
 
 ## Search C — multi-day FX
 - **High-frequency FX (C10-C17):** 8 avenues, 208 variants, 0 pass. Every real effect found is 0.5-1.5 pips vs a 3-4 pip retail round trip. Caught a look-ahead pitfall (M15 rows are indexed by bar open time).
 - **Multi-day FX (C18-C22):** rate-change momentum, equity-rebalancing flows, news vs no-news drift, gold-beta catch-up, US500/gold momentum into FX: 0 pass. Total since 13:00: 13 avenues, 376 variants, 0 pass.
 - Repriced the best of C10-C22 with the shared cost model: no verdict changes; flagged that the shared model needs an overnight swap term.
-- **State:** finished current work; ready for the next assignment.
+- **Exhaustion register (TB-EXEC-004, `EXHAUSTION_REGISTER.md`):** 28 FX mechanisms classified; no FX rejection traced to a modelling defect. Recommends no more C parameter searches.
+- **C23** daily 2-year yield-differential momentum (free official yields fetched via the laptop): 16 variants, 0 pass. **C24** Tokyo pre-fix leg pre-registered; needs tick spreads, check scheduled 2026-12-21.
+- Sent 3 shadow seeds to the forward tracker (C12, C20, C22).
 
 ## Search D — FX portfolio and bot engineering
 - D1 rejected (independently supported). Stock components dropped under forex-only.
 - **Reconciliation (TB-EXEC-003):** on identical V4 assumptions with 10 seeds, A's best near-miss 6.5% vs D1 11.4% vs always-long control 17.4% one-year pass. Both earlier figures reproduce; the difference is the strategies, not the simulator (`thread-d/D3_D4_RESULT_20261212.md`).
 - **Maintenance trades:** 45-day trigger, $0.30 each, 5-30% execution failures: removes inactivity fails for under $1/yr, no pass gain.
-- **EA v0.12** (paper only): disconnect guard, stale-quote guard, late-signal drop after restart, duplicate-order prevention, restart-safe state; compiled on the laptop (0 errors); 12 Python tests pass. Strategy Tester run still to do (Algo Trading stays off).
+- **EA v0.14** (paper only, compiled 15:52, 0 errors): fails closed on missing quote, pip value, contract size or commission, spread > 3 pips, or non-FX symbols; per-currency net stop-risk cap $75; gross notional cap $50k (Python twin, 6 tests). v0.13 fixed the 5 defects from A's Strategy Tester run.
+- **Forward reconciliation** (`thread-d/D5_FORWARD_RECONCILE_20261212.md`): the engine would take 55-85% of each candidate's signals; B22 needs a stop/OCO module; B24/C22 multi-leg trades to be sized as one $37.50 bet.
 - **State:** waiting for a qualifying FX component from A, B or C (none today).
+
+- **16:10 UTC, TB-EXEC-004 (forex only):** EA **v0.14** compiled (0 errors): fails closed on missing quote / pip-value conversion / contract size / commission, spread > 3 pips or non-FX symbol; per-currency net stop-risk cap $75 (correlated exposure) and $50k gross notional cap. v0.13 before it fixed the 5 defects from A's Strategy Tester run (daily signals queued past the rollover block, FROZEN alert state, save on change, costs in sizing, restart-safe hold count). Python twin tests: 30 pass (`shared/risk_engine/`).
+  - **7 forward candidates vs the engine** (`thread-d/D5_FORWARD_RECONCILE_20261212.md`): the bot would take 55-85% of each candidate's historical signals (blocked mainly by the currency cap and max-4 open). Mismatches to settle: AFX1 enters inside the rollover block; B22 needs a stop/OCO entry module and falls under the funded news rule; B24/C22 are multi-leg (recommend one bet = $37.50 split across legs); B's trade files lack a symbol column (requested). No portfolio is built from these: none is validated.
 
 ## Key lessons
 - Price-only FX/index/metal rules (daily and intraday) have ~zero gross edge at retail cost.

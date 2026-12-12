@@ -16,3 +16,4 @@ Date (UTC) | Candidate | Decision | Reason | Evidence
 2026-12-12 | C21 gold->AUD/NZD/CAD | REJECT | catch-up negative in D | thread-c/results/
 2026-12-12 | C22 cross-asset momentum | REJECT | D ~0; shadow seed only | thread-c/results/
 2026-12-12 | Register | STOP parameter searches | see FX_MECHANISM_EXHAUSTION_REGISTER_20261212.md | thread-c/results/
+2026-12-12 | C23 daily 2y differentials | REJECT | Holm 1.0; weekly mom +0.03 R | thread-c/results/C23_RESULT_20261212.md

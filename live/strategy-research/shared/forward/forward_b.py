@@ -46,7 +46,16 @@ def run(data_dir, start, parity=False, out=None):
         uscal,cbdir=build_calendars(data_dir,tmp); run_search.VE=pd.Timestamp('2100-01-01')
     else:
         uscal='/mnt/project-files/strategy-research/data/US_EVENT_CALENDAR_2010_2024.csv'; cbdir='/mnt/project-files/strategy-research/data/cb_rates_20261212/'
-    data.CACHE=tmp+'/cache/'; patch_costs('base'); rows=[]
+    data.CACHE=tmp+'/cache/'; patch_costs('base'); rows=[]; blocked=[]
+    _ev=run_search.evaluate
+    def evaluate(fam, df, B=50.0):            # dashboard: same result, plus stop/exit/cost columns and size-blocked signals
+        df=df.reset_index(drop=True); res,keep=_ev(fam,df,B)
+        if keep is not None and len(df):
+            for c in ('exit','stop_d','fixed_u','swap_u'):
+                if c in df.columns: keep[c]=df.loc[keep.index,c].values
+            keep.attrs['blocked']=df[np.floor(B/df.risk_u.values+1e-9)==0][['entry_t']+(['sym'] if 'sym' in df.columns else [])].copy()
+        return res,keep
+    run_search.evaluate=evaluate
     for name,(script,vid) in FROZEN.items():
         src=open(os.path.join(HR,script)).read()
         src=src.replace("/mnt/project-files/strategy-research/data/US_EVENT_CALENDAR_2010_2024.csv",uscal).replace("/mnt/project-files/strategy-research/data/cb_rates_20261212/",cbdir)
@@ -56,11 +65,18 @@ def run(data_dir, start, parity=False, out=None):
         ns={'__name__':'fwd_b'}; exec(compile(src,script,'exec'),ns)
         k=ns['T'].get(vid)
         if k is None or len(k)==0: continue
-        k=k.copy(); k['entry_t']=pd.to_datetime(k.entry_t)
+        bl=k.attrs.get('blocked'); k=k.copy(); k['entry_t']=pd.to_datetime(k.entry_t)
+        if bl is not None and len(bl):
+            bl=bl.copy(); bl['entry_t']=pd.to_datetime(bl.entry_t); bl=bl if parity else bl[bl.entry_t>=start]
+            blocked+=[dict(candidate=name,sym=getattr(b,'sym',''),signal=b.entry_t,reason='size: 0.01-lot stop risk > $37.50') for b in bl.itertuples()]
         if not parity: k=k[k.entry_t>=start]
-        for r in k.itertuples(): rows.append(dict(candidate=name,vid=vid,sym=getattr(r,'sym',''),entry=r.entry_t,exit=r.exit_t,side=r.side,R=r.R))
-    L=pd.DataFrame(rows,columns=['candidate','vid','sym','entry','exit','side','R'])
-    if out: L.to_csv(os.path.join(out,'FORWARD_B_LEDGER.csv' if not parity else 'PARITY_B_LEDGER.csv'),index=False)
+        for r in k.itertuples(): rows.append(dict(candidate=name,vid=vid,sym=getattr(r,'sym',''),entry=r.entry_t,exit=r.exit_t,side=r.side,R=r.R,
+                                       entry_px=getattr(r,'entry',np.nan),exit_px=getattr(r,'exit',np.nan),stop_d=getattr(r,'stop_d',np.nan),
+                                       cost_px=np.nan))
+    L=pd.DataFrame(rows,columns=['candidate','vid','sym','entry','exit','side','R','entry_px','exit_px','stop_d','cost_px'])
+    if out:
+        L.to_csv(os.path.join(out,'FORWARD_B_LEDGER.csv' if not parity else 'PARITY_B_LEDGER.csv'),index=False)
+        pd.DataFrame(blocked,columns=['candidate','sym','signal','reason']).to_csv(os.path.join(out,'FORWARD_B_BLOCKED.csv' if not parity else 'PARITY_B_BLOCKED.csv'),index=False)
     return L
 if __name__=='__main__':
     ap=argparse.ArgumentParser(); ap.add_argument('data'); ap.add_argument('--start',default='2026-12-14'); ap.add_argument('--out',default=os.path.dirname(os.path.abspath(__file__))); ap.add_argument('--parity',action='store_true')

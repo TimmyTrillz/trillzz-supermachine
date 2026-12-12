@@ -1,0 +1,8 @@
+candidate,source,period,n,mean_R,sd_R,trades_per_month
+FWD-C12,thread-c c12/C12_ledger_FX7_m2.5_any_follow_T3.csv,2018-2024,134,0.17006,1.27475,1.59521
+FWD-C20,thread-c c20/C20_ledger_FX7_k1.5_news_follow_T3.csv,2018-2024,189,0.10804,1.18187,2.24996
+FWD-C22,thread-c c22/C22_ledger_US500_N60_contrarian_big.csv,2018-2024,1093,0.09075,1.06331,13.0117
+FWD-B22,"forward_b --parity (B code, fx_costs v2 base)",2018-2024,475,0.08999,0.98942,5.65467
+FWD-B23,"forward_b --parity (B code, fx_costs v2 base)",2018-2024,98,0.18487,0.6506,1.16665
+FWD-B24,"forward_b --parity (B code, fx_costs v2 base)",2018-2024,337,0.08764,0.72395,4.01184
+FWD-AFX1,"LEDGER_BATCH12 X3 FX18 N250 z1.0 k3 T20 long, V summary",2018-2024,78,0.06881,0.95592,0.92857

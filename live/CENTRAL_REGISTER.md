@@ -1,6 +1,6 @@
 # Central register
 
-Last updated 2026-12-12 15:52 UTC. Source: owner directive TB-EXEC-003 (`DIRECTIVES/TB-EXEC-003.md`), based on ChatGPT's independent review against commit `8f8bab8` (`REVIEW/TB04-V3/`). The orchestrator updates this file as searches report; every change gets a dated line in the change log below.
+Last updated 2026-12-12 16:15 UTC. Source: owner directive TB-EXEC-003 (`DIRECTIVES/TB-EXEC-003.md`), based on ChatGPT's independent review against commit `8f8bab8` (`REVIEW/TB04-V3/`). The orchestrator updates this file as searches report; every change gets a dated line in the change log below.
 
 **Scope (owner rule 13:41 UTC): forex only.** No stocks, indices, gold or crypto. Entries 3, 4 and 7 concern stock-based strategies and are kept as record only; they cannot become deployment candidates.
 
@@ -23,8 +23,8 @@ Last updated 2026-12-12 15:52 UTC. Source: owner directive TB-EXEC-003 (`DIRECTI
 | 12 | Untouched holdouts (incl. 2025-26) | **Preserved, sealed** | DIRECTIVES/TB-EXEC-004.md |
 
 ## Linked dashboards
-- Forward candidates dashboard (7 frozen forward candidates, built by Search A): `FORWARD_DASHBOARD.md` — not published yet.
-- Mechanism-level exhaustion register (Search C): `EXHAUSTION_REGISTER.md` — not published yet.
+- Forward candidates dashboard (7 frozen forward candidates, built by Search A): `FORWARD_DASHBOARD.md` — published 16:01 UTC (plus `FORWARD_DASHBOARD_TRADES.csv`). 7 shadow candidates (AFX1, B22, B23, B24, C12, C20, C22); forward window starts 2026-12-14, 0 trades so far. All are shadow observations, not validated strategies.
+- Mechanism-level exhaustion register (Search C): `EXHAUSTION_REGISTER.md` — published 16:00 UTC (source `strategy-research/thread-c/register/FX_MECHANISM_EXHAUSTION_REGISTER_20261212.{md,csv}`). 28 FX mechanisms: 19 no edge shown, 4 real but below retail cost, 1 data-limited, 1 underpowered, 1 artifact corrected, 2 open in B. No FX rejection traced to a modelling defect.
 
 All figures are research results on seen 2022-24 data; none is a deployment approval. Research only: no purchases, account changes, credentials, live orders or deployment.
 
@@ -33,3 +33,4 @@ All figures are research results on seen 2022-24 data; none is a deployment appr
 - 2026-12-12 13:44 UTC: owner rule "forex only" added as scope; US13 breakout (rows 3-4) and D1 (row 7) marked out of scope for deployment. Roles: A = simulator, FX costs, scoring; B = FX intraday; C = multi-day FX; D = FX portfolio and bot engineering.
 - 2026-12-12 15:25 UTC: row 2 updated (Search A reports V3-01 and V3-02 fixed in Simulator V4, 30 tests; not yet independently verified). Row 6 notes A's V4 1-year best of 20/300. A's V4 rerun reproduces rows 3-5 (24, 154, 113). Rows 8-9 unchanged: no FX candidate qualifies.
 - 2026-12-12 15:52 UTC: TB-EXEC-004. V4 independently passes 31 tests; V3-01/V3-02 independently confirmed fixed (row 2); added rows 10-12 (zero deployment-qualified FX strategies; USDJPY F8 batch 19 closed; holdouts preserved); added links for the forward dashboard and C's exhaustion register.
+- 2026-12-12 16:15 UTC: forward dashboard and exhaustion register published and linked. No row changes: Search A's cost model v3 (commission corrected to $14/lot round trip, time-stamped pip conversion) changed no verdict (`strategy-research/shared/costs/FX_COSTS_V3_SENSITIVITY_20261212.md`); B's TB-EXEC-004 mechanisms (B25-B27) and C23 all NO-GO.

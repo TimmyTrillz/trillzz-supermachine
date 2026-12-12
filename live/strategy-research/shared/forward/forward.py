@@ -29,7 +29,7 @@ def simulate(sym,d,sig,k,trail,maxhold,start):
         sd=k*A[i]; u_=upu[i] if np.ndim(upu) else upu; feas=(sd+cost[i]+sxa[i])*u_<=RISK
         if cap=='stk': feas&=(RISK/sd)*c[i]<=2500
         elif cap is not None: feas&=c[i]*0.01<=cap
-        if not feas: i+=1; continue
+        if not feas: BLOCKED.append(dict(sym=sym,signal=idx[i],reason='size: 0.01-lot stop risk > $37.50' if cap is None else 'size/notional cap')); i+=1; continue
         e=o[i+1]; stop=e-s*sd; best=e; j=i+1; swp=0.0; status='open'; ex=np.nan
         while j<n:
             if s>0 and o[j]<=stop and j>i+1: ex=o[j]-sxa[i]; status='stop'; break
@@ -43,15 +43,16 @@ def simulate(sym,d,sig,k,trail,maxhold,start):
                 else: best=min(best,c[j]); stop=min(stop,best+trail*A[i])
             j+=1
         if status=='open': j=n-1; ex=c[j]
-        out.append(dict(sym=sym,signal=idx[i],entry=idx[i+1],exit=idx[j],side=int(s),status=status,R=(s*(ex-e)-cost[i]+swp)/sd))
+        out.append(dict(sym=sym,signal=idx[i],entry=idx[i+1],exit=idx[j],side=int(s),status=status,R=(s*(ex-e)-cost[i]+swp)/sd,entry_px=e,exit_px=ex,stop_d=sd,cost_px=cost[i],swap_px=swp))
         if status=='open': break
         i=j
     return out
+BLOCKED=[]
 def portfolio(trs,maxopen=2):
     trs=sorted(trs,key=lambda t:(t['entry'],t['sym'])); acc=[]; busy={}
     for t in trs:
         busy={k:v for k,v in busy.items() if v>=t['entry']}
-        if t['sym'] in busy or len(busy)>=maxopen: continue
+        if t['sym'] in busy or len(busy)>=maxopen: BLOCKED.append(dict(sym=t['sym'],signal=t.get('signal'),reason='max open / same pair')); continue
         busy[t['sym']]=t['exit'] if t['status']!='open' else pd.Timestamp('2100-01-01'); acc.append(t)
     return acc
 def cand_A1(D,start):
@@ -87,7 +88,7 @@ def fx_costs(sym,d,tier='base'):
     rt=np.array([FXC.round_trip_pips(sym,t+pd.Timedelta(hours=22),t+pd.Timedelta(hours=22),tier=tier) for t in idx])*p
     sx=np.full(len(px),FXC.STOP_EXTRA[tier]*p)
     sw=lambda side: np.array([-FXC.swap_pips(sym,t-pd.Timedelta(hours=3),t+pd.Timedelta(hours=21,minutes=30),side,tier,price=c) for t,c in zip(idx,px)])*p
-    q=sym[3:]; upu=(1000.0 if q=='USD' else (1000.0/px if sym.startswith('USD') else 1000.0*FXC.USD_PER_QUOTE[q]))
+    q=sym[3:]; upu=(1000.0 if q=='USD' else (1000.0/px if sym.startswith('USD') else 1000.0*np.array([FXC.usd_per_quote(q,t+pd.Timedelta(hours=22))[0] for t in idx])))
     return rt, sx, sw(1), sw(-1), np.ones(len(px)), upu, None
 _costs_orig=costs
 def costs(sym,d):
@@ -116,9 +117,14 @@ def load(folder):
 if __name__=='__main__':
     ap=argparse.ArgumentParser(); ap.add_argument('data'); ap.add_argument('--start',default='2026-12-14'); ap.add_argument('--out',default=os.path.dirname(os.path.abspath(__file__)))
     a=ap.parse_args(); start=pd.Timestamp(a.start); D=load(a.data); rows=[]
+    if not os.path.exists(os.environ.get('FX_USDQ_FWD_CSV',os.path.join(os.path.dirname(FXC.__file__),'data','USD_PER_QUOTE_DAILY_FORWARD.csv'))):
+        # fx_costs v3: timestamp pip-value conversion for 2025+ (forward_m15 writes this from MT5 M15 when it runs first; else Yahoo daily)
+        FXC.build_usdq_forward({s:D[s].close.set_axis(D[s].index+pd.Timedelta(hours=20)) for s in D if s in FXC.PAIRS})
     for name,f in CANDS.items():
         for t in f(D,start): rows.append(dict(candidate=name,**t))
-    L=pd.DataFrame(rows,columns=['candidate','sym','signal','entry','exit','side','status','R'])
+    L=pd.DataFrame(rows,columns=['candidate','sym','signal','entry','exit','side','status','R','entry_px','exit_px','stop_d','cost_px','swap_px'])
+    Bk=pd.DataFrame(BLOCKED,columns=['sym','signal','reason']); Bk.insert(0,'candidate','FWD-AFX1'); Bk=Bk[pd.to_datetime(Bk.signal)>=start] if len(Bk) else Bk
+    Bk.to_csv(os.path.join(a.out,'FORWARD_BLOCKED.csv'),index=False)
     L.to_csv(os.path.join(a.out,'FORWARD_LEDGER.csv'),index=False)
     lines=[f'# Forward shadow report (no orders) — data to {max(d.index.max() for d in D.values()).date()}, start {start.date()}','']
     for name in CANDS:

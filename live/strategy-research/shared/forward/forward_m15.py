@@ -21,15 +21,16 @@ def daily(m):
     g=m.groupby(m.index.normalize()); d=pd.DataFrame({'o':g.open.first(),'h':g.high.max(),'l':g.low.min(),'c':g.close.last()})
     d=d[d.index.weekday<5]; pc=d.c.shift(1); tr=pd.concat([d.h-d.l,(d.h-pc).abs(),(d.l-pc).abs()],axis=1).max(axis=1)
     d['tr']=tr; d['atr_prior']=tr.shift(1).rolling(20).mean(); d['atr_incl']=tr.rolling(20).mean(); return d
-def upu(s,px):
-    q=s[3:]; return 1000.0 if q=='USD' else (1000.0/px if s.startswith('USD') else 1000.0*F.USD_PER_QUOTE[q])
+def upu(s,px,ts=None):     # USD per price unit per 0.01 lot; crosses converted at the timestamp rate (fx_costs v3)
+    q=s[3:]; return 1000.0 if q=='USD' else (1000.0/px if s.startswith('USD') else 1000.0*F.usd_per_quote(q,ts)[0])
+BLOCKED=[]
 def trade(s,m,t_in,t_out,side,stop_d,start):
     if t_in<start: return None
     bars=m[(m.index>=t_in)&(m.index<=t_out)]
     if len(bars)<2: return None if t_out<=m.index.max() else dict(sym=s,entry=t_in,exit=None,side=side,status='open',R=np.nan)
     if bars.index[0]!=t_in: return None                          # no bar at the exact entry time (holiday/thin session): no trade
-    e=bars.open.iloc[0]; u=upu(s,e); p=F.pip(s)
-    if (stop_d+F.round_trip_pips(s,t_in,t_in)*p)*u>RISK: return None             # 0.01-lot stop risk above $37.50: skip
+    e=bars.open.iloc[0]; u=upu(s,e,t_in); p=F.pip(s)
+    if (stop_d+F.round_trip_pips(s,t_in,t_in)*p)*u>RISK: BLOCKED.append(dict(sym=s,signal=t_in,reason='size: 0.01-lot stop risk > $37.50')); return None
     stop=e-side*stop_d; ex=None; how='time'; tx=bars.index[-1]
     for t,r in bars.iloc[:-1].iterrows():
         if (side>0 and r.low<=stop) or (side<0 and r.high>=stop): ex=stop; how='stop'; tx=t; break
@@ -37,7 +38,7 @@ def trade(s,m,t_in,t_out,side,stop_d,start):
         if t_out>m.index.max(): return dict(sym=s,entry=t_in,exit=None,side=side,status='open',R=np.nan)   # data ends before exit
         ex=bars.open.iloc[-1]                                  # exit bar missing (holiday): last bar at or before the exit time
     c=F.round_trip_pips(s,t_in,tx,stop_exit=(how=='stop'),side=side,price=e)*p
-    return dict(sym=s,entry=t_in,exit=tx,side=side,status=how,R=(side*(ex-e)-c)/stop_d)
+    return dict(sym=s,entry=t_in,exit=tx,side=side,status=how,R=(side*(ex-e)-c)/stop_d,entry_px=e,exit_px=ex,stop_d=stop_d,cost_px=c)
 def nth_weekday(d,k):
     x=d
     for _ in range(k): 
@@ -91,11 +92,15 @@ if __name__=='__main__':
     else:
         assert pd.Timestamp(a.parity_to)<=pd.Timestamp('2025-01-01'); M={k:(v[v.index<a.parity_to] if v is not None else None) for k,v in M.items()}
         assert all(v is None or v.index.max()<pd.Timestamp('2025-01-01') for v in M.values()), 'parity mode is for pre-2025 history only'
+    if a.parity_to is None: F.build_usdq_forward({k:v.close for k,v in M.items() if v is not None and k in F.PAIRS})   # v3 timestamp conversion, 2025+
     cf=os.path.join(a.data,'CALENDAR_HIGH.csv'); cal=pd.read_csv(cf) if os.path.exists(cf) else pd.DataFrame(columns=['server_time','currency'])
     if len(cal): cal['utc']=to_utc(pd.to_datetime(cal.server_time,format='%Y.%m.%d %H:%M'))
     else: cal['utc']=pd.Series(dtype='datetime64[ns]')
-    rows=[dict(candidate=k,**t) for k,f in (('FWD-C12',lambda: c12_c20(M,cal,start,False)),('FWD-C20',lambda: c12_c20(M,cal,start,True)),('FWD-C22',lambda: c22(M,start))) for t in f()]
-    L=pd.DataFrame(rows,columns=['candidate','sym','entry','exit','side','status','R']); L.to_csv(os.path.join(a.out,'FORWARD_M15_LEDGER.csv'),index=False)
+    rows=[]; BK=[]
+    for k,f in (('FWD-C12',lambda: c12_c20(M,cal,start,False)),('FWD-C20',lambda: c12_c20(M,cal,start,True)),('FWD-C22',lambda: c22(M,start))):
+        BLOCKED.clear(); rows+=[dict(candidate=k,**t) for t in f()]; BK+=[dict(candidate=k,**b) for b in BLOCKED]
+    pd.DataFrame(BK,columns=['candidate','sym','signal','reason']).to_csv(os.path.join(a.out,'FORWARD_M15_BLOCKED.csv'),index=False)
+    L=pd.DataFrame(rows,columns=['candidate','sym','entry','exit','side','status','R','entry_px','exit_px','stop_d','cost_px']); L.to_csv(os.path.join(a.out,'FORWARD_M15_LEDGER.csv'),index=False)
     lines=[f'# Forward M15 shadow report (no orders), start {start.date()}, cost source {F.SOURCE}','']
     for k in ('FWD-C12','FWD-C20','FWD-C22'):
         x=L[(L.candidate==k)&(L.status!='open')]; n=len(x); mu=x.R.mean() if n else float('nan'); t=mu/x.R.std()*np.sqrt(n) if n>1 and x.R.std()>0 else float('nan')

@@ -8,9 +8,9 @@ cross-asset signals traded in FX). No new parameter searches were run for this r
 ## Verdict classes
 | Class | Count | Meaning |
 |---|---|---|
-| NO_EDGE_SHOWN | 18 | Tested with adequate samples; gross edge ~0 or wrong sign out of sample |
+| NO_EDGE_SHOWN | 19 (X18 added after C23) | Tested with adequate samples; gross edge ~0 or wrong sign out of sample |
 | REAL_EFFECT_BELOW_RETAIL_COST | 4 | Effect is statistically real but 0.5-few pips: X05 shock reversal, X13 month-end fix, X14 daily fix, X17 macro surprise |
-| DATA_LIMITED | 2 | X15 Tokyo pre-fix leg (rollover spreads), X18 daily rate-differential version (no free daily non-US 2y yields) |
+| DATA_LIMITED | 1 | X15 Tokyo pre-fix leg (rollover spreads; C24 pre-registered, runs on tick data from 2026-12-14) |
 | UNDERPOWERED | 1 | X27 news-conditioned big-day follow (15-36 trades/yr, t 1.1-2.7; forward shadow running) |
 | ARTIFACT_CORRECTED | 1 | X09 weekend/Monday gaps (bar-minimum spread) |
 | OPEN_IN_B | 2 | X06 multi-day mean reversion, X19 non-US central-bank follow-through |
@@ -42,3 +42,7 @@ and those need < ~1 pip round trip, below FundedNext's commission alone (1.4 pip
 3. X27 news-follow: leave to forward shadow (A tracker) rather than more historical variants.
 Everything else in FX is exhausted on free data at FundedNext costs. Recommendation: no further C parameter searches
 unless items 1-2 become feasible; any new idea must name a mechanism absent from this register.
+
+## Update 16:10 UTC
+- X18 tested (C23, results/C23_RESULT_20261212.md): daily 2y yield differentials -> NO_EDGE_SHOWN.
+- X15: C24 pre-registered (PREREG_C24, sha 06cdd430) and coded; runs once >= 5 days of tick spreads exist (check 2026-12-21).

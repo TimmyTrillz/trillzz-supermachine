@@ -2,7 +2,13 @@
 import sys, os, runpy, numpy as np
 H = '/home/claude/hr'; sys.path.insert(0, H); sys.path.insert(0, '/mnt/project-files/strategy-research/shared/costs')
 tier, script = sys.argv[1], sys.argv[2]
-import data, sim, fx_costs as F
+import data, sim, families2, importlib
+F = importlib.import_module(os.environ.get("FXC", "fx_costs"))   # FXC=fx_costs_v2_20261212 pins v2
+_sim = families2.Ctx.sim
+def _simsym(self, *a, **k):
+    df = _sim(self, *a, **k); df['sym'] = self.sym; return df
+families2.Ctx.sim = _simsym          # adds a sym column to trade lists (no effect on results)
+if tier == 'orig': F.SPREAD['orig'] = {}
 for s in list(data.TABLE_PIPS):
     if s in F.SPREAD[tier]: data.TABLE_PIPS[s] = F.SPREAD[tier][s]
 _slip = sim.CostModel.slip; _fix = sim.CostModel.fixed_usd

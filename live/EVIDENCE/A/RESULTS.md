@@ -152,3 +152,12 @@ A US13 long breakout N100 trail|max2|V4|+0.264 R ($+9.89)/trade|1.60|0.99 / 11.9
 B PEAD gap follow 10d|max5|V4|+0.163 R ($+6.12)/trade|1.51|1.38 / 16.5|p95 $77|p95 $181|0.220|0.045|3/300 (0.0034, 0.029)|0.000|0.053|0.937|833|eligible 0.000; received unknown|$-32.22 (if every eligible reward is paid)|0.010 / 0.000|0.510|1.96|V4 matches ChatGPT V3 replay where comparable; V4 itself not yet replayed
 B PEAD gap follow 10d|max2|V4|+0.170 R ($+6.39)/trade|1.52|1.16 / 13.9|p95 $62|p95 $186|0.127|0.000|0/300 (0.0, 0.0126)|0.000|0.053|0.947|unknown|eligible 0.000; received unknown|$-32.99 (if every eligible reward is paid)|0.000 / 0.000|0.517|1.96|V4 matches ChatGPT V3 replay where comparable; V4 itself not yet replayed
 
+
+## TB-EXEC-004 (2026-12-12 16:05): FX cost model v3 and sensitivity
+- Low tier now $14/lot round trip (published $7 per side); EURUSD low = 1.5 pips RT (was 0.8), base 1.9, stress >= 3.0.
+- Pip value converted at the trade timestamp. v2's fixed rates overstated commission for JPY/AUD/GBP/CAD/NZD-quote pairs before 2022
+  (true/v2 = 0.54-0.99), roughly right in 2022-24.
+- Sensitivity: no past verdict changes. Two low-tier leads weaken (H1 FX8 z4 follow: V -0.015 R; F8 USDJPY ORB: D t <= 1.0, already closed by batch 19).
+  C10-C22 base mean R moves <= 0.004 R. Nothing reopened. Full table: shared/costs/FX_COSTS_V3_SENSITIVITY_20261212.md.
+- Cost source: MetaQuotes-Demo broker proxy, not FundedNext. Tick spreads from Tue 15 Dec export will replace the estimated spreads.
+- Deployment-qualified FX strategies: still 0.

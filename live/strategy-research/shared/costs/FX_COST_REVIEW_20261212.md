@@ -1,3 +1,8 @@
+> **v3 correction (2026-12-12, TB-EXEC-004):** the 'low' tier in this review used $7 per lot round trip. The published Stellar Lite
+> charge is $7 per side = $14 round trip, so low is now best spread + $14 RT (EURUSD 1.5 pips, not 0.8). Every 'low' column below
+> is optimistic by ~0.7 pip (EURUSD) per trade. Effect on verdicts and the leads: FX_COSTS_V3_SENSITIVITY_20261212.md. Base and
+> stress figures are unchanged apart from timestamp pip-value conversion (<= 0.004 R in the checks run).
+
 # FX cost review: are 3-4 pip costs too high for FundedNext majors? (Search A, 2026-12-12)
 
 ## Evidence
