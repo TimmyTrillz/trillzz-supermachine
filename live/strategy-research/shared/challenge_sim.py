@@ -9,6 +9,8 @@ Fee for $5K Stellar Lite: $32.99 (pricing table 2026-12-12; promotions vary).
 
 Inactivity: by default an open position does NOT count as activity (conservative: 60 days with no new entry or exit
 deactivates). open_is_active=True gives the lenient reading. The help article does not say which applies.
+keepalive=True models an EA that opens one minimum-size trade (held > 30 s, Quick Strike rule) whenever 50 days pass
+without a trade; cost is negligible (~$0.10). Whether FundedNext accepts this must be checked before relying on it.
 Input: DataFrame entry, exit (datetime), R (net R after costs; can be < -1 on gaps). Optional mae (most adverse floating R
 during the trade, <= 0). P&L = R * risk.
 
@@ -36,7 +38,7 @@ def _prep(tr):
     if 'mae' not in t: t['mae']=np.nan
     return t.sort_values('entry').reset_index(drop=True)
 
-def _phase(tr, risk, target, start=None, end=None, guard=True, floating='none', maxopen=None, funded=False, open_is_active=False):
+def _phase(tr, risk, target, start=None, end=None, guard=True, floating='none', maxopen=None, funded=False, open_is_active=False, keepalive=False):
     """Walk one phase. Returns dict(result in pass|breach|inactive|open, t_end, maxdd, skipped, trades, payouts)."""
     if start is not None: tr=tr[tr.entry>=start]
     if end is not None: tr=tr[tr.entry<end]
@@ -54,7 +56,7 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='none', 
     for t,kind,i in ev:
         t=pd.Timestamp(t)
         if end is not None and t>=end: break
-        if last is not None and (t-last).days>INACTIVE and not (open_is_active and open_): return dict(result='halted' if floor_halt else 'inactive',t_end=last+pd.Timedelta(days=INACTIVE),maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
+        if not keepalive and last is not None and (t-last).days>INACTIVE and not (open_is_active and open_): return dict(result='halted' if floor_halt else 'inactive',t_end=last+pd.Timedelta(days=INACTIVE),maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
         d=t.normalize()
         if d!=cur_day: cur_day=d; dsb=bal
         if funded and next_pay is not None and t>=next_pay and not open_:
@@ -75,7 +77,7 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='none', 
             if dsb-eq>DAILY or eq<FLOOR or bal<FLOOR: return dict(result='breach',t_end=t,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
             if not funded and bal-INIT>=target and len(days)>=MIN_DAYS and not open_:
                 return dict(result='pass',t_end=t,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
-    if end is not None and last is not None and not (open_is_active and open_) and (pd.Timestamp(end)-last).days>INACTIVE:
+    if not keepalive and end is not None and last is not None and not (open_is_active and open_) and (pd.Timestamp(end)-last).days>INACTIVE:
         return dict(result='halted' if floor_halt else 'inactive',t_end=last+pd.Timedelta(days=INACTIVE),maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
     return dict(result='open',t_end=None,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
 

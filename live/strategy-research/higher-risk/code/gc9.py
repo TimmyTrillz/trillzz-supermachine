@@ -10,6 +10,8 @@ B, CAP = 37.5, 5000.0
 SKIP = {'META': '2022-06-09', 'GOOG': '2014-04-04'}
 
 class SCtx(ICtx):
+    def ok_week(self, idx):          # stocks: no Sunday session, Monday open is a normal cash open (Amendment 3)
+        return np.ones(len(idx), bool)
     def __init__(self, sym, stress=False):
         families3.SESS[sym] = ('America/New_York', (9, 30), (16, 0))
         super().__init__(sym, stress)
@@ -82,6 +84,7 @@ if __name__ == '__main__':
     syms = list(US13) if grp == 'sel' else open('/home/claude/hr/v1_syms.txt').read().split()
     for s in syms:
         if s not in US13: US13.append(s)
+    if tag == 'open': data.STK['spr'] = 0.0015; data.STK['slip'] = 0.0005
     T = run(syms, tag == 'stress', 1 if tag == 'delay' else 0)
     pickle.dump(T, open(f'out/gc9_{grp}_{tag}.pkl', 'wb'))
     rows = [dict(vid=v, **stats(df, 2015, 2024, 6)) for v, df in T.items()]

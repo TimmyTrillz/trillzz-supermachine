@@ -1,0 +1,5 @@
+# AMENDMENT C2-2 (2026-12-12, before any out-of-universe data or K1 v1 ledger has been seen by thread C)
+1. Scoring uses shared/challenge_sim.py v2 (guard on, floating='none'; floating='stop' reported as stress) via CS.report() at $25 and $37.50, 365 and 1,095 days. G5 is judged on v2 at $37.50, 365 days, base view. Max open stays 4 at $37.50 and 6 at $25 (combiner), and v2's maxopen is set to the same.
+2. New gate G6 (robustness, added at the owner's outside review): mean net R stays > 0 (base) after (a) removing the 5 best trades, (b) removing all trades of the single best-contributing symbol, and (c) removing NVDA, TSLA, META, AMD (the dominant 2015-24 winners) if present. All three must hold.
+3. Diagnostics reported, not gates: per-component metrics, correlated-loss check (worst calendar day and worst week in R, max simultaneous open losers), and K1 delayed-entry results if B's ledger includes them.
+4. Standard metrics in every report: net $, max drawdown, trades/month, pass / breach / halted odds, median days to funded, expected payout net of fee where v2 provides it.

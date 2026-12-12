@@ -109,14 +109,25 @@ def evaluate(src, syms, k1b=None, k1s=None, k1vid=None, tag='run'):
                comp_means=b.groupby('comp').R.mean().round(4).to_dict(), comp_n=b.groupby('comp').size().to_dict(),
                trades_per_year=len(b) / max(1, len(yrs)))
     import challenge_sim as CS
-    tr = b.rename(columns={'entry': 'entry', 'exit': 'exit'})[['entry', 'exit', 'R']]
+    tr = b[['entry', 'exit', 'R']]
     tr25 = combine(comps[False], 6)[['entry', 'exit', 'R']]
-    for risk in (25.0, 37.5):
-        try:
-            bs = CS.bootstrap(tr25 if risk == 25.0 else tr, risk, horizon=365, n=2000)
-            res[f'challenge_{risk}'] = bs if isinstance(bs, dict) else str(bs)
-        except Exception as ex:
-            res[f'challenge_{risk}'] = f'error {ex}'
+    try:
+        rep = pd.concat([CS.report(tr, risks=(37.5,), horizons=(365, 1095), n=1000, maxopen=4),
+                         CS.report(tr25, risks=(25.0,), horizons=(365, 1095), n=1000, maxopen=6),
+                         CS.report(tr, risks=(37.5,), horizons=(365,), n=1000, maxopen=4, floating='stop').assign(view='stress_floating_stop')])
+        rep.to_csv(f'{OUT}/C2_{tag}_challenge_report.csv', index=False); res['challenge'] = rep.to_dict('records')
+    except Exception as ex:
+        res['challenge'] = f'error {ex}'
+    # G6 robustness
+    top5 = b.drop(b.R.nlargest(5).index)
+    best_sym = b.groupby('sym').R.sum().idxmax() if 'sym' in b else None
+    no_best = b[b.sym != best_sym] if best_sym else b
+    no_dom = b[~b.sym.isin(['NVDA', 'TSLA', 'META', 'AMD'])] if 'sym' in b else b
+    res['G6'] = dict(drop_top5=float(top5.R.mean()), best_sym=best_sym, drop_best_sym=float(no_best.R.mean()), drop_dominant=float(no_dom.R.mean()),
+                     passed=bool(top5.R.mean() > 0 and no_best.R.mean() > 0 and no_dom.R.mean() > 0))
+    day = b.groupby(b.exit.dt.normalize()).R.sum(); wk = b.groupby(b.exit.dt.to_period('W')).R.sum()
+    res['correlated_loss'] = dict(worst_day_R=float(day.min()), worst_week_R=float(wk.min()))
+    cum = b.sort_values('exit').R.cumsum(); res['net_usd_37.5'] = float(b.R.sum() * 37.5); res['maxdd_usd_37.5'] = float((cum.cummax() - cum).max() * 37.5)
     b.to_csv(f'{OUT}/C2_{tag}_portfolio_trades.csv', index=False)
     return res
 

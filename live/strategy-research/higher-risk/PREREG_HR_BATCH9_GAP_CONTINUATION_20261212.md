@@ -46,3 +46,10 @@ BRK.B C CAT CHTR CL CMCSA COF COP COST CRM CSCO CVS CVX DE DHR DIS DOW DUK EMR F
 JPM KHC LIN LLY LMT LOW MA MCD MDLZ MDT MET MMM MO MRK MS NEE ORCL PEP PFE PG PM PYPL QCOM RTX SBUX SCHW SO SPG T TGT
 TMO TMUS TXN UNH UNP UPS USB V VZ WFC WMT XOM. Today's index list carries survivorship bias, as US13 does; reported.
 EU6 are not on the MetaQuotes-Demo server, so EU tests are dropped.
+
+## Amendment 3 (12:50 UTC, before any V1 price is seen): bug fix found by Thread C's independent re-implementation
+The FX "no entries in the first 4 h of the week" guard was applied to stocks. Stocks have no Sunday session, so every
+Monday cash open (and every open after a holiday break > 24 h) was silently dropped: ~22% of gap days. Thread C's
+trades on those days average -0.115 R, so the batch-8/9 US13 near-miss was inflated. Fix: the week-open guard does not
+apply to stocks. V1 and all reported US13 numbers use the fixed code. Batch 6/8/10-15 stock results had the same
+exclusion; none of them passed, so no verdict changes, but they are flagged.
