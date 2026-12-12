@@ -1,26 +1,30 @@
-# Project status — updated 2026-12-12 12:10 UTC
+# Project status — updated 2026-12-12 12:27 UTC
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
-**Overall:** ~70,000+ variants tested across three lanes, **0 validated winners**. Nothing trades live. Several near-misses are being retested on unseen data.
+**Overall:** ~71,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
 
-## Search A — slow trend / FX carry ($37.50 research risk)
-- Batches 1-14 done (~66,000 variants), 0 validated. Gold/silver pullback retest (540 variants) closed: costs + swap eat gold's small edge.
-- Built shared tools: challenge simulator (`strategy-research/shared/challenge_sim.py`) and a paper-only forward tracker (`shared/forward/forward.py`), tracking 3 near-misses (A1 US13 long breakout, A2 crypto long breakout, B1 earnings-gap drift). First scored bars 2026-12-14; weekly runs from 2026-12-19.
-- Free daily price refresh set up on the laptop (21 symbols, data to 2026-12-11).
-- **Now:** scoring every near-miss from all lanes on the challenge simulator (1-year done, 3-year horizon running). **Next:** crypto trend/carry on free Binance data; retest US stock trend on out-of-universe stocks once B's export lands (prereg PREREG_BATCH15_US_TREND_OOU.md).
+**12:18 UTC redirect:** the owner shared an outside (ChatGPT) review. Each lane got a new focus, listed below. Every result must now report: net after costs, max drawdown, trades a month, pass-both odds, breach odds, inactivity-fail odds, median days to funded, and expected return after fees.
 
-## Search B — earnings/gaps, intraday, mean reversion, pairs, ML ($37.50)
-- HR batches 1-11 done (~4,900 variants), 0 validated. ML, pairs, intraday reversal/momentum all ~zero gross edge after costs.
-- **Best near-miss:** stock gap-day continuation (J3 follow + PEAD). Positive on US13 2015-24 (+0.04..+0.19 R, 2-day hold survives double costs), but ~35 trades/yr is too slow alone; needs a monthly keep-alive trade and a 2-position cap.
-- **Now:** MT5 on the laptop is exporting ~120 other US stocks (+6 FundedNext EU stocks, owner approved) for an out-of-sample test (prereg higher-risk/PREREG_HR_BATCH9_GAP_CONTINUATION_20261212.md). Told to keep running new batches while it waits.
-- **Next:** out-of-sample gap test, cost stress, late-entry check, then the sealed 2025-26 test once for any survivor.
+Thread names (as they appear in the project):
 
-## Search C — mine past research, new avenues, portfolio layer
-- C1 always-long index at account risk: NO-GO. EMOM economic-momentum FX (owner-approved sealed test): FAIL, closed. C3 month-end pension rebalancing: NO-GO.
-- **Now:** C2 near-miss portfolio (B's gap follow + PEAD + A's long breakout, max 5 open) is pre-registered and hashed; waiting on B's out-of-universe stock data (check ~14:10 UTC). Looking for another free-data avenue meanwhile.
+## "Search A: simulator audit and trend/carry"
+- **New focus:** audit and fix the shared challenge simulator (`strategy-research/shared/challenge_sim.py`) for the 6 flaws the review flagged: all positions hitting stops at once, daily losses not netted against wins, inactivity lumped in with breaches, monthly resampling distorting overlaps, no intraday floating equity, exit cutoff not enforced in replay. Add unit tests, explain why breaches jump from $25 to $37.50, then rerun challenge scores for all near-misses (including C2).
+- **Done before:** batches 1-14 (~66,000 trend/carry variants), 0 validated; gold/silver pullback retest closed; paper-only forward tracker (`shared/forward/forward.py`) following A1 US13 long breakout, A2 crypto long breakout, B1 earnings-gap drift, first scored bars 2026-12-14.
+- **Next:** crypto trend on 12 new coins (Binance data to 2024-12-31 downloaded on the laptop); US stock trend retest on unseen stocks once B's export lands.
+
+## "Search B: stock gap validation"
+- **New focus:** validate the stock gap-continuation idea only, with no more tuning. All tests are locked in writing before unseen data arrives: unseen stocks, untouched periods, realistic open spreads/slippage, delayed entry, dropping top winners, dropping NVDA and other dominant names, correlated-loss runs, exact FundedNext sims on its 14 US + 6 EU stock CFDs (commission, 1:2 leverage), then MT5 forward test with no live orders.
+- **Preview on the 13 known stocks (seen data, not evidence):** weak. With realistic open costs only the 2-day hold stays positive (~+0.10 R); dropping the top 5% of trades makes every version negative; dropping AMD, NVDA, BABA leaves ~0; worst drawdown exceeds the $400 challenge limit. The profit comes from a few big winners in a few names.
+- **Now:** MT5 on the laptop is exporting ~120 unseen US stocks + 6 EU stocks (owner approved). Those decide the idea; if it fails, B will drop it.
+- **Also done:** batches 12-15 (stock pairs, macro events, calendar days: 0 passers; small pre-FOMC drift near-miss); a gap-day ML filter trained and frozen for the unseen-stock test; a draft FundedNext risk-guard module.
+
+## "Search C: M80, macro data and portfolio"
+- **New focus:** rebuild and retest M80 single-leg reversal; find free alternatives for M36 macro-surprise data (no paid $69 data); rerun the C2 near-miss portfolio with the gap rule once B's data and A's simulator fixes are in (the review noted C2 underperformed its simple control).
+- **Results so far:** C1 always-long index NO-GO; EMOM sealed test FAIL; C3 month-end rebalancing NO-GO; C4 crypto funding crowding NO-GO; C5 challenge payoff structure NO-GO; C6 M80 single-leg rebuild NO-GO (no gross edge on AUDJPY/CADJPY; 4-leg version can't be sized at $37.50).
+- **Now:** M36 macro surprises, using a free ForexFactory consensus archive (2010 to Mar 2023); building the test.
 
 ## Key lessons
 - Price-only FX/index/metal rules (daily and intraday) have ~zero gross edge at retail cost.
 - MT5 `spread_points` is the bar's minimum spread: Sunday-open and rollover fills look falsely cheap (killed several "winners").
-- Low-frequency edges need ~100+ trades/yr or stacking uncorrelated edges to pass in reasonable time; 60-day inactivity rule needs a keep-alive trade.
-- Full log: `memory/strategy-learnings.md`.
+- Low-frequency edges need ~100+ trades/yr or several stacked uncorrelated edges to pass in reasonable time; the 60-day inactivity rule needs a keep-alive trade.
+- Full log: `memory/strategy-learnings.md`; thread C details: `memory/thread-c-avenues.md`.
