@@ -1,0 +1,6 @@
+one day three profitable closes [{'option': 'three_day', 'eligible': Timestamp('2024-01-03 00:00:00'), 'requested': Timestamp('2024-01-03 00:00:00'), 'approved': None, 'received': None, 'gross_profit': np.float64(75.0), 'amount': np.float64(45.0)}]
+post-cutoff adverse excursion {'result': 'breach', 't_end': Timestamp('2024-01-02 00:00:00'), 'maxdd': np.float64(225.0), 'skipped': 0, 'trades': 1, 'rewards': [], 'payouts': [], 'max_daily_loss': np.float64(225.0), 'max_total_loss': np.float64(225.0), 'equity_known': True, 'first_trade': None, 'days': 0}
+365 keepalive A US13 weekly momentum N120|max5 19 300 (0.0409, 0.0968)
+365 strict A US13 weekly momentum N120|max5 19 300 (0.0409, 0.0968)
+1095 keepalive A US13 long breakout N200 20d|max2 154 300 (0.457, 0.5694)
+1095 strict A US13 weekly momentum N120|max2 113 300 (0.3237, 0.4327)

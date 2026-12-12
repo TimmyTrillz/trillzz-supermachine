@@ -1,4 +1,4 @@
-# Project status — updated 2026-12-12 13:15 UTC
+# Project status — updated 2026-12-12 13:25 UTC
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
 **Overall:** ~72,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
@@ -8,6 +8,8 @@
 **Owner rule (12:51 UTC): no crypto until one or two bots are live. Forex comes first.**
 
 **13:00 UTC: owner directive TB-EXEC-002** (`DIRECTIVES/TB-EXEC-002.md`) sets the roles and the mandatory metrics (`REPORTING_STANDARD.md`). Objectives: after-cost profit, pass both phases, first payout within 14 calendar days, net cash after fees, long-term survival.
+
+**13:22 UTC: owner directive TB-EXEC-003** (`DIRECTIVES/TB-EXEC-003.md`) after ChatGPT's V3 review (`REVIEW/TB04-V3/`, decision HOLD). Headline verdicts now live in `CENTRAL_REGISTER.md`. New asks: A delivers Simulator V4 fixing V3-01 (count each trading date once for the 3-day reward) and V3-02 (time-stamped floating equity, no future MAE), keeps V3, separates strict / exemption / maintenance-trade inactivity scenarios; B finishes the frozen unseen-stock test, then a new FX idea if rejected; C continues C10 (FX liquidity-shock reversal, Asian session); D integrates V4, models maintenance trades with full costs vs none, and reconciles A's 6.33% vs D's 11.5% one-year figures on identical assumptions.
 
 Roles (one job each; thread titles: "Search A: simulator audit and trend/carry", "Search B: stock gap validation", "Search C: high-frequency untested edges", "Search D: combined portfolio and bot engineering"):
 - **A** — simulator audit and trend/carry: fix TB04's 5 simulator diagnostics, Monday-exclusion investigation, recalc candidates, distinct trend/carry.

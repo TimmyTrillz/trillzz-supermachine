@@ -2,6 +2,7 @@
 
 This folder is an hourly-refreshed mirror of the whole "trading bot" project: the goal is a bot that passes a $5,000 FundedNext Stellar Lite challenge, using free data only.
 
+- `CENTRAL_REGISTER.md` — the authoritative list of current verdicts and headline numbers (read first, after this file).
 - `STATUS.md` — what each search thread is doing right now, near-misses, and what's next. Start here.
 
 Roles under owner directive **TB-EXEC-002** (2026-12-12 13:00 UTC, full text in `DIRECTIVES/TB-EXEC-002.md`). One job each, no duplicated research:
@@ -13,10 +14,11 @@ Roles under owner directive **TB-EXEC-002** (2026-12-12 13:00 UTC, full text in 
   - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.
   Thread titles: "Search A: simulator audit and trend/carry", "Search B: stock gap validation", "Search C: high-frequency untested edges", "Search D: combined portfolio and bot engineering".
 
-- `DIRECTIVES/` — owner directives, verbatim.
+- `DIRECTIVES/` — owner directives, verbatim (TB-EXEC-002, TB-EXEC-003, ...). The newest one wins where they differ.
 - `REPORTING_STANDARD.md` — the mandatory metrics table; unsupported metrics are `unknown`.
 - `EVIDENCE/<A|B|C|D>/` — each search's RESULTS.md (metrics table), HASHES.txt and DECISION_LOG.md.
-- `REVIEW/TB04/` — ChatGPT's TB04 independent replay package (decision HOLD; 5 simulator diagnostics), with its SHA256SUMS.
+- `REVIEW/TB04/` — ChatGPT's first TB04 replay package (HOLD; 5 simulator diagnostics).
+- `REVIEW/TB04-V3/` — ChatGPT's V3 review against commit 8f8bab8 (HOLD; V3-01 and V3-02 found). Both packages include SHA256SUMS; compiled Python caches were left out.
 - `memory/` — the project's working notes. `strategy-learnings.md` is the full log of every batch tested and why it failed or looked promising; `fundednext-rules.md` has the challenge rules; `research-data-and-costs.md` has costs, data sources and risk limits; `forward-shadow.md` covers the paper-only forward test.
 - `strategy-research/` — all code, pre-registrations (PREREG_*.md, sealed with SHA256 in PREREG_SHA256.txt), trade ledgers and results. Subfolders: `search/` (Search A), `higher-risk/` (Search B), `thread-c/` (Search C), `shared/` (challenge simulator, forward tracker).
 - Raw M15 price CSVs (~300 MB) are not included; `strategy-research/RAW_PRICE_FILES_NOT_INCLUDED.csv` lists them.
