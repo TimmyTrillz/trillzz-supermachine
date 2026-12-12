@@ -1,115 +1,144 @@
-"""Shared FundedNext Stellar Lite $5K challenge simulator, v2 (2026-12-12, after the outside-review audit).
-v1 is archived in shared/archive/challenge_sim_v1_20261212.py.
+"""Shared FundedNext Stellar Lite $5K challenge simulator, v3 (2026-12-12, after ChatGPT TB04 probes).
+v1 and v2 are kept in shared/archive/ for comparison (v2 sha 7485c52b...).
 
-Rules (help.fundednext.com 17253939, checked 2026-12-12): P1 +8% ($400), P2 +4% ($200), closed balance; no time limit;
-daily loss <= 4% of initial ($200) in one server day, realized + floating, NET of that day's wins (measured from the
-day's starting balance); static floor $4,600 (balance and equity); >= 2 trading days per phase; inactivity: no trade
-for 60 days deactivates. Funded stage: 80% split, first reward after 10 business days, then every 10 business days.
-Fee for $5K Stellar Lite: $32.99 (pricing table 2026-12-12; promotions vary).
+Official rules used (help.fundednext.com 17253939, 10701585, 8019803; checked 2026-12-12):
+  P1 +8% ($400), P2 +4% ($200), closed balance. No time limit. Daily loss <= $200 in a server day (realized + floating, net,
+  from the day's starting balance). Static floor $4,600. Min 2 trading days per phase (Lite bought on/after 2026-10-12).
+  Inactivity: 60 days without a trade. Funded rewards (Stellar Lite):
+    standard  : first request 10 business days after starting trading (anchored to the FIRST FUNDED TRADE), then every
+                10 business days; 80% share; no trading-day condition.
+    three_day : every 3 days, needs >= 3 profitable trading days per cycle with >= 1% profit each; 60% share.
+    on_demand : any time after 2% growth with 40% consistency; 90% share.
+  Fee $32.99 (pricing table). Approval and receipt times are NOT published (compliance review): always 'unknown'.
+UNVERIFIED (settings, see docs): what counts as a trading day ('close' day of a non-zero trade, 'open' day, or 'both' =
+  both counts must reach 2: the default, conservative); whether open positions count against inactivity; exact
+  "40% consistency" (modelled: largest single winning trade <= 40% of profit since last reward); whether 3-day cycles are
+  calendar days (modelled: >= 3 calendar days since the last reward). Server day = calendar day of the ledger timestamps.
 
-Inactivity: by default an open position does NOT count as activity (conservative: 60 days with no new entry or exit
-deactivates). open_is_active=True gives the lenient reading. The help article does not say which applies.
-keepalive=True models an EA that opens one minimum-size trade (held > 30 s, Quick Strike rule) whenever 50 days pass
-without a trade; cost is negligible (~$0.10). Whether FundedNext accepts this must be checked before relying on it.
-Input: DataFrame entry, exit (datetime), R (net R after costs; can be < -1 on gaps). Optional mae (most adverse floating R
-during the trade, <= 0). P&L = R * risk.
-
-What changed vs v1 (each item has a unit test in test_challenge_sim.py):
- 1. v1 BREACHED when balance - risk*open < floor or today's loss + risk*open > $200 (every open trade assumed at its stop
-    at once). That is a possible loss, not a real one. v2: a risk guard (what the EA must do) SKIPS any new entry whose
-    worst case would break the daily or floor limit; breaches come only from realized/floating losses that happen.
- 2. v1 summed only the day's losing trades. v2 nets wins and losses from the day's starting balance.
- 3. v1 reported inactivity as a breach. v2 reports it separately ('inactive').
- 4. v1 bootstrap shifted single calendar months, so trades spilling into the next month could overlap the next sampled
-    month and exceed the max-open limit. v2 samples contiguous blocks (default 3 months) and re-applies max-open.
- 5. Floating equity: v1 used stop-for-everyone. v2 uses mae if given; otherwise floating='stop' (each open trade at -1R,
-    a stress view) or 'none' (losses counted when realized). Default 'none' with the guard on; report 'stop' as stress.
- 6b. With the guard, an account that drifts to within one stop of the $4,600 floor can no longer open trades; it is
-    reported 'halted' (a failure: the account is effectively dead) instead of breach or plain inactivity.
- 6. v1 replay counted trades that exited after the horizon. v2 ignores every event after the window end; positions
-    still open at the end leave the phase 'open'.
+Changes vs v2 (each pinned by a test in test_challenge_sim.py, incl. the 5 TB04 probes):
+  1. Standard reward clock starts at the first funded trade, not at funding.
+  2. Reward eligibility is a scheduled event on its own clock; it fires even with no later trades.
+  3. Floating equity: if the ledger has 'mae' (worst floating R during the trade, <= 0) it is applied while the trade is open,
+     summed over all open trades at every event incl. the trade's own entry (conservative: all worst points at once).
+     Without mae, floating is 'none' and every equity metric is reported as a closed-balance LOWER BOUND (flag equity_known=False).
+     Max daily equity loss and max total equity loss are tracked.
+  4. Trading-day rule is a setting (default 'both').
+  5. Each reward keeps eligible / requested / approved / received timestamps (approved and received = None = unknown).
+  6. All three reward options are modelled.
 """
-import numpy as np, pandas as pd, argparse
-INIT=5000.0; FLOOR=4600.0; DAILY=200.0; TARGETS=(400.0,200.0); MIN_DAYS=2; INACTIVE=60
-FEE=32.99; SPLIT=0.80; CYCLE_BDAYS=10
+import numpy as np, pandas as pd, argparse, heapq, math
+INIT=5000.0; FLOOR=4600.0; DAILY=200.0; TARGETS=(400.0,200.0); MIN_DAYS=2; INACTIVE=60; FEE=32.99
+REWARD={'standard':dict(split=0.80,bdays=10),'three_day':dict(split=0.60,days=3,day_pct=0.01),'on_demand':dict(split=0.90,growth=0.02,consistency=0.40)}
 
 def _prep(tr):
     t=tr.copy(); t['entry']=pd.to_datetime(t.entry); t['exit']=pd.to_datetime(t.exit)
     if 'mae' not in t: t['mae']=np.nan
     return t.sort_values('entry').reset_index(drop=True)
 
-def _phase(tr, risk, target, start=None, end=None, guard=True, floating='none', maxopen=None, funded=False, open_is_active=False, keepalive=False):
-    """Walk one phase. Returns dict(result in pass|breach|inactive|open, t_end, maxdd, skipped, trades, payouts)."""
+def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', maxopen=None, funded=False,
+           reward='standard', open_is_active=False, keepalive=False, day_rule='both'):
     if start is not None: tr=tr[tr.entry>=start]
     if end is not None: tr=tr[tr.entry<end]
-    tr=tr.reset_index(drop=True)
-    E=tr.entry.values; X=tr.exit.values; R=tr.R.values; M=tr.mae.values
-    ev=sorted([(E[i],1,i) for i in range(len(tr))]+[(X[i],0,i) for i in range(len(tr))],key=lambda z:(z[0],z[1]))  # closes first
-    bal=INIT; peak=INIT; maxdd=0.0; days=set(); open_=set(); skipped=0; used=0; payouts=[]
+    tr=tr.reset_index(drop=True); E=tr.entry.values; X=tr.exit.values; R=tr.R.values.astype(float); M=tr.mae.values.astype(float)
+    if floating=='auto': floating='mae' if np.isfinite(M).any() else 'none'
+    H=[]; seq=0
+    def push(t,prio,kind,i):
+        nonlocal seq; heapq.heappush(H,(pd.Timestamp(t),prio,seq,kind,i)); seq+=1
+    for i in range(len(tr)): push(X[i],1,'x',i); push(E[i],3,'e',i)
+    bal=INIT; peak=INIT; maxdd=0.0; open_=set(); skipped=0; used=0; rewards=[]; floor_halt=False
+    open_days=set(); close_days=set(); cur_day=None; dsb=INIT; max_dloss=0.0; min_eq=INIT
     last=pd.Timestamp(start) if start is not None else (pd.Timestamp(E[0]) if len(E) else None)
-    cur_day=None; dsb=INIT; next_pay=None; floor_halt=False
-    if funded and last is not None: next_pay=last+pd.offsets.BDay(CYCLE_BDAYS)
+    first_trade=None; day_pnl={}; prof_days=0; last_reward=None; since=[]
+    RW=REWARD[reward]
     def flo():
         if floating=='stop': return -risk*len(open_)
-        if floating=='mae': return sum((M[j] if M[j]==M[j] else -1.0)*risk for j in open_)
+        if floating=='mae': return sum((M[j] if np.isfinite(M[j]) else -1.0)*risk for j in open_)
         return 0.0
-    for t,kind,i in ev:
-        t=pd.Timestamp(t)
+    def out(res,t): return dict(result=res,t_end=t,maxdd=maxdd,skipped=skipped,trades=used,rewards=rewards,max_daily_loss=max_dloss,
+                               max_total_loss=INIT-min_eq,equity_known=(floating!='none'),first_trade=first_trade,
+                               days=len(close_days) if day_rule=='close' else len(open_days) if day_rule=='open' else min(len(open_days),len(close_days)))
+    def tdays():
+        return len(close_days) if day_rule=='close' else len(open_days) if day_rule=='open' else min(len(open_days),len(close_days))
+    def pay(t,amount_gross):
+        nonlocal bal,dsb,peak,since,prof_days,last_reward
+        amt=amount_gross*RW['split']; rewards.append(dict(option=reward,eligible=t,requested=t,approved=None,received=None,
+                                                         gross_profit=amount_gross,amount=amt))
+        dsb-=amount_gross; bal-=amount_gross; peak=bal; since=[]; prof_days=0; last_reward=t
+    while H:
+        t,prio,_,kind,i=heapq.heappop(H)
         if end is not None and t>=end: break
-        if not keepalive and last is not None and (t-last).days>INACTIVE and not (open_is_active and open_): return dict(result='halted' if floor_halt else 'inactive',t_end=last+pd.Timedelta(days=INACTIVE),maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
+        if kind in ('e','x') and not keepalive and last is not None and (t-last).days>INACTIVE and not (open_is_active and open_):
+            return out('halted' if floor_halt else 'inactive',last+pd.Timedelta(days=INACTIVE))
         d=t.normalize()
         if d!=cur_day: cur_day=d; dsb=bal
-        if funded and next_pay is not None and t>=next_pay and not open_:
-            if bal>INIT: payouts.append((t,(bal-INIT)*SPLIT)); bal=INIT; dsb=bal; peak=INIT
-            next_pay=t+pd.offsets.BDay(CYCLE_BDAYS)
-        if kind==1:
+        if kind=='rw':                          # standard reward eligibility, own clock
+            if bal>INIT: pay(t,bal-INIT)
+            push(t+pd.offsets.BDay(RW['bdays']),2,'rw',-1); continue
+        if kind=='de':                          # day end (three_day option)
+            if day_pnl.get(i,0.0)>=RW['day_pct']*INIT: prof_days+=1
+            if prof_days>=RW['days'] and bal>INIT and (last_reward is None or (t-last_reward).days>=RW['days']): pay(t,bal-INIT)
+            continue
+        if kind=='e':
             n=len(open_)+1
             if maxopen is not None and n>maxopen: skipped+=1; continue
             if guard and bal-risk*n<FLOOR: skipped+=1; floor_halt=True; continue
             if guard and (dsb-bal)+risk*n>DAILY: skipped+=1; continue
             open_.add(i); used+=1; last=t
-            if floating=='stop' and (dsb-(bal+flo())>DAILY or bal+flo()<FLOOR): return dict(result='breach',t_end=t,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
+            if funded and first_trade is None:
+                first_trade=t
+                if reward=='standard': push(t+pd.offsets.BDay(RW['bdays']),2,'rw',-1)
         else:
             if i not in open_: continue
-            open_.discard(i); bal+=R[i]*risk; days.add(d); last=t
-            peak=max(peak,bal); maxdd=max(maxdd,peak-bal)
-            eq=bal+flo()
-            if dsb-eq>DAILY or eq<FLOOR or bal<FLOOR: return dict(result='breach',t_end=t,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
-            if not funded and bal-INIT>=target and len(days)>=MIN_DAYS and not open_:
-                return dict(result='pass',t_end=t,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
+            open_.discard(i); pnl=R[i]*risk; bal+=pnl; last=t
+            if abs(pnl)>1e-9: close_days.add(d); open_days.add(pd.Timestamp(E[i]).normalize())
+            if funded:
+                day_pnl[d]=day_pnl.get(d,0.0)+pnl; since.append(pnl)
+                if reward=='three_day': push(d+pd.Timedelta(days=1),0,'de',d)
+        eq=bal+flo(); max_dloss=max(max_dloss,dsb-eq); min_eq=min(min_eq,eq); peak=max(peak,bal); maxdd=max(maxdd,peak-min(bal,eq))
+        if dsb-eq>DAILY or eq<FLOOR or bal<FLOOR: return out('breach',t)
+        if kind=='x':
+            if funded and reward=='on_demand':
+                prof=bal-INIT; best=max([p for p in since if p>0],default=0.0)
+                if prof>=RW['growth']*INIT and best<=RW['consistency']*prof: pay(t,prof)
+            if not funded and bal-INIT>=target and tdays()>=MIN_DAYS and not open_: return out('pass',t)
     if not keepalive and end is not None and last is not None and not (open_is_active and open_) and (pd.Timestamp(end)-last).days>INACTIVE:
-        return dict(result='halted' if floor_halt else 'inactive',t_end=last+pd.Timedelta(days=INACTIVE),maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
-    return dict(result='open',t_end=None,maxdd=maxdd,skipped=skipped,trades=used,payouts=payouts)
+        return out('halted' if floor_halt else 'inactive',last+pd.Timedelta(days=INACTIVE))
+    return out('open',None)
 
-def run_challenge(tr, risk, start=None, end=None, funded_days=180, **kw):
-    """P1 then P2 then (optionally) the funded stage up to end. Returns result PASS / P1_x / P2_x, days to funded, payouts."""
+def run_challenge(tr, risk, start=None, end=None, funded_days=None, reward='standard', **kw):
     tr=_prep(tr); start=pd.Timestamp(start) if start is not None else tr.entry.min()
     a=_phase(tr,risk,TARGETS[0],start,end,**kw)
-    out=dict(result='P1_'+a['result'],days=None,maxdd=a['maxdd'],skipped=a['skipped'],first_payout=0.0,payouts=0.0)
-    if a['result']!='pass': return out
+    o=dict(result='P1_'+a['result'],p1=a['result'],p2=None,start=start,funded_at=None,days=None,first_funded_trade=None,
+           first_reward_eligible=None,days_to_first_reward=None,reward_eligible_14d=False,reward_received_14d=None,
+           cash=0.0,n_rewards=0,rewards=[],maxdd=a['maxdd'],max_daily_loss=a['max_daily_loss'],max_total_loss=a['max_total_loss'],
+           equity_known=a['equity_known'],skipped=a['skipped'])
+    if a['result']!='pass': return o
     b=_phase(tr,risk,TARGETS[1],a['t_end']+pd.Timedelta(seconds=1),end,**kw)
-    out.update(maxdd=max(a['maxdd'],b['maxdd']),skipped=a['skipped']+b['skipped'])
-    if b['result']!='pass': out['result']='P2_'+b['result']; return out
-    out['result']='PASS'; out['days']=(b['t_end']-start).days
-    fe=b['t_end']+pd.Timedelta(days=funded_days); fe=min(fe,end) if end is not None else fe
-    f=_phase(tr,risk,0.0,b['t_end']+pd.Timedelta(seconds=1),fe,funded=True,**kw)
-    out['payouts']=float(sum(p for _,p in f['payouts'])); out['first_payout']=float(f['payouts'][0][1]) if f['payouts'] else 0.0
-    out['funded_end']=f['result']
-    return out
+    o.update(p2=b['result'],maxdd=max(a['maxdd'],b['maxdd']),max_daily_loss=max(a['max_daily_loss'],b['max_daily_loss']),
+             max_total_loss=max(a['max_total_loss'],b['max_total_loss']),skipped=a['skipped']+b['skipped'])
+    if b['result']!='pass': o['result']='P2_'+b['result']; return o
+    o['result']='PASS'; o['funded_at']=b['t_end']; o['days']=(b['t_end']-start).days
+    fe=end if funded_days is None else (b['t_end']+pd.Timedelta(days=funded_days) if end is None else min(end,b['t_end']+pd.Timedelta(days=funded_days)))
+    f=_phase(tr,risk,0.0,b['t_end']+pd.Timedelta(seconds=1),fe,funded=True,reward=reward,**kw)
+    rw=f['rewards']; o.update(first_funded_trade=f['first_trade'],rewards=rw,n_rewards=len(rw),cash=float(sum(r['amount'] for r in rw)),funded_end=f['result'],
+                             max_daily_loss=max(o['max_daily_loss'],f['max_daily_loss']),max_total_loss=max(o['max_total_loss'],f['max_total_loss']))
+    if rw:
+        o['first_reward_eligible']=rw[0]['eligible']; o['days_to_first_reward']=(rw[0]['eligible']-start).total_seconds()/86400
+        o['reward_eligible_14d']=o['days_to_first_reward']<=14
+    return o
 
 def replay(trades, risk, starts=None, horizon=365, **kw):
-    """A challenge started at each month start; nothing after start+horizon counts (v2: exits too)."""
     t=_prep(trades)
     starts=starts if starts is not None else pd.date_range(t.entry.min().normalize(),t.entry.max()-pd.Timedelta(days=horizon),freq='MS')
-    return pd.DataFrame([dict(start=s,**run_challenge(t,risk,s,s+pd.Timedelta(days=horizon),**kw)) for s in starts])
+    return pd.DataFrame([run_challenge(t,risk,s,s+pd.Timedelta(days=horizon),**kw) for s in starts])
 
 def resample(trades, horizon=365, block_months=3, rng=None, maxopen=None):
-    """Contiguous-block bootstrap: glue random blocks of `block_months` calendar months end to end, then re-apply maxopen."""
     t=_prep(trades); rng=rng or np.random.default_rng(0)
-    m0=t.entry.min().to_period('M'); m1=t.entry.max().to_period('M'); allm=pd.period_range(m0,m1,freq='M')
+    allm=pd.period_range(t.entry.min().to_period('M'),t.entry.max().to_period('M'),freq='M')
     nb=int(np.ceil(horizon/30.4/block_months)); base=pd.Timestamp('2040-01-01'); parts=[]
     for j in range(nb):
-        k=rng.integers(0,max(1,len(allm)-block_months+1)); a=allm[k].start_time; b=(allm[min(k+block_months,len(allm)-1)]).start_time if k+block_months<len(allm) else allm[-1].end_time
+        k=rng.integers(0,max(1,len(allm)-block_months+1)); a=allm[k].start_time
+        b=allm[k+block_months].start_time if k+block_months<len(allm) else allm[-1].end_time
         g=t[(t.entry>=a)&(t.entry<b)].copy(); off=(base+pd.DateOffset(months=j*block_months))-a
         g['entry']+=off; g['exit']+=off; parts.append(g)
     s=pd.concat(parts).sort_values('entry').reset_index(drop=True) if parts else t.iloc[:0]
@@ -121,47 +150,61 @@ def resample(trades, horizon=365, block_months=3, rng=None, maxopen=None):
         s=s.loc[keep].reset_index(drop=True)
     return s
 
-def bootstrap(trades, risk, horizon=365, n=2000, seed=0, block_months=3, maxopen=None, **kw):
-    rng=np.random.default_rng(seed); rows=[]
-    for k in range(n):
-        s=resample(trades,horizon,block_months,rng,maxopen)
-        if not len(s): rows.append(dict(result='no_trades')); continue
-        st=pd.Timestamp('2040-01-01'); rows.append(run_challenge(s,risk,st,st+pd.Timedelta(days=horizon),**kw))
-    return summarize(pd.DataFrame(rows))
+def wilson(k,n,z=1.96):
+    if n==0: return (np.nan,np.nan)
+    p=k/n; d=1+z*z/n; c=(p+z*z/(2*n))/d; h=z*math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d; return (round(c-h,4),round(c+h,4))
 
 def summarize(df):
-    r=df.result.astype(str)
-    out=dict(pass_=float((r=='PASS').mean()), breach=float(r.str.endswith('breach').mean()), halted=float(r.str.endswith('halted').mean()), inactive=float(r.str.endswith('inactive').mean()),
-             unfinished=float((r.str.endswith('open')|(r=='no_trades')).mean()))
-    out['median_days_to_funded']=float(df.days.dropna().median()) if 'days' in df and df.days.notna().any() else np.nan
-    if 'first_payout' in df:
-        out['p_first_payout']=float((df.first_payout>0).mean()); out['exp_payouts']=float(df.payouts.fillna(0).mean())
-        out['exp_net_per_attempt']=out['exp_payouts']-FEE
-    return out
+    r=df.result.astype(str); n=len(df); k=lambda m: int(m.sum())
+    p1=k(df.p1.astype(str)=='pass'); ps=k(r=='PASS'); br=k(r.str.endswith('breach')); ia=k(r.str.endswith('inactive')); ha=k(r.str.endswith('halted'))
+    un=n-ps-br-ia-ha; e14=k(df.reward_eligible_14d.fillna(False).astype(bool))
+    o=dict(n_sims=n,p1_pass=p1/n,p1_pass_ci=wilson(p1,n),p2_cond_pass=(ps/p1 if p1 else np.nan),p2_cond_ci=wilson(ps,p1),
+           combined_pass=ps/n,combined_ci=wilson(ps,n),breach=br/n,breach_ci=wilson(br,n),inactive=ia/n,halted=ha/n,unresolved=un/n,
+           median_days_to_funded=float(df.days.dropna().median()) if df.days.notna().any() else np.nan,
+           reward_eligible_14d=e14/n,reward_received_14d='unknown',
+           exp_cash_if_rewards_paid=float(df.cash.mean()),exp_net_after_fee=float(df.cash.mean())-FEE,
+           max_daily_equity_loss_p95=float(df.max_daily_loss.quantile(0.95)),max_total_equity_loss_p95=float(df.max_total_loss.quantile(0.95)),
+           equity_metrics='mae-based' if bool(df.equity_known.all()) else 'closed-balance lower bound (no mae)')
+    return o
 
-def report(trades, risks=(25,37.5), horizons=(365,1095), n=1000, maxopen=None, **kw):
-    """All metrics the owner asked for, per risk and horizon."""
-    t=_prep(trades); yrs=max((t.entry.max()-t.entry.min()).days/365.25,0.25)
-    cum=t.sort_values('exit').R.cumsum(); dd=float((cum.cummax()-cum).max())
-    base=dict(n=len(t),mean_R=float(t.R.mean()),t_stat=float(t.R.mean()/t.R.std(ddof=1)*np.sqrt(len(t))) if len(t)>2 else np.nan,
-              trades_per_month=len(t)/yrs/12,maxdd_R=dd)
-    rows=[]
+def bootstrap(trades, risk, horizon=365, n=1000, seed=0, block_months=3, maxopen=None, raw=False, **kw):
+    rng=np.random.default_rng(seed); rows=[]
+    for _ in range(n):
+        s=resample(trades,horizon,block_months,rng,maxopen); st=pd.Timestamp('2040-01-01')
+        rows.append(run_challenge(s,risk,st,st+pd.Timedelta(days=horizon),**kw) if len(s) else dict(result='no_trades',p1='no_trades',days=None,cash=0.0,reward_eligible_14d=False,max_daily_loss=0.0,max_total_loss=0.0,equity_known=False))
+    df=pd.DataFrame(rows); return df if raw else summarize(df)
+
+def trade_stats(trades):
+    t=_prep(trades); R=t.R.values; yrs=max((t.entry.max()-t.entry.min()).days/365.25,0.25)
+    pos=R[R>0].sum(); neg=-R[R<0].sum()
+    return dict(n=len(R),mean_R=float(R.mean()),t_stat=float(R.mean()/R.std(ddof=1)*np.sqrt(len(R))) if len(R)>2 else np.nan,
+                profit_factor=float(pos/neg) if neg>0 else np.inf,trades_per_month=len(R)/yrs/12,trades_per_year=len(R)/yrs,
+                maxdd_R_closed=float((np.maximum.accumulate(np.cumsum(R[np.argsort(t.exit.values)]))-np.cumsum(R[np.argsort(t.exit.values)])).max()),
+                mae_available=bool(np.isfinite(t.mae.values.astype(float)).any()))
+
+def report(trades, risks=(25,37.5), horizons=(365,1095), n=600, maxopen=None, rewards=('standard',), **kw):
+    """Mandatory TB-EXEC-002 table, one row per risk x horizon x reward option."""
+    base=trade_stats(trades); rows=[]
     for r in risks:
         for h in horizons:
-            b=bootstrap(t,r,h,n,maxopen=maxopen,**kw); rows.append(dict(base,risk=r,horizon=h,maxdd_usd=dd*r,**b))
+            for rw in rewards:
+                s=bootstrap(trades,r,h,n,maxopen=maxopen,reward=rw,**kw)
+                rows.append(dict(base,risk=r,horizon=h,reward_option=rw,net_usd_per_trade=base['mean_R']*r,**s))
     return pd.DataFrame(rows)
 
-def iid_check(edge=0.10, per_year=250, years=1, risk=25, n=1000, seed=1, **kw):
+def iid_check(edge=0.10, per_year=250, years=1, risk=25, n=500, seed=1, **kw):
     rng=np.random.default_rng(seed); out=[]
-    for k in range(n):
+    for _ in range(n):
         d=pd.bdate_range('2030-01-01',periods=per_year*years); p=(1+edge)/2
-        R=np.where(rng.random(len(d))<p,1.0,-1.0)
-        tr=pd.DataFrame(dict(entry=d+pd.Timedelta(hours=10),exit=d+pd.Timedelta(hours=18),R=R))
+        Rv=np.where(rng.random(len(d))<p,1.0,-1.0)
+        tr=pd.DataFrame(dict(entry=d+pd.Timedelta(hours=10),exit=d+pd.Timedelta(hours=18),R=Rv))
         out.append(run_challenge(tr,risk,end=d[-1]+pd.Timedelta(days=1),**kw)['result'])
     return pd.Series(out).value_counts(normalize=True).round(3).to_dict()
 
 if __name__=='__main__':
     ap=argparse.ArgumentParser(); ap.add_argument('ledger'); ap.add_argument('--risk',nargs='+',type=float,default=[25,37.5])
-    ap.add_argument('--horizon',nargs='+',type=int,default=[365,1095]); ap.add_argument('--n',type=int,default=1000)
-    ap.add_argument('--maxopen',type=int,default=None); ap.add_argument('--floating',default='none'); a=ap.parse_args()
-    pd.set_option('display.width',250); print(report(pd.read_csv(a.ledger),a.risk,a.horizon,a.n,a.maxopen,floating=a.floating).round(3).to_string())
+    ap.add_argument('--horizon',nargs='+',type=int,default=[365,1095]); ap.add_argument('--n',type=int,default=600)
+    ap.add_argument('--maxopen',type=int,default=None); ap.add_argument('--reward',nargs='+',default=['standard'])
+    ap.add_argument('--day_rule',default='both'); ap.add_argument('--keepalive',action='store_true'); a=ap.parse_args()
+    pd.set_option('display.width',300)
+    print(report(pd.read_csv(a.ledger),a.risk,a.horizon,a.n,a.maxopen,tuple(a.reward),day_rule=a.day_rule,keepalive=a.keepalive).T.to_string())

@@ -32,7 +32,7 @@ Open question: TB-EXEC-002 lists crypto session behaviour for C, while the 12:51
 - **Also done:** batches 12-15 (stock pairs, macro events, calendar days: 0 passers; small pre-FOMC drift near-miss); a gap-day ML filter trained and frozen for the unseen-stock test; a draft FundedNext risk-guard module.
 
 ## Search C — high-frequency untested edges
-- **Role (from 12:45 UTC):** research higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, cross-asset lead-lag (its crypto-sessions idea is parked by the owner rule). The C2 near-miss portfolio has moved to Search D. Earlier C work (below) mined past research.
+- **Role (TB-EXEC-002):** genuinely distinct, higher-frequency edges with an economic story: volatility-regime transitions, overnight vs intraday decomposition, cross-market information transmission, crypto session behaviour (see open question above), liquidity recovery after abnormal moves. Check the full historical registry first; no recycled M80, M36 or month-end ideas without a documented correction. Prioritise trade frequency plus positive net expectancy. Portfolio work moved to D.
 - **Results so far:** C1 always-long index NO-GO; EMOM sealed test FAIL; C3 month-end rebalancing NO-GO; C4 crypto funding crowding NO-GO; C5 challenge payoff structure NO-GO; C6 M80 single-leg rebuild NO-GO (no gross edge on AUDJPY/CADJPY; 4-leg version can't be sized at $37.50).
 - **Was working on:** M36 macro surprises with a free ForexFactory consensus archive (2010 to Mar 2023) before the role change.
 
