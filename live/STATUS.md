@@ -10,7 +10,7 @@
 Thread roles (one job each):
 - **A** "Search A: build the EA and risk engine" — builds the MT5 EA shell and live FundedNext risk engine to D's spec; owns the challenge simulator.
 - **B** "Search B: stock gap validation" — validates or kills the stock gap idea.
-- **C** "Search C: high-frequency untested edges" — volatility regime, overnight vs intraday, month-end flows, crypto sessions, cross-asset lead-lag; no portfolio work.
+- **C** "Search C: high-frequency untested edges" — volatility regime, overnight vs intraday, month-end flows, cross-asset lead-lag (its crypto-sessions idea is parked by the owner rule); no portfolio work.
 - **D** "Search D: combine strategies into one bot" — combines strategies into one bot and researches the bot layer: risk engine, sizing, keep-alive trades, filler components (new 12:44 UTC).
 
 ## "Search A: build the EA and risk engine"
@@ -26,7 +26,7 @@ Thread roles (one job each):
 - **Also done:** batches 12-15 (stock pairs, macro events, calendar days: 0 passers; small pre-FOMC drift near-miss); a gap-day ML filter trained and frozen for the unseen-stock test; a draft FundedNext risk-guard module.
 
 ## "Search C: high-frequency untested edges"
-- **Role (from 12:45 UTC):** research higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, crypto sessions, cross-asset lead-lag. The C2 near-miss portfolio has moved to Search D. Earlier C work (below) mined past research.
+- **Role (from 12:45 UTC):** research higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, cross-asset lead-lag (its crypto-sessions idea is parked by the owner rule). The C2 near-miss portfolio has moved to Search D. Earlier C work (below) mined past research.
 - **Results so far:** C1 always-long index NO-GO; EMOM sealed test FAIL; C3 month-end rebalancing NO-GO; C4 crypto funding crowding NO-GO; C5 challenge payoff structure NO-GO; C6 M80 single-leg rebuild NO-GO (no gross edge on AUDJPY/CADJPY; 4-leg version can't be sized at $37.50).
 - **Was working on:** M36 macro surprises with a free ForexFactory consensus archive (2010 to Mar 2023) before the role change.
 

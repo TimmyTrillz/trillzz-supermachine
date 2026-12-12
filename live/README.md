@@ -7,7 +7,7 @@ This folder is an hourly-refreshed mirror of the whole "trading bot" project: th
 The project's working threads. Each has ONE job; use these exact names:
   - "Search A: build the EA and risk engine" — ROLE: build the MT5 EA shell and the live FundedNext risk engine to Search D's spec (daily/weekly FX research is exhausted); still owns the challenge simulator. Files: `strategy-research/search/`, `strategy-research/shared/`.
   - "Search B: stock gap validation" — ROLE: validate (or kill) the stock gap-continuation idea; no new tuning. Files: `strategy-research/higher-risk/`.
-  - "Search C: high-frequency untested edges" — ROLE: research new, higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, crypto sessions, cross-asset lead-lag. No portfolio work. Files: `strategy-research/thread-c/`.
+  - "Search C: high-frequency untested edges" — ROLE: research new, higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, cross-asset lead-lag (its crypto-sessions idea is parked by the owner rule). No portfolio work. Files: `strategy-research/thread-c/`.
   - "Search D: combine strategies into one bot" — ROLE: combine strategies/near-misses from A, B and C into one bot that can pass the challenge, and research the bot layer itself: risk engine, position sizing, keep-alive trades, filler components. Files will appear under `strategy-research/` as D creates them.
   - "Mirror: ChatGPT live status branch" — keeps this branch updated hourly.
 
