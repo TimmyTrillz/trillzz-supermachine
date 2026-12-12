@@ -2,17 +2,30 @@
 A sizing rule is a function rule(state) -> risk $, state has phase, bal, floor, losses_in_row, remaining, recent_absR."""
 import numpy as np, pandas as pd, sys
 sys.path.insert(0,'/mnt/project-files/strategy-research/shared'); import challenge_sim as CS
+MTOT=[0,0,0.0]
 INIT=5000.; FLOOR=4600.; DAILY=200.; TGT=(400.,200.); OPEN_CAP=150.; DBUF=40.; FBUF=50.
 def _bdays(t,n): return np.busday_offset(t.astype('datetime64[D]'),n,roll='forward')
-def phase(E,X,R,S,rule,maxopen_fn,ph,start,end,floating='none',funded=False,inactivity=False):
+def phase(E,X,R,S,rule,maxopen_fn,ph,start,end,floating='none',funded=False,inactivity=False,maint=None):
     """funded: reward eligibility every 10 business days anchored to the FIRST funded trade (TB04 fix), scheduled
     independently of later trades; paid at the first moment on/after eligibility with no open position (request/approval
     delay not modelled: receipt date unknown). payouts = list of (eligible_date, paid_time, amount)."""
     ev=sorted([(E[i],1,i) for i in range(len(E))]+[(X[i],0,i) for i in range(len(E))])
     bal=INIT; days=set(); open_={}; last=start; cur=None; dsb=INIT; lir=0; absr=[]; syms={}; payouts=[]; elig=None
+    mlog=MTOT        # maintenance trades done, failed attempts, cost $ (module accumulator)
+    def do_maint(upto):
+        # engine-aware keep-alive: after 45 idle days (since last EXECUTED entry/exit) try a min-lot trade each weekday
+        nonlocal bal,last
+        pf,cost,rng=maint
+        while (upto-last)/np.timedelta64(1,'D')>45:
+            a=np.busday_offset((last+np.timedelta64(45,'D')).astype('datetime64[D]'),0,roll='forward').astype('datetime64[ns]')+np.timedelta64(10,'h')
+            while a<upto and rng.random()<pf: mlog[1]+=1; a=np.busday_offset(a.astype('datetime64[D]'),1,roll='forward').astype('datetime64[ns]')+np.timedelta64(10,'h')
+            if a>=upto: return
+            if (a-last)/np.timedelta64(1,'D')>60: return
+            c=cost+rng.normal(0,0.20); bal-=c; mlog[0]+=1; mlog[2]+=c; days.add(a.astype('datetime64[D]')); last=a
     for t,k,i in ev:
         if t<start: continue
         if t>=end: break
+        if maint is not None: do_maint(t)
         if inactivity and (t-last)/np.timedelta64(1,'D')>60 and not (k==0 and i in open_): return 'inactive',last+np.timedelta64(60,'D'),payouts
         d=t.astype('datetime64[D]')
         if d!=cur: cur=d; dsb=bal
@@ -33,9 +46,11 @@ def phase(E,X,R,S,rule,maxopen_fn,ph,start,end,floating='none',funded=False,inac
             eq=bal-(sum(open_.values()) if floating=='stop' else 0)
             if dsb-eq>DAILY or eq<FLOOR: return 'breach',t,payouts
             if ph<2 and bal-INIT>=TGT[ph] and len(days)>=2 and not open_: return 'pass',t,payouts
+    if maint is not None: do_maint(end)
+    if inactivity and (end-last)/np.timedelta64(1,'D')>60 and not open_: return 'inactive',last+np.timedelta64(60,'D'),payouts
     return 'open',None,payouts
-def challenge(tr,rule,maxopen_fn,start,end,floating='none',funded_days=180,inactivity=False):
-    E=tr.entry.values; X=tr.exit.values; R=tr.R.values; S=tr.sym.values; kw=dict(inactivity=inactivity)
+def challenge(tr,rule,maxopen_fn,start,end,floating='none',funded_days=180,inactivity=False,maint=None):
+    E=tr.entry.values; X=tr.exit.values; R=tr.R.values; S=tr.sym.values; kw=dict(inactivity=inactivity,maint=maint)
     a,t1,_=phase(E,X,R,S,rule,maxopen_fn,0,start,end,floating,**kw)
     if a!='pass': return dict(result='P1_'+a,days=np.nan,payouts=0.,first_pay_days=np.nan)
     b,t2,_=phase(E,X,R,S,rule,maxopen_fn,1,t1+np.timedelta64(1,'s'),end,floating,**kw)

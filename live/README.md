@@ -5,14 +5,15 @@ This folder is an hourly-refreshed mirror of the whole "trading bot" project: th
 - `CENTRAL_REGISTER.md` — the authoritative list of current verdicts and headline numbers (read first, after this file).
 - `STATUS.md` — what each search thread is doing right now, near-misses, and what's next. Start here.
 
-Roles under owner directive **TB-EXEC-002** (2026-12-12 13:00 UTC, full text in `DIRECTIVES/TB-EXEC-002.md`). One job each, no duplicated research:
-  - **Search A — simulator audit and trend/carry.** Fix the simulator issues from TB04 (reward-cycle anchoring, eligibility scheduling, floating equity/MAE, minimum trading days, reward timestamps, three reward options), investigate Monday exclusions, recalculate candidates, continue distinct trend/carry research. Preserve V2 outputs. Files: `strategy-research/search/`, `strategy-research/shared/`.
-  - **Search B — stock gap validation.** Monday-exclusion root cause, frozen unseen-stock validation, realistic prices and delayed entry, FundedNext-tradable vs broad market; reject if prereg criteria fail. Files: `strategy-research/higher-risk/`.
-  - **Search C — high-frequency untested edges.** Volatility-regime transitions, overnight vs intraday, cross-market transmission, liquidity recovery (crypto session work skipped by owner 13:01) after abnormal moves. No recycled M80/M36/month-end ideas without a documented correction. Files: `strategy-research/thread-c/`.
-  - **Search D — combined portfolio and bot engineering.** Modular portfolio engine, marginal contribution, correlated losses, controls, central risk allocation, duplicate-order prevention, disconnect/restart/state tests, inactivity modelled with costs. No martingale or risk escalation.
-  - **ChatGPT — independent review (TB04).** Code inspection, adversarial simulator tests, evidence verification, replay, rule checks, duplication detection, approve/reject recommendations, QS10 recovery (TB01). Its packages go in `REVIEW/`.
+**Owner rule (13:41 UTC): FOREX ONLY.** No stocks, indices, gold or crypto. The stock gap work is closed.
+
+Roles (one job each, no duplicated research; directives in `DIRECTIVES/`, newest wins):
+  - **Search A — simulator, FX execution costs and scoring** (thread title currently "Search A: simulator audit and trend/carry"). Owns the challenge simulator (V4 fixes for V3-01/V3-02), realistic FX execution-cost modelling, and scoring every candidate to `REPORTING_STANDARD.md`. Files: `strategy-research/shared/`, `strategy-research/search/`.
+  - **Search B — FX intraday** ("Search B: FX intraday"). Intraday FX edges. Stock gap validation is closed. Files: `strategy-research/higher-risk/`.
+  - **Search C — multi-day FX** ("Search C: multi-day FX"). FX edges held over days. Files: `strategy-research/thread-c/`.
+  - **Search D — FX portfolio and bot engineering** ("Search D: combined portfolio and bot engineering"). Combines qualifying FX components into one bot; paper-only MT5 EA, risk engine, restart/duplicate/disconnect tests, maintenance-trade costs. Files: `strategy-research/thread-d/`, `strategy-research/shared/ea/`.
+  - **ChatGPT — independent review (TB04).** Packages in `REVIEW/`.
   - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.
-  Thread titles: "Search A: simulator audit and trend/carry", "Search B: stock gap validation", "Search C: high-frequency untested edges", "Search D: combined portfolio and bot engineering".
 
 - `DIRECTIVES/` — owner directives, verbatim (TB-EXEC-002, TB-EXEC-003, ...). The newest one wins where they differ.
 - `REPORTING_STANDARD.md` — the mandatory metrics table; unsupported metrics are `unknown`.
