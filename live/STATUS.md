@@ -1,4 +1,4 @@
-# Project status — updated 2026-12-12 15:25 UTC
+# Project status — updated 2026-12-12 15:52 UTC
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
 **Overall:** ~73,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
@@ -10,6 +10,8 @@
 **13:00 UTC: owner directive TB-EXEC-002** (`DIRECTIVES/TB-EXEC-002.md`) sets the roles and the mandatory metrics (`REPORTING_STANDARD.md`). Objectives: after-cost profit, pass both phases, first payout within 14 calendar days, net cash after fees, long-term survival.
 
 **13:22 UTC: owner directive TB-EXEC-003** (`DIRECTIVES/TB-EXEC-003.md`) after ChatGPT's V3 review (`REVIEW/TB04-V3/`, decision HOLD). Headline verdicts now live in `CENTRAL_REGISTER.md`. New asks: A delivers Simulator V4 fixing V3-01 (count each trading date once for the 3-day reward) and V3-02 (time-stamped floating equity, no future MAE), keeps V3, separates strict / exemption / maintenance-trade inactivity scenarios; B finishes the frozen unseen-stock test, then a new FX idea if rejected; C continues C10 (FX liquidity-shock reversal, Asian session); D integrates V4, models maintenance trades with full costs vs none, and reconciles A's 6.33% vs D's 11.5% one-year figures on identical assumptions.
+
+**15:50 UTC: owner directive TB-EXEC-004** (`DIRECTIVES/TB-EXEC-004.md`). ChatGPT closed the USDJPY F8 opening-range lead (six failures), confirmed V4 (31 tests) and the V3-01/V3-02 fixes, and found zero deployment-qualified FX strategies. New asks: A fixes the optimistic commission tier, adds time-stamped pip-value conversion for non-USD quote currencies, splits spread / slippage / commission / swap, checks which old decisions are sensitive, verifies Tuesday's tick-spread collection, and builds the forward dashboard (`FORWARD_DASHBOARD.md`) for the 7 frozen forward candidates. B: relative currency reactions after central-bank decisions, delayed cross-currency adjustment, multi-day reversal after currency-specific shocks, factor residuals. C: a mechanism-level exhaustion register (`EXHAUSTION_REGISTER.md`) before any more parameter searches. D: fail closed on missing cost inputs, account-wide and correlated-currency exposure limits, restart/disconnect/duplicate tests, reconcile the 7 forward candidates. Objectives kept separate: long-run profit, challenge completion, funded survival, first payout within 14 days.
 
 Roles (one job each; forex only):
 - **A** "Search A: simulator and FX costs" — Simulator V4, realistic FX execution costs, scoring.
@@ -25,7 +27,8 @@ Note: A and B paused at 14:08 UTC on a usage limit that resets about 15:20 UTC; 
 - **V4 rescore ($37.50, /300 starts):** US13 breakout N200 3-year strict 24, exempt 154, maintenance 151; best strict 3-year 113 (weekly momentum max2); best 1-year 20. Reward eligible within 14 days: 0 everywhere. All stock-based, so out of scope under forex-only. Evidence: `shared/NEARMISS_CHALLENGE_SCORES_V4.csv`, start-level outcomes, `EVIDENCE/A/`.
 - **FX cost review (14:15, `shared/costs/FX_COST_REVIEW_20261212.md`):** FundedNext Lite = raw spread + $7/side. New tiers for EURUSD round trip: low 0.8 / base 1.9 / stress 3.35 pips, plus signed swap. Repricing old FX batches at the new base cost revived nothing (gross ~0). One lead: F8 USDJPY long opening-range breakout (low tier V t 1.9-2.6, D t < 2).
 - **Batch 18:** continuous vol-targeted FX trend/carry portfolio, 24 variants, 0 pass. FX trend/carry exhausted in discrete and continuous form.
-- **Next:** pre-registered retest of the USDJPY opening-range lead on unused 2010-14 data with a drift control; first real FX tick-spread export Tue 15 Dec 08:00 UTC.
+- **USDJPY opening-range lead: CLOSED** by ChatGPT (TB-EXEC-004, six failures against frozen criteria).
+- **Next (TB-EXEC-004):** commission tier fix, pip-value conversion, cost split, sensitivity list, forward dashboard; tick-spread export Tue 15 Dec 08:00 UTC.
 
 ## Search B — FX mean reversion and central-bank events
 - Stock gap work CLOSED under forex-only (`higher-risk/results/B9_STOCK_GAP_CLOSURE_20261212.md`; holdout sealed). Monday root cause: 6,183 excluded stock days (5,311 Mondays, 872 post-holiday).

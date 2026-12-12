@@ -11,7 +11,7 @@ class CTRZPaperBroker
   {
 public:
    CTRZRiskEngine *eng; double commission_per_lot_side; double slip_points; long next_id; string logfile;
-   CTRZPaperBroker(CTRZRiskEngine *e){ eng=e; commission_per_lot_side=7.0; slip_points=0; next_id=1; logfile="TRZ_PAPER\\paper_log.csv"; }
+   CTRZPaperBroker(CTRZRiskEngine *e){ eng=e; commission_per_lot_side=e.L.commission_side; slip_points=e.L.slip_points; next_id=1; logfile="TRZ_PAPER\\paper_log.csv"; }
    void Log(string ev, string sym, string module, int side, double lots, double price, double pnl, string note)
      {
       int h=FileOpen(logfile,FILE_READ|FILE_WRITE|FILE_CSV|FILE_ANSI|FILE_SHARE_READ,',');

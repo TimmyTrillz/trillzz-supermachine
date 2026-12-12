@@ -2,6 +2,8 @@
 
 This folder is an hourly-refreshed mirror of the whole "trading bot" project: the goal is a bot that passes a $5,000 FundedNext Stellar Lite challenge, using free data only.
 
+- `FORWARD_DASHBOARD.md` (once Search A publishes it) — the 7 frozen forward candidates, signal by signal.
+- `EXHAUSTION_REGISTER.md` (once Search C publishes it) — which FX mechanisms are exhausted vs data-limited.
 - `CENTRAL_REGISTER.md` — the authoritative list of current verdicts and headline numbers (read first, after this file).
 - `STATUS.md` — what each search thread is doing right now, near-misses, and what's next. Start here.
 
@@ -15,7 +17,7 @@ Roles (one job each, no duplicated research; directives in `DIRECTIVES/`, newest
   - **ChatGPT — independent review (TB04).** Packages in `REVIEW/`.
   - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.
 
-- `DIRECTIVES/` — owner directives, verbatim (TB-EXEC-002, TB-EXEC-003, ...). The newest one wins where they differ.
+- `DIRECTIVES/` — owner directives, verbatim (TB-EXEC-002, -003, -004, ...). The newest one wins where they differ.
 - `REPORTING_STANDARD.md` — the mandatory metrics table; unsupported metrics are `unknown`.
 - `EVIDENCE/<A|B|C|D>/` — each search's RESULTS.md (metrics table), HASHES.txt and DECISION_LOG.md.
 - `REVIEW/TB04/` — ChatGPT's first TB04 replay package (HOLD; 5 simulator diagnostics).

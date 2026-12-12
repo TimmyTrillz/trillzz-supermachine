@@ -31,6 +31,10 @@ class Limits:
     no_entry_utc_hours: tuple=(20,21,22,23,0)   # rollover window (spread artefacts)
     week_open_block_h: int=4        # no entries in the first 4 h of the week
     friday_cutoff_utc: int=19       # no new entries after Friday 19:00 UTC
+    commission_side: float=7.0      # $ per lot per side (D 0.13: included in sizing)
+    slip_price: float=0.00003       # entry slippage in price units (0.3 pip EURUSD)
+    stop_slip_price: float=0.00005  # extra loss past the stop (gap/tick)
+    min_risk: float=10.0            # below this room above floor+buffer the account is frozen
 
 @dataclass
 class Position:
@@ -44,7 +48,7 @@ class Account:
     lim: Limits=field(default_factory=Limits)
     balance: float=5000.0; day: object=None; day_start_balance: float=5000.0
     open: dict=field(default_factory=dict); trading_days: set=field(default_factory=set)
-    last_trade: dt.datetime=None; closed: int=0; quick: int=0; halted: str=None
+    last_trade: dt.datetime=None; closed: int=0; quick: int=0; halted: str=None; frozen: str=None
 
     def roll(self, t):
         d=server_day(t)
@@ -53,7 +57,8 @@ class Account:
     def day_loss(self, prices): return self.day_start_balance-self.equity(prices)
 
     def size(self, entry, stop, vpp, min_lot=0.01, lot_step=0.01, max_lot=100.0, risk=None):
-        risk=risk or self.lim.risk_per_trade; per_lot=abs(entry-stop)*vpp
+        risk=risk or self.lim.risk_per_trade; L=self.lim
+        per_lot=(abs(entry-stop)+L.slip_price+L.stop_slip_price)*vpp+2*L.commission_side   # D 0.13: costs included
         if per_lot<=0: return 0.0, 'zero stop distance'
         lots=math.floor(risk/per_lot/lot_step+1e-9)*lot_step
         if lots<min_lot: return 0.0, f'min lot risks ${min_lot*per_lot:.2f} > ${risk:.2f}'
@@ -71,14 +76,20 @@ class Account:
         if len(self.open)>=L.max_open: return 0.0,'max open positions'
         lots,why=self.size(entry,stop,vpp,**kw)
         if not lots: return 0.0, why
-        new_risk=abs(entry-stop)*vpp*lots
+        new_risk=kw.get('risk') or L.risk_per_trade
         worst_open=sum(max(0.0,-p.pnl(p.stop)) for p in self.open.values())   # loss if every open trade hits its stop from entry
         float_now=sum(p.pnl(prices[p.symbol]) for p in self.open.values())
         if worst_open+new_risk>L.max_open_risk: return 0.0,'max open risk'
         # worst case today: realized today + loss of all open trades to stop + new trade to stop
         realized_today=self.day_start_balance-self.balance
         if realized_today+worst_open+new_risk>L.daily-L.daily_buffer: return 0.0,'daily loss guard'
-        if self.balance-worst_open-new_risk<L.floor+L.floor_buffer: return 0.0,'floor guard'
+        room=self.balance-worst_open-(L.floor+L.floor_buffer)
+        if new_risk>room:
+            if room>=L.min_risk:
+                k={**kw,'risk':room}; lots,why=self.size(entry,stop,vpp,**k)
+                return (lots,'ok (shrunk to floor room)') if lots else (0.0,why)
+            if not self.open: self.frozen=f'balance {self.balance:.2f} leaves ${room:.2f} above floor+buffer'
+            return 0.0,'floor guard'
         return lots,'ok'
 
     def on_open(self, pos, t):
@@ -90,6 +101,7 @@ class Account:
         if (t-p.opened).total_seconds()<30: self.quick+=1
         if abs(pnl)>1e-9: self.trading_days.add(server_day(t))
         if self.balance<self.lim.floor: self.halted='floor breached'
+        if self.frozen and self.balance-(self.lim.floor+self.lim.floor_buffer)>=self.lim.min_risk: self.frozen=None
         return pnl
     def check(self, t, prices):
         """Call on every tick/bar. Returns list of actions: 'FLATTEN_ALL', 'KEEPALIVE_DUE'."""

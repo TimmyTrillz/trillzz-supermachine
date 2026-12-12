@@ -3,8 +3,18 @@ from risk_engine import Account, Position, Limits, server_day
 T=lambda s: dt.datetime.fromisoformat(s)
 P={'EURUSD':1.1000}
 def acct(**kw): return Account(lim=Limits(**kw))
-def test_sizing_fx():  # EURUSD 1 lot = $100,000 per 1.0 move; 50-pip stop at $25 -> 0.05 lots
-    a=acct(); lots,_=a.size(1.1000,1.0950,100000); assert abs(lots-0.05)<1e-9
+def test_sizing_fx():  # 50-pip stop at $25: cost-free 0.05 lots; D 0.13 adds $14 RT commission + 0.8 pip slip -> 0.04 lots
+    a=acct(); lots,_=a.size(1.1000,1.0950,100000); assert abs(lots-0.04)<1e-9
+    a=acct(commission_side=0,slip_price=0,stop_slip_price=0); lots,_=a.size(1.1000,1.0950,100000); assert abs(lots-0.05)<1e-9
+def test_worst_stop_loss_within_risk():  # A's tester saw $41.16 on $37.50; with costs in sizing the stopped loss incl. slip stays <= risk
+    a=acct(risk_per_trade=37.5); lots,_=a.size(1.1000,1.0980,100000)
+    loss=(0.0020+a.lim.slip_price+a.lim.stop_slip_price)*100000*lots+2*7*lots; assert loss<=37.5
+def test_floor_room_shrinks_trade():
+    a=acct(risk_per_trade=37.5,max_open=4,max_open_risk=150); a.balance=4680; a.day_start_balance=4680
+    lots,why=a.can_enter(T('2026-01-06 10:00'),1.1,1.095,100000,P); assert lots>0 and 'shrunk' in why and not a.frozen
+def test_frozen_when_no_room():
+    a=acct(risk_per_trade=37.5,max_open=4,max_open_risk=150); a.balance=4655; a.day_start_balance=4655
+    lots,why=a.can_enter(T('2026-01-06 10:00'),1.1,1.095,100000,P); assert lots==0 and why=='floor guard' and a.frozen
 def test_min_lot_too_big():  # gold 0.01 lot = 1 oz; $40 stop on 1 oz > $25
     a=acct(); lots,why=a.size(2000,1960,100); assert lots==0 and 'min lot' in why
 def test_rollover_and_weekend_blocks():
