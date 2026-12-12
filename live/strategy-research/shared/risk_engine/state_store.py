@@ -60,3 +60,11 @@ def try_enter(acc, acted, sid, t, entry, stop, vpp, prices, symbol, side, **kw):
     acted.add(sid)   # acted on = decided (taken or refused); a refused signal is never retried later at a worse price
     if lots: acc.on_open(Position(sid,symbol,side,lots,entry,stop,t,vpp),t)
     return lots,why
+
+def entry_allowed_now(online, quote_age_s, bar_close, now, max_quote_age_s=300, max_late_min=60):
+    """Mirror of EA 0.12 checks: no entry while disconnected, on a stale/missing quote, or for a signal too late after its
+    bar close (e.g. after a restart). Returns (ok, reason, mark_acted)."""
+    if not online: return False,'disconnected',False
+    if quote_age_s is None or quote_age_s>max_quote_age_s: return False,'stale quote',False
+    if (now-bar_close).total_seconds()>max_late_min*60: return False,'signal too late',True
+    return True,'ok',False

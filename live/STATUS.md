@@ -49,6 +49,10 @@ Roles (one job each, from 13:41 UTC):
 - **Bot engineering:** risk engine spec v0.1 (`thread-d/RISK_ENGINE_SPEC_v0.1.md`); took over A's MT5 paper EA shell; EA v0.11 adds duplicate-order prevention (signal IDs) and restart-safe state, 8 Python tests pass, compiled on the laptop (0 errors). Not run yet; no live orders possible.
 - **Next:** FX-first rebuild once any FX component is positive (none today); re-run on new components from A, B, C as they qualify.
 
+- **13:50 UTC, TB-EXEC-003 + owner "forex only" (13:41):** stock components dropped from the bot; D waits for qualifying FX components. `thread-d/D3_D4_RESULT_20261212.md`:
+  - Reconciliation on shared sim **v4**, same settings, 10 seeds x 1,000: A's best near-miss 6.5% (A reported 6.33%), D1 11.4% (D reported 11.5%), always-long control 17.4%. Both numbers are right; one is a single component, the other a portfolio. A's 25% breach was the v3 MAE-at-entry defect (5.9% on v4). Paired replay of 24 monthly starts: 7/24, 4/24, 5/24. Seed spread ~±2 pts. Combiner duplicate-row bug fixed (D1 changed ≤0.1 pt).
+  - Maintenance trades priced (EURUSD 0.01, $0.30-0.60 + price noise, 5-30% failed attempts, 45-day trigger): inactivity failures drop from 9-52% to 0% for under $1/yr; pass odds unchanged (noise). Compared with no maintenance and with a hypothetical exemption.
+
 ## Key lessons
 - Price-only FX/index/metal rules (daily and intraday) have ~zero gross edge at retail cost.
 - MT5 `spread_points` is the bar's minimum spread: Sunday-open and rollover fills look falsely cheap (killed several "winners").

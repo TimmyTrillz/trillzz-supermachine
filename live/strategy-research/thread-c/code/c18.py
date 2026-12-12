@@ -4,11 +4,11 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from c10 import prep, B, SR, FX7, X10, TAB, qval, stats
 PAIRS=FX7+X10; CCY=['USD','EUR','GBP','JPY','AUD','NZD','CAD','CHF']
 CC={'USD':'US','EUR':'EZ','GBP':'GB','JPY':'JP','AUD':'AU','NZD':'NZ','CAD':'CA','CHF':'CH'}
-def leg(P,X,p,i,j,side,stress):
+def leg(P,X,p,i,j,side,stress,sk=1.5):
     df=X[p][0]; o,h,l,sp,ts=X[p][2]; pip=0.01 if p.endswith('JPY') else 1e-4; pt=pip/10
     t=pd.Timestamp(ts[i]); a=X[p][1].asof(t.normalize())
     if not a>0: return None
-    stopd=1.5*a; q=qval(P,p,t)
+    stopd=sk*a; q=qval(P,p,t)
     if 1000*stopd*q>37.5: return None
     e=o[i]; stop=e-side*stopd; seg=l[i:j] if side>0 else h[i:j]
     hit=np.nonzero(seg<=stop)[0] if side>0 else np.nonzero(seg>=stop)[0]

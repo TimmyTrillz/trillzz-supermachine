@@ -5,7 +5,7 @@
 //| it refuses to run if Algo Trading is enabled (owner rule).        |
 //+------------------------------------------------------------------+
 #property strict
-#property version "0.11"
+#property version "0.12"
 #include <TRZ/RiskEngine.mqh>
 #include <TRZ/Strategy.mqh>
 #include <TRZ/PaperBroker.mqh>
@@ -20,6 +20,8 @@ input int    InpKeepAliveDays  = 50;
 input double InpStartBalance   = 5000.0; // paper account start
 input bool   InpEnableWiringTest = false;// enable the SMA wiring-test module (not a strategy)
 input string InpKeepAliveSymbol = "EURUSD";
+input int    InpMaxQuoteAgeSec  = 300;
+input int    InpMaxSignalLateMin = 60;   // after a disconnect/restart, drop signals older than this past their bar close (D 0.12)   // no new entry on a symbol whose last quote is older than this (D 0.12)
 
 CTRZRiskEngine  Eng;
 CTRZPaperBroker *Brk;
@@ -40,6 +42,19 @@ void LoadActed()
    int h=FileOpen("TRZ_PAPER\\acted.csv",FILE_READ|FILE_TXT|FILE_ANSI); if(h==INVALID_HANDLE) return;
    while(!FileIsEnding(h)){ string id=FileReadString(h); if(id!=""){ int n=ArraySize(Acted); ArrayResize(Acted,n+1); Acted[n]=id; } }
    FileClose(h);
+  }
+bool WasOnline=true;
+bool Online()
+  {
+   bool on=(bool)TerminalInfoInteger(TERMINAL_CONNECTED) || (bool)MQLInfoInteger(MQL_TESTER);
+   if(on!=WasOnline){ Brk.Log(on?"RECONNECT":"DISCONNECT","","",0,0,0,0,on?"entries re-enabled":"entries blocked until reconnect"); WasOnline=on; }
+   return on;
+  }
+bool QuoteFresh(string sym)
+  {
+   if(MQLInfoInteger(MQL_TESTER)) return true;
+   datetime q=(datetime)SymbolInfoInteger(sym,SYMBOL_TIME);
+   return q>0 && SymbolInfoDouble(sym,SYMBOL_BID)>0 && (TimeTradeServer()-q)<=InpMaxQuoteAgeSec;
   }
 bool SymbolOpen(string sym){ for(int i=0;i<ArraySize(Eng.pos);i++) if(Eng.pos[i].symbol==sym) return true; return false; }
 
@@ -67,14 +82,16 @@ void OnTimer(){ Step(); }
 void Step()
   {
    if(!MQLInfoInteger(MQL_TESTER) && (TerminalInfoInteger(TERMINAL_TRADE_ALLOWED) || MQLInfoInteger(MQL_TRADE_ALLOWED))) { Print("Algo Trading turned ON: paper shell stopping."); ExpertRemove(); return; }
-   Brk.Update();
+   bool online=Online();
+   Brk.Update();                       // skips symbols without a quote
    int a=Eng.Check();
    if((a&1)!=0){ Brk.FlattenAll("kill switch"); }
    if((a&4)!=0){ Brk.Log("WARN","","",0,0,0,0,"quick-strike ratio >= 25%"); }
    bool ka_open=false;   // derived from positions (restart-safe), not a separate flag
    for(int i=ArraySize(Eng.pos)-1;i>=0;i--) if(Eng.pos[i].module=="keepalive")
      { if(TimeTradeServer()-Eng.pos[i].opened>=120) Brk.Close(i,"keepalive done"); else ka_open=true; }
-   if((a&2)!=0 && !ka_open){ KeepAlive(); }
+   if((a&2)!=0 && !ka_open && online && QuoteFresh(InpKeepAliveSymbol)){ KeepAlive(); }
+   if(!online){ SaveState(); return; }   // disconnected: manage nothing new; state kept
    // new closed bars -> module signals -> risk engine -> paper fills
    for(int n=0;n<ArraySize(ModSym);n++)
      {
@@ -87,8 +104,11 @@ void Step()
       for(int k=0;k<ArraySize(sig);k++)
         {
          string sid=sig[k].module+"|"+sig[k].symbol+"|"+TimeToString(t,TIME_DATE|TIME_MINUTES);
-         if(IsActed(sid)){ continue; }                                   // restart re-reads the last closed bar: never act twice
+         if(IsActed(sid)){ continue; }
+         long late=(long)(TimeTradeServer()-(t+PeriodSeconds(Mods[m].Timeframe())));
+         if(!MQLInfoInteger(MQL_TESTER) && late>InpMaxSignalLateMin*60){ MarkActed(sid); Brk.Log("SKIP",sig[k].symbol,sig[k].module,sig[k].side,0,sig[k].entry,0,StringFormat("signal %d min late",late/60)); continue; }                                   // restart re-reads the last closed bar: never act twice
          string why; double lots=0;
+         if(!QuoteFresh(sig[k].symbol)) { Brk.Log("SKIP",sig[k].symbol,sig[k].module,sig[k].side,0,sig[k].entry,0,"stale quote"); continue; }  // not marked acted; missed unless the module re-signals
          if(SymbolOpen(sig[k].symbol)) why="symbol already open";
          else lots=Eng.CanEnter(sig[k].symbol,sig[k].entry,sig[k].stop,sig[k].risk,why);
          MarkActed(sid);                                                 // refused signals are not retried later at a worse price

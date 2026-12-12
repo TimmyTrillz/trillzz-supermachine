@@ -46,6 +46,7 @@ public:
       for(int i=ArraySize(eng.pos)-1;i>=0;i--)
         {
          TRZPos p=eng.pos[i]; double bid=SymbolInfoDouble(p.symbol,SYMBOL_BID), ask=SymbolInfoDouble(p.symbol,SYMBOL_ASK);
+         if(bid<=0 || ask<=0) continue;                                   // no quote (disconnect/restart): never mark at 0 (D 0.12)
          double mark=p.side>0?bid:ask; bool hit_stop=(p.side>0? mark<=p.stop : mark>=p.stop);
          bool hit_tgt=(p.target>0 && (p.side>0? mark>=p.target : mark<=p.target));
          if((hit_stop || hit_tgt) && eng.CanClose(i)){ Close(i,hit_stop?"stop":"target"); n++; }

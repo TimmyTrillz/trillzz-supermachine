@@ -36,6 +36,21 @@ def test_orphan_at_broker_blocks():
     s=fresh(); acc,_,_,_=s.load(); assert reconcile(acc,{'X|USDJPY|2026':0.01}) and acc.halted
 def test_atomic_save_leaves_no_tmp():
     s=fresh(); acc,acted,_,_=s.load(); s.save(acc,acted,{}); assert not os.path.exists(s.path+'.tmp')
+if False:
+    n=0
+    for k,v in list(globals().items()):
+        if k.startswith('test_'): v(); n+=1
+    print(f'{n} passed')
+
+from state_store import entry_allowed_now
+def test_disconnect_blocks_entry():
+    ok,why,_=entry_allowed_now(False,1,T,T); assert not ok and why=='disconnected'
+def test_stale_quote_blocks_and_not_marked():
+    ok,why,mark=entry_allowed_now(True,900,T,T); assert not ok and why=='stale quote' and not mark
+def test_late_signal_after_restart_dropped_and_marked():
+    ok,why,mark=entry_allowed_now(True,1,T,T+dt.timedelta(hours=3)); assert not ok and mark
+def test_on_time_signal_ok():
+    assert entry_allowed_now(True,5,T,T+dt.timedelta(minutes=10))[0]
 if __name__=='__main__':
     n=0
     for k,v in list(globals().items()):
