@@ -1,0 +1,16 @@
+---
+name: research-data-and-costs
+description: Where trading research data, costs, risk limits and prior results live; read before any backtest
+---
+- Repo TimmyTrillz/trillzz-supermachine: main is a thin scaffold. Real research history is on branches, newest consolidated one `claude/vibrant-keller-u7v0e5` (TARGET.md, risk/RISK_POLICY.md, research/combined_attempt_register.csv, .claude/skills/trillzz-costs). Same content is on the laptop at C:\Users\joshp\trillzz-shared (and trillzz-export = imported archives, no raw prices).
+- Owner target (TARGET.md, 2026-11-27): 1-2%/month after costs, later 2-3%. Risk policy OWNER_2026_11_27: $25/trade, $50 aggregate, $100 daily, $4,700 floor on $5k; monthly FX uses a $10k basis.
+- Costs (trillzz-costs): FX $7/lot/side commission (C14 = 1.4 pips at 0.01 lot), spreads EURUSD 1.0, AUD 1.2, GBP 1.4, NZD 1.6, JPY 1.0 pip, slippage 0.3/side; ~3.1 pips RT base, 4.8 stress. Gold decision value $0.35/oz RT (sens. $0.15, $0.69).
+- Prior data stopped at 2024-12-31; 2025+ has been kept unopened as a future holdout.
+- Usable price data: MetaQuotes-Demo M15 2010-2024 (BID + spread_points, server UTC+2/+3) in MT5 Files\TRILLZZ_OPUS\hist; XAUUSD/AUDUSD/USDJPY copied to C:\Users\joshp\trillzz-shared\data\mt5_hist_copy_20261212 (not git-ignored yet). Dukascopy free feed refused (503/429) on 2026-12-12.
+- 2026-12-12 tests H1 gold dip, H2 risk-off AUD, H3 gold session momentum: all NO-GO (gross edge ~0; 61/90 gold multi-day signals size-infeasible at $25). Files in /mnt/project-files/strategy-research/; report doc https://claude.ai/artifact/XBuvaCpPwF6UKGNUGotc7Q
+- Owner 2026-12-12: nothing paid, ever (free data only); wants an intensive many-strategy search until several winners exist, Claude picks direction. Keep $25 cap unless owner approves. Search protocol: /mnt/project-files/strategy-research/PREREG_SEARCH_PROTOCOL_20261212.md
+- Owner 2026-12-12 01:49: also run a second branch with risk per trade raised "sensibly" (~$50) so profits roughly double; this is research approval, not live approval of a size. Searches must be genuinely different and careful. Higher-risk prereg: /mnt/project-files/strategy-research/higher-risk/PREREG_HIGHER_RISK_20261212.md (F7/F8/F10 + gold swing; $25 thread has F1-F6, F9).
+- Cloud container cannot reach Yahoo, FRED or Dukascopy (network policy). Price data must come via the laptop (Remote Control download) or a new cloud environment with those hosts allowed.
+- Owner 2026-12-12 02:33-02:36: Claude must handle EVERYTHING itself (no manual steps for the owner), and search threads should not report back until proven deployable winners exist; no interim progress posts unless truly needed.
+- MT5 on the laptop: opening the main terminal loads the TRILLZZ_FWD_CVM demo bot (EURUSD chart, monthly rebalance; December marked done 2026-12-12, 3 demo positions held). MT5 self-updates and restarts without /profile flags. Algo Trading saved off 2026-12-12. Export script TRILLZZ_HistoryExport_30 (30 new symbols, cutoff 2024-12-31) is in MQL5\Scripts; output to data\mt5_hist_copy2_20261212. MetaQuotes-Demo has no oil.
+- Owner 2026-12-12 11:25 (card): approved RESEARCH at $37.50 risk/trade in the $25 thread so wide-stop trend/carry ideas can be sized. Research only; live/risk-policy caps unchanged.

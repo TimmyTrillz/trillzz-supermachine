@@ -1,0 +1,30 @@
+{
+ "tag": "DRYRUN_US13_SELECTION_SET",
+ "n": 719,
+ "mean_R": 0.1439481280850586,
+ "t_month_clustered": 2.701474655140741,
+ "stress_mean": 0.08910113186343621,
+ "control_mean": 0.17226096461316734,
+ "welch_vs_control": -0.40784513647181364,
+ "pos_years": 12,
+ "years": 15,
+ "comp_means": {
+  "K2": 0.0115,
+  "K3": 0.1954
+ },
+ "comp_n": {
+  "K2": 201,
+  "K3": 518
+ },
+ "trades_per_year": 47.93333333333333,
+ "challenge_25.0": {
+  "pass_": 0.016,
+  "breach": 0.1465,
+  "unfinished": 0.8375
+ },
+ "challenge_37.5": {
+  "pass_": 0.0025,
+  "breach": 0.9575,
+  "unfinished": 0.04
+ }
+}

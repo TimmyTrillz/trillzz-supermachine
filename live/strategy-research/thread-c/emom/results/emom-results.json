@@ -1,0 +1,1609 @@
+{
+  "run_type": "offline_real_data",
+  "manifest_sha256": "A207C31C3595D1EF81BE43D80CC164A464D7411827EF71944D0851429D8B56A6",
+  "prereg_sha256": "ABE369B3B77988528385F89C0BC05C99BF118258A920E3BD3E6FDA41036D8747",
+  "primary": {
+    "years": "2010-2022",
+    "trade_count": 498,
+    "stressed_net_usd": 106.15667330780047,
+    "net_with_1x_swaps_usd": -9.328332339888837,
+    "stressed_net_without_top_5_positive_usd": -237.59282719713565,
+    "cash_benchmark_uplift_usd": 106.15667330780047,
+    "stop_hit_count": 73,
+    "stop_hit_share": 0.1465863453815261,
+    "size_infeasible_count": 0,
+    "worst_drawdown_usd": 341.0282693895824,
+    "annual_net_usd": {
+      "2010": -9.305686363988379,
+      "2011": -132.47506769906076,
+      "2012": 46.06295656660954,
+      "2013": -90.80023880716067,
+      "2014": 296.49813044860883,
+      "2015": 79.58027629343562,
+      "2016": -70.22169911733731,
+      "2017": 8.800575443876344,
+      "2018": -91.56524252779016,
+      "2019": 98.1090621088627,
+      "2020": -139.91841426971231,
+      "2021": 101.98599414090279,
+      "2022": 9.406027090554183
+    },
+    "stressed_cost_breakdown_usd": {
+      "spread": 72.84764042325604,
+      "commission": 69.72000000000001,
+      "swap": -230.97001129537853,
+      "slippage": 33.544115317158116
+    },
+    "monthly_observation_count": 156,
+    "annualized_sharpe": 0.06296569983366496
+  },
+  "diagnostic": {
+    "years": "2023-2024",
+    "trade_count": 31,
+    "stressed_net_usd": 73.30906127093338,
+    "net_with_1x_swaps_usd": 66.40360965521232,
+    "stressed_net_without_top_5_positive_usd": -92.57845869532393,
+    "cash_benchmark_uplift_usd": 73.30906127093338,
+    "stop_hit_count": 3,
+    "stop_hit_share": 0.0967741935483871,
+    "size_infeasible_count": 0,
+    "worst_drawdown_usd": 87.1053960472218,
+    "annual_net_usd": {
+      "2023": -12.4567943481567,
+      "2024": 85.7658556190901
+    },
+    "stressed_cost_breakdown_usd": {
+      "spread": 3.5607391899027716,
+      "commission": 4.340000000000001,
+      "swap": -13.810903231442088,
+      "slippage": 1.791783583923171
+    },
+    "monthly_observation_count": 24,
+    "annualized_sharpe": 0.48557805966137485
+  },
+  "risk_breaches": [],
+  "risk_halted": false,
+  "size_infeasible_share": 0.0,
+  "dropped_unsynchronized_dex_dates": 0,
+  "swap_export_sha256": "3EC94C194E31B4E32424928890670E03189527DC33A0BAD126735A5137B8C453",
+  "primary_effective_sample_size": 156.0,
+  "primary_monthly_return_pct_on_10k": 0.006804914955628235,
+  "swap_sources": {
+    "EURUSD": "mt5_spec_20261126",
+    "USDJPY": "mt5_spec_20261126",
+    "GBPUSD": "mt5_spec_20261126",
+    "USDCHF": "mt5_spec_20261126",
+    "USDCAD": "mt5_spec_20261126",
+    "USDSEK": "mt5_spec_20261126",
+    "AUDUSD": "mt5_spec_20261126",
+    "NZDUSD": "mt5_spec_20261126",
+    "USDNOK": "mt5_spec_20261126"
+  },
+  "skips": [
+    {
+      "date": "2009-12-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2009-12-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2009-12-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-01-29",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-01-29",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-02-26",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-02-26",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-03-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-04-30",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-04-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-05-28",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-05-28",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-05-28",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-06-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-06-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-06-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-07-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-07-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-07-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-07-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-08-31",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-08-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-08-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-08-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-09-30",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-09-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-09-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-09-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-10-29",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-10-29",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-10-29",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-10-29",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-11-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-11-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-11-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-11-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-12-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-12-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-12-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2010-12-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-01-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-01-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-01-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-02-28",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-02-28",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-02-28",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-02-28",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-03-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-03-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-03-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-03-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-04-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-04-29",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-04-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-04-29",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-05-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-05-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-05-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-05-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-06-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-06-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-06-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-07-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-07-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-07-29",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-08-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-08-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-09-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-09-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-09-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-09-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-10-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-10-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-10-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-11-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-11-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-11-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-12-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-12-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2011-12-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-01-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-01-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-01-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-02-29",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-02-29",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-02-29",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-03-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-03-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-03-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-04-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-04-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-04-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-04-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-05-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-05-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-05-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-05-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-06-29",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-06-29",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-06-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-06-29",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-07-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-07-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-07-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-08-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-08-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-09-28",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-09-28",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-10-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-10-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-10-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-10-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-11-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-11-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-11-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-11-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-12-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-12-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-12-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2012-12-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-01-31",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-03-29",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-03-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-04-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-04-30",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-10-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-11-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-11-29",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-11-29",
+      "currency": "CHF",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-11-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-12-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2013-12-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-01-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-03-31",
+      "currency": "CHF",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-03-31",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-03-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-03-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-04-30",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-04-30",
+      "currency": "CHF",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2014-04-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-05-29",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-05-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-07-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-07-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-08-31",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-08-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-09-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-09-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-10-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-10-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-11-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-11-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-12-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2015-12-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-01-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-03-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-05-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-06-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-07-29",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-07-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-08-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-08-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-09-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-09-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-10-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-10-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-11-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-11-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-12-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-12-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2016-12-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-01-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-01-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-02-28",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-02-28",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-02-28",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-03-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-03-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-03-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-04-28",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-04-28",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-04-28",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-05-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-05-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-05-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2017-09-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2018-05-31",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2018-05-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2019-12-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2019-12-31",
+      "currency": "CHF",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2019-12-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-04-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-04-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-07-31",
+      "currency": "EUR",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-07-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-09-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-09-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-09-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-10-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-10-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-10-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-11-30",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-11-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-11-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-11-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-12-31",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-12-31",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2020-12-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-01-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-01-29",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-01-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-02-26",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-02-26",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-03-31",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-03-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-03-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-04-30",
+      "currency": "CHF",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-04-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-04-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-05-28",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-06-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-06-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2021-06-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-04-29",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-06-30",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-06-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-07-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-07-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-07-29",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-09-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-09-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-10-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-10-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-10-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-11-30",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-11-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-11-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-11-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-12-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-12-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-12-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2022-12-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-01-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-01-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-01-31",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-01-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-02-28",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-02-28",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-02-28",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-02-28",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-03-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-03-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-03-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-04-28",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-04-28",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-04-28",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-04-28",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-05-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-05-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-05-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-05-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-06-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-06-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-06-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-06-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-07-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-07-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-07-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-07-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-08-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-08-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-08-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-08-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-09-29",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-09-29",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-09-29",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-09-29",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-10-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-10-31",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-10-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-10-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2023-12-29",
+      "currency": "NOK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-03-29",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-04-30",
+      "currency": "GBP",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-04-30",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-05-31",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-07-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-07-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-07-31",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-07-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-08-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-08-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-08-30",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-08-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-09-30",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-09-30",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-09-30",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-10-31",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-10-31",
+      "currency": "CAD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-10-31",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-10-31",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-11-29",
+      "currency": "SEK",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-11-29",
+      "currency": "AUD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-11-29",
+      "currency": "NZD",
+      "reason": "basket_risk_fallback"
+    },
+    {
+      "date": "2024-11-29",
+      "currency": "JPY",
+      "reason": "basket_risk_fallback"
+    }
+  ]
+}
