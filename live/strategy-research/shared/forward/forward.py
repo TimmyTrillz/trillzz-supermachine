@@ -26,7 +26,7 @@ def simulate(sym,d,sig,k,trail,maxhold,start):
     while i<n-1:
         s=sig[i]
         if s==0 or idx[i]<start or not A[i]==A[i]: i+=1; continue
-        sd=k*A[i]; feas=(sd+cost[i]+sxa[i])*upu<=RISK
+        sd=k*A[i]; u_=upu[i] if np.ndim(upu) else upu; feas=(sd+cost[i]+sxa[i])*u_<=RISK
         if cap=='stk': feas&=(RISK/sd)*c[i]<=2500
         elif cap is not None: feas&=c[i]*0.01<=cap
         if not feas: i+=1; continue
@@ -76,7 +76,34 @@ def cand_B1(D,start):
         ev=(gap.abs()>1.5*A.shift(1))&(d.volume>3*vm); sig=(np.sign(gap)*ev).fillna(0).astype(int).values
         trs+=simulate(s,d,sig,2,None,10,start)
     return portfolio(trs)
-CANDS={'FWD-A1':cand_A1,'FWD-B1':cand_B1}  # FWD-A2 (crypto) dropped by AMENDMENT_5 (owner: no crypto until bots are live)
+
+# ---- FX (AMENDMENT_6_FORWARD_FX_ONLY): owner rule 2026-12-12 13:41 "forex only" ----
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','costs')); import fx_costs as FXC
+FX18=['EURUSD','GBPUSD','AUDUSD','NZDUSD','USDJPY','USDCAD','USDCHF','EURGBP','EURJPY','GBPJPY','AUDJPY','EURAUD','EURCHF','CADJPY','AUDNZD','GBPAUD','GBPCAD','GBPNZD']
+def fx_costs(sym,d,tier='base'):
+    """Price-unit arrays for simulate(): round-trip cost (spread at 22:00 UTC rollover-hour key both legs = conservative for daily
+    opens, commission, slippage), stop extra, signed daily swap (fx_costs rates; Wednesday triple), 0.01-lot USD per price unit."""
+    p=FXC.pip(sym); px=d.close.values; idx=pd.to_datetime(d.index)
+    rt=np.array([FXC.round_trip_pips(sym,t+pd.Timedelta(hours=22),t+pd.Timedelta(hours=22),tier=tier) for t in idx])*p
+    sx=np.full(len(px),FXC.STOP_EXTRA[tier]*p)
+    sw=lambda side: np.array([-FXC.swap_pips(sym,t-pd.Timedelta(hours=3),t+pd.Timedelta(hours=21,minutes=30),side,tier,price=c) for t,c in zip(idx,px)])*p
+    q=sym[3:]; upu=(1000.0 if q=='USD' else (1000.0/px if sym.startswith('USD') else 1000.0*FXC.USD_PER_QUOTE[q]))
+    return rt, sx, sw(1), sw(-1), np.ones(len(px)), upu, None
+_costs_orig=costs
+def costs(sym,d):
+    if sym in FX18: return fx_costs(sym,d)
+    return _costs_orig(sym,d)
+def cand_AFX1(D,start):
+    """Lane A batch 12 X3 trend pullback, FX18 pooled, long only, N250 z1.0 k3 T20 (D 2010-17 +0.051 R n254, V 2018-24 +0.069 R n78), max 2 open."""
+    trs=[]
+    for s in FX18:
+        if s not in D: continue
+        d=D[s]; c=d.close; r=lambda n: c.pct_change(n,fill_method=None); sd=r(1).rolling(20).std()
+        tr=np.sign(r(250)); pb=(r(5)*tr< -1.0*sd*np.sqrt(5)); sig=(tr*pb).fillna(0).clip(lower=0).astype(int).values
+        trs+=simulate(s,d,sig,3,None,20,start)
+    return portfolio(trs)
+
+CANDS={'FWD-AFX1':cand_AFX1}  # AMENDMENT_6: FX only. FWD-A1 (US13) and FWD-B1 (PEAD) retired; FWD-A2 (crypto) dropped by AMENDMENT_5. B/C FX candidates added when frozen.
 def load(folder):
     D={}
     for f in os.listdir(folder):

@@ -50,7 +50,7 @@ _RATES=None
 def _rates():
     global _RATES
     if _RATES is None:
-        rt=pd.read_csv('/mnt/project-files/strategy-research/data/fred_rates/rates_monthly_2009_2024.csv',parse_dates=['date']).set_index('date')
+        rt=pd.read_csv(os.environ.get('FX_RATES_CSV','/mnt/project-files/strategy-research/data/fred_rates/rates_monthly_2009_2024.csv'),parse_dates=['date']).set_index('date')
         code={'USD':'US','EUR':'EZ','GBP':'GB','JPY':'JP','AUD':'AU','NZD':'NZ','CAD':'CA','CHF':'CH'}
         r=pd.DataFrame({c:rt[f'IRSTCI01{code[c]}M156N'].fillna(rt[f'IR3TIB01{code[c]}M156N']) for c in code}).ffill()/100
         r.index=r.index+pd.DateOffset(months=2); _RATES=r
