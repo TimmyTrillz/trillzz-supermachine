@@ -54,7 +54,7 @@ def _phase(tr, risk, target, start=None, end=None, guard=True, floating='auto', 
         if floating=='stop': return -risk*len(open_)
         if floating=='mae': return sum((M[j] if np.isfinite(M[j]) else -1.0)*risk for j in open_)
         return 0.0
-    def out(res,t): return dict(result=res,t_end=t,maxdd=maxdd,skipped=skipped,trades=used,rewards=rewards,max_daily_loss=max_dloss,
+    def out(res,t): return dict(result=res,t_end=t,maxdd=maxdd,skipped=skipped,trades=used,rewards=rewards,payouts=[(r['eligible'],r['amount']) for r in rewards],max_daily_loss=max_dloss,
                                max_total_loss=INIT-min_eq,equity_known=(floating!='none'),first_trade=first_trade,
                                days=len(close_days) if day_rule=='close' else len(open_days) if day_rule=='open' else min(len(open_days),len(close_days)))
     def tdays():
