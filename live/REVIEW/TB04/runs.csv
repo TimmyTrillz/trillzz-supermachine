@@ -1,0 +1,4 @@
+id,date,thread,hypothesis,version,sample,status,trades,net_usd,profit_factor,daily_loss,equity_drawdown,pass_probability,breach_probability,payout14_probability,source,next_action
+TB01-001,2026-12-12,TB01,QS09 frozen,V4.1,2024-04 to 2024-09,BLOCKED,,,,,,,,,inventory.txt,Recover strict evidence ZIP
+TB01-001-R1,2026-12-12,TB01,QS09 frozen AUDUSD USDJPY,V4.1,2024-04 to 2024-09,BLOCKED_IMPORT,,,,,,,,,handoff.md,Reconcile strict evidence ZIP
+TB04-001,2026-12-12,TB04,Simulator correctness,V2,Synthetic Jan 2024,FAIL_PROBES,,,,,,,,,results.txt,Correct clocks and equity then rerun

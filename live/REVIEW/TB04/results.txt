@@ -1,0 +1,5 @@
+late first trade [(Timestamp('2024-01-15 00:00:00'), np.float64(20.0))]
+no subsequent event []
+single trade MAE -225 {'result': 'open', 't_end': None, 'maxdd': 0.0, 'skipped': 0, 'trades': 1, 'payouts': []}
+one entry date two exits {'result': 'pass', 't_end': Timestamp('2024-01-02 00:00:00'), 'maxdd': 0.0, 'skipped': 0, 'trades': 2, 'payouts': []}
+missing payout timestamp {'result': 'PASS', 'days': 3, 'maxdd': 0.0, 'skipped': 0, 'first_payout': 20.0, 'payouts': 20.0, 'funded_end': 'open'}

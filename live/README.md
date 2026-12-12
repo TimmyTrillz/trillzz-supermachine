@@ -4,13 +4,19 @@ This folder is an hourly-refreshed mirror of the whole "trading bot" project: th
 
 - `STATUS.md` — what each search thread is doing right now, near-misses, and what's next. Start here.
 
-The project's working threads. Each has ONE job; use these exact names:
-  - "Search A: build the EA and risk engine" — ROLE: build the MT5 EA shell and the live FundedNext risk engine to Search D's spec (daily/weekly FX research is exhausted); still owns the challenge simulator. Files: `strategy-research/search/`, `strategy-research/shared/`.
-  - "Search B: stock gap validation" — ROLE: validate (or kill) the stock gap-continuation idea; no new tuning. Files: `strategy-research/higher-risk/`.
-  - "Search C: high-frequency untested edges" — ROLE: research new, higher-frequency edges no other thread covers: volatility regimes, overnight vs intraday returns, month-end flows, cross-asset lead-lag (its crypto-sessions idea is parked by the owner rule). No portfolio work. Files: `strategy-research/thread-c/`.
-  - "Search D: combine strategies into one bot" — ROLE: combine strategies/near-misses from A, B and C into one bot that can pass the challenge, and research the bot layer itself: risk engine, position sizing, keep-alive trades, filler components. Files will appear under `strategy-research/` as D creates them.
-  - "Mirror: ChatGPT live status branch" — keeps this branch updated hourly.
+Roles under owner directive **TB-EXEC-002** (2026-12-12 13:00 UTC, full text in `DIRECTIVES/TB-EXEC-002.md`). One job each, no duplicated research:
+  - **Search A — simulator audit and trend/carry.** Fix the simulator issues from TB04 (reward-cycle anchoring, eligibility scheduling, floating equity/MAE, minimum trading days, reward timestamps, three reward options), investigate Monday exclusions, recalculate candidates, continue distinct trend/carry research. Preserve V2 outputs. Files: `strategy-research/search/`, `strategy-research/shared/`.
+  - **Search B — stock gap validation.** Monday-exclusion root cause, frozen unseen-stock validation, realistic prices and delayed entry, FundedNext-tradable vs broad market; reject if prereg criteria fail. Files: `strategy-research/higher-risk/`.
+  - **Search C — high-frequency untested edges.** Volatility-regime transitions, overnight vs intraday, cross-market transmission, crypto session behaviour, liquidity recovery after abnormal moves. No recycled M80/M36/month-end ideas without a documented correction. Files: `strategy-research/thread-c/`.
+  - **Search D — combined portfolio and bot engineering.** Modular portfolio engine, marginal contribution, correlated losses, controls, central risk allocation, duplicate-order prevention, disconnect/restart/state tests, inactivity modelled with costs. No martingale or risk escalation.
+  - **ChatGPT — independent review (TB04).** Code inspection, adversarial simulator tests, evidence verification, replay, rule checks, duplication detection, approve/reject recommendations, QS10 recovery (TB01). Its packages go in `REVIEW/`.
+  - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.
+  Thread titles in the project may lag these role names for a short while; match by the letter.
 
+- `DIRECTIVES/` — owner directives, verbatim.
+- `REPORTING_STANDARD.md` — the mandatory metrics table; unsupported metrics are `unknown`.
+- `EVIDENCE/<A|B|C|D>/` — each search's RESULTS.md (metrics table), HASHES.txt and DECISION_LOG.md.
+- `REVIEW/TB04/` — ChatGPT's TB04 independent replay package (decision HOLD; 5 simulator diagnostics), with its SHA256SUMS.
 - `memory/` — the project's working notes. `strategy-learnings.md` is the full log of every batch tested and why it failed or looked promising; `fundednext-rules.md` has the challenge rules; `research-data-and-costs.md` has costs, data sources and risk limits; `forward-shadow.md` covers the paper-only forward test.
 - `strategy-research/` — all code, pre-registrations (PREREG_*.md, sealed with SHA256 in PREREG_SHA256.txt), trade ledgers and results. Subfolders: `search/` (Search A), `higher-risk/` (Search B), `thread-c/` (Search C), `shared/` (challenge simulator, forward tracker).
 - Raw M15 price CSVs (~300 MB) are not included; `strategy-research/RAW_PRICE_FILES_NOT_INCLUDED.csv` lists them.
