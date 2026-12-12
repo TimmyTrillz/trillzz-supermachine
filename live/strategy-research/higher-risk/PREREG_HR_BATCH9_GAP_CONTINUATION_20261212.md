@@ -24,3 +24,25 @@ Validation sets:
   significant). Pass: mean R > 0 under base costs.
 - Deployability: challenge sim with the V1 trade stream restricted to FundedNext-listed stocks.
 Selection-set (US13 2015-24) numbers are reported but cannot qualify a variant.
+
+## Amendment 1 (2026-12-12 12:25 UTC, before any V1 data exists in the cloud; owner-requested extra tests)
+No rule or grid changes. Extra checks a V1 passer must also survive (all on V1, 2015-2024):
+1. Open-cost run: entries within the first 60 min of the cash open pay spread 0.15% RT and slippage 0.05%/side
+   (vs 0.05% / 0.03% base). Mean R must stay > 0.
+2. Top-winner removal: drop the best 1% and best 5% of trades by R; mean R must stay > 0 after dropping 1%.
+3. Name concentration: drop the symbol with the largest total R, then the top 3 symbols; mean R must stay > 0 after
+   dropping the top symbol. Also report per-symbol totals and the share of stocks with total R > 0.
+4. Correlated losses: shared challenge sim with max 2 open positions, keep-alive trade monthly, block-bootstrap of whole
+   months; report pass, breach, unfinished at 12 and 36 months and median time to funded, at $25 and $37.50.
+5. FundedNext tradability: report the same stats for the FundedNext-listed stocks only (US13 is seen data, so this is
+   descriptive) and for EU6 once exported.
+Then forward test in MT5 (no live orders) for any survivor before any real-money decision.
+
+## Amendment 2 (12:35 UTC, before any V1 price is seen): V1 universe
+The server has ~1,200 US stocks with identical start dates, so "earliest history" picks A-C names alphabetically,
+including micro-caps whose real spreads are far above the cost model. V1 universe is changed to the S&P 100 members
+(2024 list) available on the server, excluding US13/GOOGL: ABBV ABT ACN ADBE AIG AMGN AMT AVGO AXP BA BAC BK BKNG BLK BMY
+BRK.B C CAT CHTR CL CMCSA COF COP COST CRM CSCO CVS CVX DE DHR DIS DOW DUK EMR F FDX GD GE GILD GM GS HD HON IBM INTU JNJ
+JPM KHC LIN LLY LMT LOW MA MCD MDLZ MDT MET MMM MO MRK MS NEE ORCL PEP PFE PG PM PYPL QCOM RTX SBUX SCHW SO SPG T TGT
+TMO TMUS TXN UNH UNP UPS USB V VZ WFC WMT XOM. Today's index list carries survivorship bias, as US13 does; reported.
+EU6 are not on the MetaQuotes-Demo server, so EU tests are dropped.

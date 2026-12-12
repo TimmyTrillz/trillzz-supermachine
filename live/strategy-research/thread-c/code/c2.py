@@ -60,7 +60,7 @@ def k1_from_ledger(path, vid=None):
         out[s] = np.column_stack([e, x, g.R.values])
     return out
 
-def combine(per_comp, maxopen=5):
+def combine(per_comp, maxopen=4):
     """per_comp: {comp: {sym: array(entry_ns, exit_ns, R)}} -> DataFrame of accepted trades (first come, first served)."""
     ev = []
     pri = {'K1': 0, 'K2': 1, 'K3': 2}
@@ -110,9 +110,10 @@ def evaluate(src, syms, k1b=None, k1s=None, k1vid=None, tag='run'):
                trades_per_year=len(b) / max(1, len(yrs)))
     import challenge_sim as CS
     tr = b.rename(columns={'entry': 'entry', 'exit': 'exit'})[['entry', 'exit', 'R']]
+    tr25 = combine(comps[False], 6)[['entry', 'exit', 'R']]
     for risk in (25.0, 37.5):
         try:
-            bs = CS.bootstrap(tr, risk, horizon=365, n=2000)
+            bs = CS.bootstrap(tr25 if risk == 25.0 else tr, risk, horizon=365, n=2000)
             res[f'challenge_{risk}'] = bs if isinstance(bs, dict) else str(bs)
         except Exception as ex:
             res[f'challenge_{risk}'] = f'error {ex}'
