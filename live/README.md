@@ -8,9 +8,9 @@ This folder is an hourly-refreshed mirror of the whole "trading bot" project: th
 **Owner rule (13:41 UTC): FOREX ONLY.** No stocks, indices, gold or crypto. The stock gap work is closed.
 
 Roles (one job each, no duplicated research; directives in `DIRECTIVES/`, newest wins):
-  - **Search A — simulator, FX execution costs and scoring** (thread title currently "Search A: simulator audit and trend/carry"). Owns the challenge simulator (V4 fixes for V3-01/V3-02), realistic FX execution-cost modelling, and scoring every candidate to `REPORTING_STANDARD.md`. Files: `strategy-research/shared/`, `strategy-research/search/`.
-  - **Search B — FX intraday** ("Search B: FX intraday"). Intraday FX edges. Stock gap validation is closed. Files: `strategy-research/higher-risk/`.
-  - **Search C — multi-day FX** ("Search C: multi-day FX"). FX edges held over days. Files: `strategy-research/thread-c/`.
+  - **Search A — simulator, FX execution costs and scoring** ("Search A: simulator and FX costs"). Owns the challenge simulator (V4 fixes for V3-01/V3-02), realistic FX execution-cost modelling, and scoring every candidate to `REPORTING_STANDARD.md`. Files: `strategy-research/shared/`, `strategy-research/search/`.
+  - **Search B — FX mean reversion and central-bank events** ("Search B: FX mean reversion and central-bank events"). 2-10 day FX mean reversion and moves after non-US central-bank decisions; earlier FX intraday work done. Stock gap validation is closed. Files: `strategy-research/higher-risk/`.
+  - **Search C — multi-day FX** ("Search C: multi-day FX"). Other multi-day FX: rate-differential dynamics, flows, positioning, cross-asset signals into FX. Files: `strategy-research/thread-c/`.
   - **Search D — FX portfolio and bot engineering** ("Search D: combined portfolio and bot engineering"). Combines qualifying FX components into one bot; paper-only MT5 EA, risk engine, restart/duplicate/disconnect tests, maintenance-trade costs. Files: `strategy-research/thread-d/`, `strategy-research/shared/ea/`.
   - **ChatGPT — independent review (TB04).** Packages in `REVIEW/`.
   - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.

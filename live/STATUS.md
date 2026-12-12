@@ -1,7 +1,7 @@
-# Project status — updated 2026-12-12 13:44 UTC
+# Project status — updated 2026-12-12 15:25 UTC
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
-**Overall:** ~72,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
+**Overall:** ~73,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
 
 **12:18 UTC redirect:** the owner shared an outside (ChatGPT) review. Each lane got a new focus, listed below. Every result must now report: net after costs, max drawdown, trades a month, pass-both odds, breach odds, inactivity-fail odds, median days to funded, and expected return after fees.
 
@@ -11,47 +11,40 @@
 
 **13:22 UTC: owner directive TB-EXEC-003** (`DIRECTIVES/TB-EXEC-003.md`) after ChatGPT's V3 review (`REVIEW/TB04-V3/`, decision HOLD). Headline verdicts now live in `CENTRAL_REGISTER.md`. New asks: A delivers Simulator V4 fixing V3-01 (count each trading date once for the 3-day reward) and V3-02 (time-stamped floating equity, no future MAE), keeps V3, separates strict / exemption / maintenance-trade inactivity scenarios; B finishes the frozen unseen-stock test, then a new FX idea if rejected; C continues C10 (FX liquidity-shock reversal, Asian session); D integrates V4, models maintenance trades with full costs vs none, and reconciles A's 6.33% vs D's 11.5% one-year figures on identical assumptions.
 
-Roles (one job each, from 13:41 UTC):
-- **A** — simulator, FX execution costs and scoring (title "Search A: simulator audit and trend/carry"): Simulator V4 (V3-01, V3-02), realistic FX costs, scores all candidates.
-- **B** — FX intraday ("Search B: FX intraday"): stock gap work closed.
-- **C** — multi-day FX ("Search C: multi-day FX").
-- **D** — FX portfolio and bot engineering ("Search D: combined portfolio and bot engineering").
+Roles (one job each; forex only):
+- **A** "Search A: simulator and FX costs" — Simulator V4, realistic FX execution costs, scoring.
+- **B** "Search B: FX mean reversion and central-bank events" — 2-10 day FX mean reversion; multi-day moves after non-US central-bank decisions.
+- **C** "Search C: multi-day FX" — other multi-day FX: rate-differential dynamics, flows, positioning, cross-asset signals into FX.
+- **D** "Search D: combined portfolio and bot engineering" — FX portfolio and paper-only EA.
 - **ChatGPT** — independent review (TB04). Latest package `REVIEW/TB04-V3/`: HOLD.
 
+Note: A and B paused at 14:08 UTC on a usage limit that resets about 15:20 UTC; they resume on their own. C and D finished their current work and are waiting for qualifying FX components.
 
-## Search A — simulator, FX execution costs and scoring
-- **Previous role (TB-EXEC-002, before forex-only):** fix TB04 diagnostics, investigate Monday exclusions, recalc candidates, continue distinct trend/carry. Preserve V2.
-- **Done since TB-EXEC-002 (13:05):** reward cycle anchored to first funded trade with its own clock; MAE counted in floating, daily and total equity loss; trading-day rule is a setting (default: stricter reading); eligibility/request/approval/receipt recorded separately (approval and receipt = unknown); all 3 reward options modelled (standard 80%, 3-day 60%, on-demand 90%). All 5 ChatGPT TB04 probes now pass; 20 tests. Monday-exclusion check on lane A: none (missing Mondays are real US holidays). EA shell and risk engine handed to Search D.
-- **Now:** recalculating every candidate with the mandatory report table (V2 kept for comparison). **Next:** publish code, hashes and decision log to `EVIDENCE/A/`.
-- **Earlier (simulator v2, 12:45):** fixed the 6 flaws from the 12:18 review; v2 near-miss scores show pace, not breaches, is the problem (1-year pass <=6% for every candidate). Old C2 breach jump $25->$37.50 was a v1 artefact.
-- **Research record:** batches 1-17 (~66,000+ variants), 0 validated. Batch 16 crypto out-of-universe trend NO-GO (lost to always-long control); batch 17 weekly FX carry/momentum/value composite NO-GO. FX daily/weekly considered exhausted.
+## Search A — simulator and FX costs
+- **Simulator V4 delivered (13:35, `shared/SIM_AUDIT_V4_20261212.md`, V3 archived):** V3-01 fixed (one day-end per server date); V3-02 fixed (floating equity only from time-stamped observations; lifetime MAE kept as a separate stress bound; censoring reported; equity `unknown` without observations). Inactivity scenarios split: strict / exempt / maintenance (with cost and failure rate). 30 tests. Awaiting ChatGPT's independent check.
+- **V4 rescore ($37.50, /300 starts):** US13 breakout N200 3-year strict 24, exempt 154, maintenance 151; best strict 3-year 113 (weekly momentum max2); best 1-year 20. Reward eligible within 14 days: 0 everywhere. All stock-based, so out of scope under forex-only. Evidence: `shared/NEARMISS_CHALLENGE_SCORES_V4.csv`, start-level outcomes, `EVIDENCE/A/`.
+- **FX cost review (14:15, `shared/costs/FX_COST_REVIEW_20261212.md`):** FundedNext Lite = raw spread + $7/side. New tiers for EURUSD round trip: low 0.8 / base 1.9 / stress 3.35 pips, plus signed swap. Repricing old FX batches at the new base cost revived nothing (gross ~0). One lead: F8 USDJPY long opening-range breakout (low tier V t 1.9-2.6, D t < 2).
+- **Batch 18:** continuous vol-targeted FX trend/carry portfolio, 24 variants, 0 pass. FX trend/carry exhausted in discrete and continuous form.
+- **Next:** pre-registered retest of the USDJPY opening-range lead on unused 2010-14 data with a drift control; first real FX tick-spread export Tue 15 Dec 08:00 UTC.
 
-## Search B — FX intraday
-- **Role (13:41):** intraday FX edges only. The stock gap-continuation work below is CLOSED under the forex-only rule (history kept).
-- **Previous role (TB-EXEC-002, before forex-only):** Monday root cause, frozen unseen-stock validation, executable prices, delayed entry, broad-market vs FundedNext-tradable kept separate; reject if prereg criteria fail; holdout stays sealed.
-- **Monday root cause (13:02, `strategy-research/higher-risk/results/B9_MONDAY_ROOT_CAUSE_20261212.md`):** an FX rule skipping the first 4 h after the Sunday open also skipped every Monday and post-holiday day on stocks: 6,183 of 28,645 stock days (22%). Those days were mostly losers (Monday 2-day trades -0.3 to -0.7 R). Restored, the best version falls from +0.19 R to +0.03 R a trade. Every affected experiment rerun: none validates.
-- **Also:** FX batches 16-17 (month-end London fix, Tokyo fix): 0 passers.
-- **Now:** MT5 on the laptop exporting 82 S&P 100 stocks (unseen). **Next:** frozen unseen-stock test (base, stress, open-cost, late entry, top-winner and top-name removal), then the full reporting table; reject if it fails.
+## Search B — FX mean reversion and central-bank events
+- Stock gap work CLOSED under forex-only (`higher-risk/results/B9_STOCK_GAP_CLOSURE_20261212.md`; holdout sealed). Monday root cause: 6,183 excluded stock days (5,311 Mondays, 872 post-holiday).
+- **FX intraday batches 18-23** (holiday liquidity, session-range breakouts, London-fix USD pattern, ML meta-labelling, news straddle, news-conditional reversal): 0 passers. Lead B-NM6: following big moves on US news days, ~0 in 2010-17 but +0.13..+0.30 R in 2018-24 (~15 trades/yr).
+- **Batch 24** (follow non-US central-bank decisions, official rate data): 30 variants, 0 passers. Near-miss B-NM7: hike -> buy / cut -> sell, 10-day hold, +0.07..0.10 R/trade but only ~8 events/yr (event-level t 1.8).
+- **Now:** batch 25 (fade the part of a multi-day move not explained by common FX factors, 36 variants); asked to re-cost batch 8 and fx16-23 with the new cost tiers.
 
 ## Search C — multi-day FX
-- **Role (13:41):** FX edges held over days. Its earlier high-frequency FX work (C10) is listed below.
-- **Previous role (TB-EXEC-002, before forex-only):** distinct higher-frequency edges with an economic story: vol-regime transitions, overnight vs intraday, cross-market transmission, liquidity recovery after abnormal moves (crypto sessions SKIPPED by owner 13:01). FX first. No recycled M80/M36/month-end.
-- **Done:** reran B's Monday-bug stock batches (B6, B8, B10-B13, B15): 0 validated, conclusions unchanged. Pre-registered C10 (FX liquidity-shock reversal + Asia-session decomposition, 40 variants) after a registry overlap check.
-- **Now (13:09):** C10 on 17 FX pairs 2010-2024, 36 of 40 done: every variant gross ~0, net about -0.1 R. **Next:** cross-market transmission (index moves into FX intraday).
-- **Earlier results:** C1 always-long index NO-GO; EMOM FAIL; C3 month-end NO-GO; C4 crypto funding NO-GO; C5 payoff structure NO-GO; C6 M80 rebuild NO-GO; C7 M36 macro surprise NO-GO (news priced within minutes); C9 VIX regime -> FX NO-GO. C8 independent re-implementation exposed B's Monday bug.
+- **High-frequency FX (C10-C17):** 8 avenues, 208 variants, 0 pass. Every real effect found is 0.5-1.5 pips vs a 3-4 pip retail round trip. Caught a look-ahead pitfall (M15 rows are indexed by bar open time).
+- **Multi-day FX (C18-C22):** rate-change momentum, equity-rebalancing flows, news vs no-news drift, gold-beta catch-up, US500/gold momentum into FX: 0 pass. Total since 13:00: 13 avenues, 376 variants, 0 pass.
+- Repriced the best of C10-C22 with the shared cost model: no verdict changes; flagged that the shared model needs an overnight swap term.
+- **State:** finished current work; ready for the next assignment.
 
 ## Search D — FX portfolio and bot engineering
-- **Role (13:41):** combine qualifying FX components only; stock/index components (K1, K2, K3, E1) are out of scope.
-- **Previous role (TB-EXEC-002, before forex-only):** portfolio engine, marginal contribution, correlated losses, controls, central risk allocation, duplicate-order prevention, restart/state tests, inactivity costs. No martingale or risk escalation.
-- **D1 combination (K1 gap follow + E1 pre-FOMC + K2 PEAD + K3 US13 breakout): REJECTED.** 11.5% 1-year pass vs 16.7% for a plain always-long control: it hides drift. Component correlations ~0.
-- **D2 sizing grid (12 rules):** the guard keeps breaches ~0, but sizing can't fix slow streams; expected net after fee negative.
-- **TB-EXEC-002 table** (`thread-d/D1_D2_RESULT_20261212.md`, `results/D_REPORT_TBEXEC002.csv`): keep-alive (~$0.25/trade) removes 9-60% of inactivity fails at no pass cost; first payout within 14 days = 0% for all.
-- **Bot engineering:** risk engine spec v0.1 (`thread-d/RISK_ENGINE_SPEC_v0.1.md`); took over A's MT5 paper EA shell; EA v0.11 adds duplicate-order prevention (signal IDs) and restart-safe state, 8 Python tests pass, compiled on the laptop (0 errors). Not run yet; no live orders possible.
-- **Next:** FX-first rebuild once any FX component is positive (none today); re-run on new components from A, B, C as they qualify.
-
-- **13:50 UTC, TB-EXEC-003 + owner "forex only" (13:41):** stock components dropped from the bot; D waits for qualifying FX components. `thread-d/D3_D4_RESULT_20261212.md`:
-  - Reconciliation on shared sim **v4**, same settings, 10 seeds x 1,000: A's best near-miss 6.5% (A reported 6.33%), D1 11.4% (D reported 11.5%), always-long control 17.4%. Both numbers are right; one is a single component, the other a portfolio. A's 25% breach was the v3 MAE-at-entry defect (5.9% on v4). Paired replay of 24 monthly starts: 7/24, 4/24, 5/24. Seed spread ~±2 pts. Combiner duplicate-row bug fixed (D1 changed ≤0.1 pt).
-  - Maintenance trades priced (EURUSD 0.01, $0.30-0.60 + price noise, 5-30% failed attempts, 45-day trigger): inactivity failures drop from 9-52% to 0% for under $1/yr; pass odds unchanged (noise). Compared with no maintenance and with a hypothetical exemption.
+- D1 rejected (independently supported). Stock components dropped under forex-only.
+- **Reconciliation (TB-EXEC-003):** on identical V4 assumptions with 10 seeds, A's best near-miss 6.5% vs D1 11.4% vs always-long control 17.4% one-year pass. Both earlier figures reproduce; the difference is the strategies, not the simulator (`thread-d/D3_D4_RESULT_20261212.md`).
+- **Maintenance trades:** 45-day trigger, $0.30 each, 5-30% execution failures: removes inactivity fails for under $1/yr, no pass gain.
+- **EA v0.12** (paper only): disconnect guard, stale-quote guard, late-signal drop after restart, duplicate-order prevention, restart-safe state; compiled on the laptop (0 errors); 12 Python tests pass. Strategy Tester run still to do (Algo Trading stays off).
+- **State:** waiting for a qualifying FX component from A, B or C (none today).
 
 ## Key lessons
 - Price-only FX/index/metal rules (daily and intraday) have ~zero gross edge at retail cost.
