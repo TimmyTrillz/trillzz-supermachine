@@ -76,7 +76,7 @@ def cand_B1(D,start):
         ev=(gap.abs()>1.5*A.shift(1))&(d.volume>3*vm); sig=(np.sign(gap)*ev).fillna(0).astype(int).values
         trs+=simulate(s,d,sig,2,None,10,start)
     return portfolio(trs)
-CANDS={'FWD-A1':cand_A1,'FWD-A2':cand_A2,'FWD-B1':cand_B1}
+CANDS={'FWD-A1':cand_A1,'FWD-B1':cand_B1}  # FWD-A2 (crypto) dropped by AMENDMENT_5 (owner: no crypto until bots are live)
 def load(folder):
     D={}
     for f in os.listdir(folder):
