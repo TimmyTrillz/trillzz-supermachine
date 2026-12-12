@@ -28,3 +28,16 @@ ATR20 = mean TR of prior 20 daily bars; $37.50 risk; skip if 0.01-lot stop risk 
   mom > 0 -> SHORT AUDUSD NZDUSD USDJPY AUDJPY CADJPY EURJPY, mom < 0 -> LONG all six; Monday 07:00 open to Friday 19:45 open; stop
   1.5 x ATR20 per leg (six legs = one correlated bet). (c22.py)
 Only signals after this append count. Engine: forward M15 runner (to be built with the MT5 forward bar export).
+
+## Appendix B (added 2026-12-12 16:25 UTC): Search B shadow observations (NOT validated; positive at fx_costs v2 base on seen data)
+Run by B's OWN scripts, unchanged, via shared/forward/forward_b.py (costs patched to fx_costs base exactly as B's reprice_v2/rp.py).
+Parity on 2010-24 history vs B's reprice_v2 TRADES files: 181/181, 406/406, 762/762 trades, max |R diff| 0.0.
+- FWD-B23 = fx23.py R|FX18|k1.5|news_follow|H10|s2.5: US NFP/CPI/FOMC day, USD pair 21:00-21:00 move >= 1.5 x ATR14 (prev bar) ->
+  follow; enter 01:00 UTC next day, exit 01:00 UTC 10 daily bars later, stop 2.5 x ATR14. (seen: D +0.08 R n83, V +0.19 R n98 t2.8)
+- FWD-B24 = fx24.py CB|C2|H10|s2.5: non-US central-bank rate change (ECB deposit, BoE, BoJ, RBA, BoC, SNB; RBNZ also mapped live)
+  -> buy the currency after a hike / sell after a cut in every FX18 pair containing it (net if both); same entry/exit/stop as B23.
+- FWD-B22 = fx22.py N|CPI|d0.2|opp|60m: M15 FX7, US CPI bar (08:30 New York): buy stop open + 0.2 ATR14, sell stop open - 0.2 ATR14,
+  2 bars; both touched in first bar = full loss; fill level + 2 pips + 3x table spread; stop = opposite level; exit 60 min or 19:45.
+Forward calendars (NFP/CPI/FOMC dates; CB decisions with actual vs previous) are rebuilt from the MT5 calendar export
+(TRZ_FwdBarsExport.mq5 CALENDAR_HIGH.csv); event-name mapping to be checked on the first real export before any signal counts.
+Only signals after this append count.

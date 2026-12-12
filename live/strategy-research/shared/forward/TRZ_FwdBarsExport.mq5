@@ -26,7 +26,7 @@ void OnStart()
      }
    string cur[]={"USD","EUR","GBP","JPY","AUD","NZD","CAD","CHF"};
    int h=FileOpen("TRZ_FWD\\CALENDAR_HIGH.csv",FILE_WRITE|FILE_CSV|FILE_ANSI,',');
-   FileWrite(h,"server_time","currency","event_id","event_name");
+   FileWrite(h,"server_time","currency","event_id","event_name","actual","previous","forecast");
    for(int c=0;c<ArraySize(cur);c++)
      {
       MqlCalendarValue v[]; if(CalendarValueHistory(v,WarmupFrom,to,NULL,cur[c])<=0) continue;
@@ -34,7 +34,9 @@ void OnStart()
         {
          MqlCalendarEvent e; if(!CalendarEventById(v[i].event_id,e)) continue;
          if(e.importance!=CALENDAR_IMPORTANCE_HIGH) continue;
-         FileWrite(h,TimeToString(v[i].time,TIME_DATE|TIME_MINUTES),cur[c],IntegerToString((long)e.id),e.name);
+         FileWrite(h,TimeToString(v[i].time,TIME_DATE|TIME_MINUTES),cur[c],IntegerToString((long)e.id),e.name,
+                   v[i].HasActualValue()?DoubleToString(v[i].GetActualValue(),4):"",v[i].HasPreviousValue()?DoubleToString(v[i].GetPreviousValue(),4):"",
+                   v[i].HasForecastValue()?DoubleToString(v[i].GetForecastValue(),4):"");
         }
      }
    FileClose(h); Print("calendar done");
