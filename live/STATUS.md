@@ -1,4 +1,4 @@
-# Project status — updated 2026-12-12 13:05 UTC
+# Project status — updated 2026-12-12 13:06 UTC
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
 **Overall:** ~71,000 variants tested across three lanes, **0 validated winners**. Nothing trades live.
@@ -9,14 +9,14 @@
 
 **13:00 UTC: owner directive TB-EXEC-002** (`DIRECTIVES/TB-EXEC-002.md`) sets the roles and the mandatory metrics (`REPORTING_STANDARD.md`). Objectives: after-cost profit, pass both phases, first payout within 14 calendar days, net cash after fees, long-term survival.
 
-Roles (one job each; match threads by letter):
-- **A** — simulator audit and trend/carry: fix TB04's 5 simulator diagnostics, Monday-exclusion investigation, recalc candidates, distinct trend/carry. (Was briefly "build the EA and risk engine" at 12:51; TB-EXEC-002 sets it back.)
+Roles (one job each; thread titles: "Search A: simulator audit and trend/carry", "Search B: stock gap validation", "Search C: high-frequency untested edges", "Search D: combined portfolio and bot engineering"):
+- **A** — simulator audit and trend/carry: fix TB04's 5 simulator diagnostics, Monday-exclusion investigation, recalc candidates, distinct trend/carry.
 - **B** — stock gap validation: Monday root cause, frozen unseen-stock test, executable prices, reject if prereg fails.
-- **C** — high-frequency untested edges: vol-regime transitions, overnight vs intraday, cross-market transmission, crypto sessions, liquidity recovery.
+- **C** — high-frequency untested edges: vol-regime transitions, overnight vs intraday, cross-market transmission, liquidity recovery (crypto sessions skipped).
 - **D** — combined portfolio and bot engineering: portfolio engine, marginal contribution, correlated losses, risk allocation, restart/state tests, inactivity costs.
 - **ChatGPT** — independent review (TB04). Latest package `REVIEW/TB04/`: decision **HOLD**, synthetic code audit only, all strategy metrics unknown.
 
-Open question: TB-EXEC-002 lists crypto session behaviour for C, while the 12:51 owner rule says no crypto until one or two bots are live. Awaiting the owner's call.
+Settled 13:01 UTC: the owner said skip crypto for now, so C's crypto-session item is SKIPPED until one or two bots are live.
 
 ## Search A — simulator audit and trend/carry
 - **Role (TB-EXEC-002):** fix TB04 diagnostics: reward cycle anchored to first funded trade, eligibility scheduled independently of trades, floating equity/MAE accounting, minimum trading-day rule, separate eligibility/request/approval/receipt timestamps, three reward options; investigate Monday exclusions; recalc candidates; continue distinct trend/carry. Preserve V2.
@@ -32,7 +32,7 @@ Open question: TB-EXEC-002 lists crypto session behaviour for C, while the 12:51
 - **Also done:** batches 12-15 (stock pairs, macro events, calendar days: 0 passers; small pre-FOMC drift near-miss); a gap-day ML filter trained and frozen for the unseen-stock test; a draft FundedNext risk-guard module.
 
 ## Search C — high-frequency untested edges
-- **Role (TB-EXEC-002):** genuinely distinct, higher-frequency edges with an economic story: volatility-regime transitions, overnight vs intraday decomposition, cross-market information transmission, crypto session behaviour (see open question above), liquidity recovery after abnormal moves. Check the full historical registry first; no recycled M80, M36 or month-end ideas without a documented correction. Prioritise trade frequency plus positive net expectancy. Portfolio work moved to D.
+- **Role (TB-EXEC-002):** genuinely distinct, higher-frequency edges with an economic story: volatility-regime transitions, overnight vs intraday decomposition, cross-market information transmission, crypto session behaviour (SKIPPED by owner 13:01), liquidity recovery after abnormal moves. Check the full historical registry first; no recycled M80, M36 or month-end ideas without a documented correction. Prioritise trade frequency plus positive net expectancy. Portfolio work moved to D.
 - **Results so far:** C1 always-long index NO-GO; EMOM sealed test FAIL; C3 month-end rebalancing NO-GO; C4 crypto funding crowding NO-GO; C5 challenge payoff structure NO-GO; C6 M80 single-leg rebuild NO-GO (no gross edge on AUDJPY/CADJPY; 4-leg version can't be sized at $37.50).
 - **Was working on:** M36 macro surprises with a free ForexFactory consensus archive (2010 to Mar 2023) before the role change.
 

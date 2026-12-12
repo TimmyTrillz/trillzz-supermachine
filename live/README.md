@@ -7,11 +7,11 @@ This folder is an hourly-refreshed mirror of the whole "trading bot" project: th
 Roles under owner directive **TB-EXEC-002** (2026-12-12 13:00 UTC, full text in `DIRECTIVES/TB-EXEC-002.md`). One job each, no duplicated research:
   - **Search A — simulator audit and trend/carry.** Fix the simulator issues from TB04 (reward-cycle anchoring, eligibility scheduling, floating equity/MAE, minimum trading days, reward timestamps, three reward options), investigate Monday exclusions, recalculate candidates, continue distinct trend/carry research. Preserve V2 outputs. Files: `strategy-research/search/`, `strategy-research/shared/`.
   - **Search B — stock gap validation.** Monday-exclusion root cause, frozen unseen-stock validation, realistic prices and delayed entry, FundedNext-tradable vs broad market; reject if prereg criteria fail. Files: `strategy-research/higher-risk/`.
-  - **Search C — high-frequency untested edges.** Volatility-regime transitions, overnight vs intraday, cross-market transmission, crypto session behaviour, liquidity recovery after abnormal moves. No recycled M80/M36/month-end ideas without a documented correction. Files: `strategy-research/thread-c/`.
+  - **Search C — high-frequency untested edges.** Volatility-regime transitions, overnight vs intraday, cross-market transmission, liquidity recovery (crypto session work skipped by owner 13:01) after abnormal moves. No recycled M80/M36/month-end ideas without a documented correction. Files: `strategy-research/thread-c/`.
   - **Search D — combined portfolio and bot engineering.** Modular portfolio engine, marginal contribution, correlated losses, controls, central risk allocation, duplicate-order prevention, disconnect/restart/state tests, inactivity modelled with costs. No martingale or risk escalation.
   - **ChatGPT — independent review (TB04).** Code inspection, adversarial simulator tests, evidence verification, replay, rule checks, duplication detection, approve/reject recommendations, QS10 recovery (TB01). Its packages go in `REVIEW/`.
   - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.
-  Thread titles in the project may lag these role names for a short while; match by the letter.
+  Thread titles: "Search A: simulator audit and trend/carry", "Search B: stock gap validation", "Search C: high-frequency untested edges", "Search D: combined portfolio and bot engineering".
 
 - `DIRECTIVES/` — owner directives, verbatim.
 - `REPORTING_STANDARD.md` — the mandatory metrics table; unsupported metrics are `unknown`.

@@ -5,7 +5,7 @@
 //| it refuses to run if Algo Trading is enabled (owner rule).        |
 //+------------------------------------------------------------------+
 #property strict
-#property version "0.10"
+#property version "0.11"
 #include <TRZ/RiskEngine.mqh>
 #include <TRZ/Strategy.mqh>
 #include <TRZ/PaperBroker.mqh>
@@ -26,6 +26,22 @@ CTRZPaperBroker *Brk;
 CTRZStrategy   *Mods[];
 datetime        LastBar[];   // per module*symbol
 string          ModSym[];    // "m|sym"
+string          Acted[];     // signal ids already decided (taken or refused); persisted append-only (D, 0.11)
+bool IsActed(string id){ for(int i=ArraySize(Acted)-1;i>=0;i--) if(Acted[i]==id) return true; return false; }
+void MarkActed(string id)
+  {
+   int n=ArraySize(Acted); ArrayResize(Acted,n+1); Acted[n]=id;
+   int h=FileOpen("TRZ_PAPER\\acted.csv",FILE_READ|FILE_WRITE|FILE_TXT|FILE_ANSI); if(h==INVALID_HANDLE) return;
+   FileSeek(h,0,SEEK_END); FileWriteString(h,id+"\r\n"); FileClose(h);   // written BEFORE the fill: a crash can only miss a trade, never double it
+  }
+void LoadActed()
+  {
+   if(!FileIsExist("TRZ_PAPER\\acted.csv")) return;
+   int h=FileOpen("TRZ_PAPER\\acted.csv",FILE_READ|FILE_TXT|FILE_ANSI); if(h==INVALID_HANDLE) return;
+   while(!FileIsEnding(h)){ string id=FileReadString(h); if(id!=""){ int n=ArraySize(Acted); ArrayResize(Acted,n+1); Acted[n]=id; } }
+   FileClose(h);
+  }
+bool SymbolOpen(string sym){ for(int i=0;i<ArraySize(Eng.pos);i++) if(Eng.pos[i].symbol==sym) return true; return false; }
 
 int OnInit()
   {
@@ -35,7 +51,7 @@ int OnInit()
    Eng.L.daily_buffer=InpDailyBuffer; Eng.L.floor_buffer=InpFloorBuffer; Eng.L.kill_buffer=InpKillBuffer; Eng.L.keepalive_days=InpKeepAliveDays;
    Eng.balance=InpStartBalance; Eng.day_start_balance=InpStartBalance;
    Brk=new CTRZPaperBroker(GetPointer(Eng));
-   LoadState();
+   LoadState(); LoadActed();
    // register modules here (each is a separate include once validated)
    ArrayResize(Mods,1); Mods[0]=new CTRZWiringTest(InpEnableWiringTest);
    for(int m=0;m<ArraySize(Mods);m++)
@@ -70,8 +86,13 @@ void Step()
       TRZSignal sig[]; Mods[m].OnBar(sym,sig);
       for(int k=0;k<ArraySize(sig);k++)
         {
-         string why; double lots=Eng.CanEnter(sig[k].symbol,sig[k].entry,sig[k].stop,sig[k].risk,why);
-         if(lots>0) Brk.Open(sig[k].symbol,sig[k].side,lots,sig[k].stop,sig[k].target,sig[k].max_hold_bars,sig[k].module);
+         string sid=sig[k].module+"|"+sig[k].symbol+"|"+TimeToString(t,TIME_DATE|TIME_MINUTES);
+         if(IsActed(sid)){ continue; }                                   // restart re-reads the last closed bar: never act twice
+         string why; double lots=0;
+         if(SymbolOpen(sig[k].symbol)) why="symbol already open";
+         else lots=Eng.CanEnter(sig[k].symbol,sig[k].entry,sig[k].stop,sig[k].risk,why);
+         MarkActed(sid);                                                 // refused signals are not retried later at a worse price
+         if(lots>0){ Brk.Open(sig[k].symbol,sig[k].side,lots,sig[k].stop,sig[k].target,sig[k].max_hold_bars,sig[k].module); SaveState(); }
          else Brk.Log("SKIP",sig[k].symbol,sig[k].module,sig[k].side,0,sig[k].entry,0,why);
         }
      }
@@ -87,10 +108,12 @@ void KeepAlive()
 // ---- persistence (restart-safe) ----
 void SaveState()
   {
-   int h=FileOpen("TRZ_PAPER\\state.csv",FILE_WRITE|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE) return;
+   int h=FileOpen("TRZ_PAPER\\state.tmp",FILE_WRITE|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE) return;   // atomic: write tmp, then move
    FileWrite(h,Eng.balance,Eng.day_start_balance,(long)Eng.day,Eng.closed,Eng.quick,Eng.trading_days,(long)Eng.last_trade,(long)Eng.last_tday,Eng.halted,Brk.next_id);
    for(int i=0;i<ArraySize(Eng.pos);i++){ TRZPos p=Eng.pos[i]; FileWrite(h,p.id,p.symbol,p.side,p.lots,p.entry,p.stop,p.target,(long)p.opened,p.module,p.max_hold_bars,p.bars_held); }
    FileClose(h);
+   if(FileIsExist("TRZ_PAPER\\state.csv")) FileCopy("TRZ_PAPER\\state.csv",0,"TRZ_PAPER\\state.bak",FILE_REWRITE);
+   if(!FileMove("TRZ_PAPER\\state.tmp",0,"TRZ_PAPER\\state.csv",FILE_REWRITE)) Print("TRZ: state save failed ",GetLastError());
   }
 void LoadState()
   {
