@@ -16,3 +16,15 @@ Reason: owner rule 2026-12-12 13:41 "forex only". Changes (no forward bar has be
 4. Gate unchanged: >= 30 forward trades, mean R > 0 and t >= 1.5, then challenge_sim V4 (strict, exempt, maintenance).
 5. Interest-rate inputs for swaps: fx_costs reads FX_RATES_CSV (refreshed FRED/OECD monthly series from the laptop); until then
    the last 2024 rates are used, and this is flagged in every report.
+
+## Appendix C (added 2026-12-12 15:50 UTC): Search C shadow observations (NOT candidates; all failed their gates, Holm p 0.89-1.0)
+Frozen as specified by Search C (code root thread-c/code; UTC; MT5 M15 BID bars via c5_struct.to_utc; daily = UTC calendar weekdays;
+ATR20 = mean TR of prior 20 daily bars; $37.50 risk; skip if 0.01-lot stop risk > $37.50; one open position per pair). Need M15 forward bars.
+- FWD-C12: FX7 (EURUSD GBPUSD AUDUSD NZDUSD USDJPY USDCAD USDCHF). Day d TR >= 2.5 x ATR20 (prior 20, excl. d) -> next weekday enter
+  07:00 bar open in direction sign(close_d - open_d); stop 1.0 x ATR20 (incl. d); exit 19:45 bar open on day 3 (entry day = 1). (c12.py)
+- FWD-C20: FX7. |close_d - open_d| >= 1.5 x ATR20 AND >= 1 High-impact release for either currency 00:00-20:00 UTC on d (live: MT5
+  calendar importance HIGH; backtest ForexFactory) -> next weekday 07:00 open, direction of the day; stop 1.0 x ATR20; exit 19:45 day 3. (c20.py)
+- FWD-C22: Mondays: mom = 60-day log return of US500 daily closes to prior Friday; act if |mom| >= trailing 260-day std of mom;
+  mom > 0 -> SHORT AUDUSD NZDUSD USDJPY AUDJPY CADJPY EURJPY, mom < 0 -> LONG all six; Monday 07:00 open to Friday 19:45 open; stop
+  1.5 x ATR20 per leg (six legs = one correlated bet). (c22.py)
+Only signals after this append count. Engine: forward M15 runner (to be built with the MT5 forward bar export).
