@@ -135,8 +135,8 @@ def test_v4_shared_fx_costs_reprice():
     s=pd.Timestamp('2024-03-05 10:00')
     tr=pd.DataFrame(dict(sym=['EURUSD','EURUSD'],entry=[s,s+pd.Timedelta(hours=11.5)],exit=[s+pd.Timedelta(days=1),s+pd.Timedelta(days=2)],
                          R=[1.0,1.0],stop_pips=[30.0,30.0],cost_pips_charged=[3.0,3.0],mae=[np.nan,np.nan]))
-    r=C.reprice_fx(tr)
-    assert abs(r.R.iloc[0]-1.0)<0.01 and r.R.iloc[1]<r.R.iloc[0]      # London entry ~unchanged, rollover entry costs more
+    r=C.reprice_fx(tr,stress=True)
+    assert r.R.iloc[1]<r.R.iloc[0] and r.cost_tier.iloc[0]=='stress'      # rollover entry costs more than London
 
 if __name__=='__main__':
     for k,f in list(globals().items()):

@@ -1,0 +1,172 @@
+bank,decision_date,old_rate,new_rate,source_file,instrument,effective_date,date_basis
+BoC,2009-01-20,1.50,1.00,boc_STATIC_ATABLE_V39079.csv,target_overnight,,UNVERIFIED day (month and level from source; day not in any downloadable BoC file)
+BoC,2009-03-03,1.00,0.50,boc_STATIC_ATABLE_V39079.csv,target_overnight,,UNVERIFIED day (month and level from source; day not in any downloadable BoC file)
+BoC,2009-04-21,0.50,0.25,boc_V39079_daily.csv,target_overnight,2009-04-21,effective date used; same-day regime assumed
+BoC,2010-06-01,0.25,0.50,boc_V39079_daily.csv,target_overnight,2010-06-01,effective date used; same-day regime assumed
+BoC,2010-07-20,0.50,0.75,boc_V39079_daily.csv,target_overnight,2010-07-20,effective date used; same-day regime assumed
+BoC,2010-09-08,0.75,1.00,boc_V39079_daily.csv,target_overnight,2010-09-08,effective date used; same-day regime assumed
+BoC,2015-01-21,1.00,0.75,boc_V39079_daily.csv,target_overnight,2015-01-21,effective date used; same-day regime assumed
+BoC,2015-07-15,0.75,0.50,boc_V39079_daily.csv,target_overnight,2015-07-15,effective date used; same-day regime assumed
+BoC,2017-07-12,0.50,0.75,boc_V39079_daily.csv,target_overnight,2017-07-12,effective date used; same-day regime assumed
+BoC,2017-09-06,0.75,1.00,boc_V39079_daily.csv,target_overnight,2017-09-06,effective date used; same-day regime assumed
+BoC,2018-01-17,1.00,1.25,boc_V39079_daily.csv,target_overnight,2018-01-17,effective date used; same-day regime assumed
+BoC,2018-07-11,1.25,1.50,boc_V39079_daily.csv,target_overnight,2018-07-11,effective date used; same-day regime assumed
+BoC,2018-10-24,1.50,1.75,boc_V39079_daily.csv,target_overnight,2018-10-24,effective date used; same-day regime assumed
+BoC,2020-03-04,1.75,1.25,boc_V39079_daily.csv,target_overnight,2020-03-04,effective date used; same-day regime assumed
+BoC,2020-03-13,1.25,0.75,boc_V39079_daily.csv,target_overnight,2020-03-16,DERIVED: business day before effective date
+BoC,2020-03-27,0.75,0.25,boc_V39079_daily.csv,target_overnight,2020-03-27,effective date used; same-day regime assumed
+BoC,2022-03-02,0.25,0.50,boc_V39079_daily.csv,target_overnight,2022-03-03,DERIVED: business day before effective date
+BoC,2022-04-13,0.50,1.00,boc_V39079_daily.csv,target_overnight,2022-04-14,DERIVED: business day before effective date
+BoC,2022-06-01,1.00,1.50,boc_V39079_daily.csv,target_overnight,2022-06-02,DERIVED: business day before effective date
+BoC,2022-07-13,1.50,2.50,boc_V39079_daily.csv,target_overnight,2022-07-14,DERIVED: business day before effective date
+BoC,2022-09-07,2.50,3.25,boc_V39079_daily.csv,target_overnight,2022-09-08,DERIVED: business day before effective date
+BoC,2022-10-26,3.25,3.75,boc_V39079_daily.csv,target_overnight,2022-10-27,DERIVED: business day before effective date
+BoC,2022-12-07,3.75,4.25,boc_V39079_daily.csv,target_overnight,2022-12-08,DERIVED: business day before effective date
+BoC,2023-01-25,4.25,4.50,boc_V39079_daily.csv,target_overnight,2023-01-26,DERIVED: business day before effective date
+BoC,2023-06-07,4.50,4.75,boc_V39079_daily.csv,target_overnight,2023-06-08,DERIVED: business day before effective date
+BoC,2023-07-12,4.75,5.00,boc_V39079_daily.csv,target_overnight,2023-07-13,DERIVED: business day before effective date
+BoC,2024-06-05,5.00,4.75,boc_V39079_daily.csv,target_overnight,2024-06-06,DERIVED: business day before effective date
+BoC,2024-07-24,4.75,4.50,boc_V39079_daily.csv,target_overnight,2024-07-25,DERIVED: business day before effective date
+BoC,2024-09-04,4.50,4.25,boc_V39079_daily.csv,target_overnight,2024-09-05,DERIVED: business day before effective date
+BoC,2024-10-23,4.25,3.75,boc_V39079_daily.csv,target_overnight,2024-10-24,DERIVED: business day before effective date
+BoC,2024-12-11,3.75,3.25,boc_V39079_daily.csv,target_overnight,2024-12-12,DERIVED: business day before effective date
+BoE,2009-01-08,2,1.5,boe_IUDBEDR.csv,bank_rate,2009-01-08,announced and effective same day
+BoE,2009-02-05,1.5,1,boe_IUDBEDR.csv,bank_rate,2009-02-05,announced and effective same day
+BoE,2009-03-05,1,0.5,boe_IUDBEDR.csv,bank_rate,2009-03-05,announced and effective same day
+BoE,2016-08-04,0.5,0.25,boe_IUDBEDR.csv,bank_rate,2016-08-04,announced and effective same day
+BoE,2017-11-02,0.25,0.5,boe_IUDBEDR.csv,bank_rate,2017-11-02,announced and effective same day
+BoE,2018-08-02,0.5,0.75,boe_IUDBEDR.csv,bank_rate,2018-08-02,announced and effective same day
+BoE,2020-03-11,0.75,0.25,boe_IUDBEDR.csv,bank_rate,2020-03-11,announced and effective same day
+BoE,2020-03-19,0.25,0.1,boe_IUDBEDR.csv,bank_rate,2020-03-19,announced and effective same day
+BoE,2021-12-16,0.1,0.25,boe_IUDBEDR.csv,bank_rate,2021-12-16,announced and effective same day
+BoE,2022-02-03,0.25,0.5,boe_IUDBEDR.csv,bank_rate,2022-02-03,announced and effective same day
+BoE,2022-03-17,0.5,0.75,boe_IUDBEDR.csv,bank_rate,2022-03-17,announced and effective same day
+BoE,2022-05-05,0.75,1,boe_IUDBEDR.csv,bank_rate,2022-05-05,announced and effective same day
+BoE,2022-06-16,1,1.25,boe_IUDBEDR.csv,bank_rate,2022-06-16,announced and effective same day
+BoE,2022-08-04,1.25,1.75,boe_IUDBEDR.csv,bank_rate,2022-08-04,announced and effective same day
+BoE,2022-09-22,1.75,2.25,boe_IUDBEDR.csv,bank_rate,2022-09-22,announced and effective same day
+BoE,2022-11-03,2.25,3,boe_IUDBEDR.csv,bank_rate,2022-11-03,announced and effective same day
+BoE,2022-12-15,3,3.5,boe_IUDBEDR.csv,bank_rate,2022-12-15,announced and effective same day
+BoE,2023-02-02,3.5,4,boe_IUDBEDR.csv,bank_rate,2023-02-02,announced and effective same day
+BoE,2023-03-23,4,4.25,boe_IUDBEDR.csv,bank_rate,2023-03-23,announced and effective same day
+BoE,2023-05-11,4.25,4.5,boe_IUDBEDR.csv,bank_rate,2023-05-11,announced and effective same day
+BoE,2023-06-22,4.5,5,boe_IUDBEDR.csv,bank_rate,2023-06-22,announced and effective same day
+BoE,2023-08-03,5,5.25,boe_IUDBEDR.csv,bank_rate,2023-08-03,announced and effective same day
+BoE,2024-08-01,5.25,5,boe_IUDBEDR.csv,bank_rate,2024-08-01,announced and effective same day
+BoE,2024-11-07,5,4.75,boe_IUDBEDR.csv,bank_rate,2024-11-07,announced and effective same day
+BoJ,2010-10-05,0.1,0,boj_k101005.pdf,call_rate_target_lower,,statement date; effective date not recorded; target went from around 0.1 to 0-0.1
+BoJ,2016-01-29,,-0.1,boj_k160129a.pdf,policy_rate_balance,,"statement date; effective date not recorded; new instrument, no old rate (call rate target dropped 2013-04-04)"
+BoJ,2024-03-19,,0,boj_k240319a.pdf,call_rate_target_lower,,"statement date; effective date not recorded; target reinstated at 0-0.1, replacing the -0.1 policy-rate balance"
+BoJ,2024-03-19,,0.1,boj_k240319a.pdf,call_rate_target_upper,,"statement date; effective date not recorded; target reinstated at 0-0.1, replacing the -0.1 policy-rate balance"
+BoJ,2024-07-31,0.30,0.50,boj_basic_loan_rate_to_2024.csv,basic_loan_rate,2024-08-01,latest MPM on or before effective date
+BoJ,2024-07-31,0,0.25,boj_k240731a.pdf,call_rate_target_lower,,statement date; effective date not recorded; single target around 0.25
+BoJ,2024-07-31,0.1,0.25,boj_k240731a.pdf,call_rate_target_upper,,statement date; effective date not recorded; single target around 0.25
+ECB,2009-01-15,2,1,ecb_DFR.csv,deposit_facility_rate,2009-01-21,announcement date from ECB decisions page
+ECB,2009-01-15,2.5,2,ecb_MRR_FR.csv,main_refinancing_rate,2009-01-21,announcement date from ECB decisions page
+ECB,2009-03-05,1,0.5,ecb_DFR.csv,deposit_facility_rate,2009-03-11,announcement date from ECB decisions page
+ECB,2009-03-05,2,1.5,ecb_MRR_FR.csv,main_refinancing_rate,2009-03-11,announcement date from ECB decisions page
+ECB,2009-04-02,0.5,0.25,ecb_DFR.csv,deposit_facility_rate,2009-04-08,announcement date from ECB decisions page
+ECB,2009-04-02,1.5,1.25,ecb_MRR_FR.csv,main_refinancing_rate,2009-04-08,announcement date from ECB decisions page
+ECB,2009-05-07,1.25,1,ecb_MRR_FR.csv,main_refinancing_rate,2009-05-13,announcement date from ECB decisions page
+ECB,2011-04-07,0.25,0.5,ecb_DFR.csv,deposit_facility_rate,2011-04-13,announcement date from ECB decisions page
+ECB,2011-04-07,1,1.25,ecb_MRR_FR.csv,main_refinancing_rate,2011-04-13,announcement date from ECB decisions page
+ECB,2011-07-07,0.5,0.75,ecb_DFR.csv,deposit_facility_rate,2011-07-13,announcement date from ECB decisions page
+ECB,2011-07-07,1.25,1.5,ecb_MRR_FR.csv,main_refinancing_rate,2011-07-13,announcement date from ECB decisions page
+ECB,2011-11-03,0.75,0.5,ecb_DFR.csv,deposit_facility_rate,2011-11-09,announcement date from ECB decisions page
+ECB,2011-11-03,1.5,1.25,ecb_MRR_FR.csv,main_refinancing_rate,2011-11-09,announcement date from ECB decisions page
+ECB,2011-12-08,0.5,0.25,ecb_DFR.csv,deposit_facility_rate,2011-12-14,announcement date from ECB decisions page
+ECB,2011-12-08,1.25,1,ecb_MRR_FR.csv,main_refinancing_rate,2011-12-14,announcement date from ECB decisions page
+ECB,2012-07-05,0.25,0,ecb_DFR.csv,deposit_facility_rate,2012-07-11,announcement date from ECB decisions page
+ECB,2012-07-05,1,0.75,ecb_MRR_FR.csv,main_refinancing_rate,2012-07-11,announcement date from ECB decisions page
+ECB,2013-05-02,0.75,0.5,ecb_MRR_FR.csv,main_refinancing_rate,2013-05-08,announcement date from ECB decisions page
+ECB,2013-11-07,0.5,0.25,ecb_MRR_FR.csv,main_refinancing_rate,2013-11-13,announcement date from ECB decisions page
+ECB,2014-06-05,0,-0.1,ecb_DFR.csv,deposit_facility_rate,2014-06-11,announcement date from ECB decisions page
+ECB,2014-06-05,0.25,0.15,ecb_MRR_FR.csv,main_refinancing_rate,2014-06-11,announcement date from ECB decisions page
+ECB,2014-09-04,-0.1,-0.2,ecb_DFR.csv,deposit_facility_rate,2014-09-10,announcement date from ECB decisions page
+ECB,2014-09-04,0.15,0.05,ecb_MRR_FR.csv,main_refinancing_rate,2014-09-10,announcement date from ECB decisions page
+ECB,2015-12-03,-0.2,-0.3,ecb_DFR.csv,deposit_facility_rate,2015-12-09,announcement date from ECB decisions page
+ECB,2016-03-10,-0.3,-0.4,ecb_DFR.csv,deposit_facility_rate,2016-03-16,announcement date from ECB decisions page
+ECB,2016-03-10,0.05,0,ecb_MRR_FR.csv,main_refinancing_rate,2016-03-16,announcement date from ECB decisions page
+ECB,2019-09-12,-0.4,-0.5,ecb_DFR.csv,deposit_facility_rate,2019-09-18,announcement date from ECB decisions page
+ECB,2022-07-21,-0.5,0,ecb_DFR.csv,deposit_facility_rate,2022-07-27,announcement date from ECB decisions page
+ECB,2022-07-21,0,0.5,ecb_MRR_FR.csv,main_refinancing_rate,2022-07-27,announcement date from ECB decisions page
+ECB,2022-09-08,0,0.75,ecb_DFR.csv,deposit_facility_rate,2022-09-14,announcement date from ECB decisions page
+ECB,2022-09-08,0.5,1.25,ecb_MRR_FR.csv,main_refinancing_rate,2022-09-14,announcement date from ECB decisions page
+ECB,2022-10-27,0.75,1.5,ecb_DFR.csv,deposit_facility_rate,2022-11-02,announcement date from ECB decisions page
+ECB,2022-10-27,1.25,2,ecb_MRR_FR.csv,main_refinancing_rate,2022-11-02,announcement date from ECB decisions page
+ECB,2022-12-15,1.5,2,ecb_DFR.csv,deposit_facility_rate,2022-12-21,announcement date from ECB decisions page
+ECB,2022-12-15,2,2.5,ecb_MRR_FR.csv,main_refinancing_rate,2022-12-21,announcement date from ECB decisions page
+ECB,2023-02-02,2,2.5,ecb_DFR.csv,deposit_facility_rate,2023-02-08,announcement date from ECB decisions page
+ECB,2023-02-02,2.5,3,ecb_MRR_FR.csv,main_refinancing_rate,2023-02-08,announcement date from ECB decisions page
+ECB,2023-03-16,2.5,3,ecb_DFR.csv,deposit_facility_rate,2023-03-22,announcement date from ECB decisions page
+ECB,2023-03-16,3,3.5,ecb_MRR_FR.csv,main_refinancing_rate,2023-03-22,announcement date from ECB decisions page
+ECB,2023-05-04,3,3.25,ecb_DFR.csv,deposit_facility_rate,2023-05-10,announcement date from ECB decisions page
+ECB,2023-05-04,3.5,3.75,ecb_MRR_FR.csv,main_refinancing_rate,2023-05-10,announcement date from ECB decisions page
+ECB,2023-06-15,3.25,3.5,ecb_DFR.csv,deposit_facility_rate,2023-06-21,announcement date from ECB decisions page
+ECB,2023-06-15,3.75,4,ecb_MRR_FR.csv,main_refinancing_rate,2023-06-21,announcement date from ECB decisions page
+ECB,2023-07-27,3.5,3.75,ecb_DFR.csv,deposit_facility_rate,2023-08-02,announcement date from ECB decisions page
+ECB,2023-07-27,4,4.25,ecb_MRR_FR.csv,main_refinancing_rate,2023-08-02,announcement date from ECB decisions page
+ECB,2023-09-14,3.75,4,ecb_DFR.csv,deposit_facility_rate,2023-09-20,announcement date from ECB decisions page
+ECB,2023-09-14,4.25,4.5,ecb_MRR_FR.csv,main_refinancing_rate,2023-09-20,announcement date from ECB decisions page
+ECB,2024-06-06,4,3.75,ecb_DFR.csv,deposit_facility_rate,2024-06-12,announcement date from ECB decisions page
+ECB,2024-06-06,4.5,4.25,ecb_MRR_FR.csv,main_refinancing_rate,2024-06-12,announcement date from ECB decisions page
+ECB,2024-09-12,3.75,3.5,ecb_DFR.csv,deposit_facility_rate,2024-09-18,announcement date from ECB decisions page
+ECB,2024-09-12,4.25,3.65,ecb_MRR_FR.csv,main_refinancing_rate,2024-09-18,announcement date from ECB decisions page
+ECB,2024-10-17,3.5,3.25,ecb_DFR.csv,deposit_facility_rate,2024-10-23,announcement date from ECB decisions page
+ECB,2024-10-17,3.65,3.4,ecb_MRR_FR.csv,main_refinancing_rate,2024-10-23,announcement date from ECB decisions page
+ECB,2024-12-12,3.25,3,ecb_DFR.csv,deposit_facility_rate,2024-12-18,announcement date from ECB decisions page
+ECB,2024-12-12,3.4,3.15,ecb_MRR_FR.csv,main_refinancing_rate,2024-12-18,announcement date from ECB decisions page
+RBA,2009-02-03,4.25,3.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2009-02-04,announcement date from RBA decisions page
+RBA,2009-04-07,3.25,3.00,rba_cash_rate_table_to_2024.csv,cash_rate_target,2009-04-08,announcement date from RBA decisions page
+RBA,2009-10-06,3.00,3.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2009-10-07,announcement date from RBA decisions page
+RBA,2009-11-03,3.25,3.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2009-11-04,announcement date from RBA decisions page
+RBA,2009-12-01,3.50,3.75,rba_cash_rate_table_to_2024.csv,cash_rate_target,2009-12-02,announcement date from RBA decisions page
+RBA,2010-03-02,3.75,4.00,rba_cash_rate_table_to_2024.csv,cash_rate_target,2010-03-03,announcement date from RBA decisions page
+RBA,2010-04-06,4.00,4.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2010-04-07,announcement date from RBA decisions page
+RBA,2010-05-04,4.25,4.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2010-05-05,announcement date from RBA decisions page
+RBA,2010-11-02,4.50,4.75,rba_cash_rate_table_to_2024.csv,cash_rate_target,2010-11-03,announcement date from RBA decisions page
+RBA,2011-11-01,4.75,4.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2011-11-02,announcement date from RBA decisions page
+RBA,2011-12-06,4.50,4.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2011-12-07,announcement date from RBA decisions page
+RBA,2012-05-01,4.25,3.75,rba_cash_rate_table_to_2024.csv,cash_rate_target,2012-05-02,announcement date from RBA decisions page
+RBA,2012-06-05,3.75,3.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2012-06-06,announcement date from RBA decisions page
+RBA,2012-10-02,3.50,3.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2012-10-03,announcement date from RBA decisions page
+RBA,2012-12-04,3.25,3.00,rba_cash_rate_table_to_2024.csv,cash_rate_target,2012-12-05,announcement date from RBA decisions page
+RBA,2013-05-07,3.00,2.75,rba_cash_rate_table_to_2024.csv,cash_rate_target,2013-05-08,announcement date from RBA decisions page
+RBA,2013-08-06,2.75,2.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2013-08-07,announcement date from RBA decisions page
+RBA,2015-02-03,2.50,2.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2015-02-04,announcement date from RBA decisions page
+RBA,2015-05-05,2.25,2.00,rba_cash_rate_table_to_2024.csv,cash_rate_target,2015-05-06,announcement date from RBA decisions page
+RBA,2016-05-03,2.00,1.75,rba_cash_rate_table_to_2024.csv,cash_rate_target,2016-05-04,announcement date from RBA decisions page
+RBA,2016-08-02,1.75,1.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2016-08-03,announcement date from RBA decisions page
+RBA,2019-06-04,1.50,1.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2019-06-05,announcement date from RBA decisions page
+RBA,2019-07-02,1.25,1.00,rba_cash_rate_table_to_2024.csv,cash_rate_target,2019-07-03,announcement date from RBA decisions page
+RBA,2019-10-01,1.00,0.75,rba_cash_rate_table_to_2024.csv,cash_rate_target,2019-10-02,announcement date from RBA decisions page
+RBA,2020-03-03,0.75,0.50,rba_cash_rate_table_to_2024.csv,cash_rate_target,2020-03-04,announcement date from RBA decisions page
+RBA,2020-03-19,0.50,0.25,rba_cash_rate_table_to_2024.csv,cash_rate_target,2020-03-20,announcement date from RBA decisions page
+RBA,2020-11-03,0.25,0.10,rba_cash_rate_table_to_2024.csv,cash_rate_target,2020-11-04,announcement date from RBA decisions page
+RBA,2022-05-03,0.10,0.35,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-05-04,announcement date from RBA decisions page
+RBA,2022-06-07,0.35,0.85,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-06-08,announcement date from RBA decisions page
+RBA,2022-07-05,0.85,1.35,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-07-06,announcement date from RBA decisions page
+RBA,2022-08-02,1.35,1.85,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-08-03,announcement date from RBA decisions page
+RBA,2022-09-06,1.85,2.35,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-09-07,announcement date from RBA decisions page
+RBA,2022-10-04,2.35,2.60,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-10-05,announcement date from RBA decisions page
+RBA,2022-11-01,2.60,2.85,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-11-02,announcement date from RBA decisions page
+RBA,2022-12-06,2.85,3.10,rba_cash_rate_table_to_2024.csv,cash_rate_target,2022-12-07,announcement date from RBA decisions page
+RBA,2023-02-07,3.10,3.35,rba_cash_rate_table_to_2024.csv,cash_rate_target,2023-02-08,announcement date from RBA decisions page
+RBA,2023-03-07,3.35,3.60,rba_cash_rate_table_to_2024.csv,cash_rate_target,2023-03-08,announcement date from RBA decisions page
+RBA,2023-05-02,3.60,3.85,rba_cash_rate_table_to_2024.csv,cash_rate_target,2023-05-03,announcement date from RBA decisions page
+RBA,2023-06-06,3.85,4.10,rba_cash_rate_table_to_2024.csv,cash_rate_target,2023-06-07,announcement date from RBA decisions page
+RBA,2023-11-07,4.10,4.35,rba_cash_rate_table_to_2024.csv,cash_rate_target,2023-11-08,announcement date from RBA decisions page
+SNB,2009-03-12,1,0.75,snb_pre_20090312.pdf,libor3m_target_upper,,press release date
+SNB,2011-08-03,0.75,0.25,snb_pre_20110803.pdf,libor3m_target_upper,,press release date
+SNB,2014-12-18,0,-0.75,snb_pre_20141218.pdf,libor3m_target_lower,,press release date
+SNB,2015-01-15,-0.75,-1.25,snb_pre_20150115.pdf,libor3m_target_lower,,press release date
+SNB,2015-01-15,0.25,-0.25,snb_pre_20150115.pdf,libor3m_target_upper,,press release date
+SNB,2022-06-16,-0.75,-0.25,snb_snbgwdzid.csv,snb_policy_rate,2022-06-17,announcement date from SNB decisions page
+SNB,2022-09-22,-0.25,0.5,snb_snbgwdzid.csv,snb_policy_rate,2022-09-23,announcement date from SNB decisions page
+SNB,2022-12-15,0.5,1,snb_snbgwdzid.csv,snb_policy_rate,2022-12-16,announcement date from SNB decisions page
+SNB,2023-03-23,1,1.5,snb_snbgwdzid.csv,snb_policy_rate,2023-03-24,announcement date from SNB decisions page
+SNB,2023-06-22,1.5,1.75,snb_snbgwdzid.csv,snb_policy_rate,2023-06-23,announcement date from SNB decisions page
+SNB,2024-03-21,1.75,1.5,snb_snbgwdzid.csv,snb_policy_rate,2024-03-22,announcement date from SNB decisions page
+SNB,2024-06-20,1.5,1.25,snb_snbgwdzid.csv,snb_policy_rate,2024-06-21,announcement date from SNB decisions page
+SNB,2024-09-26,1.25,1,snb_snbgwdzid.csv,snb_policy_rate,2024-09-27,announcement date from SNB decisions page
+SNB,2024-12-12,1,0.5,snb_snbgwdzid.csv,snb_policy_rate,2024-12-13,announcement date from SNB decisions page
