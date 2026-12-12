@@ -252,9 +252,20 @@ def trade_stats(trades):
                 maxdd_R_closed=float((np.maximum.accumulate(np.cumsum(R[np.argsort(t.exit.values)]))-np.cumsum(R[np.argsort(t.exit.values)])).max()),
                 mae_available=bool(np.isfinite(t.mae.values.astype(float)).any()))
 
-def report(trades, risks=(25,37.5), horizons=(365,1095), n=600, maxopen=None, rewards=('standard',), inactivity='strict', **kw):
-    """Mandatory TB-EXEC-002 table, one row per risk x horizon x reward option."""
-    base=trade_stats(trades); rows=[]
+def reprice_fx(trades, stress=False):
+    """Shared FX cost model (shared/costs/fx_costs.py): re-cost an FX ledger with the common table (tick-measured when available).
+    Needs columns sym, entry, exit, R, stop_pips, cost_pips_charged (what the lane already deducted); optional stop_exit."""
+    import os, sys
+    sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'costs')); import fx_costs
+    return fx_costs.reprice(trades, stress)
+
+def report(trades, risks=(25,37.5), horizons=(365,1095), n=600, maxopen=None, rewards=('standard',), inactivity='strict', fx_costs=None, **kw):
+    """Mandatory TB-EXEC-002 table, one row per risk x horizon x reward option.
+    fx_costs: None (use the ledger's R) | 'base' | 'stress' (re-cost FX trades with the shared cost table first)."""
+    cost_source='lane'
+    if fx_costs is not None:
+        trades=reprice_fx(trades, stress=(fx_costs=='stress')); cost_source=f"shared:{trades.cost_source.iloc[0]}:{fx_costs}"
+    base=trade_stats(trades); base['cost_source']=cost_source; rows=[]
     for r in risks:
         for h in horizons:
             for rw in rewards:
