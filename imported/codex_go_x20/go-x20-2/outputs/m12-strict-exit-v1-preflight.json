@@ -1,0 +1,237 @@
+{
+  "decision": "BLOCKED",
+  "stage": "coverage and sizing preflight",
+  "spec_sha256": "53b4c4a4cc4ca48024d0d8ec713d20f02c23551af66edda731a5fb2724492e9d",
+  "minimum_independent_dates_each": 10,
+  "usable_dates_each": {
+    "jan_may": 0,
+    "jun_oct": 1
+  },
+  "dates": [
+    {
+      "date": "2026-01-28",
+      "statement_utc": "2026-01-28T19:00:00.000+00:00",
+      "entry_utc": "2026-01-27T23:00:00.000+00:00",
+      "exit_send_utc": "2026-01-28T18:54:55.000+00:00",
+      "exit_deadline_utc": "2026-01-28T18:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "archive missing"
+        },
+        "NZDUSD": {
+          "status": "available",
+          "archive": "NZDUSD_202601.zip",
+          "sha256": "bf3f3d4b0d60ef46dabdd8cf10d377a24bbc8344725a06f18293fc44811f4515"
+        },
+        "EURUSD": {
+          "status": "archive missing"
+        },
+        "GBPUSD": {
+          "status": "available",
+          "archive": "GBPUSD_202601.zip",
+          "sha256": "e6d9381768da14a72cb1d40511954e9df8c465330ef3e39b815236540ec6eae8"
+        }
+      }
+    },
+    {
+      "date": "2026-03-18",
+      "statement_utc": "2026-03-18T18:00:00.000+00:00",
+      "entry_utc": "2026-03-17T23:00:00.000+00:00",
+      "exit_send_utc": "2026-03-18T17:54:55.000+00:00",
+      "exit_deadline_utc": "2026-03-18T17:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "archive missing"
+        },
+        "NZDUSD": {
+          "status": "available",
+          "archive": "NZDUSD_202603.zip",
+          "sha256": "a021c14e034233e2558792fd196b9c862015cf5390900575ec60a68004f0378f"
+        },
+        "EURUSD": {
+          "status": "available",
+          "archive": "EURUSD_202603.zip",
+          "sha256": "fd53760021a387149aec3c6b0debb961eafff066e9ee7ebcf494c913e6632968"
+        },
+        "GBPUSD": {
+          "status": "available",
+          "archive": "GBPUSD_202603.zip",
+          "sha256": "5bbf28d0b23d62422e676b45e7bfc7d50e8fbaea0ea7e5676ed102f9768dc9ab"
+        }
+      }
+    },
+    {
+      "date": "2026-04-29",
+      "statement_utc": "2026-04-29T18:00:00.000+00:00",
+      "entry_utc": "2026-04-28T22:00:00.000+00:00",
+      "exit_send_utc": "2026-04-29T17:54:55.000+00:00",
+      "exit_deadline_utc": "2026-04-29T17:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "archive missing"
+        },
+        "NZDUSD": {
+          "status": "missing timely exit",
+          "archive": "NZDUSD_202604.zip",
+          "sha256": "9eb623e5df04877a392e45a39b58eae46d14e9c19a1b5770f93e7cd467583be7"
+        },
+        "EURUSD": {
+          "status": "available",
+          "archive": "EURUSD_202604.zip",
+          "sha256": "0d5652e4b8e335233be4f0c2cae93b34e78dd0d113851a5e73bb90757220f34e"
+        },
+        "GBPUSD": {
+          "status": "missing timely entry",
+          "archive": "GBPUSD_202604.zip",
+          "sha256": "9f468d5dd915f42557dcf370835d6d136f075568323233e5011379af9b9d759e"
+        }
+      }
+    },
+    {
+      "date": "2026-06-17",
+      "statement_utc": "2026-06-17T18:00:00.000+00:00",
+      "entry_utc": "2026-06-16T22:00:00.000+00:00",
+      "exit_send_utc": "2026-06-17T17:54:55.000+00:00",
+      "exit_deadline_utc": "2026-06-17T17:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "missing timely entry",
+          "archive": "AUDUSD_202606.zip",
+          "sha256": "459702b2dc4a6396fcf225e4f6149db1800357e5fdb9e6ad1dbb37197c33d0d4"
+        },
+        "NZDUSD": {
+          "status": "missing timely entry",
+          "archive": "NZDUSD_202606.zip",
+          "sha256": "5aee2d7ac3092540d9b4f1048d756eaf19b8f1d739c528e3a73c874636c6d6c7"
+        },
+        "EURUSD": {
+          "status": "missing timely entry",
+          "archive": "EURUSD_202606.zip",
+          "sha256": "5aab06309fe390d711a2b547258228b7c12fa0c5151a931ff3701a1792cab79d"
+        },
+        "GBPUSD": {
+          "status": "missing timely entry",
+          "archive": "GBPUSD_202606.zip",
+          "sha256": "4d94cbbc562185b74699a0e8bfc591f1b757191933843fbdfa7fdfabd463ebdc"
+        }
+      }
+    },
+    {
+      "date": "2026-07-29",
+      "statement_utc": "2026-07-29T18:00:00.000+00:00",
+      "entry_utc": "2026-07-28T22:00:00.000+00:00",
+      "exit_send_utc": "2026-07-29T17:54:55.000+00:00",
+      "exit_deadline_utc": "2026-07-29T17:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "missing timely entry",
+          "archive": "AUDUSD_202607.zip",
+          "sha256": "c7add1ad8ffbe9e749ca81d1e4f20f4205a7953b9d39c72fbf3aa4891d78aa98"
+        },
+        "NZDUSD": {
+          "status": "missing timely entry",
+          "archive": "NZDUSD_202607.zip",
+          "sha256": "21218f29bdc3c548fc0c8d7488f9b3148f7b74593faeb183d7679014a2bcf81c"
+        },
+        "EURUSD": {
+          "status": "missing timely entry",
+          "archive": "EURUSD_202607.zip",
+          "sha256": "ba434e57730d953d2d434ed606cdd6f98d313aa58c50f80af8f52da00de3592d"
+        },
+        "GBPUSD": {
+          "status": "missing timely entry",
+          "archive": "GBPUSD_202607.zip",
+          "sha256": "914ddd248215f0c15a65066da3ead6334bad171e982669df4c83bd93d0cbc766"
+        }
+      }
+    },
+    {
+      "date": "2026-09-16",
+      "statement_utc": "2026-09-16T18:00:00.000+00:00",
+      "entry_utc": "2026-09-15T22:00:00.000+00:00",
+      "exit_send_utc": "2026-09-16T17:54:55.000+00:00",
+      "exit_deadline_utc": "2026-09-16T17:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "missing timely entry",
+          "archive": "AUDUSD_202609.zip",
+          "sha256": "300dc5ed266f6f10457c0435c7e9225c946e6dd02bc47600da86e1b873208a4c"
+        },
+        "NZDUSD": {
+          "status": "missing timely entry",
+          "archive": "NZDUSD_202609.zip",
+          "sha256": "545b16ce90738862e8c522c4b2bafd53e2cdb549f94c3b07d52e588693ca3089"
+        },
+        "EURUSD": {
+          "status": "missing timely entry",
+          "archive": "EURUSD_202609.zip",
+          "sha256": "8e78067d18012478815e9beff3a2c3caa68782b3416cc623113a629ce97045df"
+        },
+        "GBPUSD": {
+          "status": "missing timely entry",
+          "archive": "GBPUSD_202609.zip",
+          "sha256": "b7393423f0a309153dc716a30d8dad057ecb2c7aa828e0320569404d05b7841b"
+        }
+      }
+    },
+    {
+      "date": "2026-10-28",
+      "statement_utc": "2026-10-28T18:00:00.000+00:00",
+      "entry_utc": "2026-10-27T23:00:00.000+00:00",
+      "exit_send_utc": "2026-10-28T17:54:55.000+00:00",
+      "exit_deadline_utc": "2026-10-28T17:55:00.000+00:00",
+      "federal_reserve_statement": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+      "coverage": {
+        "AUDUSD": {
+          "status": "available",
+          "archive": "AUDUSD_202610.zip",
+          "sha256": "c566b3fc2df66a7a0483aaf4e62f8747a227db1175b18aeddf4721ffc8bb4e0f"
+        },
+        "NZDUSD": {
+          "status": "available",
+          "archive": "NZDUSD_202610.zip",
+          "sha256": "0308c3b77dd59987054b394e90fa473795a582f6df0e0c3e625c5b804517d35e"
+        },
+        "EURUSD": {
+          "status": "available",
+          "archive": "EURUSD_202610.zip",
+          "sha256": "27c2a6612ac230086ccbc40fe8127db036f93eed0831f84559463c63aa8268f0"
+        },
+        "GBPUSD": {
+          "status": "available",
+          "archive": "GBPUSD_202610.zip",
+          "sha256": "0fe49cacd34d3534f187486cc2bc897e3220bd4ebc468b63875e701d1bd12737"
+        }
+      }
+    }
+  ],
+  "historical_original": {
+    "path": "C:\\Users\\joshp\\Downloads\\TRILLZZ_TRUE_OPUS_CLEAN_START_20261120\\TRILLZZ_TRUE_OPUS_100\\outputs\\S011_COMPLETE_EVENT_LEDGER.csv",
+    "sha256": "337acb90a9b459dafcfb57433bc8a6bb052e851991e78e238caa9ef05020b965",
+    "rows": 64,
+    "event_dates": 16,
+    "original_aggregate_notional_range_usd": [
+      3488.28,
+      3721.54
+    ]
+  },
+  "historical_corrected": {
+    "path": "C:\\Users\\joshp\\Downloads\\TRILLZZ_TRUE_OPUS_CLEAN_START_20261120\\TRILLZZ_TRUE_OPUS_100\\outputs\\v4\\S011_CORRECTED_EVENT_LEDGER_V4.csv",
+    "sha256": "b2b8bed38dc72ad7b20cb3cebe19f598bf80b0a8f5a0acb333abe3e18f12cbd2",
+    "rows": 64,
+    "event_dates": 16,
+    "original_aggregate_notional_range_usd": [
+      3488.28,
+      3721.54
+    ]
+  },
+  "return_replay_run": false,
+  "holdout_opened": false,
+  "reproduce": "python -B \"C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\work\\m12_coverage.py\""
+}

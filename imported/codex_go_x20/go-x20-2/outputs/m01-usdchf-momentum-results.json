@@ -1,0 +1,4632 @@
+{
+  "decision": "FAIL",
+  "spec_sha256": "c15da7d6f2eee6d0e62c5c9ae601b55fda95e1cc741f2c67cde3c2b9cf9f676b",
+  "preflight_sha256": "964e7ad260aefb9539d087e591205fe03e32905e5822c60897be011385847a80",
+  "replay_sha256": "3a31af73e654e7fc1944b993f5266959c4d11786e748c3260fa99088475bc967",
+  "source_archives": [
+    {
+      "archive": "USDCHF_202601.zip",
+      "sha256": "d7305369943011bc6e5d51750d523201fc9338b25ad628f9e8c2bc7a2a752df3",
+      "member": "DAT_ASCII_USDCHF_T_202601.csv",
+      "raw_rows": 1285495,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-01-01T22:04:01.134+00:00",
+      "last_utc": "2026-01-30T21:59:59.026+00:00"
+    },
+    {
+      "archive": "USDCHF_202602.zip",
+      "sha256": "afdee899d016fe9fa7201e0e3c7fa5b0f07adb32d0465325c08e5a748cd900b4",
+      "member": "DAT_ASCII_USDCHF_T_202602.csv",
+      "raw_rows": 1112371,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-02-01T22:00:05.922+00:00",
+      "last_utc": "2026-02-27T21:59:59.442+00:00"
+    },
+    {
+      "archive": "USDCHF_202603.zip",
+      "sha256": "7957ccd8984dcdaf7b1d1e37c62fb2756cfbd6132ad3a8f8956baa5c684db7cb",
+      "member": "DAT_ASCII_USDCHF_T_202603.csv",
+      "raw_rows": 1783269,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-03-01T22:00:01.179+00:00",
+      "last_utc": "2026-04-01T04:59:57.582+00:00"
+    },
+    {
+      "archive": "USDCHF_202604.zip",
+      "sha256": "4761f7c10853a251554c04acebc67f99dd796ec34c6ae2b94eb5cfaaafe22d12",
+      "member": "DAT_ASCII_USDCHF_T_202604.csv",
+      "raw_rows": 1383382,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-04-01T05:00:00.162+00:00",
+      "last_utc": "2026-05-01T04:59:48.474+00:00"
+    },
+    {
+      "archive": "USDCHF_202605.zip",
+      "sha256": "db3dbd57e3d5d44c176e62992b59d4991c92f1db406cb2447f57b5bf728bd276",
+      "member": "DAT_ASCII_USDCHF_T_202605.csv",
+      "raw_rows": 1146013,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-05-01T05:00:00.598+00:00",
+      "last_utc": "2026-06-01T04:59:54.533+00:00"
+    },
+    {
+      "archive": "USDCHF_202606.zip",
+      "sha256": "ef34904e5a24ff6c479df6826f59162ded468a7146659a504c471016d75578a4",
+      "member": "DAT_ASCII_USDCHF_T_202606.csv",
+      "raw_rows": 1392178,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 9,
+      "first_utc": "2026-06-01T05:00:01.193+00:00",
+      "last_utc": "2026-07-01T04:59:42.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202607.zip",
+      "sha256": "72b03dc7d8af6038c0c385f60820a0da89c1ae82133ec754d527839f5643bc8f",
+      "member": "DAT_ASCII_USDCHF_T_202607.csv",
+      "raw_rows": 1340852,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 195,
+      "first_utc": "2026-07-01T05:00:00.000+00:00",
+      "last_utc": "2026-07-31T21:59:59.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202608.zip",
+      "sha256": "ecdfe176c62b77d0d75b9dcdd6d3f913147a2cc4b6be760b44f00a0938b12274",
+      "member": "DAT_ASCII_USDCHF_T_202608.csv",
+      "raw_rows": 1091557,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 122,
+      "first_utc": "2026-08-02T22:03:05.000+00:00",
+      "last_utc": "2026-09-01T04:59:59.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202609.zip",
+      "sha256": "084c8fdf2c9892231f30ae581bbc28b3b55c9ec9c73baeafe519a0c149fb6942",
+      "member": "DAT_ASCII_USDCHF_T_202609.csv",
+      "raw_rows": 1664486,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 69,
+      "first_utc": "2026-09-01T05:00:01.000+00:00",
+      "last_utc": "2026-10-01T04:59:58.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202610.zip",
+      "sha256": "dfd493d129f562b3e5a9a6551a79475f034d6d5c9bdcc427c76be5221ac451bd",
+      "member": "DAT_ASCII_USDCHF_T_202610.csv",
+      "raw_rows": 2017659,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 105,
+      "first_utc": "2026-10-01T05:00:00.000+00:00",
+      "last_utc": "2026-10-30T20:59:59.000+00:00"
+    }
+  ],
+  "gates": {
+    "at_least_12_trades_each": true,
+    "at_least_4_distinct_rotations_each": true,
+    "positive_base_and_stress_net_each": false,
+    "positive_base_and_stress_uplift_each": false,
+    "positive_pooled_stress_net_lower95": false,
+    "positive_pooled_stress_uplift_lower95": false,
+    "pooled_stress_drawdown_at_most_30": false,
+    "positive_pooled_stress_excluding_best_week": false
+  },
+  "results": {
+    "mar_may": {
+      "base": {
+        "completed": 13,
+        "net_usd": -15.276284518430742,
+        "tick_drawdown_usd": 17.73066698355437,
+        "weeks": 13,
+        "mean_usd_ci95": [
+          -1.7145236561390154,
+          -0.6356739620810992
+        ],
+        "matched_control_net_usd": -3.6512303738237373,
+        "paired_uplift_usd": -11.625054144607006,
+        "paired_mean_usd_ci95": [
+          -1.433206387777972,
+          -0.355263480623106
+        ],
+        "best_week": "2026-03-17",
+        "best_week_net_usd": 1.3490990314492621,
+        "net_excluding_best_week_usd": -16.625383549880006
+      },
+      "stress": {
+        "completed": 13,
+        "net_usd": -16.267694365249955,
+        "tick_drawdown_usd": 18.48004641536783,
+        "weeks": 13,
+        "mean_usd_ci95": [
+          -1.7947446919713284,
+          -0.7079775180671265
+        ],
+        "matched_control_net_usd": -4.757742359587709,
+        "paired_uplift_usd": -11.509952005662248,
+        "paired_mean_usd_ci95": [
+          -1.4331473893708784,
+          -0.33761445765408293
+        ],
+        "best_week": "2026-03-17",
+        "best_week_net_usd": 1.2090982678087334,
+        "net_excluding_best_week_usd": -17.47679263305869
+      }
+    },
+    "jun_oct": {
+      "base": {
+        "completed": 22,
+        "net_usd": -18.280161961406193,
+        "tick_drawdown_usd": 20.342788103918025,
+        "weeks": 22,
+        "mean_usd_ci95": [
+          -1.4999920727628542,
+          -0.171821517197904
+        ],
+        "matched_control_net_usd": -15.73293137833499,
+        "paired_uplift_usd": -2.5472305830712068,
+        "paired_mean_usd_ci95": [
+          -0.6554038077881285,
+          0.46982575396580795
+        ],
+        "best_week": "2026-08-25",
+        "best_week_net_usd": 1.8789180094963922,
+        "net_excluding_best_week_usd": -20.15907997090259
+      },
+      "stress": {
+        "completed": 22,
+        "net_usd": -19.916790478509746,
+        "tick_drawdown_usd": 21.870664719818468,
+        "weeks": 22,
+        "mean_usd_ci95": [
+          -1.574053630563718,
+          -0.24569428865344592
+        ],
+        "matched_control_net_usd": -17.213832972461645,
+        "paired_uplift_usd": -2.7029575060480964,
+        "paired_mean_usd_ci95": [
+          -0.67686210345633,
+          0.46982679647819325
+        ],
+        "best_week": "2026-08-25",
+        "best_week_net_usd": 1.8041432684039331,
+        "net_excluding_best_week_usd": -21.720933746913673
+      }
+    },
+    "pooled": {
+      "base": {
+        "completed": 35,
+        "net_usd": -33.55644647983694,
+        "tick_drawdown_usd": 37.297628785567156,
+        "weeks": 35,
+        "mean_usd_ci95": [
+          -1.484129681817219,
+          -0.41725573878844063
+        ],
+        "matched_control_net_usd": -19.38416175215873,
+        "paired_uplift_usd": -14.172284727678214,
+        "paired_mean_usd_ci95": [
+          -1.0547668706737283,
+          0.18088761469468362
+        ],
+        "best_week": "2026-08-25",
+        "best_week_net_usd": 1.8789180094963922,
+        "net_excluding_best_week_usd": -35.43536448933333
+      },
+      "stress": {
+        "completed": 35,
+        "net_usd": -36.184484843759684,
+        "tick_drawdown_usd": 39.62587151077767,
+        "weeks": 35,
+        "mean_usd_ci95": [
+          -1.5647485322519408,
+          -0.48930186006148085
+        ],
+        "matched_control_net_usd": -21.971575332049355,
+        "paired_uplift_usd": -14.212909511710343,
+        "paired_mean_usd_ci95": [
+          -1.0672310655171473,
+          0.1834460017324996
+        ],
+        "best_week": "2026-08-25",
+        "best_week_net_usd": 1.8041432684039331,
+        "net_excluding_best_week_usd": -37.98862811216363
+      }
+    }
+  },
+  "rotations": {
+    "mar_may": [
+      {
+        "directions": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -0.7755106766958434,
+          "stress": -1.8144857836183048
+        }
+      },
+      {
+        "directions": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "net_usd": {
+          "base": -6.265527864990899,
+          "stress": -7.381343056980927
+        }
+      },
+      {
+        "directions": [
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "net_usd": {
+          "base": -10.683652437963104,
+          "stress": -11.963438213469331
+        }
+      },
+      {
+        "directions": [
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "net_usd": {
+          "base": -1.5383567934026317,
+          "stress": -2.6694986954973077
+        }
+      },
+      {
+        "directions": [
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "net_usd": {
+          "base": -5.872712972963997,
+          "stress": -6.863846965378483
+        }
+      },
+      {
+        "directions": [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "net_usd": {
+          "base": -8.630475994091512,
+          "stress": -9.69931970065572
+        }
+      },
+      {
+        "directions": [
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": 0.4312112870868608,
+          "stress": -0.619871058191662
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -2.8893072155259056,
+          "stress": -4.082285821407303
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -3.4148008790105426,
+          "stress": -4.531760410021598
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": 2.9096209329911313,
+          "stress": 1.755207423082842
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "net_usd": {
+          "base": -4.607754575684527,
+          "stress": -5.651016298044536
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "net_usd": {
+          "base": -2.4774972956338788,
+          "stress": -3.5712497348701864
+        }
+      }
+    ],
+    "jun_oct": [
+      {
+        "directions": [
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -21.667397854416645,
+          "stress": -23.304025640573002
+        }
+      },
+      {
+        "directions": [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -17.52396086080346,
+          "stress": -18.970678555987046
+        }
+      },
+      {
+        "directions": [
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -17.834119007849555,
+          "stress": -19.280837648972607
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -13.122593105442983,
+          "stress": -14.657302971543263
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -15.52015687821573,
+          "stress": -17.05486965226014
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -17.98574147655303,
+          "stress": -19.43280963100095
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -19.36930290393198,
+          "stress": -20.81637090570017
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -17.159440710177442,
+          "stress": -18.631251558673483
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -17.307287123659954,
+          "stress": -18.779098140221947
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -20.507926002778287,
+          "stress": -21.979742181663518
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -19.601713452477,
+          "stress": -21.073533676860563
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": 1.8273791521455922,
+          "stress": 0.35558466933958877
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -0.6141579490432574,
+          "stress": -2.085966471184609
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -23.2101773649224,
+          "stress": -24.682003966575625
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -22.08344096185877,
+          "stress": -23.555256350940507
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -17.01111358582448,
+          "stress": -18.482921443834943
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "net_usd": {
+          "base": -11.724745663156842,
+          "stress": -13.19653688376661
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1
+        ],
+        "net_usd": {
+          "base": -13.637355470285618,
+          "stress": -15.109150710152814
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "net_usd": {
+          "base": -14.45921026861585,
+          "stress": -15.931011623932918
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1
+        ],
+        "net_usd": {
+          "base": -12.288667559626537,
+          "stress": -13.76045767857349
+        }
+      },
+      {
+        "directions": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "net_usd": {
+          "base": -19.590429897540556,
+          "stress": -21.062251398615924
+        }
+      }
+    ]
+  },
+  "ledger": [
+    {
+      "trade_date": "2026-03-03",
+      "entry_utc": "2026-03-03T09:00:00.000+00:00",
+      "exit_utc": "2026-03-03T16:00:00.000+00:00",
+      "old_anchor": "2026-01-02",
+      "new_anchor": "2026-02-27",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-01-02T15:59:55.090+00:00",
+        "mid_twice_millionths": 1580850
+      },
+      "new_quote": {
+        "quote_utc": "2026-02-27T15:59:59.810+00:00",
+        "mid_twice_millionths": 1537930
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-03T09:00:00.365+00:00",
+            "exit_utc": "2026-03-03T16:00:00.259+00:00",
+            "entry_price": 0.78418,
+            "exit_price": 0.78496,
+            "net_usd": -1.133795150789303,
+            "gross_chf": -0.78,
+            "conversion_chf_per_usd": 0.78487,
+            "exit_bid": 0.78487,
+            "exit_ask": 0.78494,
+            "path_min_usd": -4.87458404204006,
+            "path_max_usd": 0.39587833010105133,
+            "within_drawdown_usd": 5.270462372141111
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-03T09:00:01.085+00:00",
+            "exit_utc": "2026-03-03T16:00:01.139+00:00",
+            "entry_price": 0.78411,
+            "exit_price": 0.78492,
+            "net_usd": -1.1721232431605908,
+            "gross_chf": -0.81,
+            "conversion_chf_per_usd": 0.78479,
+            "exit_bid": 0.78479,
+            "exit_ask": 0.78487,
+            "path_min_usd": -4.963436825670838,
+            "path_max_usd": 0.3065652750842094,
+            "within_drawdown_usd": 5.270002100755048
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-03T09:00:00.365+00:00",
+            "exit_utc": "2026-03-03T16:00:00.259+00:00",
+            "entry_price": 0.7843,
+            "exit_price": 0.78485,
+            "net_usd": 0.5606904986368385,
+            "gross_chf": 0.55,
+            "conversion_chf_per_usd": 0.78494,
+            "exit_bid": 0.78487,
+            "exit_ask": 0.78494,
+            "path_min_usd": -0.9311392405063291,
+            "path_max_usd": 4.352898935157569,
+            "within_drawdown_usd": 4.888312141958676
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-03T09:00:01.085+00:00",
+            "exit_utc": "2026-03-03T16:00:01.139+00:00",
+            "entry_price": 0.78428,
+            "exit_price": 0.78474,
+            "net_usd": 0.4460843196962555,
+            "gross_chf": 0.46,
+            "conversion_chf_per_usd": 0.78487,
+            "exit_bid": 0.78479,
+            "exit_ask": 0.78487,
+            "path_min_usd": -0.9056186198448346,
+            "path_max_usd": 4.37828254496072,
+            "within_drawdown_usd": 4.888185222290788
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.2865523260762322,
+        "stress": -0.36301946173216765
+      }
+    },
+    {
+      "trade_date": "2026-03-10",
+      "entry_utc": "2026-03-10T09:00:00.000+00:00",
+      "exit_utc": "2026-03-10T16:00:00.000+00:00",
+      "old_anchor": "2026-01-09",
+      "new_anchor": "2026-03-06",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-01-09T15:59:59.786+00:00",
+        "mid_twice_millionths": 1602130
+      },
+      "new_quote": {
+        "quote_utc": "2026-03-06T15:59:59.345+00:00",
+        "mid_twice_millionths": 1559180
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-10T09:00:00.351+00:00",
+            "exit_utc": "2026-03-10T16:00:01.239+00:00",
+            "entry_price": 0.77616,
+            "exit_price": 0.77539,
+            "net_usd": 0.8530742742174704,
+            "gross_chf": 0.77,
+            "conversion_chf_per_usd": 0.77537,
+            "exit_bid": 0.7753,
+            "exit_ask": 0.77537,
+            "path_min_usd": -1.8893761415965633,
+            "path_max_usd": 1.5506498031877136,
+            "within_drawdown_usd": 3.0652674644543696
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-10T09:00:01.431+00:00",
+            "exit_utc": "2026-03-10T16:00:01.239+00:00",
+            "entry_price": 0.77619,
+            "exit_price": 0.77542,
+            "net_usd": 0.8530742742174704,
+            "gross_chf": 0.77,
+            "conversion_chf_per_usd": 0.77537,
+            "exit_bid": 0.7753,
+            "exit_ask": 0.77537,
+            "path_min_usd": -1.8507869620025215,
+            "path_max_usd": 1.5893669742530814,
+            "within_drawdown_usd": 3.065380970826734
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-10T09:00:00.351+00:00",
+            "exit_utc": "2026-03-10T16:00:01.239+00:00",
+            "entry_price": 0.77627,
+            "exit_price": 0.77528,
+            "net_usd": -1.4169250612666064,
+            "gross_chf": -0.99,
+            "conversion_chf_per_usd": 0.7753,
+            "exit_bid": 0.7753,
+            "exit_ask": 0.77537,
+            "path_min_usd": -2.076058443150871,
+            "path_max_usd": 1.3390996784565914,
+            "within_drawdown_usd": 3.4151581216074622
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-10T09:00:01.431+00:00",
+            "exit_utc": "2026-03-10T16:00:01.239+00:00",
+            "entry_price": 0.77635,
+            "exit_price": 0.77525,
+            "net_usd": -1.558805623629563,
+            "gross_chf": -1.1,
+            "conversion_chf_per_usd": 0.7753,
+            "exit_bid": 0.7753,
+            "exit_ask": 0.77537,
+            "path_min_usd": -2.1793148934522506,
+            "path_max_usd": 1.2362057877813508,
+            "within_drawdown_usd": 3.4155206812336014
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.281925393524568,
+        "stress": -0.35286567470604635
+      }
+    },
+    {
+      "trade_date": "2026-03-17",
+      "entry_utc": "2026-03-17T09:00:00.000+00:00",
+      "exit_utc": "2026-03-17T16:00:00.000+00:00",
+      "old_anchor": "2026-01-16",
+      "new_anchor": "2026-03-13",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-01-16T15:59:59.976+00:00",
+        "mid_twice_millionths": 1605880
+      },
+      "new_quote": {
+        "quote_utc": "2026-03-13T15:59:59.823+00:00",
+        "mid_twice_millionths": 1579550
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-17T09:00:00.348+00:00",
+            "exit_utc": "2026-03-17T16:00:00.637+00:00",
+            "entry_price": 0.7869,
+            "exit_price": 0.78573,
+            "net_usd": 1.3490990314492621,
+            "gross_chf": 1.17,
+            "conversion_chf_per_usd": 0.78571,
+            "exit_bid": 0.78563,
+            "exit_ask": 0.78571,
+            "path_min_usd": -1.1557440325038093,
+            "path_max_usd": 1.6167980446073935,
+            "within_drawdown_usd": 1.9697604415860455
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-17T09:00:01.229+00:00",
+            "exit_utc": "2026-03-17T16:00:01.655+00:00",
+            "entry_price": 0.78682,
+            "exit_price": 0.78576,
+            "net_usd": 1.2090982678087334,
+            "gross_chf": 1.06,
+            "conversion_chf_per_usd": 0.78571,
+            "exit_bid": 0.78564,
+            "exit_ask": 0.78571,
+            "path_min_usd": -1.2573184357541902,
+            "path_max_usd": 1.5149546797026172,
+            "within_drawdown_usd": 1.9695730945343213
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-17T09:00:00.348+00:00",
+            "exit_utc": "2026-03-17T16:00:00.637+00:00",
+            "entry_price": 0.78702,
+            "exit_price": 0.78561,
+            "net_usd": -1.9347379809834142,
+            "gross_chf": -1.41,
+            "conversion_chf_per_usd": 0.78563,
+            "exit_bid": 0.78563,
+            "exit_ask": 0.78571,
+            "path_min_usd": -2.1643688170810895,
+            "path_max_usd": 0.6217306520414381,
+            "within_drawdown_usd": 2.7860994691225276
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-17T09:00:01.229+00:00",
+            "exit_utc": "2026-03-17T16:00:01.655+00:00",
+            "entry_price": 0.787,
+            "exit_price": 0.78559,
+            "net_usd": -1.9347151367038338,
+            "gross_chf": -1.41,
+            "conversion_chf_per_usd": 0.78564,
+            "exit_bid": 0.78564,
+            "exit_ask": 0.78571,
+            "path_min_usd": -2.138905058375667,
+            "path_max_usd": 0.6471216737761527,
+            "within_drawdown_usd": 2.7860267321518197
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.29281947476707604,
+        "stress": -0.3628084344475502
+      }
+    },
+    {
+      "trade_date": "2026-03-24",
+      "entry_utc": "2026-03-24T09:00:00.000+00:00",
+      "exit_utc": "2026-03-24T16:00:00.000+00:00",
+      "old_anchor": "2026-01-23",
+      "new_anchor": "2026-03-20",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-01-23T15:59:58.541+00:00",
+        "mid_twice_millionths": 1578170
+      },
+      "new_quote": {
+        "quote_utc": "2026-03-20T15:59:59.668+00:00",
+        "mid_twice_millionths": 1578090
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-24T09:00:00.252+00:00",
+            "exit_utc": "2026-03-24T16:00:00.446+00:00",
+            "entry_price": 0.78707,
+            "exit_price": 0.79153,
+            "net_usd": -5.775368889225832,
+            "gross_chf": -4.46,
+            "conversion_chf_per_usd": 0.79143,
+            "exit_bid": 0.79143,
+            "exit_ask": 0.79151,
+            "path_min_usd": -5.9889135927235975,
+            "path_max_usd": 0.6101780083409623,
+            "within_drawdown_usd": 6.5990916010645595
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-24T09:00:01.588+00:00",
+            "exit_utc": "2026-03-24T16:00:01.109+00:00",
+            "entry_price": 0.78706,
+            "exit_price": 0.79156,
+            "net_usd": -5.825982158651537,
+            "gross_chf": -4.5,
+            "conversion_chf_per_usd": 0.79142,
+            "exit_bid": 0.79142,
+            "exit_ask": 0.79151,
+            "path_min_usd": -6.0015462354724605,
+            "path_max_usd": 0.5974631268436578,
+            "within_drawdown_usd": 6.599009362316118
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-24T09:00:00.252+00:00",
+            "exit_utc": "2026-03-24T16:00:00.446+00:00",
+            "entry_price": 0.78718,
+            "exit_price": 0.79141,
+            "net_usd": 5.204215486854241,
+            "gross_chf": 4.23,
+            "conversion_chf_per_usd": 0.79151,
+            "exit_bid": 0.79143,
+            "exit_ask": 0.79151,
+            "path_min_usd": -1.1191330222148752,
+            "path_max_usd": 5.480886963331607,
+            "within_drawdown_usd": 2.8467327431468776
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-24T09:00:01.588+00:00",
+            "exit_utc": "2026-03-24T16:00:01.109+00:00",
+            "entry_price": 0.78724,
+            "exit_price": 0.79137,
+            "net_usd": 5.07787469520284,
+            "gross_chf": 4.13,
+            "conversion_chf_per_usd": 0.79151,
+            "exit_bid": 0.79142,
+            "exit_ask": 0.79151,
+            "path_min_usd": -1.1954291018679823,
+            "path_max_usd": 5.405099723376574,
+            "within_drawdown_usd": 2.8469487405324454
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.2855767011857955,
+        "stress": -0.37405373172434864
+      }
+    },
+    {
+      "trade_date": "2026-03-31",
+      "entry_utc": "2026-03-31T08:00:00.000+00:00",
+      "exit_utc": "2026-03-31T15:00:00.000+00:00",
+      "old_anchor": "2026-01-30",
+      "new_anchor": "2026-03-27",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-01-30T15:59:59.142+00:00",
+        "mid_twice_millionths": 1540290
+      },
+      "new_quote": {
+        "quote_utc": "2026-03-27T15:59:59.641+00:00",
+        "mid_twice_millionths": 1593990
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-31T08:00:00.341+00:00",
+            "exit_utc": "2026-03-31T15:00:00.278+00:00",
+            "entry_price": 0.79958,
+            "exit_price": 0.79972,
+            "net_usd": -0.3150853541101287,
+            "gross_chf": -0.14,
+            "conversion_chf_per_usd": 0.79961,
+            "exit_bid": 0.79961,
+            "exit_ask": 0.7997,
+            "path_min_usd": -2.1622194482586443,
+            "path_max_usd": 0.2854041339272309,
+            "within_drawdown_usd": 2.4100733649576322
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-31T08:00:01.329+00:00",
+            "exit_utc": "2026-03-31T15:00:01.106+00:00",
+            "entry_price": 0.79951,
+            "exit_price": 0.79985,
+            "net_usd": -0.5651807017982643,
+            "gross_chf": -0.34,
+            "conversion_chf_per_usd": 0.79966,
+            "exit_bid": 0.79966,
+            "exit_ask": 0.7998,
+            "path_min_usd": -2.2495993009611785,
+            "path_max_usd": 0.19782092988338923,
+            "within_drawdown_usd": 2.4098733009862014
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-03-31T08:00:00.341+00:00",
+            "exit_utc": "2026-03-31T15:00:00.278+00:00",
+            "entry_price": 0.79968,
+            "exit_price": 0.79959,
+            "net_usd": -0.2525548704993684,
+            "gross_chf": -0.09,
+            "conversion_chf_per_usd": 0.79961,
+            "exit_bid": 0.79961,
+            "exit_ask": 0.7997,
+            "path_min_usd": -0.7656412823143722,
+            "path_max_usd": 1.657304043934099,
+            "within_drawdown_usd": 2.4229453262484713
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-03-31T08:00:01.329+00:00",
+            "exit_utc": "2026-03-31T15:00:01.106+00:00",
+            "entry_price": 0.7997,
+            "exit_price": 0.79961,
+            "net_usd": -0.2525478328289523,
+            "gross_chf": -0.09,
+            "conversion_chf_per_usd": 0.79966,
+            "exit_bid": 0.79966,
+            "exit_ask": 0.7998,
+            "path_min_usd": -0.7906669336069472,
+            "path_max_usd": 1.6323414877683473,
+            "within_drawdown_usd": 2.4230084213752945
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.2890309859389786,
+        "stress": -0.4349170063943843
+      }
+    },
+    {
+      "trade_date": "2026-04-07",
+      "entry_utc": "2026-04-07T08:00:00.000+00:00",
+      "exit_utc": "2026-04-07T15:00:00.000+00:00",
+      "old_anchor": "2026-02-06",
+      "new_anchor": "2026-04-03",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-02-06T15:59:59.738+00:00",
+        "mid_twice_millionths": 1550420
+      },
+      "new_quote": {
+        "quote_utc": "2026-04-03T14:59:56.724+00:00",
+        "mid_twice_millionths": 1597330
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-07T08:00:00.296+00:00",
+            "exit_utc": "2026-04-07T15:00:00.685+00:00",
+            "entry_price": 0.79886,
+            "exit_price": 0.80024,
+            "net_usd": -1.8646766231331622,
+            "gross_chf": -1.38,
+            "conversion_chf_per_usd": 0.80015,
+            "exit_bid": 0.80015,
+            "exit_ask": 0.80022,
+            "path_min_usd": -2.512982964480192,
+            "path_max_usd": 1.025515772060206,
+            "within_drawdown_usd": 3.538498736540398
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-07T08:00:01.055+00:00",
+            "exit_utc": "2026-04-07T15:00:01.727+00:00",
+            "entry_price": 0.79885,
+            "exit_price": 0.80029,
+            "net_usd": -1.939662563269387,
+            "gross_chf": -1.44,
+            "conversion_chf_per_usd": 0.80015,
+            "exit_bid": 0.80015,
+            "exit_ask": 0.80024,
+            "path_min_usd": -2.525472348503772,
+            "path_max_usd": 1.0129833444036445,
+            "within_drawdown_usd": 3.5384556929074162
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-07T08:00:00.296+00:00",
+            "exit_utc": "2026-04-07T15:00:00.685+00:00",
+            "entry_price": 0.79898,
+            "exit_price": 0.80013,
+            "net_usd": 1.29710479618105,
+            "gross_chf": 1.15,
+            "conversion_chf_per_usd": 0.80022,
+            "exit_bid": 0.80015,
+            "exit_ask": 0.80022,
+            "path_min_usd": -1.5688579163742102,
+            "path_max_usd": 1.982983165992307,
+            "within_drawdown_usd": 2.6163727603097593
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-07T08:00:01.055+00:00",
+            "exit_utc": "2026-04-07T15:00:01.727+00:00",
+            "entry_price": 0.79903,
+            "exit_price": 0.8001,
+            "net_usd": 1.1970988703388983,
+            "gross_chf": 1.07,
+            "conversion_chf_per_usd": 0.80024,
+            "exit_bid": 0.80015,
+            "exit_ask": 0.80024,
+            "path_min_usd": -1.6315271232327282,
+            "path_max_usd": 1.9205424846395922,
+            "within_drawdown_usd": 2.6165411859085115
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.5472676984189071,
+        "stress": -0.632678632599268
+      }
+    },
+    {
+      "trade_date": "2026-04-14",
+      "entry_utc": "2026-04-14T08:00:00.000+00:00",
+      "exit_utc": "2026-04-14T15:00:00.000+00:00",
+      "old_anchor": "2026-02-13",
+      "new_anchor": "2026-04-10",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-02-13T15:59:58.928+00:00",
+        "mid_twice_millionths": 1540610
+      },
+      "new_quote": {
+        "quote_utc": "2026-04-10T14:59:59.904+00:00",
+        "mid_twice_millionths": 1573940
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-14T08:00:00.433+00:00",
+            "exit_utc": "2026-04-14T15:00:00.378+00:00",
+            "entry_price": 0.78222,
+            "exit_price": 0.78059,
+            "net_usd": 1.948217584585623,
+            "gross_chf": 1.63,
+            "conversion_chf_per_usd": 0.78057,
+            "exit_bid": 0.7805,
+            "exit_ask": 0.78057,
+            "path_min_usd": -0.280621804049908,
+            "path_max_usd": 3.2593098759572583,
+            "within_drawdown_usd": 2.103208346273515
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-14T08:00:01.055+00:00",
+            "exit_utc": "2026-04-14T15:00:01.007+00:00",
+            "entry_price": 0.78219,
+            "exit_price": 0.7806,
+            "net_usd": 1.8970251745564024,
+            "gross_chf": 1.59,
+            "conversion_chf_per_usd": 0.78055,
+            "exit_bid": 0.78048,
+            "exit_ask": 0.78055,
+            "path_min_usd": -0.31897320515442834,
+            "path_max_usd": 3.220827122644535,
+            "within_drawdown_usd": 2.103127683224261
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-14T08:00:00.433+00:00",
+            "exit_utc": "2026-04-14T15:00:00.378+00:00",
+            "entry_price": 0.78233,
+            "exit_price": 0.78048,
+            "net_usd": -2.5102754644458685,
+            "gross_chf": -1.85,
+            "conversion_chf_per_usd": 0.7805,
+            "exit_bid": 0.7805,
+            "exit_ask": 0.78057,
+            "path_min_usd": -3.8091598137195786,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 3.8091598137195786
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-14T08:00:01.055+00:00",
+            "exit_utc": "2026-04-14T15:00:01.007+00:00",
+            "entry_price": 0.78236,
+            "exit_price": 0.78043,
+            "net_usd": -2.612837228372284,
+            "gross_chf": -1.93,
+            "conversion_chf_per_usd": 0.78048,
+            "exit_bid": 0.78048,
+            "exit_ask": 0.78055,
+            "path_min_usd": -3.8476475040732807,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 3.8476475040732807
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 0.09051214748916829,
+        "stress": 0.01791584000278305
+      }
+    },
+    {
+      "trade_date": "2026-04-21",
+      "entry_utc": "2026-04-21T08:00:00.000+00:00",
+      "exit_utc": "2026-04-21T15:00:00.000+00:00",
+      "old_anchor": "2026-02-20",
+      "new_anchor": "2026-04-17",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-02-20T15:59:59.837+00:00",
+        "mid_twice_millionths": 1548820
+      },
+      "new_quote": {
+        "quote_utc": "2026-04-17T14:59:58.297+00:00",
+        "mid_twice_millionths": 1557270
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-21T08:00:00.400+00:00",
+            "exit_utc": "2026-04-21T15:00:00.403+00:00",
+            "entry_price": 0.77885,
+            "exit_price": 0.77917,
+            "net_usd": -0.5507566908414094,
+            "gross_chf": -0.32,
+            "conversion_chf_per_usd": 0.77905,
+            "exit_bid": 0.77905,
+            "exit_ask": 0.77915,
+            "path_min_usd": -2.5610283606179385,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.5610283606179385
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-21T08:00:01.080+00:00",
+            "exit_utc": "2026-04-21T15:00:01.443+00:00",
+            "entry_price": 0.77885,
+            "exit_price": 0.7792,
+            "net_usd": -0.5892651306077915,
+            "gross_chf": -0.35,
+            "conversion_chf_per_usd": 0.77905,
+            "exit_bid": 0.77905,
+            "exit_ask": 0.77915,
+            "path_min_usd": -2.5610283606179385,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.5610283606179385
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-21T08:00:00.400+00:00",
+            "exit_utc": "2026-04-21T15:00:00.403+00:00",
+            "entry_price": 0.77897,
+            "exit_price": 0.77903,
+            "net_usd": -0.06299300519797217,
+            "gross_chf": 0.06,
+            "conversion_chf_per_usd": 0.77915,
+            "exit_bid": 0.77905,
+            "exit_ask": 0.77915,
+            "path_min_usd": -0.3968152342796975,
+            "path_max_usd": 2.0374493102609095,
+            "within_drawdown_usd": 2.2416407548251778
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-21T08:00:01.080+00:00",
+            "exit_utc": "2026-04-21T15:00:01.443+00:00",
+            "entry_price": 0.77902,
+            "exit_price": 0.779,
+            "net_usd": -0.1656722931775881,
+            "gross_chf": -0.02,
+            "conversion_chf_per_usd": 0.77905,
+            "exit_bid": 0.77905,
+            "exit_ask": 0.77915,
+            "path_min_usd": -0.46101904284962186,
+            "path_max_usd": 1.9734066834885295,
+            "within_drawdown_usd": 2.2417895726170665
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.34752182182331054,
+        "stress": -0.41276811501187344
+      }
+    },
+    {
+      "trade_date": "2026-04-28",
+      "entry_utc": "2026-04-28T08:00:00.000+00:00",
+      "exit_utc": "2026-04-28T15:00:00.000+00:00",
+      "old_anchor": "2026-02-27",
+      "new_anchor": "2026-04-24",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-02-27T15:59:59.810+00:00",
+        "mid_twice_millionths": 1537930
+      },
+      "new_quote": {
+        "quote_utc": "2026-04-24T14:59:59.915+00:00",
+        "mid_twice_millionths": 1573400
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-28T08:00:00.268+00:00",
+            "exit_utc": "2026-04-28T15:00:00.266+00:00",
+            "entry_price": 0.78964,
+            "exit_price": 0.7902,
+            "net_usd": -0.8488248696268544,
+            "gross_chf": -0.56,
+            "conversion_chf_per_usd": 0.79004,
+            "exit_bid": 0.79004,
+            "exit_ask": 0.79018,
+            "path_min_usd": -2.0740648227739293,
+            "path_max_usd": 1.597983178352595,
+            "within_drawdown_usd": 3.6720480011265244
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-28T08:00:01.050+00:00",
+            "exit_utc": "2026-04-28T15:00:01.017+00:00",
+            "entry_price": 0.7896,
+            "exit_price": 0.79023,
+            "net_usd": -0.9374279783302112,
+            "gross_chf": -0.63,
+            "conversion_chf_per_usd": 0.79004,
+            "exit_bid": 0.79004,
+            "exit_ask": 0.79018,
+            "path_min_usd": -2.1246286089902413,
+            "path_max_usd": 1.5472391439481394,
+            "within_drawdown_usd": 3.6718677529383807
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-04-28T08:00:00.268+00:00",
+            "exit_utc": "2026-04-28T15:00:00.266+00:00",
+            "entry_price": 0.78975,
+            "exit_price": 0.79002,
+            "net_usd": 0.20169429750183504,
+            "gross_chf": 0.27,
+            "conversion_chf_per_usd": 0.79018,
+            "exit_bid": 0.79004,
+            "exit_ask": 0.79018,
+            "path_min_usd": -2.106505962953565,
+            "path_max_usd": 1.566333657747387,
+            "within_drawdown_usd": 2.106505962953565
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-04-28T08:00:01.050+00:00",
+            "exit_utc": "2026-04-28T15:00:01.017+00:00",
+            "entry_price": 0.78979,
+            "exit_price": 0.78999,
+            "net_usd": 0.11310688703839633,
+            "gross_chf": 0.2,
+            "conversion_chf_per_usd": 0.79018,
+            "exit_bid": 0.79004,
+            "exit_ask": 0.79018,
+            "path_min_usd": -2.157254503933012,
+            "path_max_usd": 1.5157756234437603,
+            "within_drawdown_usd": 2.157254503933012
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.4111085499899005,
+        "stress": -0.4997051177599581
+      }
+    },
+    {
+      "trade_date": "2026-05-05",
+      "entry_utc": "2026-05-05T08:00:00.000+00:00",
+      "exit_utc": "2026-05-05T15:00:00.000+00:00",
+      "old_anchor": "2026-03-06",
+      "new_anchor": "2026-05-01",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-03-06T15:59:59.345+00:00",
+        "mid_twice_millionths": 1559180
+      },
+      "new_quote": {
+        "quote_utc": "2026-05-01T14:59:59.625+00:00",
+        "mid_twice_millionths": 1559720
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-05T08:00:00.427+00:00",
+            "exit_utc": "2026-05-05T15:00:00.302+00:00",
+            "entry_price": 0.78413,
+            "exit_price": 0.78326,
+            "net_usd": 0.9707706450130228,
+            "gross_chf": 0.87,
+            "conversion_chf_per_usd": 0.78324,
+            "exit_bid": 0.78297,
+            "exit_ask": 0.78324,
+            "path_min_usd": -0.35677590472061416,
+            "path_max_usd": 1.943067092651757,
+            "within_drawdown_usd": 2.2998429973723713
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-05T08:00:01.103+00:00",
+            "exit_utc": "2026-05-05T15:00:01.101+00:00",
+            "entry_price": 0.78413,
+            "exit_price": 0.78335,
+            "net_usd": 0.8557870547682881,
+            "gross_chf": 0.78,
+            "conversion_chf_per_usd": 0.7833,
+            "exit_bid": 0.78302,
+            "exit_ask": 0.7833,
+            "path_min_usd": -0.35677590472061416,
+            "path_max_usd": 1.943067092651757,
+            "within_drawdown_usd": 2.2998429973723713
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-05T08:00:00.427+00:00",
+            "exit_utc": "2026-05-05T15:00:00.302+00:00",
+            "entry_price": 0.78424,
+            "exit_price": 0.78295,
+            "net_usd": -1.7875727039350164,
+            "gross_chf": -1.29,
+            "conversion_chf_per_usd": 0.78297,
+            "exit_bid": 0.78297,
+            "exit_ask": 0.78324,
+            "path_min_usd": -2.453305982643815,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.453305982643815
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-05T08:00:01.103+00:00",
+            "exit_utc": "2026-05-05T15:00:01.101+00:00",
+            "entry_price": 0.7843,
+            "exit_price": 0.78297,
+            "net_usd": -1.8385517611299838,
+            "gross_chf": -1.33,
+            "conversion_chf_per_usd": 0.78302,
+            "exit_bid": 0.78302,
+            "exit_ask": 0.7833,
+            "path_min_usd": -2.5299901588640523,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.5299901588640523
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.1785390837153269,
+        "stress": -0.2668541185226585
+      }
+    },
+    {
+      "trade_date": "2026-05-12",
+      "entry_utc": "2026-05-12T08:00:00.000+00:00",
+      "exit_utc": "2026-05-12T15:00:00.000+00:00",
+      "old_anchor": "2026-03-13",
+      "new_anchor": "2026-05-08",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-03-13T15:59:59.823+00:00",
+        "mid_twice_millionths": 1579550
+      },
+      "new_quote": {
+        "quote_utc": "2026-05-08T14:59:59.810+00:00",
+        "mid_twice_millionths": 1554690
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-12T08:00:00.375+00:00",
+            "exit_utc": "2026-05-12T15:00:00.268+00:00",
+            "entry_price": 0.78006,
+            "exit_price": 0.78199,
+            "net_usd": -2.6083779048203715,
+            "gross_chf": -1.93,
+            "conversion_chf_per_usd": 0.78189,
+            "exit_bid": 0.78189,
+            "exit_ask": 0.78197,
+            "path_min_usd": -2.863471723203212,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.863471723203212
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-12T08:00:01.141+00:00",
+            "exit_utc": "2026-05-12T15:00:01.372+00:00",
+            "entry_price": 0.78003,
+            "exit_price": 0.782,
+            "net_usd": -2.659568220187241,
+            "gross_chf": -1.97,
+            "conversion_chf_per_usd": 0.78188,
+            "exit_bid": 0.78188,
+            "exit_ask": 0.78195,
+            "path_min_usd": -2.9018304798680465,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.9018304798680465
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-12T08:00:00.375+00:00",
+            "exit_utc": "2026-05-12T15:00:00.268+00:00",
+            "entry_price": 0.78016,
+            "exit_price": 0.78187,
+            "net_usd": 2.0467846592580274,
+            "gross_chf": 1.71,
+            "conversion_chf_per_usd": 0.78197,
+            "exit_bid": 0.78189,
+            "exit_ask": 0.78197,
+            "path_min_usd": -0.4733760738556225,
+            "path_max_usd": 2.3658170753534993,
+            "within_drawdown_usd": 1.5608270692977868
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-12T08:00:01.141+00:00",
+            "exit_utc": "2026-05-12T15:00:01.372+00:00",
+            "entry_price": 0.78019,
+            "exit_price": 0.78183,
+            "net_usd": 1.9573208005626954,
+            "gross_chf": 1.64,
+            "conversion_chf_per_usd": 0.78195,
+            "exit_bid": 0.78188,
+            "exit_ask": 0.78195,
+            "path_min_usd": -0.5118425439158867,
+            "path_max_usd": 2.3274627323633945,
+            "within_drawdown_usd": 1.560885113260095
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.280796622781172,
+        "stress": -0.3511237098122728
+      }
+    },
+    {
+      "trade_date": "2026-05-19",
+      "entry_utc": "2026-05-19T08:00:00.000+00:00",
+      "exit_utc": "2026-05-19T15:00:00.000+00:00",
+      "old_anchor": "2026-03-20",
+      "new_anchor": "2026-05-15",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-03-20T15:59:59.668+00:00",
+        "mid_twice_millionths": 1578090
+      },
+      "new_quote": {
+        "quote_utc": "2026-05-15T14:59:59.400+00:00",
+        "mid_twice_millionths": 1573280
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-19T08:00:00.372+00:00",
+            "exit_utc": "2026-05-19T15:00:00.440+00:00",
+            "entry_price": 0.78589,
+            "exit_price": 0.789,
+            "net_usd": -4.082297941385255,
+            "gross_chf": -3.11,
+            "conversion_chf_per_usd": 0.78888,
+            "exit_bid": 0.78888,
+            "exit_ask": 0.78898,
+            "path_min_usd": -4.927415935255898,
+            "path_max_usd": 0.7897468031993479,
+            "within_drawdown_usd": 5.717162738455246
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-19T08:00:01.043+00:00",
+            "exit_utc": "2026-05-19T15:00:01.025+00:00",
+            "entry_price": 0.78585,
+            "exit_price": 0.78908,
+            "net_usd": -4.234152839922426,
+            "gross_chf": -3.23,
+            "conversion_chf_per_usd": 0.78893,
+            "exit_bid": 0.78893,
+            "exit_ask": 0.78903,
+            "path_min_usd": -4.978076421343262,
+            "path_max_usd": 0.7388017728870548,
+            "within_drawdown_usd": 5.716878194230317
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-19T08:00:00.372+00:00",
+            "exit_utc": "2026-05-19T15:00:00.440+00:00",
+            "entry_price": 0.78599,
+            "exit_price": 0.78886,
+            "net_usd": 3.4976080509011633,
+            "gross_chf": 2.87,
+            "conversion_chf_per_usd": 0.78898,
+            "exit_bid": 0.78888,
+            "exit_ask": 0.78898,
+            "path_min_usd": -1.2991175421613086,
+            "path_max_usd": 4.431587771952486,
+            "within_drawdown_usd": 1.432320039116214
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-19T08:00:01.043+00:00",
+            "exit_utc": "2026-05-19T15:00:01.025+00:00",
+            "entry_price": 0.78602,
+            "exit_price": 0.78888,
+            "net_usd": 3.484703750174264,
+            "gross_chf": 2.86,
+            "conversion_chf_per_usd": 0.78903,
+            "exit_bid": 0.78893,
+            "exit_ask": 0.78903,
+            "path_min_usd": -1.3373302083864065,
+            "path_max_usd": 4.393596737836537,
+            "within_drawdown_usd": 1.4323751879379931
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.2923449452420457,
+        "stress": -0.3747245448740808
+      }
+    },
+    {
+      "trade_date": "2026-05-26",
+      "entry_utc": "2026-05-26T08:00:00.000+00:00",
+      "exit_utc": "2026-05-26T15:00:00.000+00:00",
+      "old_anchor": "2026-03-27",
+      "new_anchor": "2026-05-22",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-03-27T15:59:59.641+00:00",
+        "mid_twice_millionths": 1593990
+      },
+      "new_quote": {
+        "quote_utc": "2026-05-22T14:59:59.801+00:00",
+        "mid_twice_millionths": 1571600
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-26T08:00:00.253+00:00",
+            "exit_utc": "2026-05-26T15:00:00.374+00:00",
+            "entry_price": 0.7848,
+            "exit_price": 0.78529,
+            "net_usd": -0.7640209874813749,
+            "gross_chf": -0.49,
+            "conversion_chf_per_usd": 0.78523,
+            "exit_bid": 0.78523,
+            "exit_ask": 0.78527,
+            "path_min_usd": -1.5398472893866124,
+            "path_max_usd": 0.8421052765838042,
+            "within_drawdown_usd": 2.3819525659704164
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-26T08:00:01.021+00:00",
+            "exit_utc": "2026-05-26T15:00:01.239+00:00",
+            "entry_price": 0.78475,
+            "exit_price": 0.78533,
+            "net_usd": -0.8786370872228518,
+            "gross_chf": -0.58,
+            "conversion_chf_per_usd": 0.78523,
+            "exit_bid": 0.78523,
+            "exit_ask": 0.78528,
+            "path_min_usd": -1.6034767116314583,
+            "path_max_usd": 0.7783322066757649,
+            "within_drawdown_usd": 2.381808918307223
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-05-26T08:00:00.253+00:00",
+            "exit_utc": "2026-05-26T15:00:00.374+00:00",
+            "entry_price": 0.78489,
+            "exit_price": 0.78521,
+            "net_usd": 0.26750315178218953,
+            "gross_chf": 0.32,
+            "conversion_chf_per_usd": 0.78527,
+            "exit_bid": 0.78523,
+            "exit_ask": 0.78527,
+            "path_min_usd": -1.3262850145415581,
+            "path_max_usd": 1.0433717186883662,
+            "within_drawdown_usd": 1.5810536928305543
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-05-26T08:00:01.021+00:00",
+            "exit_utc": "2026-05-26T15:00:01.239+00:00",
+            "entry_price": 0.78493,
+            "exit_price": 0.78518,
+            "net_usd": 0.17835778321108392,
+            "gross_chf": 0.25,
+            "conversion_chf_per_usd": 0.78528,
+            "exit_bid": 0.78523,
+            "exit_ask": 0.78528,
+            "path_min_usd": -1.3773080259196897,
+            "path_max_usd": 0.9924740103576838,
+            "within_drawdown_usd": 1.581138810235912
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.24825891784959273,
+        "stress": -0.35013965200588393
+      }
+    },
+    {
+      "trade_date": "2026-06-02",
+      "entry_utc": "2026-06-02T08:00:00.000+00:00",
+      "exit_utc": "2026-06-02T15:00:00.000+00:00",
+      "old_anchor": "2026-04-03",
+      "new_anchor": "2026-05-29",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-04-03T14:59:56.724+00:00",
+        "mid_twice_millionths": 1597330
+      },
+      "new_quote": {
+        "quote_utc": "2026-05-29T14:59:59.852+00:00",
+        "mid_twice_millionths": 1562740
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-02T08:00:00.320+00:00",
+            "exit_utc": "2026-06-02T15:00:00.282+00:00",
+            "entry_price": 0.78459,
+            "exit_price": 0.78662,
+            "net_usd": -2.7213835198372327,
+            "gross_chf": -2.03,
+            "conversion_chf_per_usd": 0.7864,
+            "exit_bid": 0.7864,
+            "exit_ask": 0.7866,
+            "path_min_usd": -2.9618784558477715,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.9618784558477715
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-02T08:00:01.138+00:00",
+            "exit_utc": "2026-06-02T15:00:01.198+00:00",
+            "entry_price": 0.78456,
+            "exit_price": 0.78667,
+            "net_usd": -2.822703554900066,
+            "gross_chf": -2.11,
+            "conversion_chf_per_usd": 0.78652,
+            "exit_bid": 0.78652,
+            "exit_ask": 0.78662,
+            "path_min_usd": -3.000011948494363,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 3.000011948494363
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-02T08:00:00.320+00:00",
+            "exit_utc": "2026-06-02T15:00:00.282+00:00",
+            "entry_price": 0.7847,
+            "exit_price": 0.78638,
+            "net_usd": 1.995774218154081,
+            "gross_chf": 1.68,
+            "conversion_chf_per_usd": 0.7866,
+            "exit_bid": 0.7864,
+            "exit_ask": 0.7866,
+            "path_min_usd": -0.5097046187580474,
+            "path_max_usd": 2.427459359151976,
+            "within_drawdown_usd": 1.5766719537005645
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-02T08:00:01.138+00:00",
+            "exit_utc": "2026-06-02T15:00:01.198+00:00",
+            "entry_price": 0.78474,
+            "exit_price": 0.78647,
+            "net_usd": 2.0592830083140523,
+            "gross_chf": 1.73,
+            "conversion_chf_per_usd": 0.78662,
+            "exit_bid": 0.78652,
+            "exit_ask": 0.78662,
+            "path_min_usd": -0.5606983592763988,
+            "path_max_usd": 2.3766185797628276,
+            "within_drawdown_usd": 1.5767510186442188
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 1.7711476592021136,
+        "stress": 1.8268074576848086
+      }
+    },
+    {
+      "trade_date": "2026-06-09",
+      "entry_utc": "2026-06-09T08:00:00.000+00:00",
+      "exit_utc": "2026-06-09T15:00:00.000+00:00",
+      "old_anchor": "2026-04-10",
+      "new_anchor": "2026-06-05",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-04-10T14:59:59.904+00:00",
+        "mid_twice_millionths": 1573940
+      },
+      "new_quote": {
+        "quote_utc": "2026-06-05T14:59:56.459+00:00",
+        "mid_twice_millionths": 1586970
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-09T08:00:00.343+00:00",
+            "exit_utc": "2026-06-09T15:00:00.682+00:00",
+            "entry_price": 0.79631,
+            "exit_price": 0.79604,
+            "net_usd": 0.1991874576015678,
+            "gross_chf": 0.27,
+            "conversion_chf_per_usd": 0.79602,
+            "exit_bid": 0.79592,
+            "exit_ask": 0.79602,
+            "path_min_usd": -1.4945716794180361,
+            "path_max_usd": 1.6338080261668133,
+            "within_drawdown_usd": 1.5178513397963425
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-09T08:00:01.063+00:00",
+            "exit_utc": "2026-06-09T15:00:01.446+00:00",
+            "entry_price": 0.79632,
+            "exit_price": 0.7961,
+            "net_usd": 0.13636454996545438,
+            "gross_chf": 0.22,
+            "conversion_chf_per_usd": 0.79605,
+            "exit_bid": 0.79595,
+            "exit_ask": 0.79605,
+            "path_min_usd": -1.4820293490530543,
+            "path_max_usd": 1.6463882249339536,
+            "within_drawdown_usd": 1.517868983306615
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-09T08:00:00.343+00:00",
+            "exit_utc": "2026-06-09T15:00:00.682+00:00",
+            "entry_price": 0.79642,
+            "exit_price": 0.7959,
+            "net_usd": -0.7933319931651422,
+            "gross_chf": -0.52,
+            "conversion_chf_per_usd": 0.79592,
+            "exit_bid": 0.79592,
+            "exit_ask": 0.79602,
+            "path_min_usd": -2.1530343977252713,
+            "path_max_usd": 0.9761694069252668,
+            "within_drawdown_usd": 3.129203804650538
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-09T08:00:01.063+00:00",
+            "exit_utc": "2026-06-09T15:00:01.446+00:00",
+            "entry_price": 0.79649,
+            "exit_price": 0.7959,
+            "net_usd": -0.8812525912431685,
+            "gross_chf": -0.59,
+            "conversion_chf_per_usd": 0.79595,
+            "exit_bid": 0.79595,
+            "exit_ask": 0.79605,
+            "path_min_usd": -2.2411046526257516,
+            "path_max_usd": 0.8883808018862008,
+            "within_drawdown_usd": 3.1294854545119524
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.6988063311873604,
+        "stress": -0.7843366730328234
+      }
+    },
+    {
+      "trade_date": "2026-06-16",
+      "entry_utc": "2026-06-16T08:00:00.000+00:00",
+      "exit_utc": "2026-06-16T15:00:00.000+00:00",
+      "old_anchor": "2026-04-17",
+      "new_anchor": "2026-06-12",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-04-17T14:59:58.297+00:00",
+        "mid_twice_millionths": 1557270
+      },
+      "new_quote": {
+        "quote_utc": "2026-06-12T14:59:59.917+00:00",
+        "mid_twice_millionths": 1594640
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-16T08:00:00.337+00:00",
+            "exit_utc": "2026-06-16T15:00:01.091+00:00",
+            "entry_price": 0.79485,
+            "exit_price": 0.79479,
+            "net_usd": -0.06450646098871372,
+            "gross_chf": 0.06,
+            "conversion_chf_per_usd": 0.79477,
+            "exit_bid": 0.7947,
+            "exit_ask": 0.79477,
+            "path_min_usd": -1.333902301089593,
+            "path_max_usd": 0.8674932309048548,
+            "within_drawdown_usd": 2.201395531994448
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-16T08:00:01.412+00:00",
+            "exit_utc": "2026-06-16T15:00:01.091+00:00",
+            "entry_price": 0.7948,
+            "exit_price": 0.79482,
+            "net_usd": -0.16516672958349063,
+            "gross_chf": -0.02,
+            "conversion_chf_per_usd": 0.7947,
+            "exit_bid": 0.7947,
+            "exit_ask": 0.79477,
+            "path_min_usd": -1.3967392643048346,
+            "path_max_usd": 0.8045249039733013,
+            "within_drawdown_usd": 2.201264168278136
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-16T08:00:00.337+00:00",
+            "exit_utc": "2026-06-16T15:00:01.091+00:00",
+            "entry_price": 0.79497,
+            "exit_price": 0.79468,
+            "net_usd": -0.5049175789606141,
+            "gross_chf": -0.29,
+            "conversion_chf_per_usd": 0.7947,
+            "exit_bid": 0.7947,
+            "exit_ask": 0.79477,
+            "path_min_usd": -1.3868827930174565,
+            "path_max_usd": 0.8024833808763839,
+            "within_drawdown_usd": 2.000244704589126
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-16T08:00:01.412+00:00",
+            "exit_utc": "2026-06-16T15:00:01.091+00:00",
+            "entry_price": 0.79497,
+            "exit_price": 0.79465,
+            "net_usd": -0.54266767333585,
+            "gross_chf": -0.32,
+            "conversion_chf_per_usd": 0.7947,
+            "exit_bid": 0.7947,
+            "exit_ask": 0.79477,
+            "path_min_usd": -1.3868827930174565,
+            "path_max_usd": 0.8024833808763839,
+            "within_drawdown_usd": 2.000244704589126
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.46297366296329023,
+        "stress": -0.5067152025022919
+      }
+    },
+    {
+      "trade_date": "2026-06-23",
+      "entry_utc": "2026-06-23T08:00:00.000+00:00",
+      "exit_utc": "2026-06-23T15:00:00.000+00:00",
+      "old_anchor": "2026-04-24",
+      "new_anchor": "2026-06-19",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-04-24T14:59:59.915+00:00",
+        "mid_twice_millionths": 1573400
+      },
+      "new_quote": {
+        "quote_utc": "2026-06-19T14:59:59.945+00:00",
+        "mid_twice_millionths": 1614760
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-23T08:00:01.052+00:00",
+            "exit_utc": "2026-06-23T15:00:00.379+00:00",
+            "entry_price": 0.80895,
+            "exit_price": 0.80872,
+            "net_usd": 0.14440707308025225,
+            "gross_chf": 0.23,
+            "conversion_chf_per_usd": 0.8087,
+            "exit_bid": 0.80864,
+            "exit_ask": 0.8087,
+            "path_min_usd": -1.9294165268042254,
+            "path_max_usd": 1.606043539638903,
+            "within_drawdown_usd": 3.1758468401127184
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-23T08:00:01.052+00:00",
+            "exit_utc": "2026-06-23T15:00:01.547+00:00",
+            "entry_price": 0.80892,
+            "exit_price": 0.80874,
+            "net_usd": 0.0825822008433392,
+            "gross_chf": 0.18,
+            "conversion_chf_per_usd": 0.80869,
+            "exit_bid": 0.80863,
+            "exit_ask": 0.80869,
+            "path_min_usd": -1.9664389377036233,
+            "path_max_usd": 1.5688936770933943,
+            "within_drawdown_usd": 3.175732724762782
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-23T08:00:01.052+00:00",
+            "exit_utc": "2026-06-23T15:00:00.379+00:00",
+            "entry_price": 0.80907,
+            "exit_price": 0.80862,
+            "net_usd": -0.6964899089829838,
+            "gross_chf": -0.45,
+            "conversion_chf_per_usd": 0.80864,
+            "exit_bid": 0.80864,
+            "exit_ask": 0.8087,
+            "path_min_usd": -2.1214977646228346,
+            "path_max_usd": 1.402467207147176,
+            "within_drawdown_usd": 3.5239649717700106
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-23T08:00:01.052+00:00",
+            "exit_utc": "2026-06-23T15:00:01.547+00:00",
+            "entry_price": 0.8091,
+            "exit_price": 0.80858,
+            "net_usd": -0.7830629583369403,
+            "gross_chf": -0.52,
+            "conversion_chf_per_usd": 0.80863,
+            "exit_bid": 0.80863,
+            "exit_ask": 0.80869,
+            "path_min_usd": -2.1586508477095125,
+            "path_max_usd": 1.3654479941756437,
+            "within_drawdown_usd": 3.524098841885156
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.6164044821198185,
+        "stress": -0.7006205622245327
+      }
+    },
+    {
+      "trade_date": "2026-06-30",
+      "entry_utc": "2026-06-30T08:00:00.000+00:00",
+      "exit_utc": "2026-06-30T15:00:00.000+00:00",
+      "old_anchor": "2026-05-01",
+      "new_anchor": "2026-06-26",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-05-01T14:59:59.625+00:00",
+        "mid_twice_millionths": 1559720
+      },
+      "new_quote": {
+        "quote_utc": "2026-06-26T14:59:59.851+00:00",
+        "mid_twice_millionths": 1613760
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-30T08:00:01.000+00:00",
+            "exit_utc": "2026-06-30T15:00:01.000+00:00",
+            "entry_price": 0.80856,
+            "exit_price": 0.80917,
+            "net_usd": -0.8939613872889526,
+            "gross_chf": -0.61,
+            "conversion_chf_per_usd": 0.80906,
+            "exit_bid": 0.80906,
+            "exit_ask": 0.80915,
+            "path_min_usd": -2.152072434607646,
+            "path_max_usd": 0.13216270381275208,
+            "within_drawdown_usd": 2.284235138420398
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-30T08:00:01.000+00:00",
+            "exit_utc": "2026-06-30T15:00:01.000+00:00",
+            "entry_price": 0.80853,
+            "exit_price": 0.8092,
+            "net_usd": -0.9681215237436037,
+            "gross_chf": -0.67,
+            "conversion_chf_per_usd": 0.80906,
+            "exit_bid": 0.80906,
+            "exit_ask": 0.80915,
+            "path_min_usd": -2.18910444260656,
+            "path_max_usd": 0.09504960783828587,
+            "within_drawdown_usd": 2.2841540504448457
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-06-30T08:00:01.000+00:00",
+            "exit_utc": "2026-06-30T15:00:01.000+00:00",
+            "entry_price": 0.80868,
+            "exit_price": 0.80904,
+            "net_usd": 0.30491132670085885,
+            "gross_chf": 0.36,
+            "conversion_chf_per_usd": 0.80915,
+            "exit_bid": 0.80906,
+            "exit_ask": 0.80915,
+            "path_min_usd": -0.6348780125699016,
+            "path_max_usd": 1.6250616537269957,
+            "within_drawdown_usd": 2.086676655829863
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-06-30T08:00:01.000+00:00",
+            "exit_utc": "2026-06-30T15:00:01.000+00:00",
+            "entry_price": 0.80871,
+            "exit_price": 0.80901,
+            "net_usd": 0.23075943891738238,
+            "gross_chf": 0.3,
+            "conversion_chf_per_usd": 0.80915,
+            "exit_bid": 0.80906,
+            "exit_ask": 0.80915,
+            "path_min_usd": -0.6719938635126441,
+            "path_max_usd": 1.5880323882641916,
+            "within_drawdown_usd": 2.0867568136866206
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 0.19073297298754346,
+        "stress": 0.11658029961633609
+      }
+    },
+    {
+      "trade_date": "2026-07-07",
+      "entry_utc": "2026-07-07T08:00:00.000+00:00",
+      "exit_utc": "2026-07-07T15:00:00.000+00:00",
+      "old_anchor": "2026-05-08",
+      "new_anchor": "2026-07-03",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-05-08T14:59:59.810+00:00",
+        "mid_twice_millionths": 1554690
+      },
+      "new_quote": {
+        "quote_utc": "2026-07-03T15:00:00.000+00:00",
+        "mid_twice_millionths": 1607160
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-07T08:00:01.000+00:00",
+            "exit_utc": "2026-07-07T15:00:01.000+00:00",
+            "entry_price": 0.80597,
+            "exit_price": 0.80621,
+            "net_usd": -0.43772611678306933,
+            "gross_chf": -0.24,
+            "conversion_chf_per_usd": 0.80611,
+            "exit_bid": 0.80611,
+            "exit_ask": 0.80619,
+            "path_min_usd": -1.7753027168324684,
+            "path_max_usd": 0.5180254270957488,
+            "within_drawdown_usd": 1.7753027168324684
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-07T08:00:01.000+00:00",
+            "exit_utc": "2026-07-07T15:00:01.000+00:00",
+            "entry_price": 0.80594,
+            "exit_price": 0.80624,
+            "net_usd": -0.5121576459788366,
+            "gross_chf": -0.3,
+            "conversion_chf_per_usd": 0.80611,
+            "exit_bid": 0.80611,
+            "exit_ask": 0.80619,
+            "path_min_usd": -1.8124686876695701,
+            "path_max_usd": 0.4807787048073102,
+            "within_drawdown_usd": 1.8124686876695701
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-07T08:00:01.000+00:00",
+            "exit_utc": "2026-07-07T15:00:01.000+00:00",
+            "entry_price": 0.80609,
+            "exit_price": 0.80609,
+            "net_usd": -0.14,
+            "gross_chf": 0.0,
+            "conversion_chf_per_usd": 0.80611,
+            "exit_bid": 0.80611,
+            "exit_ask": 0.80619,
+            "path_min_usd": -1.0588551561432917,
+            "path_max_usd": 1.2349876127242099,
+            "within_drawdown_usd": 2.293842768867502
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-07T08:00:01.000+00:00",
+            "exit_utc": "2026-07-07T15:00:01.000+00:00",
+            "entry_price": 0.80612,
+            "exit_price": 0.80606,
+            "net_usd": -0.21443152919576736,
+            "gross_chf": -0.06,
+            "conversion_chf_per_usd": 0.80611,
+            "exit_bid": 0.80611,
+            "exit_ask": 0.80619,
+            "path_min_usd": -1.0961060408518035,
+            "path_max_usd": 1.197825785353285,
+            "within_drawdown_usd": 2.2939318262050885
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.16835486826505425,
+        "stress": -0.24278639746082156
+      }
+    },
+    {
+      "trade_date": "2026-07-14",
+      "entry_utc": "2026-07-14T08:00:00.000+00:00",
+      "exit_utc": "2026-07-14T15:00:00.000+00:00",
+      "old_anchor": "2026-05-15",
+      "new_anchor": "2026-07-10",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-05-15T14:59:59.400+00:00",
+        "mid_twice_millionths": 1573280
+      },
+      "new_quote": {
+        "quote_utc": "2026-07-10T15:00:00.000+00:00",
+        "mid_twice_millionths": 1615780
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-14T08:00:01.000+00:00",
+            "exit_utc": "2026-07-14T15:00:01.000+00:00",
+            "entry_price": 0.8145,
+            "exit_price": 0.80739,
+            "net_usd": 8.666371304358595,
+            "gross_chf": 7.11,
+            "conversion_chf_per_usd": 0.80737,
+            "exit_bid": 0.80728,
+            "exit_ask": 0.80737,
+            "path_min_usd": -0.6186450662739322,
+            "path_max_usd": 9.879592768036506,
+            "within_drawdown_usd": 2.7105733638885443
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-14T08:00:01.000+00:00",
+            "exit_utc": "2026-07-14T15:00:01.000+00:00",
+            "entry_price": 0.81447,
+            "exit_price": 0.80742,
+            "net_usd": 8.59205593470156,
+            "gross_chf": 7.05,
+            "conversion_chf_per_usd": 0.80737,
+            "exit_bid": 0.80728,
+            "exit_ask": 0.80737,
+            "path_min_usd": -0.6554639175257733,
+            "path_max_usd": 9.842391309739341,
+            "within_drawdown_usd": 2.7104735269322324
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-14T08:00:01.000+00:00",
+            "exit_utc": "2026-07-14T15:00:01.000+00:00",
+            "entry_price": 0.81463,
+            "exit_price": 0.80726,
+            "net_usd": -9.26942225745714,
+            "gross_chf": -7.37,
+            "conversion_chf_per_usd": 0.80728,
+            "exit_bid": 0.80728,
+            "exit_ask": 0.80737,
+            "path_min_usd": -10.471142254743892,
+            "path_max_usd": 0.08089413035208068,
+            "within_drawdown_usd": 10.552036385095972
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-14T08:00:01.000+00:00",
+            "exit_utc": "2026-07-14T15:00:01.000+00:00",
+            "entry_price": 0.81466,
+            "exit_price": 0.80723,
+            "net_usd": -9.34374591219899,
+            "gross_chf": -7.43,
+            "conversion_chf_per_usd": 0.80728,
+            "exit_bid": 0.80728,
+            "exit_ask": 0.80737,
+            "path_min_usd": -10.508349249658936,
+            "path_max_usd": 0.044078441960067244,
+            "within_drawdown_usd": 10.552427691619004
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -7.561251442046118,
+        "stress": -7.635574307732272
+      }
+    },
+    {
+      "trade_date": "2026-07-21",
+      "entry_utc": "2026-07-21T08:00:00.000+00:00",
+      "exit_utc": "2026-07-21T15:00:00.000+00:00",
+      "old_anchor": "2026-05-22",
+      "new_anchor": "2026-07-17",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-05-22T14:59:59.801+00:00",
+        "mid_twice_millionths": 1571600
+      },
+      "new_quote": {
+        "quote_utc": "2026-07-17T15:00:00.000+00:00",
+        "mid_twice_millionths": 1615010
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-21T08:00:01.000+00:00",
+            "exit_utc": "2026-07-21T15:00:01.000+00:00",
+            "entry_price": 0.80989,
+            "exit_price": 0.81159,
+            "net_usd": -2.234886013555145,
+            "gross_chf": -1.7,
+            "conversion_chf_per_usd": 0.8115,
+            "exit_bid": 0.8115,
+            "exit_ask": 0.81157,
+            "path_min_usd": -2.9229770465963942,
+            "path_max_usd": 0.786910052648491,
+            "within_drawdown_usd": 3.7098870992448854
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-21T08:00:01.000+00:00",
+            "exit_utc": "2026-07-21T15:00:01.000+00:00",
+            "entry_price": 0.80986,
+            "exit_price": 0.81162,
+            "net_usd": -2.3088231669747383,
+            "gross_chf": -1.76,
+            "conversion_chf_per_usd": 0.8115,
+            "exit_bid": 0.8115,
+            "exit_ask": 0.81157,
+            "path_min_usd": -2.9599192197813022,
+            "path_max_usd": 0.7498336505425514,
+            "within_drawdown_usd": 3.709752870323854
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-21T08:00:01.000+00:00",
+            "exit_utc": "2026-07-21T15:00:01.000+00:00",
+            "entry_price": 0.81001,
+            "exit_price": 0.81148,
+            "net_usd": 1.6713040156733245,
+            "gross_chf": 1.47,
+            "conversion_chf_per_usd": 0.81157,
+            "exit_bid": 0.8115,
+            "exit_ask": 0.81157,
+            "path_min_usd": -1.3142021605319751,
+            "path_max_usd": 2.4087902481068766,
+            "within_drawdown_usd": 1.8520209699753067
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-21T08:00:01.000+00:00",
+            "exit_utc": "2026-07-21T15:00:01.000+00:00",
+            "entry_price": 0.81004,
+            "exit_price": 0.81145,
+            "net_usd": 1.5973732395233928,
+            "gross_chf": 1.41,
+            "conversion_chf_per_usd": 0.81157,
+            "exit_bid": 0.8115,
+            "exit_ask": 0.81157,
+            "path_min_usd": -1.3512822287593007,
+            "path_max_usd": 2.3718512590038783,
+            "within_drawdown_usd": 1.8520932169124849
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 1.2992859176515654,
+        "stress": 1.2253545341426184
+      }
+    },
+    {
+      "trade_date": "2026-07-28",
+      "entry_utc": "2026-07-28T08:00:00.000+00:00",
+      "exit_utc": "2026-07-28T15:00:00.000+00:00",
+      "old_anchor": "2026-05-29",
+      "new_anchor": "2026-07-24",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-05-29T14:59:59.852+00:00",
+        "mid_twice_millionths": 1562740
+      },
+      "new_quote": {
+        "quote_utc": "2026-07-24T15:00:00.000+00:00",
+        "mid_twice_millionths": 1635700
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-28T08:00:03.000+00:00",
+            "exit_utc": "2026-07-28T15:00:01.000+00:00",
+            "entry_price": 0.81938,
+            "exit_price": 0.81888,
+            "net_usd": 0.4706049874215372,
+            "gross_chf": 0.5,
+            "conversion_chf_per_usd": 0.81886,
+            "exit_bid": 0.81876,
+            "exit_ask": 0.81886,
+            "path_min_usd": -1.5782175852570508,
+            "path_max_usd": 0.8739881497770446,
+            "within_drawdown_usd": 1.8289093538698509
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-28T08:00:03.000+00:00",
+            "exit_utc": "2026-07-28T15:00:01.000+00:00",
+            "entry_price": 0.81935,
+            "exit_price": 0.81891,
+            "net_usd": 0.3973323889309528,
+            "gross_chf": 0.44,
+            "conversion_chf_per_usd": 0.81886,
+            "exit_bid": 0.81876,
+            "exit_ask": 0.81886,
+            "path_min_usd": -1.6147824391195185,
+            "path_max_usd": 0.8373379756887179,
+            "within_drawdown_usd": 1.8288468544248684
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-07-28T08:00:03.000+00:00",
+            "exit_utc": "2026-07-28T15:00:01.000+00:00",
+            "entry_price": 0.8195,
+            "exit_price": 0.81874,
+            "net_usd": -1.0682329376129758,
+            "gross_chf": -0.76,
+            "conversion_chf_per_usd": 0.81876,
+            "exit_bid": 0.81876,
+            "exit_ask": 0.81886,
+            "path_min_usd": -1.3862124914475613,
+            "path_max_usd": 1.054320882335019,
+            "within_drawdown_usd": 2.4405333737825803
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-07-28T08:00:03.000+00:00",
+            "exit_utc": "2026-07-28T15:00:01.000+00:00",
+            "entry_price": 0.81953,
+            "exit_price": 0.81871,
+            "net_usd": -1.1415144853192634,
+            "gross_chf": -0.82,
+            "conversion_chf_per_usd": 0.81876,
+            "exit_bid": 0.81876,
+            "exit_ask": 0.81886,
+            "path_min_usd": -1.4228658000195487,
+            "path_max_usd": 1.0177600389982326,
+            "within_drawdown_usd": 2.4406258390177813
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.9216769447525459,
+        "stress": -0.9949576401525762
+      }
+    },
+    {
+      "trade_date": "2026-08-04",
+      "entry_utc": "2026-08-04T08:00:00.000+00:00",
+      "exit_utc": "2026-08-04T15:00:00.000+00:00",
+      "old_anchor": "2026-06-05",
+      "new_anchor": "2026-07-31",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-06-05T14:59:56.459+00:00",
+        "mid_twice_millionths": 1586970
+      },
+      "new_quote": {
+        "quote_utc": "2026-07-31T15:00:00.000+00:00",
+        "mid_twice_millionths": 1625390
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-04T08:00:01.000+00:00",
+            "exit_utc": "2026-08-04T15:00:01.000+00:00",
+            "entry_price": 0.81017,
+            "exit_price": 0.80849,
+            "net_usd": 1.9379991836431776,
+            "gross_chf": 1.68,
+            "conversion_chf_per_usd": 0.80847,
+            "exit_bid": 0.80832,
+            "exit_ask": 0.80847,
+            "path_min_usd": -0.5225318673724997,
+            "path_max_usd": 2.347131261136408,
+            "within_drawdown_usd": 2.1290535212243222
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-04T08:00:01.000+00:00",
+            "exit_utc": "2026-08-04T15:00:01.000+00:00",
+            "entry_price": 0.81014,
+            "exit_price": 0.80852,
+            "net_usd": 1.863784927084493,
+            "gross_chf": 1.62,
+            "conversion_chf_per_usd": 0.80847,
+            "exit_bid": 0.80832,
+            "exit_ask": 0.80847,
+            "path_min_usd": -0.5595510803440319,
+            "path_max_usd": 2.310009899029895,
+            "within_drawdown_usd": 2.128974683936301
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-04T08:00:01.000+00:00",
+            "exit_utc": "2026-08-04T15:00:01.000+00:00",
+            "entry_price": 0.81029,
+            "exit_price": 0.8083,
+            "net_usd": -2.6018962787015045,
+            "gross_chf": -1.99,
+            "conversion_chf_per_usd": 0.80832,
+            "exit_bid": 0.80832,
+            "exit_ask": 0.80847,
+            "path_min_usd": -2.874877734877735,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.874877734877735
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-04T08:00:01.000+00:00",
+            "exit_utc": "2026-08-04T15:00:01.000+00:00",
+            "entry_price": 0.81032,
+            "exit_price": 0.80827,
+            "net_usd": -2.676124307205067,
+            "gross_chf": -2.05,
+            "conversion_chf_per_usd": 0.80832,
+            "exit_bid": 0.80832,
+            "exit_ask": 0.80847,
+            "path_min_usd": -2.912002772002772,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.912002772002772
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -2.1695252822877253,
+        "stress": -2.2437519991774897
+      }
+    },
+    {
+      "trade_date": "2026-08-11",
+      "entry_utc": "2026-08-11T08:00:00.000+00:00",
+      "exit_utc": "2026-08-11T15:00:00.000+00:00",
+      "old_anchor": "2026-06-12",
+      "new_anchor": "2026-08-07",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-06-12T14:59:59.917+00:00",
+        "mid_twice_millionths": 1594640
+      },
+      "new_quote": {
+        "quote_utc": "2026-08-07T15:00:00.000+00:00",
+        "mid_twice_millionths": 1616430
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-11T08:00:01.000+00:00",
+            "exit_utc": "2026-08-11T15:00:01.000+00:00",
+            "entry_price": 0.81068,
+            "exit_price": 0.81042,
+            "net_usd": 0.18082922013820335,
+            "gross_chf": 0.26,
+            "conversion_chf_per_usd": 0.8104,
+            "exit_bid": 0.81029,
+            "exit_ask": 0.8104,
+            "path_min_usd": -1.24908463548085,
+            "path_max_usd": 0.5512556164518838,
+            "within_drawdown_usd": 1.5657000049073657
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-11T08:00:01.000+00:00",
+            "exit_utc": "2026-08-11T15:00:01.000+00:00",
+            "entry_price": 0.81065,
+            "exit_price": 0.81045,
+            "net_usd": 0.10679170779861796,
+            "gross_chf": 0.2,
+            "conversion_chf_per_usd": 0.8104,
+            "exit_bid": 0.81029,
+            "exit_ask": 0.8104,
+            "path_min_usd": -1.2860541233302114,
+            "path_max_usd": 0.5142240655705328,
+            "within_drawdown_usd": 1.565646624965388
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-11T08:00:01.000+00:00",
+            "exit_utc": "2026-08-11T15:00:01.000+00:00",
+            "entry_price": 0.8108,
+            "exit_price": 0.81027,
+            "net_usd": -0.7940868084266127,
+            "gross_chf": -0.53,
+            "conversion_chf_per_usd": 0.81029,
+            "exit_bid": 0.81029,
+            "exit_ask": 0.8104,
+            "path_min_usd": -1.065868773532498,
+            "path_max_usd": 0.6979027786334792,
+            "within_drawdown_usd": 1.7637715521659771
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-11T08:00:01.000+00:00",
+            "exit_utc": "2026-08-11T15:00:01.000+00:00",
+            "entry_price": 0.81083,
+            "exit_price": 0.81024,
+            "net_usd": -0.8681343716447198,
+            "gross_chf": -0.59,
+            "conversion_chf_per_usd": 0.81029,
+            "exit_bid": 0.81029,
+            "exit_ask": 0.8104,
+            "path_min_usd": -1.102903524473798,
+            "path_max_usd": 0.6609364795761198,
+            "within_drawdown_usd": 1.7638400040499178
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.7012376628490111,
+        "stress": -0.7752842688405924
+      }
+    },
+    {
+      "trade_date": "2026-08-18",
+      "entry_utc": "2026-08-18T08:00:00.000+00:00",
+      "exit_utc": "2026-08-18T15:00:00.000+00:00",
+      "old_anchor": "2026-06-19",
+      "new_anchor": "2026-08-14",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-06-19T14:59:59.945+00:00",
+        "mid_twice_millionths": 1614760
+      },
+      "new_quote": {
+        "quote_utc": "2026-08-14T15:00:00.000+00:00",
+        "mid_twice_millionths": 1621900
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-18T08:00:01.000+00:00",
+            "exit_utc": "2026-08-18T15:00:03.000+00:00",
+            "entry_price": 0.81145,
+            "exit_price": 0.81181,
+            "net_usd": -0.583502685655152,
+            "gross_chf": -0.36,
+            "conversion_chf_per_usd": 0.81172,
+            "exit_bid": 0.81172,
+            "exit_ask": 0.81179,
+            "path_min_usd": -2.2430364895278623,
+            "path_max_usd": 0.7357431482349458,
+            "within_drawdown_usd": 2.978779637762808
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-18T08:00:01.000+00:00",
+            "exit_utc": "2026-08-18T15:00:03.000+00:00",
+            "entry_price": 0.81142,
+            "exit_price": 0.81184,
+            "net_usd": -0.6574197999310107,
+            "gross_chf": -0.42,
+            "conversion_chf_per_usd": 0.81172,
+            "exit_bid": 0.81172,
+            "exit_ask": 0.81179,
+            "path_min_usd": -2.279931866537123,
+            "path_max_usd": 0.6987399166193848,
+            "within_drawdown_usd": 2.978671783156508
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-18T08:00:01.000+00:00",
+            "exit_utc": "2026-08-18T15:00:03.000+00:00",
+            "entry_price": 0.81158,
+            "exit_price": 0.8117,
+            "net_usd": 0.0078214809248697,
+            "gross_chf": 0.12,
+            "conversion_chf_per_usd": 0.81179,
+            "exit_bid": 0.81172,
+            "exit_ask": 0.81179,
+            "path_min_usd": -1.2748777539288976,
+            "path_max_usd": 1.741548526735206,
+            "within_drawdown_usd": 1.9924556235571016
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-18T08:00:01.000+00:00",
+            "exit_utc": "2026-08-18T15:00:03.000+00:00",
+            "entry_price": 0.81161,
+            "exit_price": 0.81167,
+            "net_usd": -0.06608925953756516,
+            "gross_chf": 0.06,
+            "conversion_chf_per_usd": 0.81179,
+            "exit_bid": 0.81172,
+            "exit_ask": 0.81179,
+            "path_min_usd": -1.3118846372091877,
+            "path_max_usd": 1.704655418367849,
+            "within_drawdown_usd": 1.9925315474637098
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.04849510636846569,
+        "stress": -0.12240645386075044
+      }
+    },
+    {
+      "trade_date": "2026-08-25",
+      "entry_utc": "2026-08-25T08:00:00.000+00:00",
+      "exit_utc": "2026-08-25T15:00:00.000+00:00",
+      "old_anchor": "2026-06-26",
+      "new_anchor": "2026-08-21",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-06-26T14:59:59.851+00:00",
+        "mid_twice_millionths": 1613760
+      },
+      "new_quote": {
+        "quote_utc": "2026-08-21T15:00:00.000+00:00",
+        "mid_twice_millionths": 1600100
+      },
+      "direction": -1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-25T08:00:01.000+00:00",
+            "exit_utc": "2026-08-25T15:00:01.000+00:00",
+            "entry_price": 0.80405,
+            "exit_price": 0.80243,
+            "net_usd": 1.8789180094963922,
+            "gross_chf": 1.62,
+            "conversion_chf_per_usd": 0.80241,
+            "exit_bid": 0.80231,
+            "exit_ask": 0.80241,
+            "path_min_usd": -0.4135637901019647,
+            "path_max_usd": 2.766251559147832,
+            "within_drawdown_usd": 1.3991019402947606
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-25T08:00:01.000+00:00",
+            "exit_utc": "2026-08-25T15:00:01.000+00:00",
+            "entry_price": 0.80402,
+            "exit_price": 0.80246,
+            "net_usd": 1.8041432684039331,
+            "gross_chf": 1.56,
+            "conversion_chf_per_usd": 0.80241,
+            "exit_bid": 0.80231,
+            "exit_ask": 0.80241,
+            "path_min_usd": -0.45086794329768715,
+            "path_max_usd": 2.7288320111759714,
+            "within_drawdown_usd": 1.399049738244877
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-08-25T08:00:01.000+00:00",
+            "exit_utc": "2026-08-25T15:00:01.000+00:00",
+            "entry_price": 0.80417,
+            "exit_price": 0.80229,
+            "net_usd": -2.4832339120788722,
+            "gross_chf": -1.88,
+            "conversion_chf_per_usd": 0.80231,
+            "exit_bid": 0.80231,
+            "exit_ask": 0.80241,
+            "path_min_usd": -3.2960301382166555,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 3.2960301382166555
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-08-25T08:00:01.000+00:00",
+            "exit_utc": "2026-08-25T15:00:01.000+00:00",
+            "entry_price": 0.8042,
+            "exit_price": 0.80226,
+            "net_usd": -2.558017973102666,
+            "gross_chf": -1.94,
+            "conversion_chf_per_usd": 0.80231,
+            "exit_bid": 0.80231,
+            "exit_ask": 0.80241,
+            "path_min_usd": -3.3334534204879995,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 3.3334534204879995
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -2.2755123920038596,
+        "stress": -2.3502960092213994
+      }
+    },
+    {
+      "trade_date": "2026-09-01",
+      "entry_utc": "2026-09-01T08:00:00.000+00:00",
+      "exit_utc": "2026-09-01T15:00:00.000+00:00",
+      "old_anchor": "2026-07-03",
+      "new_anchor": "2026-08-28",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-07-03T15:00:00.000+00:00",
+        "mid_twice_millionths": 1607160
+      },
+      "new_quote": {
+        "quote_utc": "2026-08-28T15:00:00.000+00:00",
+        "mid_twice_millionths": 1609520
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-01T08:00:01.000+00:00",
+            "exit_utc": "2026-09-01T15:00:01.000+00:00",
+            "entry_price": 0.80937,
+            "exit_price": 0.80985,
+            "net_usd": -0.7327755480086446,
+            "gross_chf": -0.48,
+            "conversion_chf_per_usd": 0.80975,
+            "exit_bid": 0.80975,
+            "exit_ask": 0.80983,
+            "path_min_usd": -2.08854845472708,
+            "path_max_usd": 0.033003966733808676,
+            "within_drawdown_usd": 2.1215524214608887
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-01T08:00:01.000+00:00",
+            "exit_utc": "2026-09-01T15:00:01.000+00:00",
+            "entry_price": 0.80934,
+            "exit_price": 0.80988,
+            "net_usd": -0.8068724915097253,
+            "gross_chf": -0.54,
+            "conversion_chf_per_usd": 0.80975,
+            "exit_bid": 0.80975,
+            "exit_ask": 0.80983,
+            "path_min_usd": -2.1255462101965814,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 2.1255462101965814
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-01T08:00:01.000+00:00",
+            "exit_utc": "2026-09-01T15:00:01.000+00:00",
+            "entry_price": 0.80948,
+            "exit_price": 0.80973,
+            "net_usd": 0.16870676561747522,
+            "gross_chf": 0.25,
+            "conversion_chf_per_usd": 0.80983,
+            "exit_bid": 0.80975,
+            "exit_ask": 0.80983,
+            "path_min_usd": -0.5478353828091207,
+            "path_max_usd": 1.561749842773112,
+            "within_drawdown_usd": 2.0106854976549133
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-01T08:00:01.000+00:00",
+            "exit_utc": "2026-09-01T15:00:01.000+00:00",
+            "entry_price": 0.80951,
+            "exit_price": 0.8097,
+            "net_usd": 0.09461714186928119,
+            "gross_chf": 0.19,
+            "conversion_chf_per_usd": 0.80983,
+            "exit_bid": 0.80975,
+            "exit_ask": 0.80983,
+            "path_min_usd": -0.5849113267008589,
+            "path_max_usd": 1.524755280973697,
+            "within_drawdown_usd": 2.0107632144413143
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 0.08285130717689237,
+        "stress": 0.008760986309375812
+      }
+    },
+    {
+      "trade_date": "2026-09-08",
+      "entry_utc": "2026-09-08T08:00:00.000+00:00",
+      "exit_utc": "2026-09-08T15:00:00.000+00:00",
+      "old_anchor": "2026-07-10",
+      "new_anchor": "2026-09-04",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-07-10T15:00:00.000+00:00",
+        "mid_twice_millionths": 1615780
+      },
+      "new_quote": {
+        "quote_utc": "2026-09-04T15:00:00.000+00:00",
+        "mid_twice_millionths": 1620620
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-08T08:00:01.000+00:00",
+            "exit_utc": "2026-09-08T15:00:01.000+00:00",
+            "entry_price": 0.81007,
+            "exit_price": 0.80939,
+            "net_usd": 0.7001596303297627,
+            "gross_chf": 0.68,
+            "conversion_chf_per_usd": 0.80937,
+            "exit_bid": 0.8093,
+            "exit_ask": 0.80937,
+            "path_min_usd": -2.6645683603852124,
+            "path_max_usd": 1.1083622969866265,
+            "within_drawdown_usd": 2.6850740768580375
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-08T08:00:01.000+00:00",
+            "exit_utc": "2026-09-08T15:00:01.000+00:00",
+            "entry_price": 0.81004,
+            "exit_price": 0.80942,
+            "net_usd": 0.6260278982418424,
+            "gross_chf": 0.62,
+            "conversion_chf_per_usd": 0.80937,
+            "exit_bid": 0.8093,
+            "exit_ask": 0.80937,
+            "path_min_usd": -2.701513263220118,
+            "path_max_usd": 1.071282228759301,
+            "within_drawdown_usd": 2.701513263220118
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-08T08:00:01.000+00:00",
+            "exit_utc": "2026-09-08T15:00:01.000+00:00",
+            "entry_price": 0.81019,
+            "exit_price": 0.80928,
+            "net_usd": -1.2644285184727542,
+            "gross_chf": -0.91,
+            "conversion_chf_per_usd": 0.8093,
+            "exit_bid": 0.8093,
+            "exit_ask": 0.80937,
+            "path_min_usd": -1.6480905348776842,
+            "path_max_usd": 2.125758721323991,
+            "within_drawdown_usd": 3.773849256201675
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-08T08:00:01.000+00:00",
+            "exit_utc": "2026-09-08T15:00:01.000+00:00",
+            "entry_price": 0.81022,
+            "exit_price": 0.80925,
+            "net_usd": -1.3385666625478807,
+            "gross_chf": -0.97,
+            "conversion_chf_per_usd": 0.8093,
+            "exit_bid": 0.8093,
+            "exit_ask": 0.80937,
+            "path_min_usd": -1.685174728358283,
+            "path_max_usd": 2.0888170030415347,
+            "within_drawdown_usd": 3.7739917313998177
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -1.0773248852534667,
+        "stress": -1.1514624186631452
+      }
+    },
+    {
+      "trade_date": "2026-09-15",
+      "entry_utc": "2026-09-15T08:00:00.000+00:00",
+      "exit_utc": "2026-09-15T15:00:00.000+00:00",
+      "old_anchor": "2026-07-17",
+      "new_anchor": "2026-09-11",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-07-17T15:00:00.000+00:00",
+        "mid_twice_millionths": 1615010
+      },
+      "new_quote": {
+        "quote_utc": "2026-09-11T15:00:00.000+00:00",
+        "mid_twice_millionths": 1628400
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-15T08:00:01.000+00:00",
+            "exit_utc": "2026-09-15T15:00:01.000+00:00",
+            "entry_price": 0.81738,
+            "exit_price": 0.81843,
+            "net_usd": -1.4231009494947027,
+            "gross_chf": -1.05,
+            "conversion_chf_per_usd": 0.81833,
+            "exit_bid": 0.81833,
+            "exit_ask": 0.81841,
+            "path_min_usd": -2.191382240890886,
+            "path_max_usd": 0.6436031050273037,
+            "within_drawdown_usd": 2.8349853459181897
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-15T08:00:01.000+00:00",
+            "exit_utc": "2026-09-15T15:00:01.000+00:00",
+            "entry_price": 0.81735,
+            "exit_price": 0.81846,
+            "net_usd": -1.4964210037515429,
+            "gross_chf": -1.11,
+            "conversion_chf_per_usd": 0.81833,
+            "exit_bid": 0.81833,
+            "exit_ask": 0.81841,
+            "path_min_usd": -2.2280140666210806,
+            "path_max_usd": 0.6068717094791488,
+            "within_drawdown_usd": 2.8348857761002293
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-15T08:00:01.000+00:00",
+            "exit_utc": "2026-09-15T15:00:01.000+00:00",
+            "entry_price": 0.81749,
+            "exit_price": 0.81831,
+            "net_usd": 0.8619427915103676,
+            "gross_chf": 0.82,
+            "conversion_chf_per_usd": 0.81841,
+            "exit_bid": 0.81833,
+            "exit_ask": 0.81841,
+            "path_min_usd": -1.1685924202534745,
+            "path_max_usd": 1.6669935534284042,
+            "within_drawdown_usd": 1.4320745936774486
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-15T08:00:01.000+00:00",
+            "exit_utc": "2026-09-15T15:00:01.000+00:00",
+            "entry_price": 0.81752,
+            "exit_price": 0.81828,
+            "net_usd": 0.7886299043266822,
+            "gross_chf": 0.76,
+            "conversion_chf_per_usd": 0.81841,
+            "exit_bid": 0.81833,
+            "exit_ask": 0.81841,
+            "path_min_usd": -1.205327863833956,
+            "path_max_usd": 1.6303653057237741,
+            "within_drawdown_usd": 1.4321298396739324
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 0.6443195780813132,
+        "stress": 0.5710060083192322
+      }
+    },
+    {
+      "trade_date": "2026-09-22",
+      "entry_utc": "2026-09-22T08:00:00.000+00:00",
+      "exit_utc": "2026-09-22T15:00:00.000+00:00",
+      "old_anchor": "2026-07-24",
+      "new_anchor": "2026-09-18",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-07-24T15:00:00.000+00:00",
+        "mid_twice_millionths": 1635700
+      },
+      "new_quote": {
+        "quote_utc": "2026-09-18T15:00:00.000+00:00",
+        "mid_twice_millionths": 1650220
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-22T08:00:01.000+00:00",
+            "exit_utc": "2026-09-22T15:00:01.000+00:00",
+            "entry_price": 0.82084,
+            "exit_price": 0.82021,
+            "net_usd": 0.6281147051292993,
+            "gross_chf": 0.63,
+            "conversion_chf_per_usd": 0.82019,
+            "exit_bid": 0.82012,
+            "exit_ask": 0.82019,
+            "path_min_usd": -2.194886130126576,
+            "path_max_usd": 2.865938561548425,
+            "within_drawdown_usd": 2.7863793516227235
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-22T08:00:01.000+00:00",
+            "exit_utc": "2026-09-22T15:00:01.000+00:00",
+            "entry_price": 0.82081,
+            "exit_price": 0.82024,
+            "net_usd": 0.5549609236884137,
+            "gross_chf": 0.57,
+            "conversion_chf_per_usd": 0.82019,
+            "exit_bid": 0.82012,
+            "exit_ask": 0.82019,
+            "path_min_usd": -2.2313633987087047,
+            "path_max_usd": 2.8292807742124686,
+            "within_drawdown_usd": 2.7862819591300445
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-22T08:00:01.000+00:00",
+            "exit_utc": "2026-09-22T15:00:01.000+00:00",
+            "entry_price": 0.82096,
+            "exit_price": 0.8201,
+            "net_usd": -1.188627030190704,
+            "gross_chf": -0.86,
+            "conversion_chf_per_usd": 0.82012,
+            "exit_bid": 0.82012,
+            "exit_ask": 0.82019,
+            "path_min_usd": -3.3783815424472388,
+            "path_max_usd": 1.6836638622769051,
+            "within_drawdown_usd": 5.062045404724143
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-22T08:00:01.000+00:00",
+            "exit_utc": "2026-09-22T15:00:01.000+00:00",
+            "entry_price": 0.82099,
+            "exit_price": 0.82007,
+            "net_usd": -1.2617870555528459,
+            "gross_chf": -0.92,
+            "conversion_chf_per_usd": 0.82012,
+            "exit_bid": 0.82012,
+            "exit_ask": 0.82019,
+            "path_min_usd": -3.4150424655692833,
+            "path_max_usd": 1.647190585031367,
+            "within_drawdown_usd": 5.06223305060065
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -1.0156040077792752,
+        "stress": -1.0887634384822498
+      }
+    },
+    {
+      "trade_date": "2026-09-29",
+      "entry_utc": "2026-09-29T08:00:00.000+00:00",
+      "exit_utc": "2026-09-29T15:00:00.000+00:00",
+      "old_anchor": "2026-07-31",
+      "new_anchor": "2026-09-25",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-07-31T15:00:00.000+00:00",
+        "mid_twice_millionths": 1625390
+      },
+      "new_quote": {
+        "quote_utc": "2026-09-25T15:00:00.000+00:00",
+        "mid_twice_millionths": 1657790
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-29T08:00:01.000+00:00",
+            "exit_utc": "2026-09-29T15:00:01.000+00:00",
+            "entry_price": 0.83343,
+            "exit_price": 0.83414,
+            "net_usd": -0.9913291526277294,
+            "gross_chf": -0.71,
+            "conversion_chf_per_usd": 0.83399,
+            "exit_bid": 0.83399,
+            "exit_ask": 0.83412,
+            "path_min_usd": -2.0323968763474345,
+            "path_max_usd": 0.6525357541698188,
+            "within_drawdown_usd": 2.6008162606229255
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-29T08:00:01.000+00:00",
+            "exit_utc": "2026-09-29T15:00:01.000+00:00",
+            "entry_price": 0.8334,
+            "exit_price": 0.83417,
+            "net_usd": -1.0632724613004951,
+            "gross_chf": -0.77,
+            "conversion_chf_per_usd": 0.83399,
+            "exit_bid": 0.83399,
+            "exit_ask": 0.83412,
+            "path_min_usd": -2.068328462607196,
+            "path_max_usd": 0.6165114017075543,
+            "within_drawdown_usd": 2.600726522258509
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-09-29T08:00:01.000+00:00",
+            "exit_utc": "2026-09-29T15:00:01.000+00:00",
+            "entry_price": 0.83353,
+            "exit_price": 0.83397,
+            "net_usd": 0.3875020380760562,
+            "gross_chf": 0.44,
+            "conversion_chf_per_usd": 0.83412,
+            "exit_bid": 0.83399,
+            "exit_ask": 0.83412,
+            "path_min_usd": -1.1367575357271527,
+            "path_max_usd": 1.548622754491018,
+            "within_drawdown_usd": 2.6853802902181707
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-09-29T08:00:01.000+00:00",
+            "exit_utc": "2026-09-29T15:00:01.000+00:00",
+            "entry_price": 0.83356,
+            "exit_price": 0.83394,
+            "net_usd": 0.31556994197477584,
+            "gross_chf": 0.38,
+            "conversion_chf_per_usd": 0.83412,
+            "exit_bid": 0.83399,
+            "exit_ask": 0.83412,
+            "path_min_usd": -1.1727849165365676,
+            "path_max_usd": 1.5126946107784431,
+            "within_drawdown_usd": 2.6854795273150107
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 0.2561847818185528,
+        "stress": 0.18425161785332145
+      }
+    },
+    {
+      "trade_date": "2026-10-06",
+      "entry_utc": "2026-10-06T08:00:00.000+00:00",
+      "exit_utc": "2026-10-06T15:00:00.000+00:00",
+      "old_anchor": "2026-08-07",
+      "new_anchor": "2026-10-02",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-08-07T15:00:00.000+00:00",
+        "mid_twice_millionths": 1616430
+      },
+      "new_quote": {
+        "quote_utc": "2026-10-02T15:00:00.000+00:00",
+        "mid_twice_millionths": 1656060
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-06T08:00:01.000+00:00",
+            "exit_utc": "2026-10-06T15:00:01.000+00:00",
+            "entry_price": 0.83197,
+            "exit_price": 0.83236,
+            "net_usd": -0.6086091919495344,
+            "gross_chf": -0.39,
+            "conversion_chf_per_usd": 0.83225,
+            "exit_bid": 0.83225,
+            "exit_ask": 0.83234,
+            "path_min_usd": -1.0167504984266533,
+            "path_max_usd": 2.414678556365608,
+            "within_drawdown_usd": 3.1793632107468097
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-06T08:00:01.000+00:00",
+            "exit_utc": "2026-10-06T15:00:01.000+00:00",
+            "entry_price": 0.83194,
+            "exit_price": 0.83239,
+            "net_usd": -0.6807029137879242,
+            "gross_chf": -0.45,
+            "conversion_chf_per_usd": 0.83225,
+            "exit_bid": 0.83225,
+            "exit_ask": 0.83234,
+            "path_min_usd": -1.0527813408277487,
+            "path_max_usd": 2.378527444718925,
+            "within_drawdown_usd": 3.1792515983913496
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-06T08:00:01.000+00:00",
+            "exit_utc": "2026-10-06T15:00:01.000+00:00",
+            "entry_price": 0.8321,
+            "exit_price": 0.83223,
+            "net_usd": 0.01618617391931182,
+            "gross_chf": 0.13,
+            "conversion_chf_per_usd": 0.83234,
+            "exit_bid": 0.83225,
+            "exit_ask": 0.83234,
+            "path_min_usd": -2.9359218106004,
+            "path_max_usd": 0.4844895998462795,
+            "within_drawdown_usd": 3.42041141044668
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-06T08:00:01.000+00:00",
+            "exit_utc": "2026-10-06T15:00:01.000+00:00",
+            "entry_price": 0.83213,
+            "exit_price": 0.8322,
+            "net_usd": -0.05589975250498594,
+            "gross_chf": 0.07,
+            "conversion_chf_per_usd": 0.83234,
+            "exit_bid": 0.83225,
+            "exit_ask": 0.83234,
+            "path_min_usd": -2.972075971944371,
+            "path_max_usd": 0.4484613537013018,
+            "within_drawdown_usd": 3.4205373256456726
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.043318146639625923,
+        "stress": -0.1154048154843134
+      }
+    },
+    {
+      "trade_date": "2026-10-13",
+      "entry_utc": "2026-10-13T08:00:00.000+00:00",
+      "exit_utc": "2026-10-13T15:00:00.000+00:00",
+      "old_anchor": "2026-08-14",
+      "new_anchor": "2026-10-09",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-08-14T15:00:00.000+00:00",
+        "mid_twice_millionths": 1621900
+      },
+      "new_quote": {
+        "quote_utc": "2026-10-09T15:00:00.000+00:00",
+        "mid_twice_millionths": 1662860
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-13T08:00:01.000+00:00",
+            "exit_utc": "2026-10-13T15:00:02.000+00:00",
+            "entry_price": 0.83291,
+            "exit_price": 0.83314,
+            "net_usd": -0.416103815034453,
+            "gross_chf": -0.23,
+            "conversion_chf_per_usd": 0.83302,
+            "exit_bid": 0.83302,
+            "exit_ask": 0.83312,
+            "path_min_usd": -0.8359610261825338,
+            "path_max_usd": 1.7123641699844834,
+            "within_drawdown_usd": 2.1884582763342615
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-13T08:00:01.000+00:00",
+            "exit_utc": "2026-10-13T15:00:02.000+00:00",
+            "entry_price": 0.83288,
+            "exit_price": 0.83317,
+            "net_usd": -0.4881308972173537,
+            "gross_chf": -0.29,
+            "conversion_chf_per_usd": 0.83302,
+            "exit_bid": 0.83302,
+            "exit_ask": 0.83312,
+            "path_min_usd": -0.8719590102954234,
+            "path_max_usd": 1.6762791536860844,
+            "within_drawdown_usd": 2.188383342859053
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-13T08:00:01.000+00:00",
+            "exit_utc": "2026-10-13T15:00:02.000+00:00",
+            "entry_price": 0.83302,
+            "exit_price": 0.833,
+            "net_usd": -0.16400902739430026,
+            "gross_chf": -0.02,
+            "conversion_chf_per_usd": 0.83302,
+            "exit_bid": 0.83302,
+            "exit_ask": 0.83312,
+            "path_min_usd": -2.221102864223075,
+            "path_max_usd": 0.3399155348658636,
+            "within_drawdown_usd": 2.5610183990889386
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-13T08:00:01.000+00:00",
+            "exit_utc": "2026-10-13T15:00:02.000+00:00",
+            "entry_price": 0.83305,
+            "exit_price": 0.83297,
+            "net_usd": -0.23603610957720106,
+            "gross_chf": -0.08,
+            "conversion_chf_per_usd": 0.83302,
+            "exit_bid": 0.83302,
+            "exit_ask": 0.83312,
+            "path_min_usd": -2.2571913531980417,
+            "path_max_usd": 0.30392186975092383,
+            "within_drawdown_usd": 2.5611132229489657
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -0.1880180547886005,
+        "stress": -0.2600451369715013
+      }
+    },
+    {
+      "trade_date": "2026-10-20",
+      "entry_utc": "2026-10-20T08:00:00.000+00:00",
+      "exit_utc": "2026-10-20T15:00:00.000+00:00",
+      "old_anchor": "2026-08-21",
+      "new_anchor": "2026-10-16",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-08-21T15:00:00.000+00:00",
+        "mid_twice_millionths": 1600100
+      },
+      "new_quote": {
+        "quote_utc": "2026-10-16T15:00:00.000+00:00",
+        "mid_twice_millionths": 1644940
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-20T08:00:01.000+00:00",
+            "exit_utc": "2026-10-20T15:00:01.000+00:00",
+            "entry_price": 0.82561,
+            "exit_price": 0.82383,
+            "net_usd": 2.0206923926633564,
+            "gross_chf": 1.78,
+            "conversion_chf_per_usd": 0.82381,
+            "exit_bid": 0.82371,
+            "exit_ask": 0.82381,
+            "path_min_usd": -0.2853470767069197,
+            "path_max_usd": 3.885294904536057,
+            "within_drawdown_usd": 1.9984482894912725
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-20T08:00:01.000+00:00",
+            "exit_utc": "2026-10-20T15:00:01.000+00:00",
+            "entry_price": 0.82558,
+            "exit_price": 0.82386,
+            "net_usd": 1.9478600648207713,
+            "gross_chf": 1.72,
+            "conversion_chf_per_usd": 0.82381,
+            "exit_bid": 0.82371,
+            "exit_ask": 0.82381,
+            "path_min_usd": -0.3216838458836497,
+            "path_max_usd": 3.8488118691475126,
+            "within_drawdown_usd": 1.9983756723370654
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-20T08:00:01.000+00:00",
+            "exit_utc": "2026-10-20T15:00:01.000+00:00",
+            "entry_price": 0.82575,
+            "exit_price": 0.82369,
+            "net_usd": -2.640880164135436,
+            "gross_chf": -2.06,
+            "conversion_chf_per_usd": 0.82371,
+            "exit_bid": 0.82371,
+            "exit_ask": 0.82381,
+            "path_min_usd": -4.43325484663472,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 4.43325484663472
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-20T08:00:01.000+00:00",
+            "exit_utc": "2026-10-20T15:00:01.000+00:00",
+            "entry_price": 0.82578,
+            "exit_price": 0.82366,
+            "net_usd": -2.7137213339646236,
+            "gross_chf": -2.12,
+            "conversion_chf_per_usd": 0.82371,
+            "exit_bid": 0.82371,
+            "exit_ask": 0.82381,
+            "path_min_usd": -4.469741431733599,
+            "path_max_usd": 0.0,
+            "within_drawdown_usd": 4.469741431733599
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": -2.1969208730117415,
+        "stress": -2.269761200746967
+      }
+    },
+    {
+      "trade_date": "2026-10-27",
+      "entry_utc": "2026-10-27T09:00:00.000+00:00",
+      "exit_utc": "2026-10-27T16:00:00.000+00:00",
+      "old_anchor": "2026-08-28",
+      "new_anchor": "2026-10-23",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true,
+      "old_quote": {
+        "quote_utc": "2026-08-28T15:00:00.000+00:00",
+        "mid_twice_millionths": 1609520
+      },
+      "new_quote": {
+        "quote_utc": "2026-10-23T15:00:00.000+00:00",
+        "mid_twice_millionths": 1647730
+      },
+      "direction": 1,
+      "executions": {
+        "-1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-27T09:00:01.000+00:00",
+            "exit_utc": "2026-10-27T16:00:01.000+00:00",
+            "entry_price": 0.82823,
+            "exit_price": 0.82878,
+            "net_usd": -0.8036981259578371,
+            "gross_chf": -0.55,
+            "conversion_chf_per_usd": 0.82869,
+            "exit_bid": 0.82869,
+            "exit_ask": 0.82876,
+            "path_min_usd": -1.4544566108726062,
+            "path_max_usd": 0.053220379919572014,
+            "within_drawdown_usd": 1.5076769907921783
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-27T09:00:01.000+00:00",
+            "exit_utc": "2026-10-27T16:00:01.000+00:00",
+            "entry_price": 0.8282,
+            "exit_price": 0.82881,
+            "net_usd": -0.8761015578805101,
+            "gross_chf": -0.61,
+            "conversion_chf_per_usd": 0.82869,
+            "exit_bid": 0.82869,
+            "exit_ask": 0.82876,
+            "path_min_usd": -1.4906343157590083,
+            "path_max_usd": 0.01699155868465227,
+            "within_drawdown_usd": 1.5076258744436606
+          }
+        },
+        "0": {
+          "base": {
+            "status": "cash",
+            "net_usd": 0.0
+          },
+          "stress": {
+            "status": "cash",
+            "net_usd": 0.0
+          }
+        },
+        "1": {
+          "base": {
+            "status": "complete",
+            "entry_utc": "2026-10-27T09:00:01.000+00:00",
+            "exit_utc": "2026-10-27T16:00:01.000+00:00",
+            "entry_price": 0.82833,
+            "exit_price": 0.82867,
+            "net_usd": 0.27025146001254885,
+            "gross_chf": 0.34,
+            "conversion_chf_per_usd": 0.82876,
+            "exit_bid": 0.82869,
+            "exit_ask": 0.82876,
+            "path_min_usd": -0.5868814918595101,
+            "path_max_usd": 0.9573109851682141,
+            "within_drawdown_usd": 1.4354548170624235
+          },
+          "stress": {
+            "status": "complete",
+            "entry_utc": "2026-10-27T09:00:01.000+00:00",
+            "exit_utc": "2026-10-27T16:00:01.000+00:00",
+            "entry_price": 0.82836,
+            "exit_price": 0.82864,
+            "net_usd": 0.19785414353974612,
+            "gross_chf": 0.28,
+            "conversion_chf_per_usd": 0.82876,
+            "exit_bid": 0.82869,
+            "exit_ask": 0.82876,
+            "path_min_usd": -0.6231151263346055,
+            "path_max_usd": 0.9211358977450862,
+            "within_drawdown_usd": 1.4355094259136751
+          }
+        }
+      },
+      "matched_control_mean_usd": {
+        "base": 0.16797054706298828,
+        "stress": 0.09557264816638837
+      }
+    }
+  ],
+  "holdout_opened": false,
+  "reproduce": "python -B \"C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\work\\replay_m01_usdchf.py\""
+}

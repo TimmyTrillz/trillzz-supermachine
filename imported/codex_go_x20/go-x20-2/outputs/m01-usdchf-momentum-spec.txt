@@ -1,0 +1,48 @@
+M01 USD/CHF eight-week sign, Tuesday intraday development replay
+Frozen 26 November 2026 before calculating FX returns.
+
+Scope: the 35 verified Tuesday dates only. March–May (13) and June–October
+(22) 2026 are both development. January/February can only supply anchor
+quotes. Use the latest bid/ask midpoint at or before 16:00 London on the
+prior Friday and on the Friday eight calendar weeks before it. Buy USD/CHF
+if the difference is positive, sell if negative, or remain in cash on an
+exact midpoint tie. Enter Tuesday 09:00 and exit 16:00 London. No other filters,
+stops, parameter trials, overnight exposure or held positions between weeks.
+
+Size: one position of 1,000 USD base units, at the research $1,000 gross
+notional ceiling. This screen has no intraday stop or per-position claim.
+Base uses first recorded quote after 250 ms plus 0.2 pip adverse per order.
+Stress uses first quote after 1,000 ms plus 0.5 pip adverse per order. Both
+charge a modeled $0.14 round trip. Fills must fall within five seconds of
+scheduled order times. Reject preflight if any expected window has a quote
+gap over 15 minutes or either Friday anchor is more than five seconds old.
+
+Trade through actual bid/ask. Profit in CHF is converted to USD at the USD/CHF
+ask when positive and bid when negative, from the same quote used for marking
+or the exit order. Apply adverse slippage to entry and exit, with the full
+USD fee reserved from entry. Mark the path using the executable close-out side
+at every recorded tick, with the realized adverse exit as the last mark.
+Measure drawdown within each block and across the continuous pooled ledger.
+
+Matched controls: on the same Tuesday quote windows and at the same sizing,
+shift the original sequence of long, short and cash signals circularly within
+each development block. Evaluate every unique nonidentity rotation. This
+preserves counts, clustering under circular order, time in market and direction
+mix. Use the mean return of those rotations on each date as the matched
+benchmark, and report the candidate minus that benchmark by block and pooled.
+This is a dependent timing-placebo comparison, not an IID significance test.
+Require at least four distinct nonidentity controls per block.
+
+Report base and stress P&L, count, tick drawdown, uplift and the stressed best
+week with pooled and block totals excluding it. Quantify uncertainty with an
+eight-week circular block bootstrap of the chronologically ordered weekly P&L
+and paired difference arrays, separately per cohort and pooled, 20,000 draws
+and seed 261126. Interpret wide intervals as limited evidence because 35
+overlapping signal windows are a small development sample.
+
+Promotion gate: at least 12 noncash weeks in each block, positive net and
+paired uplift in each block at both cost levels, positive pooled stressed
+95% lower bounds for net and paired uplift, pooled stressed drawdown at most
+$30, and positive pooled stressed net after excluding the best stressed week.
+All gates must pass to justify a separate holdout proposal. This run does not
+open a holdout and does not respecify any failed rule. M21 stays shelved.

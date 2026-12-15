@@ -1,0 +1,15 @@
+ARN-D2-02 / M21 reproduction
+
+Run these commands in PowerShell. They use the downloaded 2023–2024 vintages
+and quote archives cached alongside the scripts under the work directory.
+
+python -B "C:\Users\joshp\Documents\Codex\2026-11-26\go-x20-2\work\m21_audit.py"
+python -B "C:\Users\joshp\Documents\Codex\2026-11-26\go-x20-2\work\m21_quote_replay.py"
+
+The audit matches the original eligible calendar and preserves its signal
+threshold implementation. The execution script scans recorded bid/ask
+coverage, identifies controls, and calculates returns only if its frozen
+preflight passes. The two JSON outputs record the source hashes and decisions.
+
+M12 remains blocked. The previously tested M14 catch-up rule remains closed.
+No holdout is opened by these commands.

@@ -1,0 +1,23 @@
+AUD/USD Asian–London disagreement, v1. Frozen before opening returns.
+Use the verified 2023 and 2024 HistData AUD/USD bid/ask archives, both
+reused development years. Use London time. Compare the signs of midpoint
+moves from 02:00 to 08:00 and from 08:00 to 10:00. Only when nonzero signs
+disagree, follow the earlier move from 10:00 to 16:00. This tests whether
+London's early counter-move unwinds against earlier regional demand.
+The six-hour window gives that unwind room to exceed round-trip costs.
+Registry checks: related to closed M02 session momentum and M50 EMA
+pullbacks. This uses an opposing London move and a separate Asian direction
+anchor. It also differs from M07's range break and the closed five-minute fade.
+
+Use 1,000 AUD and a same-date, same-size always-long baseline. Cash is $0.
+No stop, target, overnight financing or second position. Bid/ask plus
+$0.14 round-trip commission. Base 250 ms plus 0.2 pip adverse per side;
+stress 1 second plus 0.5 pip per side. Signal anchors strictly precede
+their clocks by at most 30 seconds. Delayed fill quotes must arrive within
+5 seconds of intended order times, with no holding gap over 15 minutes.
+
+Require 40 usable days and 35 matched trades in each year before returns.
+Advance only with positive base and stress net and positive stressed
+baseline uplift in each year, plus pooled stressed tick drawdown <= $30.
+Save preflight before one conditional replay. No sweep. Holdout sealed.
+Reproduce from go-x20-2 with python -B work/replay_audusd_session_disagreement.py

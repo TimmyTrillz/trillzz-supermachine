@@ -1,0 +1,34 @@
+AUD/USD London-open five-minute fade, v1
+Freeze before calculating any forward return. Use the existing, hashed
+2023 and 2024 HistData AUD/USD bid/ask archives. Both years are reused
+development. The holdout remains sealed.
+
+On each London weekday take the last valid quote strictly before 07:55
+and 08:00 Europe/London, each no older than five seconds. Fade the sign
+of the midpoint move. Sell after an increase, buy after a decrease, and
+remain flat on a tie. Enter at 08:00 and exit at 09:00. No weekday filter,
+stop, target, or parameter sweep. Motivation is a possible reversal of
+temporary price pressure at the London open. This is a spot-only rule,
+with no spread-spike, previous-day shock, range break or quote filter.
+
+One position of 1,000 AUD, USD P&L, $0.10/pip. Same-date baseline buys
+1,000 AUD on every non-tie covered date and exits at the same clock.
+Use observed bid/ask. Commission $0.14 round trip. Base latency 250 ms
+and adverse slippage 0.2 pip per side. Stress latency 1,000 ms and
+adverse slippage 0.5 pip per side. No overnight costs. Both modes need
+the first quote at or after each delayed clock within five seconds of
+the intended entry or exit. Require no gap over 120 seconds from the
+07:55 anchor through the last exit. Both methods use the identical
+sample and price feed. Peak-to-trough equity drawdown is tick-marked
+at the quote-side liquidation price using the existing replay engine.
+
+Preflight requires at least 40 usable distinct weekdays and 35 matched
+non-tie trading days in each calendar year. Save all coverage and
+opportunity counts before calculating returns. Run one development
+replay only if both years clear preflight. Advance only if both years
+show positive base net, positive stressed net and positive stressed
+uplift over the same-date baseline, and pooled stressed drawdown is
+at most $30. Report each period and pooled results. A development pass
+only earns a separate validation proposal. No holdout access.
+
+Reproduce from go-x20-2 with python -B work/replay_audusd_london_open.py

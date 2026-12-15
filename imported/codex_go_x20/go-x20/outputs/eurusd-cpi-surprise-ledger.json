@@ -1,0 +1,471 @@
+{
+  "decision": "INSUFFICIENT EVIDENCE",
+  "first_gate_failed": "verified_event_inputs_and_minimum_non_tie_sample",
+  "spec_sha256": "c74f44ffef470ec838c61a379d83d6ed69938f820cdf393f092d100b739148d3",
+  "frozen_rule_replayed": false,
+  "holdout": {
+    "type": "prospective",
+    "first": "2027-01-01",
+    "last": "2029-12-31",
+    "opened": false,
+    "pnl_and_rank": null
+  },
+  "development": {
+    "development_a": {
+      "first_release_date_inclusive": "2018-01-01",
+      "last_release_date_inclusive": "2020-12-31",
+      "unverified_calendar_rows": [
+        {
+          "raw_event_label_time": "2018-01-11T20:30:00Z",
+          "source_row": 49233
+        },
+        {
+          "raw_event_label_time": "2018-02-13T20:30:00Z",
+          "source_row": 49634
+        },
+        {
+          "raw_event_label_time": "2018-03-12T20:30:00Z",
+          "source_row": 49989
+        },
+        {
+          "raw_event_label_time": "2018-04-10T19:30:00Z",
+          "source_row": 50350
+        },
+        {
+          "raw_event_label_time": "2018-05-09T19:30:00Z",
+          "source_row": 50757
+        },
+        {
+          "raw_event_label_time": "2018-06-11T19:30:00Z",
+          "source_row": 51165
+        },
+        {
+          "raw_event_label_time": "2018-07-11T19:30:00Z",
+          "source_row": 51554
+        },
+        {
+          "raw_event_label_time": "2018-08-09T19:30:00Z",
+          "source_row": 51902
+        },
+        {
+          "raw_event_label_time": "2018-09-12T19:30:00Z",
+          "source_row": 52288
+        },
+        {
+          "raw_event_label_time": "2018-10-10T20:30:00Z",
+          "source_row": 52644
+        },
+        {
+          "raw_event_label_time": "2018-11-13T20:30:00Z",
+          "source_row": 53088
+        },
+        {
+          "raw_event_label_time": "2018-12-11T20:30:00Z",
+          "source_row": 53481
+        },
+        {
+          "raw_event_label_time": "2019-01-10T20:30:00Z",
+          "source_row": 53822
+        },
+        {
+          "raw_event_label_time": "2019-02-12T20:30:00Z",
+          "source_row": 54203
+        },
+        {
+          "raw_event_label_time": "2019-03-11T20:30:00Z",
+          "source_row": 54572
+        },
+        {
+          "raw_event_label_time": "2019-04-09T19:30:00Z",
+          "source_row": 54943
+        },
+        {
+          "raw_event_label_time": "2019-05-09T19:30:00Z",
+          "source_row": 55363
+        },
+        {
+          "raw_event_label_time": "2019-06-11T19:30:00Z",
+          "source_row": 55775
+        },
+        {
+          "raw_event_label_time": "2019-07-10T19:30:00Z",
+          "source_row": 56151
+        },
+        {
+          "raw_event_label_time": "2019-08-12T19:30:00Z",
+          "source_row": 56535
+        },
+        {
+          "raw_event_label_time": "2019-09-11T19:30:00Z",
+          "source_row": 56900
+        },
+        {
+          "raw_event_label_time": "2019-10-09T20:30:00Z",
+          "source_row": 57273
+        },
+        {
+          "raw_event_label_time": "2019-11-12T20:30:00Z",
+          "source_row": 57722
+        },
+        {
+          "raw_event_label_time": "2019-12-10T20:30:00Z",
+          "source_row": 58088
+        },
+        {
+          "raw_event_label_time": "2020-01-13T20:30:00Z",
+          "source_row": 58467
+        },
+        {
+          "raw_event_label_time": "2020-02-12T20:30:00Z",
+          "source_row": 58883
+        },
+        {
+          "raw_event_label_time": "2020-03-10T20:30:00Z",
+          "source_row": 59259
+        },
+        {
+          "raw_event_label_time": "2020-04-09T19:30:00Z",
+          "source_row": 59687
+        },
+        {
+          "raw_event_label_time": "2020-05-11T19:30:00Z",
+          "source_row": 60077
+        },
+        {
+          "raw_event_label_time": "2020-06-09T19:30:00Z",
+          "source_row": 60481
+        },
+        {
+          "raw_event_label_time": "2020-07-13T19:30:00Z",
+          "source_row": 60887
+        },
+        {
+          "raw_event_label_time": "2020-08-11T19:30:00Z",
+          "source_row": 61256
+        },
+        {
+          "raw_event_label_time": "2020-09-10T19:30:00Z",
+          "source_row": 61635
+        },
+        {
+          "raw_event_label_time": "2020-10-12T20:30:00Z",
+          "source_row": 62023
+        },
+        {
+          "raw_event_label_time": "2020-11-11T20:30:00Z",
+          "source_row": 62441
+        },
+        {
+          "raw_event_label_time": "2020-12-09T20:30:00Z",
+          "source_row": 62828
+        }
+      ],
+      "calendar_keys": [
+        "country",
+        "event",
+        "importance",
+        "source",
+        "source_row",
+        "timestamp_utc"
+      ],
+      "archive_dates_and_first_prints": "BLS archive identified; complete per-release join pending",
+      "qualified_rows_in_local_consensus_source": 0,
+      "local_eurusd_bid_ask_months": [],
+      "missing_local_eurusd_bid_ask_months": [
+        "201801",
+        "201802",
+        "201803",
+        "201804",
+        "201805",
+        "201806",
+        "201807",
+        "201808",
+        "201809",
+        "201810",
+        "201811",
+        "201812",
+        "201901",
+        "201902",
+        "201903",
+        "201904",
+        "201905",
+        "201906",
+        "201907",
+        "201908",
+        "201909",
+        "201910",
+        "201911",
+        "201912",
+        "202001",
+        "202002",
+        "202003",
+        "202004",
+        "202005",
+        "202006",
+        "202007",
+        "202008",
+        "202009",
+        "202010",
+        "202011",
+        "202012"
+      ],
+      "joined_eligible_releases": 0,
+      "minimum_non_tie_releases": 12,
+      "minimum_each_direction": 3,
+      "pnl_and_rank": null
+    },
+    "development_b": {
+      "first_release_date_inclusive": "2021-01-01",
+      "last_release_date_inclusive": "2023-12-31",
+      "unverified_calendar_rows": [
+        {
+          "raw_event_label_time": "2021-01-12T20:30:00Z",
+          "source_row": 63197
+        },
+        {
+          "raw_event_label_time": "2021-02-10T13:30:00Z",
+          "source_row": 63571
+        },
+        {
+          "raw_event_label_time": "2021-03-09T20:30:00Z",
+          "source_row": 63941
+        },
+        {
+          "raw_event_label_time": "2021-04-12T19:30:00Z",
+          "source_row": 64387
+        },
+        {
+          "raw_event_label_time": "2021-05-11T19:30:00Z",
+          "source_row": 64792
+        },
+        {
+          "raw_event_label_time": "2021-06-09T19:30:00Z",
+          "source_row": 65192
+        },
+        {
+          "raw_event_label_time": "2021-07-12T19:30:00Z",
+          "source_row": 65598
+        },
+        {
+          "raw_event_label_time": "2021-08-10T19:30:00Z",
+          "source_row": 65964
+        },
+        {
+          "raw_event_label_time": "2021-09-13T19:30:00Z",
+          "source_row": 66361
+        },
+        {
+          "raw_event_label_time": "2021-10-12T20:30:00Z",
+          "source_row": 66738
+        },
+        {
+          "raw_event_label_time": "2021-11-09T20:30:00Z",
+          "source_row": 67149
+        },
+        {
+          "raw_event_label_time": "2021-12-09T20:30:00Z",
+          "source_row": 67587
+        },
+        {
+          "raw_event_label_time": "2022-01-11T20:30:00Z",
+          "source_row": 67925
+        },
+        {
+          "raw_event_label_time": "2022-02-09T20:30:00Z",
+          "source_row": 68310
+        },
+        {
+          "raw_event_label_time": "2022-03-09T20:30:00Z",
+          "source_row": 68686
+        },
+        {
+          "raw_event_label_time": "2022-04-11T19:30:00Z",
+          "source_row": 69085
+        },
+        {
+          "raw_event_label_time": "2022-05-10T19:30:00Z",
+          "source_row": 69488
+        },
+        {
+          "raw_event_label_time": "2022-06-09T19:30:00Z",
+          "source_row": 69900
+        },
+        {
+          "raw_event_label_time": "2022-07-12T19:30:00Z",
+          "source_row": 70328
+        },
+        {
+          "raw_event_label_time": "2022-08-09T19:30:00Z",
+          "source_row": 70671
+        },
+        {
+          "raw_event_label_time": "2022-09-12T19:30:00Z",
+          "source_row": 71056
+        },
+        {
+          "raw_event_label_time": "2022-10-12T20:30:00Z",
+          "source_row": 71470
+        },
+        {
+          "raw_event_label_time": "2022-11-09T20:30:00Z",
+          "source_row": 71867
+        },
+        {
+          "raw_event_label_time": "2022-12-12T20:30:00Z",
+          "source_row": 72305
+        },
+        {
+          "raw_event_label_time": "2023-01-11T20:30:00Z",
+          "source_row": 72624
+        },
+        {
+          "raw_event_label_time": "2023-02-13T20:30:00Z",
+          "source_row": 73042
+        },
+        {
+          "raw_event_label_time": "2023-03-13T20:30:00Z",
+          "source_row": 73426
+        },
+        {
+          "raw_event_label_time": "2023-04-11T19:30:00Z",
+          "source_row": 73810
+        },
+        {
+          "raw_event_label_time": "2023-05-09T19:30:00Z",
+          "source_row": 74193
+        },
+        {
+          "raw_event_label_time": "2023-06-12T19:30:00Z",
+          "source_row": 74624
+        },
+        {
+          "raw_event_label_time": "2023-07-11T19:30:00Z",
+          "source_row": 75015
+        },
+        {
+          "raw_event_label_time": "2023-08-09T19:30:00Z",
+          "source_row": 75379
+        },
+        {
+          "raw_event_label_time": "2023-09-12T19:30:00Z",
+          "source_row": 75767
+        },
+        {
+          "raw_event_label_time": "2023-10-11T20:30:00Z",
+          "source_row": 76153
+        },
+        {
+          "raw_event_label_time": "2023-11-13T20:30:00Z",
+          "source_row": 76620
+        },
+        {
+          "raw_event_label_time": "2023-12-11T20:30:00Z",
+          "source_row": 77005
+        }
+      ],
+      "calendar_keys": [
+        "country",
+        "event",
+        "importance",
+        "source",
+        "source_row",
+        "timestamp_utc"
+      ],
+      "archive_dates_and_first_prints": "BLS archive identified; complete per-release join pending",
+      "qualified_rows_in_local_consensus_source": 0,
+      "local_eurusd_bid_ask_months": [],
+      "missing_local_eurusd_bid_ask_months": [
+        "202101",
+        "202102",
+        "202103",
+        "202104",
+        "202105",
+        "202106",
+        "202107",
+        "202108",
+        "202109",
+        "202110",
+        "202111",
+        "202112",
+        "202201",
+        "202202",
+        "202203",
+        "202204",
+        "202205",
+        "202206",
+        "202207",
+        "202208",
+        "202209",
+        "202210",
+        "202211",
+        "202212",
+        "202301",
+        "202302",
+        "202303",
+        "202304",
+        "202305",
+        "202306",
+        "202307",
+        "202308",
+        "202309",
+        "202310",
+        "202311",
+        "202312"
+      ],
+      "joined_eligible_releases": 0,
+      "minimum_non_tie_releases": 12,
+      "minimum_each_direction": 3,
+      "pnl_and_rank": null
+    }
+  },
+  "overlap": {
+    "Review trading bot videos": {
+      "eurusd_outcome_date_ranges": [
+        "2025-07 through 2025-12 (London fix, separate hours)",
+        "2026-02 through 2026-04 (U.S. session short)",
+        "2026-05 through 2026-10 (session drift and sweep)"
+      ],
+      "ledgers": [
+        "eurusd-london-fix-test.json",
+        "eurusd-us-short-confirmation.json",
+        "backtest-results.json"
+      ]
+    },
+    "autonomous trading bot": {
+      "candidate_report_files": 77,
+      "local_decision_ledger_rows": 12,
+      "shared_registry_rows": 122,
+      "documented_eurusd_outcome": "2019 moving-average crossover, prior outcome explicitly reported in chat",
+      "data_overlap": "2018 through 2023 EURUSD M15 inventory. Bars cannot certify quote windows.",
+      "calendar_sha256": "ea8bb4981c79eed6d957eb5c606d0dcb7f7e22a0c1321d2749363e4ba8254607",
+      "calendar_warning": "Raw calendar dates and clock labels are not authoritative. For example the row labeled 2022-08-09T19:30:00Z corresponds to a BLS release on August 10 at 12:30Z."
+    },
+    "Review trading bot complexity": {
+      "related_experiment": "USD/CAD VIX shock; separate pair and signal",
+      "saved_decision": "NO CANDIDATE"
+    },
+    "prior_cpi_specific_replay_found_in_surfaces_reviewed": false
+  },
+  "sources": {
+    "first_release_archive": "https://www.bls.gov/bls/news-release/cpi.htm",
+    "example": {
+      "reference_month": "2022-07",
+      "release_utc": "2022-08-10T12:30:00Z",
+      "first_actual_percent": "0.0",
+      "pre_release_reuters_consensus_percent": "0.2",
+      "first_release": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+      "timestamped_preview": "https://kelo.com/2022/08/10/u-s-consumer-price-growth-expected-to-slow-due-to-lower-gasoline-costs/",
+      "status": "source feasibility example only; no bid/ask tape joined or outcome computed"
+    },
+    "historical_point_in_time_provider_lead": "https://www.lseg.com/en/data-catalogue/economics/economic-macro-forecasts/reuters-polls-consensus",
+    "alternative_provider_lead": "https://www.prnewswire.com/news-releases/bloomberg-introduces-point-in-time-economic-data-to-power-quantitative-research-and-strategy-development-302765281.html",
+    "vendor_access": "No eligible point-in-time export present. Coverage for the exact series and publication timestamps on the frozen dates remains unverified.",
+    "bid_ask_provider_lead": "https://www.dukascopy.com/api/data/get/historical-data-export"
+  },
+  "missing_input": [
+    "Development release-by-release census with release_id, reference_month, official release_utc and first BLS headline CPI-U month-over-month seasonally adjusted percent and source.",
+    "For the same releases, survey consensus percent and consensus_publication_utc earlier than release_utc with provenance, including explicit missing records for coverage audit.",
+    "EUR/USD UTC bid/ask ticks from at least release minus 5 seconds through release plus 30 minutes and 5 seconds for eligible releases in both development blocks."
+  ],
+  "reproduce_preflight": "python -B work/audit_cpi_surprise.py"
+}

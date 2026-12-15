@@ -1,0 +1,34 @@
+ARN-D2-03 / M23 S&P 500 selloff, point-in-time and execution preflight
+Frozen on 26 November 2026 before calculating any FX returns.
+
+Keep the original D2 definition. On the frozen 506-date AUD/USD
+development calendar in 2023 and 2024, short when the latest eligible
+SP500 closing-value return versus the preceding eligible close is at or
+below -1%. Preserve the original floating-point threshold. Use only
+nonmissing observations dated on or before D-4. Require a latest age
+of at most eight calendar days and at most four days between observations.
+Use a dated prior-day vintage, or equivalent dated source evidence showing
+the actual values usable then, for every decision. A retrospective data
+series can diagnose coverage, with no returns computed or decisions promoted.
+
+Preserve the original London 08:00 to 16:00 clocks, short size of 1,000 AUD,
+20 eligible completed broker-day ATR and 0.5 ATR stop and target. Use
+recorded bid/ask, base 250 ms plus 0.2 pip adverse per market order, stress
+1 second plus 0.5 pip, and a modeled $0.14 round-trip commission. No overnight
+exposure. Original internal caps: $1,000 gross notional and $12.50 nominal
+stop risk. Require order quotes within five seconds and holding-window
+coverage without a quote gap longer than 15 minutes.
+
+Require all signal windows covered, at least one covered, proven no-signal
+control per signal, at least 40 covered signals overall and 15 per year,
+and at least 20 distinct source shock dates overall and eight per year.
+Select up to three same-year, same-quarter, same-weekday nonsignal dates
+by closest distance, earlier date for ties. Reuse the M21 HistData window
+audit only when the calendar, clock, data hashes, latency and gap rules
+reconcile. Run the existing tick replay only when preflight passes. Freeze
+a $30 stressed tick drawdown cap, positive base and stress net in both years,
+positive paired stress uplift in each year and pooled stress results and
+uplift that stay positive excluding the best shock. Resample by shock date
+and require a positive pooled lower 95% bound for paired uplift. Keep
+individual trades sharing the same shock grouped. No holdout at this stage.
+Keep the exact M01 rule closed and M21 shelved.

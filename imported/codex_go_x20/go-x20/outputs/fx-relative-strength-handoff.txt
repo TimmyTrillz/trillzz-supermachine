@@ -1,0 +1,37 @@
+FX experiment ledger handoff
+26 November 2026
+
+NO CANDIDATE. Closed the daily AUD/JPY and GBP/JPY relative-strength rotation in its tested form. The reserved January–September 2025 holdout remained sealed. No variant was advanced.
+
+The frozen strategy went long 1,000 base units of the pair with the greater positive 20-session return, using completed New York daily closes. Otherwise it held cash. The January–May and June–October 2026 development periods reused the original carry experiment’s bid/ask data. The original positive-carry rotation served as the benchmark.
+
+All amounts are USD. Drawdown uses executable bid/ask marks on open positions.
+Period                   Rotation net     Carry net      Paired difference    Rotation DD    Carry DD
+Jan–May 2026, base             39.19         43.13                 -3.94          36.36       33.40
+Jan–May 2026, stress           38.58         42.35                 -3.77          36.63       33.40
+Jun–Oct 2026, base            -43.21         -3.48                -39.73          63.68       36.44
+Jun–Oct 2026, stress          -43.49         -3.88                -39.62          63.83       36.48
+Combined, stress              -4.91         38.48                -43.39          69.78       36.48
+
+First failed gate. Both standard and stressed net P&L had to be positive in each period. June–October failed both. Stressed P&L also trailed carry in both periods, and tick-marked drawdown exceeded the $30 cap in both periods and combined. The pooled 95% 10-session block-bootstrap interval for the mean paired daily P&L difference was -$0.537 to +$0.170, and the interval for absolute mean daily net was -$0.491 to +$0.423. Both lower-bound gates failed.
+
+All 78 seeded controls passed the exact exposure and turnover match. On stressed P&L, 31 of 39 matched controls equaled or beat the rotation in January–May and 32 of 39 did so in June–October. Add-one empirical p-values were 0.800 and 0.825, above the 0.05 gate. The seeded generator defines the comparison sample. The frozen specification documents its sampling method.
+
+The replay used historical bid/ask quotes, verified OANDA swap postings, a benchmark $0.07 round-trip commission per position, and modeled adverse slippage. The stressed fills used a one-second delay plus 0.5 pip adverse per side. The verifier checked source hashes, the timing and calculation of rankings, the prior carry replay, fees and swap joins, and exact matching for each control.
+
+Prior experiments closed in their tested forms
+• Original positive-carry rotation. June–October stressed net was -$3.88 and maximum stressed drawdown was $36.48. See daily-fx-carry-results.json.
+• Original carry with 50-day trend filter. June–October stressed net was -$27.59 and maximum stressed drawdown was $36.16. See daily-fx-carry-trend-results.json.
+• Carry with yen-shock veto. Matched-control p-values were 0.125 and 0.350. January–May stressed drawdown was $33.40. See fx-yen-shock-results.json.
+
+Reproduction from the workspace root with the existing quote caches and swap archive
+  python work/replay_relative_strength.py
+  python work/verify_relative_strength.py
+
+Evidence in outputs
+  fx-relative-strength-spec.txt
+  SHA-256 D8876C2158255CA731AE2774B33A5DC784D56298E4BAC0F1C6E134A2F5A0181F
+  fx-relative-strength-results.json
+  SHA-256 5897B96119CAAE83C3D300A824D1F7B3606C1BC424F89F80E4C93E3FAD491303
+  daily-fx-carry-verified-swap.json
+  SHA-256 D19015BCE7AB56EC21490A2930C2A5909186270E0201454D65F41B8F7C4E96F0

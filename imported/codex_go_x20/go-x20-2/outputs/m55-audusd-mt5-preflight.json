@@ -1,0 +1,1757 @@
+{
+  "mechanism": "SON-SCR-M12 / M55 v1",
+  "m23_status": "BLOCKED",
+  "holdout_opened": false,
+  "decision": "SHELVED",
+  "returns_opened": false,
+  "source": "MetaQuotes-Demo AUDUSD local read-only TKC cache",
+  "hashes": {
+    "m55-audusd-spread-spec.txt": "365371e602b0f4fddfefe5e634f5fbc065e3102cf8e7d4ca7c670b71eb3845a1",
+    "m55_spread_reversal.py": "850f30f66d76df13d2d431d2346c1b6a228a37bcbe838a5d5735556d90cd6e41",
+    "daily_breakout.py": "8cd96a42b54a90e5684c941c4bcf6907d91027df70e8afd6d117e4280686566a",
+    "followup_replay.py": "f2283d67965ea09c7a13276bdd757100e95b349132fe94c60189c47431eeb8ef",
+    "session_replay.py": "77eb02323549e9e5737fd0b62687502cc57b9fd81e89041fa147199b2953e6aa"
+  },
+  "adapter_sha256": "9e5551fc5792e738b556e262acc1b9c09cce84cd20e377ab0cef84fea4ee99bf",
+  "sources": [
+    {
+      "file": "202605.tkc",
+      "location": "C:\\Users\\joshp\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\bases\\MetaQuotes-Demo\\ticks\\AUDUSD\\202605.tkc",
+      "available": true,
+      "sha256": "336ef7d32cd87b67a7a16df759f2e4591b285a6bc5947883631e298d85fe0d52",
+      "bytes": 6738548,
+      "decoded_rows": 1822258,
+      "rejected_quotes": 0,
+      "first_native_timestamp_label": "2026-05-01T00:00:00.031+00:00",
+      "last_native_timestamp_label": "2026-05-29T23:59:32.112+00:00",
+      "clock_reference": "AUDUSD_202605.zip",
+      "clock_reference_sha256": "16e3ddb3746b28447327af7b352ef856aa6f0b30d4c29d269be1efc0ca7a7793",
+      "clock_comparisons": [
+        {
+          "server_minus_utc_hours": -4,
+          "observations": 1169,
+          "median_absolute_midpoint_error_pips": 11.8
+        },
+        {
+          "server_minus_utc_hours": -3,
+          "observations": 1185,
+          "median_absolute_midpoint_error_pips": 10.6
+        },
+        {
+          "server_minus_utc_hours": -2,
+          "observations": 1176,
+          "median_absolute_midpoint_error_pips": 9.5
+        },
+        {
+          "server_minus_utc_hours": -1,
+          "observations": 1173,
+          "median_absolute_midpoint_error_pips": 7.35
+        },
+        {
+          "server_minus_utc_hours": 0,
+          "observations": 1168,
+          "median_absolute_midpoint_error_pips": 7.05
+        },
+        {
+          "server_minus_utc_hours": 1,
+          "observations": 1177,
+          "median_absolute_midpoint_error_pips": 5.1
+        },
+        {
+          "server_minus_utc_hours": 2,
+          "observations": 1186,
+          "median_absolute_midpoint_error_pips": 0.05
+        },
+        {
+          "server_minus_utc_hours": 3,
+          "observations": 1185,
+          "median_absolute_midpoint_error_pips": 5.05
+        },
+        {
+          "server_minus_utc_hours": 4,
+          "observations": 1185,
+          "median_absolute_midpoint_error_pips": 8.2
+        }
+      ],
+      "server_minus_utc_hours": 2,
+      "weekdays_with_native_ticks_in_requested_window": 21
+    },
+    {
+      "file": "202606.tkc",
+      "location": "C:\\Users\\joshp\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\bases\\MetaQuotes-Demo\\ticks\\AUDUSD\\202606.tkc",
+      "available": true,
+      "sha256": "67954ed1d1a9f86b5c054504e3c59694d174207263c33765c6b4bcf4b6a57c8e",
+      "bytes": 19504771,
+      "decoded_rows": 6154025,
+      "rejected_quotes": 0,
+      "first_native_timestamp_label": "2026-06-01T00:00:00.038+00:00",
+      "last_native_timestamp_label": "2026-06-30T23:59:58.495+00:00",
+      "clock_reference": "AUDUSD_202606.zip",
+      "clock_reference_sha256": "459702b2dc4a6396fcf225e4f6149db1800357e5fdb9e6ad1dbb37197c33d0d4",
+      "clock_comparisons": [
+        {
+          "server_minus_utc_hours": -4,
+          "observations": 1295,
+          "median_absolute_midpoint_error_pips": 10.95
+        },
+        {
+          "server_minus_utc_hours": -3,
+          "observations": 1293,
+          "median_absolute_midpoint_error_pips": 8.75
+        },
+        {
+          "server_minus_utc_hours": -2,
+          "observations": 1281,
+          "median_absolute_midpoint_error_pips": 7.3
+        },
+        {
+          "server_minus_utc_hours": -1,
+          "observations": 1276,
+          "median_absolute_midpoint_error_pips": 6.15
+        },
+        {
+          "server_minus_utc_hours": 0,
+          "observations": 1277,
+          "median_absolute_midpoint_error_pips": 5.3
+        },
+        {
+          "server_minus_utc_hours": 1,
+          "observations": 1288,
+          "median_absolute_midpoint_error_pips": 3.9
+        },
+        {
+          "server_minus_utc_hours": 2,
+          "observations": 1296,
+          "median_absolute_midpoint_error_pips": 0.05
+        },
+        {
+          "server_minus_utc_hours": 3,
+          "observations": 1299,
+          "median_absolute_midpoint_error_pips": 5.1
+        },
+        {
+          "server_minus_utc_hours": 4,
+          "observations": 1302,
+          "median_absolute_midpoint_error_pips": 7.475
+        }
+      ],
+      "server_minus_utc_hours": 2,
+      "weekdays_with_native_ticks_in_requested_window": 22
+    },
+    {
+      "file": "202607.tkc",
+      "location": "C:\\Users\\joshp\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\bases\\MetaQuotes-Demo\\ticks\\AUDUSD\\202607.tkc",
+      "available": true,
+      "sha256": "372d99b148e7324421732f2e0d3ab832b3baead39ed328603216671be1da2c23",
+      "bytes": 26927742,
+      "decoded_rows": 8708367,
+      "rejected_quotes": 0,
+      "first_native_timestamp_label": "2026-07-01T00:00:00.035+00:00",
+      "last_native_timestamp_label": "2026-07-31T23:59:56.132+00:00",
+      "clock_reference": "AUDUSD_202607.zip",
+      "clock_reference_sha256": "c7add1ad8ffbe9e749ca81d1e4f20f4205a7953b9d39c72fbf3aa4891d78aa98",
+      "clock_comparisons": [
+        {
+          "server_minus_utc_hours": -4,
+          "observations": 1364,
+          "median_absolute_midpoint_error_pips": 7.95
+        },
+        {
+          "server_minus_utc_hours": -3,
+          "observations": 1364,
+          "median_absolute_midpoint_error_pips": 7.45
+        },
+        {
+          "server_minus_utc_hours": -2,
+          "observations": 1364,
+          "median_absolute_midpoint_error_pips": 5.5
+        },
+        {
+          "server_minus_utc_hours": -1,
+          "observations": 1364,
+          "median_absolute_midpoint_error_pips": 4.65
+        },
+        {
+          "server_minus_utc_hours": 0,
+          "observations": 1364,
+          "median_absolute_midpoint_error_pips": 4.6
+        },
+        {
+          "server_minus_utc_hours": 1,
+          "observations": 1363,
+          "median_absolute_midpoint_error_pips": 3.65
+        },
+        {
+          "server_minus_utc_hours": 2,
+          "observations": 1362,
+          "median_absolute_midpoint_error_pips": 0.1
+        },
+        {
+          "server_minus_utc_hours": 3,
+          "observations": 1362,
+          "median_absolute_midpoint_error_pips": 4.3
+        },
+        {
+          "server_minus_utc_hours": 4,
+          "observations": 1363,
+          "median_absolute_midpoint_error_pips": 6.2
+        }
+      ],
+      "server_minus_utc_hours": 2,
+      "weekdays_with_native_ticks_in_requested_window": 23
+    },
+    {
+      "file": "202608.tkc",
+      "location": "C:\\Users\\joshp\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\bases\\MetaQuotes-Demo\\ticks\\AUDUSD\\202608.tkc",
+      "available": true,
+      "sha256": "eda9498edd3e01e9981890a102417093877f52fe9f4bdb05b514e3c104c37931",
+      "bytes": 16543243,
+      "decoded_rows": 5322652,
+      "rejected_quotes": 0,
+      "first_native_timestamp_label": "2026-08-03T00:00:00.040+00:00",
+      "last_native_timestamp_label": "2026-08-31T23:59:59.725+00:00",
+      "clock_reference": "AUDUSD_202608.zip",
+      "clock_reference_sha256": "0cfd04552496ae56dcf594c537dd05af9bfd1bbae6cc895006a6998d17247fad",
+      "clock_comparisons": [
+        {
+          "server_minus_utc_hours": -4,
+          "observations": 1224,
+          "median_absolute_midpoint_error_pips": 8.5
+        },
+        {
+          "server_minus_utc_hours": -3,
+          "observations": 1226,
+          "median_absolute_midpoint_error_pips": 7.95
+        },
+        {
+          "server_minus_utc_hours": -2,
+          "observations": 1226,
+          "median_absolute_midpoint_error_pips": 6.375
+        },
+        {
+          "server_minus_utc_hours": -1,
+          "observations": 1223,
+          "median_absolute_midpoint_error_pips": 5.8
+        },
+        {
+          "server_minus_utc_hours": 0,
+          "observations": 1223,
+          "median_absolute_midpoint_error_pips": 4.15
+        },
+        {
+          "server_minus_utc_hours": 1,
+          "observations": 1222,
+          "median_absolute_midpoint_error_pips": 3.45
+        },
+        {
+          "server_minus_utc_hours": 2,
+          "observations": 1227,
+          "median_absolute_midpoint_error_pips": 0.05
+        },
+        {
+          "server_minus_utc_hours": 3,
+          "observations": 1226,
+          "median_absolute_midpoint_error_pips": 3.8
+        },
+        {
+          "server_minus_utc_hours": 4,
+          "observations": 1227,
+          "median_absolute_midpoint_error_pips": 5.75
+        }
+      ],
+      "server_minus_utc_hours": 2,
+      "weekdays_with_native_ticks_in_requested_window": 21
+    },
+    {
+      "file": "202609.tkc",
+      "location": "C:\\Users\\joshp\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\bases\\MetaQuotes-Demo\\ticks\\AUDUSD\\202609.tkc",
+      "available": true,
+      "sha256": "e0eee896441eda865869e29c7dd0febd2f79e7571b680259a1e21258d85183ed",
+      "bytes": 15217168,
+      "decoded_rows": 4848000,
+      "rejected_quotes": 0,
+      "first_native_timestamp_label": "2026-09-01T00:00:00.296+00:00",
+      "last_native_timestamp_label": "2026-09-30T23:59:59.165+00:00",
+      "clock_reference": "AUDUSD_202609.zip",
+      "clock_reference_sha256": "300dc5ed266f6f10457c0435c7e9225c946e6dd02bc47600da86e1b873208a4c",
+      "clock_comparisons": [
+        {
+          "server_minus_utc_hours": -4,
+          "observations": 1294,
+          "median_absolute_midpoint_error_pips": 8.7
+        },
+        {
+          "server_minus_utc_hours": -3,
+          "observations": 1295,
+          "median_absolute_midpoint_error_pips": 7.8
+        },
+        {
+          "server_minus_utc_hours": -2,
+          "observations": 1294,
+          "median_absolute_midpoint_error_pips": 6.65
+        },
+        {
+          "server_minus_utc_hours": -1,
+          "observations": 1292,
+          "median_absolute_midpoint_error_pips": 6.15
+        },
+        {
+          "server_minus_utc_hours": 0,
+          "observations": 1292,
+          "median_absolute_midpoint_error_pips": 5.475
+        },
+        {
+          "server_minus_utc_hours": 1,
+          "observations": 1291,
+          "median_absolute_midpoint_error_pips": 3.85
+        },
+        {
+          "server_minus_utc_hours": 2,
+          "observations": 1294,
+          "median_absolute_midpoint_error_pips": 0.05
+        },
+        {
+          "server_minus_utc_hours": 3,
+          "observations": 1294,
+          "median_absolute_midpoint_error_pips": 4.2
+        },
+        {
+          "server_minus_utc_hours": 4,
+          "observations": 1295,
+          "median_absolute_midpoint_error_pips": 6.75
+        }
+      ],
+      "server_minus_utc_hours": 2,
+      "weekdays_with_native_ticks_in_requested_window": 22
+    },
+    {
+      "file": "202610.tkc",
+      "location": "C:\\Users\\joshp\\AppData\\Roaming\\MetaQuotes\\Terminal\\D0E8209F77C8CF37AD8BF550E51FF075\\bases\\MetaQuotes-Demo\\ticks\\AUDUSD\\202610.tkc",
+      "available": true,
+      "sha256": "d524c333482d7a2677f5c6c405ad7fa740bca2dc9fb6b842806609815c0062c0",
+      "bytes": 11626858,
+      "decoded_rows": 3564178,
+      "rejected_quotes": 0,
+      "first_native_timestamp_label": "2026-10-01T00:00:00.045+00:00",
+      "last_native_timestamp_label": "2026-10-30T23:00:00.989+00:00",
+      "clock_reference": "AUDUSD_202610.zip",
+      "clock_reference_sha256": "c566b3fc2df66a7a0483aaf4e62f8747a227db1175b18aeddf4721ffc8bb4e0f",
+      "clock_comparisons": [
+        {
+          "server_minus_utc_hours": -4,
+          "observations": 1303,
+          "median_absolute_midpoint_error_pips": 9.95
+        },
+        {
+          "server_minus_utc_hours": -3,
+          "observations": 1308,
+          "median_absolute_midpoint_error_pips": 8.9
+        },
+        {
+          "server_minus_utc_hours": -2,
+          "observations": 1310,
+          "median_absolute_midpoint_error_pips": 7.7
+        },
+        {
+          "server_minus_utc_hours": -1,
+          "observations": 1308,
+          "median_absolute_midpoint_error_pips": 7.15
+        },
+        {
+          "server_minus_utc_hours": 0,
+          "observations": 1306,
+          "median_absolute_midpoint_error_pips": 5.55
+        },
+        {
+          "server_minus_utc_hours": 1,
+          "observations": 1305,
+          "median_absolute_midpoint_error_pips": 4.1
+        },
+        {
+          "server_minus_utc_hours": 2,
+          "observations": 1307,
+          "median_absolute_midpoint_error_pips": 0.05
+        },
+        {
+          "server_minus_utc_hours": 3,
+          "observations": 1309,
+          "median_absolute_midpoint_error_pips": 4.3
+        },
+        {
+          "server_minus_utc_hours": 4,
+          "observations": 1309,
+          "median_absolute_midpoint_error_pips": 6.45
+        }
+      ],
+      "server_minus_utc_hours": 2,
+      "weekdays_with_native_ticks_in_requested_window": 22
+    }
+  ],
+  "reproduction": "python -B work/m55_independent_preflight.py",
+  "preflight": {
+    "May–July 2026": {
+      "weekdays": 66,
+      "covered_days": 33,
+      "minimum_covered_days": 45,
+      "covered_days_shortfall": 12,
+      "signal_days_on_covered_sessions": 0,
+      "executable_signal_days": 0,
+      "matched_days": 0,
+      "minimum_matched_days": 20,
+      "matched_days_shortfall": 20,
+      "weekdays_without_validated_quote_input": 0,
+      "statuses": {
+        "session coverage": 33,
+        "no signal": 33
+      }
+    },
+    "August–October 2026": {
+      "weekdays": 65,
+      "covered_days": 12,
+      "minimum_covered_days": 45,
+      "covered_days_shortfall": 33,
+      "signal_days_on_covered_sessions": 0,
+      "executable_signal_days": 0,
+      "matched_days": 0,
+      "minimum_matched_days": 20,
+      "matched_days_shortfall": 20,
+      "weekdays_without_validated_quote_input": 0,
+      "statuses": {
+        "no signal": 12,
+        "session coverage": 53
+      }
+    }
+  },
+  "daily_ledger": [
+    {
+      "date": "2026-05-01",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7001,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-04",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8088,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-05",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6482,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-06",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10869,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-07",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7208,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-08",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8068,
+      "raw_spike_clocks": 9,
+      "signal": {
+        "index": 5418,
+        "side": 1,
+        "spike_utc": "2026-05-08T13:30:02.000+00:00",
+        "decision_utc": "2026-05-08T13:30:18.000+00:00",
+        "spike_spread_pips": 1.4,
+        "baseline_spread_pips": 0.4,
+        "spike_displacement_pips": -4.3,
+        "remaining_displacement_pips": 3.0,
+        "decision_spread_pips": 0.4
+      },
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-11",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 4147,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-12",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8057,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-13",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6849,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-14",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 4366,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-15",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8710,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-18",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9805,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-19",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7894,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-20",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 4806,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-21",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9962,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-22",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6392,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-25",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 1575,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-26",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 4090,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-27",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6942,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-28",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6805,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-05-29",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 5887,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-01",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 5450,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-02",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 3990,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-03",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 5068,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-04",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7353,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-05",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6846,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-08",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8860,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-09",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 5836,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-10",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 11199,
+      "raw_spike_clocks": 14,
+      "signal": {
+        "index": 5404,
+        "side": -1,
+        "spike_utc": "2026-06-10T13:30:02.000+00:00",
+        "decision_utc": "2026-06-10T13:30:04.000+00:00",
+        "spike_spread_pips": 4.0,
+        "baseline_spread_pips": 0.2,
+        "spike_displacement_pips": 6.3,
+        "remaining_displacement_pips": 5.4,
+        "decision_spread_pips": 0.2
+      },
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-11",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9202,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-12",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7471,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-06-15",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12117,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-16",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12323,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-17",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11764,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-18",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12405,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-19",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11761,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-22",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12186,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-23",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12269,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-24",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12222,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-25",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12255,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-26",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12420,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-29",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12175,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-06-30",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11800,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-01",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11636,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-02",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12322,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-03",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10739,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-07-06",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11422,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-07",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11495,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-08",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12232,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-09",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12062,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-10",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12131,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-13",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12433,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-14",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12487,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-15",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12363,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-16",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11740,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-17",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12353,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-20",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12138,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-21",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12192,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-22",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11452,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-23",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12064,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-24",
+      "period": "May–July 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10636,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-07-27",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12191,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-28",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11930,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-29",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12123,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-30",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12441,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-07-31",
+      "period": "May–July 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11897,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-03",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11896,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-04",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11981,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-05",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11707,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-06",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10989,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-07",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 12032,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-10",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11395,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-11",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11546,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-12",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 11127,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-13",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 11066,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-14",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9773,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-17",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8951,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-18",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6892,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-19",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 11198,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-20",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11860,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-08-21",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10875,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-24",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10804,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-25",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9575,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-26",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8402,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-27",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10325,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-28",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8923,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-08-31",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10854,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-01",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10998,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-02",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 11291,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-03",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11401,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-09-04",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10131,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-07",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6871,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-08",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10425,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-09",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10953,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-10",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11661,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-09-11",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11531,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-09-14",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10415,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-15",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10179,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-16",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8208,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-17",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11517,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-09-18",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9939,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-21",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7408,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-22",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9095,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-23",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10750,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-24",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10178,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-25",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10097,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-28",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9692,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-29",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9528,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-09-30",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10691,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-01",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 11012,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-02",
+      "period": "August–October 2026",
+      "coverage_pass": true,
+      "causal_clocks": 11354,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "no signal"
+    },
+    {
+      "date": "2026-10-05",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10333,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-06",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10561,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-07",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9415,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-08",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9137,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-09",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8651,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-12",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 4172,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-13",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8020,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-14",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9229,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-15",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10722,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-16",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 7855,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-19",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8986,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-20",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 9241,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-21",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 6338,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-22",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10589,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-23",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 8412,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-26",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10371,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-27",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 5815,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-28",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 1961,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-29",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10576,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    },
+    {
+      "date": "2026-10-30",
+      "period": "August–October 2026",
+      "coverage_pass": false,
+      "causal_clocks": 10866,
+      "raw_spike_clocks": 0,
+      "signal": null,
+      "controls": [],
+      "status": "session coverage"
+    }
+  ]
+}

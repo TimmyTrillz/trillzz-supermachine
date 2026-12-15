@@ -1,0 +1,830 @@
+{
+  "decision": "NO QUALIFYING CANDIDATE",
+  "holdout_opened": false,
+  "new_replay_run": false,
+  "treasury_bill_calendar_rule": "CLOSED",
+  "audit_scope": "Completed local Codex bid/ask results, kit report index, legacy screen and shared registry context.",
+  "completed_comparisons": [
+    {
+      "experiment": "EUR U.S. long, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -340.9999999999963,
+        "aug_oct": -345.90000000001487
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR U.S. long, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -367.99999999999767,
+        "aug_oct": -234.90000000001166
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR U.S. long, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -284.2000000000103,
+        "aug_oct": -233.49999999999807
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR U.S. opposite, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -37.499999999999574,
+        "aug_oct": -37.600000000009224
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR U.S. opposite, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -40.399999999994115,
+        "aug_oct": -239.70000000000095
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR U.S. opposite, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -111.59999999999651,
+        "aug_oct": -312.0999999999955
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR morning short, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -207.49999999999193,
+        "aug_oct": -14.600000000009505
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR morning short, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -306.499999999992,
+        "aug_oct": -46.40000000000018
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR morning short, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -275.50000000000244,
+        "aug_oct": -276.10000000000633
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR morning opposite, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -173.00000000000128,
+        "aug_oct": -373.89999999999407
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR morning opposite, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -239.60000000000457,
+        "aug_oct": -186.29999999999737
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR morning opposite, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -138.69999999999868,
+        "aug_oct": -222.49999999999483
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR confirmed swing breakout, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -206.20000000000843,
+        "aug_oct": -161.10000000000645
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR confirmed swing breakout, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -127.80000000000318,
+        "aug_oct": -75.60000000000808
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR confirmed swing breakout, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -133.69999999999527,
+        "aug_oct": -126.399999999999
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR Asia/London sweep proxy, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -46.00000000000643,
+        "aug_oct": -261.1000000000102
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR Asia/London sweep proxy, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -31.900000000005093,
+        "aug_oct": -204.80000000001004
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR Asia/London sweep proxy, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -26.500000000005258,
+        "aug_oct": -210.10000000000483
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD U.S. long, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -159.50000000000068,
+        "aug_oct": -260.59999999999576
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD U.S. long, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -205.39999999999952,
+        "aug_oct": -190.79999999999583
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD U.S. long, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -268.69999999999993,
+        "aug_oct": -174.70000000000033
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD Sydney short, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": 34.0000000000036,
+        "aug_oct": -263.9000000000008
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD Sydney short, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": 10.600000000004627,
+        "aug_oct": -311.50000000000284
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD Sydney short, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -110.29999999999474,
+        "aug_oct": -275.10000000000423
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD Asia/London sweep proxy, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -83.39999999999804,
+        "aug_oct": -106.4999999999977
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD Asia/London sweep proxy, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -138.8999999999997,
+        "aug_oct": -118.89999999999786
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD Asia/London sweep proxy, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -134.39999999999796,
+        "aug_oct": -100.49999999999946
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR combined, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -548.4999999999881,
+        "aug_oct": -360.5000000000244
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR combined, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -674.4999999999895,
+        "aug_oct": -281.3000000000117
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR combined, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -559.7000000000124,
+        "aug_oct": -509.60000000000457
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR opposite combined, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -210.500000000001,
+        "aug_oct": -411.5000000000034
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR opposite combined, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -279.99999999999864,
+        "aug_oct": -425.9999999999985
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "EUR opposite combined, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -250.29999999999526,
+        "aug_oct": -534.5999999999907
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD combined, time",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -125.49999999999709,
+        "aug_oct": -524.4999999999967
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD combined, static_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -194.7999999999949,
+        "aug_oct": -502.29999999999865
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "AUD combined, trailing_atr",
+      "artifact": "go-x20\\outputs\\backtest-results.json",
+      "sha256": "43814b145d788e2575925a307bde80f7825763ef6292df8913bbce875e333421",
+      "stressed_net": {
+        "may_jul": -378.99999999999477,
+        "aug_oct": -449.8000000000045
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "GBPUSD",
+      "artifact": "go-x20\\outputs\\daily-fx-breakout-results.json",
+      "sha256": "752e259cff6f7ae9393b0b7ac9287526fc1bddd83c5f6c51c2dc6f31e9fac046",
+      "stressed_net": {
+        "jan_may": -982.4,
+        "jun_oct": -538.8
+      },
+      "failed_gates": [
+        "positive_in_both_blocks_at_base_and_stress",
+        "at_least_five_trades_in_both_blocks",
+        "stress_drawdown_at_most_300_pips",
+        "stress_bootstrap_lower_bound_above_zero"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "NZDUSD",
+      "artifact": "go-x20\\outputs\\daily-fx-breakout-results.json",
+      "sha256": "752e259cff6f7ae9393b0b7ac9287526fc1bddd83c5f6c51c2dc6f31e9fac046",
+      "stressed_net": {
+        "jan_may": -273.1,
+        "jun_oct": -54.4
+      },
+      "failed_gates": [
+        "positive_in_both_blocks_at_base_and_stress",
+        "at_least_five_trades_in_both_blocks",
+        "stress_drawdown_at_most_300_pips",
+        "stress_bootstrap_lower_bound_above_zero"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "USDCHF",
+      "artifact": "go-x20\\outputs\\daily-fx-mean-reversion-results.json",
+      "sha256": "e1de24eced289d7da2c9e960afe3ba652bd9e88148a8ccd20efbd2a75fcf577d",
+      "stressed_net": {
+        "jan_may": -16.953115000000004,
+        "jun_oct": -133.9758075
+      },
+      "failed_gates": [
+        "base_stress_positive_both_blocks",
+        "stressed_95pct_bootstrap_lower_above_zero"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "USDCAD",
+      "artifact": "go-x20\\outputs\\daily-fx-mean-reversion-results.json",
+      "sha256": "e1de24eced289d7da2c9e960afe3ba652bd9e88148a8ccd20efbd2a75fcf577d",
+      "stressed_net": {
+        "jan_may": -108.60846099999999,
+        "jun_oct": -562.5454040000001
+      },
+      "failed_gates": [
+        "base_stress_positive_both_blocks",
+        "stressed_max_drawdown_300_pips",
+        "stressed_95pct_bootstrap_lower_above_zero"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "daily-fx-carry-results.json",
+      "artifact": "go-x20\\outputs\\daily-fx-carry-results.json",
+      "sha256": "6908722631014996e9a26f98ec668610148d230cc3c490ecab066398e3a5a3ca",
+      "stressed_net": {
+        "jan_may": 42.354850244933715,
+        "jun_oct": -3.879668306062411
+      },
+      "failed_gates": [
+        "base_and_stress_positive_each_block",
+        "stressed_drawdown_at_most_30_usd",
+        "positive_stress_lower_confidence_bound"
+      ],
+      "currency": "usd"
+    },
+    {
+      "experiment": "daily-fx-carry-trend-results.json",
+      "artifact": "go-x20\\outputs\\daily-fx-carry-trend-results.json",
+      "sha256": "8a5304d7da0f7ee1a45e2f4d48a8c3616e22bafbeb99e3ca2d3e973fb6002226",
+      "stressed_net": {
+        "jan_may": 50.769902650221,
+        "jun_oct": -27.593307565758515
+      },
+      "failed_gates": [
+        "base_and_stress_positive_each_block",
+        "stressed_drawdown_at_most_30_usd",
+        "positive_stress_lower_confidence_bound"
+      ],
+      "currency": "usd"
+    },
+    {
+      "experiment": "eurusd-us-short-confirmation.json",
+      "artifact": "go-x20\\outputs\\eurusd-us-short-confirmation.json",
+      "sha256": "ed3955f4787943bb802ac888f84b71a37b3235d31fc972ae1b2631f1b9741d72",
+      "stressed_net": {
+        "first": -159.70000000000564,
+        "second": -73.10000000000302
+      },
+      "failed_gates": [
+        "positive_main_and_stress_in_each_block",
+        "stress_95pct_lower_bound_above_zero",
+        "stress_mark_to_market_drawdown_le_300_pips"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "eurusd-london-fix-test.json",
+      "artifact": "go-x20\\outputs\\eurusd-london-fix-test.json",
+      "sha256": "00ca23d6dbf8155d4e413c8b53fce6caa57a3a14b76aad3b23af3e2405cb0c6e",
+      "stressed_net": {
+        "first": -2.6999999999994735,
+        "second": -51.29999999999798
+      },
+      "failed_gates": [
+        "positive_main_and_stress_in_each_block",
+        "stress_95pct_lower_bound_above_zero"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "eurusd-quote-tightening-results.json",
+      "artifact": "go-x20\\outputs\\eurusd-quote-tightening-results.json",
+      "sha256": "0397adecdd4d5415442f4ebf2ceba9bf8118107f832a65a45923fcd2a95c69d8",
+      "stressed_net": {
+        "may_jul": -57.299999999995954,
+        "aug_oct": -81.50000000000344
+      },
+      "failed_gates": [
+        "positive_stressed_net_each"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "eurusd-quote-confirmation-results.json",
+      "artifact": "go-x20\\outputs\\eurusd-quote-confirmation-results.json",
+      "sha256": "13189c77ecdcfeb96f2bf7f3e99b05ec25867d9f70c72e4d304126d7dfa31d11",
+      "stressed_net": {
+        "jul_sep": -244.10000000000622,
+        "oct_dec": -14.89999999999918
+      },
+      "failed_gates": [
+        "positive_stressed_net_each",
+        "stress_tick_drawdown_at_most_30_each_and_pooled",
+        "matched_control_p_at_most_0_05_each"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "fx-relative-strength-results.json",
+      "artifact": "go-x20\\outputs\\fx-relative-strength-results.json",
+      "sha256": "5897b96119caae83c3d300a824d1f7b3606c1bc424f89f80e4c93e3fad491303",
+      "stressed_net": {
+        "jan_may": 38.58353925172264,
+        "jun_oct": -43.49480213682187
+      },
+      "failed_gates": [
+        "positive_base_stress_each",
+        "positive_stressed_uplift_each",
+        "drawdown_at_most_30_each_and_full",
+        "positive_absolute_ci_lower",
+        "positive_paired_ci_lower",
+        "matched_p_at_most_0_05_each"
+      ],
+      "currency": "USD",
+      "stressed_baseline_usd": {
+        "jan_may": 42.354850244933715,
+        "jun_oct": -3.879668306062411
+      },
+      "stressed_tick_drawdown_usd": {
+        "jan_may": 36.63465911020307,
+        "jun_oct": 63.83367133568607
+      },
+      "stressed_pooled_drawdown_usd": 69.77712986826685,
+      "trades": {
+        "jan_may": 11,
+        "jun_oct": 9
+      },
+      "control_p": {
+        "jan_may": 0.8,
+        "jun_oct": 0.825
+      }
+    },
+    {
+      "experiment": "fx-yen-shock-results.json",
+      "artifact": "go-x20\\outputs\\fx-yen-shock-results.json",
+      "sha256": "6902c2f18ae6d1914d6cbfb2f958eda78cd72d9f189437068adcee24f4ac027e",
+      "stressed_net": {
+        "jan_may": 53.668419097790995,
+        "jun_oct": 11.700510014197224
+      },
+      "failed_gates": [
+        "stress_drawdown_at_most_30_all_and_each",
+        "positive_candidate_stressed_ci95_lower",
+        "positive_paired_daily_ci95_lower",
+        "empirical_p_no_more_than_point_05_each_period"
+      ],
+      "currency": "USD",
+      "stressed_baseline_usd": {
+        "jan_may": 42.354850244933715,
+        "jun_oct": -3.879668306062411
+      },
+      "stressed_tick_drawdown_usd": {
+        "jan_may": 33.39659638527324,
+        "jun_oct": 23.422357453547875
+      },
+      "stressed_pooled_drawdown_usd": 33.39659638527324,
+      "trades": {
+        "jan_may": 19,
+        "jun_oct": 12
+      },
+      "control_p": {
+        "jan_may": 0.125,
+        "jun_oct": 0.35
+      }
+    },
+    {
+      "experiment": "audusd-london-open-fade",
+      "artifact": "go-x20-2\\outputs\\audusd-london-open-fade-results.json",
+      "sha256": "8bbf47562b7ffff416d834d8e2a1233d416ac1426eff63eaf5902cf8813de7bd",
+      "stressed_net": {
+        "2023": -55.00000000000067,
+        "2024": -54.27000000000022
+      },
+      "failed_gates": [
+        "frozen_screen"
+      ],
+      "currency": "USD",
+      "stressed_baseline_usd": {
+        "2023": -96.45000000000043,
+        "2024": -48.0700000000009
+      }
+    },
+    {
+      "experiment": "audusd-session-disagreement",
+      "artifact": "go-x20-2\\outputs\\audusd-session-disagreement-results.json",
+      "sha256": "1d15908483789870518bc515f112bce3e77347da05992a002e083580fd36e043",
+      "stressed_net": {
+        "2023": -12.159999999999446,
+        "2024": -7.970000000000445
+      },
+      "failed_gates": [
+        "positive_base_in_both_years",
+        "positive_stress_in_both_years",
+        "pooled_stressed_tick_drawdown_at_most_30_usd"
+      ],
+      "currency": "USD",
+      "stressed_baseline_usd": {
+        "2023": -33.87999999999952,
+        "2024": -59.88999999999985
+      }
+    },
+    {
+      "experiment": "audusd-tbill-calendar",
+      "artifact": "go-x20-2\\outputs\\audusd-tbill-calendar-results.json",
+      "sha256": "efc9c0432c4016eac6e7023778728ea7e07c1cb4c9d457a83d99a68cd7d9c801",
+      "stressed_net": {
+        "2023": -15.719999999999464,
+        "2024": -33.91000000000067
+      },
+      "failed_gates": [
+        "positive_base_both_years",
+        "positive_stress_both_years",
+        "positive_stressed_uplift_both_years",
+        "pooled_stressed_drawdown_at_most_30_usd"
+      ],
+      "currency": "USD",
+      "stressed_baseline_usd": {
+        "2023": -16.13000000000082,
+        "2024": -16.660000000000018
+      }
+    },
+    {
+      "experiment": "m01-usdchf-momentum-results.json",
+      "artifact": "go-x20-2\\outputs\\m01-usdchf-momentum-results.json",
+      "sha256": "8e204e034e4ee3f79097d8cd3334322be44d2b0efa0c3b2b4fd1580f09dcbb08",
+      "stressed_net": {
+        "mar_may": -16.267694365249955,
+        "jun_oct": -19.916790478509743
+      },
+      "failed_gates": [
+        "positive_base_and_stress_net_each",
+        "positive_base_and_stress_uplift_each",
+        "positive_pooled_stress_net_lower95",
+        "positive_pooled_stress_uplift_lower95",
+        "pooled_stress_drawdown_at_most_30",
+        "positive_pooled_stress_excluding_best_week"
+      ],
+      "currency": "usd"
+    },
+    {
+      "experiment": "m14-eur-gbp-catchup-results.json",
+      "artifact": "go-x20-2\\outputs\\m14-eur-gbp-catchup-results.json",
+      "sha256": "8d5ddea781dda62681ad7088492ff07e8a0e9eb6b23c77037b8b6fcd3e4a441e",
+      "stressed_net": {
+        "feb_may": -9.999999999998792,
+        "jun_oct": 60.50000000000128
+      },
+      "failed_gates": [
+        "12_trades_each",
+        "positive_base_and_stress_each",
+        "positive_pooled_daily_ci95_lower",
+        "positive_uplift_over_opposite_each"
+      ],
+      "currency": "pips"
+    },
+    {
+      "experiment": "vix-usdcad-development-results.json",
+      "artifact": "go-x20-2\\outputs\\vix-usdcad-development-results.json",
+      "sha256": "8b6953e55ab9708d90e32b4fbbce9a22d420120e9b34d3abbdd0b4167e7b29d2",
+      "stressed_net": {
+        "jan_may": -49.09763700000008,
+        "jun_oct": -59.28238500000232
+      },
+      "failed_gates": [
+        "minimum_12_trades_each",
+        "positive_base_and_stress_each",
+        "empirical_p_at_most_point05_each",
+        "positive_pooled_stress_lower_bound"
+      ],
+      "currency": "pips"
+    }
+  ],
+  "kit_report_statuses": {
+    "NO_GO": 11,
+    "RESEARCH_ONLY_NOT_VALIDATED": 90
+  },
+  "kit_positive_both_reported_periods": [],
+  "shared_registry": {
+    "sha256": "9ebe3e3a9c4443ee68fde4c08111832ea96d42612655971cd0963846cff2e9e8",
+    "records": 122,
+    "independently_validated": 0
+  },
+  "legacy_screen": {
+    "comparisons": 18,
+    "source_type": "bid/ask OHLC",
+    "verdict": "NO_GO"
+  },
+  "single_next_input_gap": {
+    "description": "Timestamped pre-release U.S. headline CPI-U MoM survey medians",
+    "development": "2018\u20132023 EUR/USD CPI release manifest",
+    "checks": {
+      "first_prints_with_official_release_time": 72,
+      "verified_consensus_records": 0,
+      "dated_consensus_preview_with_unverified_utc_clock": 1,
+      "minimum_non_ties_per_block": 12,
+      "minimum_each_direction_per_block": 3,
+      "new_bid_ask_windows_fetched": 0,
+      "replay_ran": false,
+      "prospective_holdout_2027_2029_opened": false
+    },
+    "export_schema": "go-x20/outputs/eurusd-cpi-consensus-export-request.txt"
+  },
+  "reproduce": "python -B work/audit_completed_bidask.py"
+}

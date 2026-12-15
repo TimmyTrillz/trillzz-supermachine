@@ -1,0 +1,35 @@
+VIX shock and next-session USD/CAD
+Frozen 26 November 2026 before loading USD/CAD returns.
+
+Mechanism: an equity volatility shock may cause persistent USD demand against
+CAD after the U.S. close. Registry family M23, related to earlier AUD/USD
+risk-off and VIX term-structure studies. This tests a different trigger and pair
+from those studies and from the active FX relative-strength rotation.
+
+Development only, Jan-May and Jun-Oct 2026. Use FRED's Cboe VIX daily close.
+On each eligible VIX session, use the two latest available closes dated strictly
+before that session. Discard entries when the latest close is more than four
+calendar days old. Buy USD/CAD at 09:30 and close at 15:55 New York if the most
+recent close is at least 10% above the earlier one. One position of 1,000 USD
+base units. No intraday filters, stops, overnight financing, or threshold sweep.
+
+Use the existing HistData fixed-EST tick parser and long ask/bid executor.
+Reject a session across all scenarios if either fill is missing within five
+seconds at any delay or a quote gap of over 15 minutes affects the held window.
+Report the omissions. Base equals 250 ms plus 0.2 pip adverse per side. Stress
+equals 1 second plus 0.5 pip per side. The commission benchmark is $0.07 per
+round trip at 1,000 units, converted to CAD pips at the entry quote in both
+models. Spread-only excludes commission, latency and extra slippage. Report
+stressed net pips and peak-to-trough tick drawdown for each block and pooled.
+
+Compare each block with 999 seeded random calendars of equal size and same
+number of trades per calendar month, drawn without replacement within a
+calendar from all executable eligible dates, including signal dates. Use seed
+261126. Count ties against the candidate. Report the add-one rank, and a
+95% circular block-bootstrap interval for mean stressed daily P&L across all
+eligible executable days using the existing block_ci helper.
+
+Advance to holdout design only with at least 12 executable signals in each
+block, positive base and stress net in each, empirical rank p at most 0.05
+in each, positive pooled stressed lower interval bound, and pooled stressed
+drawdown no greater than 300 pips. No holdout dates are opened in this screen.

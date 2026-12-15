@@ -1,0 +1,92 @@
+Request for a historical U.S. headline CPI consensus export
+
+Please supply one timestamped survey-vintage export from either Bloomberg Data License Economic Releases and Surveys Point-in-Time (Actuals and Surveys and Actuals and Surveys (Changes)) or LSEG Reuters Polls Consensus. Use a single provider and its median economist-survey consensus throughout.
+
+Series: United States BLS CPI-U, all items (headline), seasonally adjusted month-over-month percent change. Please identify the provider's exact series ID and field definitions.
+
+Coverage: the 72 BLS release events from 2018-01-12 through 2023-12-12 inclusive. Reference months are 2017-12 through 2023-11. Select by release event and include the earlier survey updates for the first event, even where those updates fall outside the release-date range. Include every historical survey update for each event, or provide the last value demonstrably available before the BLS release. Identify any event for which the export lacks coverage.
+
+Required fields, using provider-native names with a data dictionary
+- Provider event/release ID and indicator or series ID.
+- Indicator name, country, reference month, frequency and units, plus seasonal adjustment status.
+- Economic release timestamp in UTC or with an explicit timezone offset.
+- Median survey consensus as published, with original precision.
+- Original timestamp when that exact consensus value became available to subscribers, in UTC or with an explicit offset.
+- Survey snapshot/poll or vintage/update ID and source reference, plus revision sequence if needed to order versions.
+- Definition for the availability timestamp and a release-to-survey join key if separate tables are delivered.
+
+First-reported actual and its first-publication timestamp are optional reconciliation fields. The experiment takes first prints from the BLS archive. Provide data as machine-readable CSV, JSON or Parquet. The consensus availability timestamp must be strictly earlier than the matching BLS release time. Poll closing time, export time and a last-modified flag alone cannot establish that.
+
+Requested releases, keyed by BLS release UTC
+2018-01-12T13:30:00Z   2017-12   BLS-CPI-U-MOM-SA-2018-01-12
+2018-02-14T13:30:00Z   2018-01   BLS-CPI-U-MOM-SA-2018-02-14
+2018-03-13T12:30:00Z   2018-02   BLS-CPI-U-MOM-SA-2018-03-13
+2018-04-11T12:30:00Z   2018-03   BLS-CPI-U-MOM-SA-2018-04-11
+2018-05-10T12:30:00Z   2018-04   BLS-CPI-U-MOM-SA-2018-05-10
+2018-06-12T12:30:00Z   2018-05   BLS-CPI-U-MOM-SA-2018-06-12
+2018-07-12T12:30:00Z   2018-06   BLS-CPI-U-MOM-SA-2018-07-12
+2018-08-10T12:30:00Z   2018-07   BLS-CPI-U-MOM-SA-2018-08-10
+2018-09-13T12:30:00Z   2018-08   BLS-CPI-U-MOM-SA-2018-09-13
+2018-10-11T12:30:00Z   2018-09   BLS-CPI-U-MOM-SA-2018-10-11
+2018-11-14T13:30:00Z   2018-10   BLS-CPI-U-MOM-SA-2018-11-14
+2018-12-12T13:30:00Z   2018-11   BLS-CPI-U-MOM-SA-2018-12-12
+2019-01-11T13:30:00Z   2018-12   BLS-CPI-U-MOM-SA-2019-01-11
+2019-02-13T13:30:00Z   2019-01   BLS-CPI-U-MOM-SA-2019-02-13
+2019-03-12T12:30:00Z   2019-02   BLS-CPI-U-MOM-SA-2019-03-12
+2019-04-10T12:30:00Z   2019-03   BLS-CPI-U-MOM-SA-2019-04-10
+2019-05-10T12:30:00Z   2019-04   BLS-CPI-U-MOM-SA-2019-05-10
+2019-06-12T12:30:00Z   2019-05   BLS-CPI-U-MOM-SA-2019-06-12
+2019-07-11T12:30:00Z   2019-06   BLS-CPI-U-MOM-SA-2019-07-11
+2019-08-13T12:30:00Z   2019-07   BLS-CPI-U-MOM-SA-2019-08-13
+2019-09-12T12:30:00Z   2019-08   BLS-CPI-U-MOM-SA-2019-09-12
+2019-10-10T12:30:00Z   2019-09   BLS-CPI-U-MOM-SA-2019-10-10
+2019-11-13T13:30:00Z   2019-10   BLS-CPI-U-MOM-SA-2019-11-13
+2019-12-11T13:30:00Z   2019-11   BLS-CPI-U-MOM-SA-2019-12-11
+2020-01-14T13:30:00Z   2019-12   BLS-CPI-U-MOM-SA-2020-01-14
+2020-02-13T13:30:00Z   2020-01   BLS-CPI-U-MOM-SA-2020-02-13
+2020-03-11T12:30:00Z   2020-02   BLS-CPI-U-MOM-SA-2020-03-11
+2020-04-10T12:30:00Z   2020-03   BLS-CPI-U-MOM-SA-2020-04-10
+2020-05-12T12:30:00Z   2020-04   BLS-CPI-U-MOM-SA-2020-05-12
+2020-06-10T12:30:00Z   2020-05   BLS-CPI-U-MOM-SA-2020-06-10
+2020-07-14T12:30:00Z   2020-06   BLS-CPI-U-MOM-SA-2020-07-14
+2020-08-12T12:30:00Z   2020-07   BLS-CPI-U-MOM-SA-2020-08-12
+2020-09-11T12:30:00Z   2020-08   BLS-CPI-U-MOM-SA-2020-09-11
+2020-10-13T12:30:00Z   2020-09   BLS-CPI-U-MOM-SA-2020-10-13
+2020-11-12T13:30:00Z   2020-10   BLS-CPI-U-MOM-SA-2020-11-12
+2020-12-10T13:30:00Z   2020-11   BLS-CPI-U-MOM-SA-2020-12-10
+2021-01-13T13:30:00Z   2020-12   BLS-CPI-U-MOM-SA-2021-01-13
+2021-02-10T13:30:00Z   2021-01   BLS-CPI-U-MOM-SA-2021-02-10
+2021-03-10T13:30:00Z   2021-02   BLS-CPI-U-MOM-SA-2021-03-10
+2021-04-13T12:30:00Z   2021-03   BLS-CPI-U-MOM-SA-2021-04-13
+2021-05-12T12:30:00Z   2021-04   BLS-CPI-U-MOM-SA-2021-05-12
+2021-06-10T12:30:00Z   2021-05   BLS-CPI-U-MOM-SA-2021-06-10
+2021-07-13T12:30:00Z   2021-06   BLS-CPI-U-MOM-SA-2021-07-13
+2021-08-11T12:30:00Z   2021-07   BLS-CPI-U-MOM-SA-2021-08-11
+2021-09-14T12:30:00Z   2021-08   BLS-CPI-U-MOM-SA-2021-09-14
+2021-10-13T12:30:00Z   2021-09   BLS-CPI-U-MOM-SA-2021-10-13
+2021-11-10T13:30:00Z   2021-10   BLS-CPI-U-MOM-SA-2021-11-10
+2021-12-10T13:30:00Z   2021-11   BLS-CPI-U-MOM-SA-2021-12-10
+2022-01-12T13:30:00Z   2021-12   BLS-CPI-U-MOM-SA-2022-01-12
+2022-02-10T13:30:00Z   2022-01   BLS-CPI-U-MOM-SA-2022-02-10
+2022-03-10T13:30:00Z   2022-02   BLS-CPI-U-MOM-SA-2022-03-10
+2022-04-12T12:30:00Z   2022-03   BLS-CPI-U-MOM-SA-2022-04-12
+2022-05-11T12:30:00Z   2022-04   BLS-CPI-U-MOM-SA-2022-05-11
+2022-06-10T12:30:00Z   2022-05   BLS-CPI-U-MOM-SA-2022-06-10
+2022-07-13T12:30:00Z   2022-06   BLS-CPI-U-MOM-SA-2022-07-13
+2022-08-10T12:30:00Z   2022-07   BLS-CPI-U-MOM-SA-2022-08-10
+2022-09-13T12:30:00Z   2022-08   BLS-CPI-U-MOM-SA-2022-09-13
+2022-10-13T12:30:00Z   2022-09   BLS-CPI-U-MOM-SA-2022-10-13
+2022-11-10T13:30:00Z   2022-10   BLS-CPI-U-MOM-SA-2022-11-10
+2022-12-13T13:30:00Z   2022-11   BLS-CPI-U-MOM-SA-2022-12-13
+2023-01-12T13:30:00Z   2022-12   BLS-CPI-U-MOM-SA-2023-01-12
+2023-02-14T13:30:00Z   2023-01   BLS-CPI-U-MOM-SA-2023-02-14
+2023-03-14T12:30:00Z   2023-02   BLS-CPI-U-MOM-SA-2023-03-14
+2023-04-12T12:30:00Z   2023-03   BLS-CPI-U-MOM-SA-2023-04-12
+2023-05-10T12:30:00Z   2023-04   BLS-CPI-U-MOM-SA-2023-05-10
+2023-06-13T12:30:00Z   2023-05   BLS-CPI-U-MOM-SA-2023-06-13
+2023-07-12T12:30:00Z   2023-06   BLS-CPI-U-MOM-SA-2023-07-12
+2023-08-10T12:30:00Z   2023-07   BLS-CPI-U-MOM-SA-2023-08-10
+2023-09-13T12:30:00Z   2023-08   BLS-CPI-U-MOM-SA-2023-09-13
+2023-10-12T12:30:00Z   2023-09   BLS-CPI-U-MOM-SA-2023-10-12
+2023-11-14T13:30:00Z   2023-10   BLS-CPI-U-MOM-SA-2023-11-14
+2023-12-12T13:30:00Z   2023-11   BLS-CPI-U-MOM-SA-2023-12-12

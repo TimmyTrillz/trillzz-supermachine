@@ -1,0 +1,43 @@
+SON-M59-SPEC / M59 observed bid/ask execution audit, frozen 26 November 2026.
+Use the exact original EUR/USD and GBP/USD weekday fixing rule. The trigger
+is the predetermined clock. Short 09:00–15:15 on the original EU-DST MT5
+server clock, then long from 18:00 MT5 time to the 17:00 New York cutoff.
+One pair-day contains both legs, each 1,000 base units, no stop or target.
+Use the original 2015–2017 development dates only. Period one is 2015,
+period two is 2016–2017. Preserve the original minimum of 200 pair-days
+per calendar year, now requiring matched, executable pair-days. Count
+distinct dates across both pairs separately. Preserve all protected data.
+
+Source the read-only MetaQuotes-Demo EURUSD and GBPUSD native tick cache.
+Verify each month's server-clock alignment against the same-provider M15
+bars using the first bid at or after preselected bar opens, prior to any
+strategy returns. Use the original winter UTC+2 and summer UTC+3 mapping
+only when native clock alignment is corroborated. Require a matching
+native tick month and the original structural bar coverage.
+
+With a calendar signal there are no same-clock non-signal weekdays.
+Use one same-pair, same-day placebo for each leg, preserving direction,
+duration and costs. Each placebo ends at 08:45 server time, before the
+European window. Placebo legs can overlap and are comparison outcomes,
+with uncertainty measured jointly by calendar week.
+
+Require actual bid/ask ticks, 250 ms base and 1,000 ms stressed market
+latency, and a valid first quote within five seconds of submission. For
+the New York close, submit five seconds before the hard cutoff, require
+the first eligible fill strictly before 17:00 New York; do the same for
+its matched placebo cutoff. This is the live-executable interpretation
+of the original close-bar exit. Drop a pair-day if any signal or placebo
+leg lacks either endpoint for either latency, or has an in-position
+quote gap greater than one hour. At most one replay, conditional on every
+year meeting its matched-pair-day minimum. Never retry by loosening gates.
+
+Use original C14 commission (1.4 pips per round trip) and 0.1 pip adverse
+slippage per side in base, 0.3 pip in stress. Use observed bid/ask in
+base, plus 0.5 times the average entry and exit spread in stress, to
+implement the original 1.5x spread sensitivity around the midpoint.
+No financing. Report annual and period nets, paired uplift, and 99.5%
+week-block bootstrap interval for pooled net (4000 runs, seed 20261126).
+Only positive base in each year, positive pooled stress and pooled
+99.5% net lower bound above zero can pass the original economic gate.
+Nominal 0.01 lot sizes are research-only under the original P0 account
+limit. Keep M31 and M23 blocked and M55 v1 shelved.

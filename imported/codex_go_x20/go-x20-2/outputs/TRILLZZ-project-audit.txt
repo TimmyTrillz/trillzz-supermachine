@@ -1,0 +1,115 @@
+TRILLZZ project audit
+26 November 2026, London
+
+Decision
+Zero independently validated strategies in the evidence I could verify. Keep the
+MT5 replay tools and research records. Use one research skill and one owner for
+each strategy decision. Use the existing shared registry for mechanism history.
+No new dashboard, agent chain, or strategy sweep is needed for the next decision.
+
+Where the work lives
+
+* The Codex project labelled bot points to the OneDrive ChatGPT/bot folder.
+  Locally it contains only Git metadata and has no commits. The active research
+  code is in the TRILLZZ Autonomy Kit checkout under the autonomous trading bot
+  chat outputs, with a separate sibling dashboard. The kit has working queue,
+  cost and replay components. Its Git origin is TimmyTrillz/TRILLZZ and the local
+  checkout has uncommitted work. Treat it as the current working code and leave
+  consolidation or a Git sync for a separately scoped change.
+* The trading strategy rejections chat points to older Supermachine/MT5 work.
+  V3 native compilation and real-tick event parity establish an execution
+  baseline. Issue 27 rejected all 18 comparisons across three mechanisms.
+  Issue 28 failed a CFTC opportunity-count gate before pricing.
+* The Review trading bot videos chat preserves frozen rules, tick replays and
+  ledgers for the recent session and daily experiments.
+* The local shared registry is already an evidence index for Sonnet, True Opus
+  and Arena. Its dated snapshot has 122 rows, of which 68 are executed tests
+  and 54 are gates or screens without returns. It reports 41 executed distinct
+  mechanisms, 37 closed mechanisms and zero independently validated candidates.
+  Projects examined 22 mechanisms in common. These are registry counts, not
+  counts to add to the Codex results below. I respected the documented exclusion
+  of the first Opus duel workspace.
+* The QS10 data gate and frozen QS09 packages preserve the old four-pair
+  research and independent audit. The QS10 audit reconstructed four signals
+  and one modeled closed trade at +$3.28 before swaps. Its audit flagged
+  incomplete month edges and an unapplied news control. Later staged artifacts
+  document further repair work. The kit still lists QS09 as research-only.
+
+What the results mean
+
+* Autonomy kit snapshot during the audit: 66 saved candidate reports, 61 marked
+  research-only and unvalidated, five marked NO-GO. Its portfolio state records
+  zero validated strategies. The dashboard counts queue work as completed tasks.
+  Those counts include work other than strategy evaluation.
+* The reversed EUR/USD U.S. session short failed its Feb-Apr 2026 confirmation:
+  61 trades, -197.0 pips base and -232.8 pips stress. Its predecessor had shown
+  +131.3 pips at base costs. The conditional London-fix follow-up also failed:
+  30 trades, -54.0 pips stressed. Both rules should be closed in their tested forms.
+  The shared registry already contains earlier home-hours and fix-window work.
+* The daily range breakout and daily mean-reversion rules lost at quoted spreads
+  alone on their tested pairs. The original carry rotation is a research lead:
+  33 trades, +$38.48 stressed overall, +$42.35 in Jan-May and -$3.88 in Jun-Oct.
+  Its stressed maximum drawdown was $36.48 against a frozen $30 limit, and its
+  daily confidence interval crossed zero. The inputs combine HistData quotes
+  with OANDA financing rates, so this cannot establish FundedNext fills or swaps.
+  A carry trend filter evaluated on those same dates is a development comparison.
+* The registry's apparently open items still need their own gates checked.
+  Currency value has a source verdict failing power and account fit. The CFTC
+  opportunity audit counts shared report dates under one portfolio slot. More
+  currency rows from the same date do not create more weekly opportunities.
+* Research periods, feed clocks, commission bases and account profiles differ
+  between projects. The kit already reused 2021. Other chats have studied some
+  dates Arena marks protected. The demo is reported as GBP-denominated in the
+  shared registry, while several research ledgers use USD. Use the actual account
+  profile when testing minimum lot and risk. Verify what "$7" means for the
+  specific plan and whether it is per side or round trip before applying it.
+
+The workflow to keep
+
+1. Strategy history comes from the shared registry plus newer Codex artifacts.
+   Queue and execution state comes from the autonomy kit. Reconcile by mechanism
+   and original evidence path. A renamed setup is still related research.
+2. The new trillzz-research skill handles recurring experiment triage and review.
+   The prompt names the one candidate, question, or artifact for today. If a
+   stable repo policy is needed later, use a small AGENTS.md for immutable data,
+   risk and release rules. The legacy starter already has an AGENTS.md.
+3. Stop at the first decisive gate. Check duplication, usable windows, sample
+   size, expected move versus costs, and minimum lot under the actual limits
+   before implementing the EA. Freeze the rule before reading returns. Record a
+   negative or blocked outcome once with evidence and the reason.
+4. Use the autonomy kit as the proposed research decision owner. Other chats
+   can supply a specific replay or evidence review. Keep their reports attached
+   to the same mechanism history and keep broker execution work downstream.
+
+Prompts to use
+
+Start here
+
+Use $trillzz-research. Reconcile the latest carry baseline and trend-filter
+outputs with M19 in the shared registry. Treat the already used months as
+development. Check the exact fee basis and whether an eligible untouched window
+with enough opportunities exists. Return one decision, the deciding artifact,
+and either one independent validation experiment or the named blocker. Stop
+after this decision. Keep this task offline and research-only.
+
+For a new strategy
+
+Use $trillzz-research to preflight one candidate. Show how its inputs and market
+mechanism differ from the nearest closed idea. Check data exposure, opportunity
+count, after-cost headroom and minimum-lot feasibility before loading returns.
+Only if it clears preflight, freeze the rules and use the existing replay.
+Report trade count, net P&L, expectancy, stress and drawdown with the ledger.
+
+For an independent review
+
+Use $trillzz-research to review the frozen spec and ledger for this candidate.
+Verify decision-time inputs, executable price sides, fees and drawdown. State
+which checks establish reproduction, which use new dates, and the first gate
+that fails. Return one decision and the smallest action that resolves it.
+
+Audit limit
+I reviewed visible Codex chats, local code and result files, the QS10 reports,
+and the Sonnet, True Opus and Arena evidence indexed by the shared registry.
+Original external chat histories and private remote repository contents were
+outside the evidence I could verify. The run numbers above are recorded
+results and file checks from this audit, with no new market backtest performed.

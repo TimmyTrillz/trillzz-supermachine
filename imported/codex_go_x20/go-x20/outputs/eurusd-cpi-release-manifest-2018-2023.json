@@ -1,0 +1,1476 @@
+{
+  "decision": "INSUFFICIENT EVIDENCE",
+  "first_failed_gate": "pre-release consensus provenance and sample coverage",
+  "frozen_spec_sha256": "c74f44ffef470ec838c61a379d83d6ed69938f820cdf393f092d100b739148d3",
+  "scope": "Release dates January 2018 through December 2023, not reference dates.",
+  "bls_archive_index": "https://www.bls.gov/bls/news-release/cpi.htm",
+  "metric": "All-items U.S. CPI-U, seasonally adjusted percentage change from prior month",
+  "checks": {
+    "first_prints_with_official_release_time": 72,
+    "verified_consensus_records": 0,
+    "dated_consensus_preview_with_unverified_utc_clock": 1,
+    "minimum_non_ties_per_block": 12,
+    "minimum_each_direction_per_block": 3,
+    "new_bid_ask_windows_fetched": 0,
+    "replay_ran": false,
+    "prospective_holdout_2027_2029_opened": false
+  },
+  "consensus_source_audit": {
+    "existing_reuters_or_bloomberg_export": "No usable export in the searched Codex or Downloads artifacts.",
+    "prior_local_core_cpi_work": "The November 2026 R09 evidence and December 2026 Issue 19 registration cover core CPI, outside the frozen blocks. Neither establishes a qualified historical survey archive for this metric.",
+    "reuters_export_lead": "https://www.lseg.com/en/data-catalogue/economics/economic-macro-forecasts/reuters-polls-consensus",
+    "bloomberg_export_lead": "https://www.prnewswire.com/news-releases/bloomberg-introduces-point-in-time-economic-data-to-power-quantitative-research-and-strategy-development-302765281.html",
+    "trading_economics_review": "The documented calendar point-in-time example preserves release-time fields, but LastUpdate is an event-row timestamp. It does not establish when the consensus became available before release.",
+    "trading_economics_docs": "https://docs.tradingeconomics.com/economic_calendar/point-in-time/"
+  },
+  "reproduction_command": "python -B work/build_cpi_release_manifest.py",
+  "release_manifest": [
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-01-12",
+      "development_block": "2018–2020",
+      "reference_month": "2017-12",
+      "release_utc": "2018-01-12T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01122018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-02-14",
+      "development_block": "2018–2020",
+      "reference_month": "2018-01",
+      "release_utc": "2018-02-14T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02142018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-03-13",
+      "development_block": "2018–2020",
+      "reference_month": "2018-02",
+      "release_utc": "2018-03-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03132018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-04-11",
+      "development_block": "2018–2020",
+      "reference_month": "2018-03",
+      "release_utc": "2018-04-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04112018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-05-10",
+      "development_block": "2018–2020",
+      "reference_month": "2018-04",
+      "release_utc": "2018-05-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05102018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-06-12",
+      "development_block": "2018–2020",
+      "reference_month": "2018-05",
+      "release_utc": "2018-06-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06122018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-07-12",
+      "development_block": "2018–2020",
+      "reference_month": "2018-06",
+      "release_utc": "2018-07-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07122018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-08-10",
+      "development_block": "2018–2020",
+      "reference_month": "2018-07",
+      "release_utc": "2018-08-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08102018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-09-13",
+      "development_block": "2018–2020",
+      "reference_month": "2018-08",
+      "release_utc": "2018-09-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09132018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-10-11",
+      "development_block": "2018–2020",
+      "reference_month": "2018-09",
+      "release_utc": "2018-10-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10112018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-11-14",
+      "development_block": "2018–2020",
+      "reference_month": "2018-10",
+      "release_utc": "2018-11-14T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11142018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-12-12",
+      "development_block": "2018–2020",
+      "reference_month": "2018-11",
+      "release_utc": "2018-12-12T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12122018.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-01-11",
+      "development_block": "2018–2020",
+      "reference_month": "2018-12",
+      "release_utc": "2019-01-11T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01112019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-02-13",
+      "development_block": "2018–2020",
+      "reference_month": "2019-01",
+      "release_utc": "2019-02-13T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02132019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-03-12",
+      "development_block": "2018–2020",
+      "reference_month": "2019-02",
+      "release_utc": "2019-03-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03122019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-04-10",
+      "development_block": "2018–2020",
+      "reference_month": "2019-03",
+      "release_utc": "2019-04-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04102019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-05-10",
+      "development_block": "2018–2020",
+      "reference_month": "2019-04",
+      "release_utc": "2019-05-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05102019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-06-12",
+      "development_block": "2018–2020",
+      "reference_month": "2019-05",
+      "release_utc": "2019-06-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06122019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-07-11",
+      "development_block": "2018–2020",
+      "reference_month": "2019-06",
+      "release_utc": "2019-07-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07112019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-08-13",
+      "development_block": "2018–2020",
+      "reference_month": "2019-07",
+      "release_utc": "2019-08-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08132019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-09-12",
+      "development_block": "2018–2020",
+      "reference_month": "2019-08",
+      "release_utc": "2019-09-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09122019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-10-10",
+      "development_block": "2018–2020",
+      "reference_month": "2019-09",
+      "release_utc": "2019-10-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10102019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-11-13",
+      "development_block": "2018–2020",
+      "reference_month": "2019-10",
+      "release_utc": "2019-11-13T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11132019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-12-11",
+      "development_block": "2018–2020",
+      "reference_month": "2019-11",
+      "release_utc": "2019-12-11T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12112019.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-01-14",
+      "development_block": "2018–2020",
+      "reference_month": "2019-12",
+      "release_utc": "2020-01-14T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-02-13",
+      "development_block": "2018–2020",
+      "reference_month": "2020-01",
+      "release_utc": "2020-02-13T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-03-11",
+      "development_block": "2018–2020",
+      "reference_month": "2020-02",
+      "release_utc": "2020-03-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-04-10",
+      "development_block": "2018–2020",
+      "reference_month": "2020-03",
+      "release_utc": "2020-04-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "-0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-05-12",
+      "development_block": "2018–2020",
+      "reference_month": "2020-04",
+      "release_utc": "2020-05-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "-0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-06-10",
+      "development_block": "2018–2020",
+      "reference_month": "2020-05",
+      "release_utc": "2020-06-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-07-14",
+      "development_block": "2018–2020",
+      "reference_month": "2020-06",
+      "release_utc": "2020-07-14T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-08-12",
+      "development_block": "2018–2020",
+      "reference_month": "2020-07",
+      "release_utc": "2020-08-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-09-11",
+      "development_block": "2018–2020",
+      "reference_month": "2020-08",
+      "release_utc": "2020-09-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-10-13",
+      "development_block": "2018–2020",
+      "reference_month": "2020-09",
+      "release_utc": "2020-10-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-11-12",
+      "development_block": "2018–2020",
+      "reference_month": "2020-10",
+      "release_utc": "2020-11-12T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-12-10",
+      "development_block": "2018–2020",
+      "reference_month": "2020-11",
+      "release_utc": "2020-12-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-01-13",
+      "development_block": "2021–2023",
+      "reference_month": "2020-12",
+      "release_utc": "2021-01-13T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-02-10",
+      "development_block": "2021–2023",
+      "reference_month": "2021-01",
+      "release_utc": "2021-02-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-03-10",
+      "development_block": "2021–2023",
+      "reference_month": "2021-02",
+      "release_utc": "2021-03-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-04-13",
+      "development_block": "2021–2023",
+      "reference_month": "2021-03",
+      "release_utc": "2021-04-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-05-12",
+      "development_block": "2021–2023",
+      "reference_month": "2021-04",
+      "release_utc": "2021-05-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-06-10",
+      "development_block": "2021–2023",
+      "reference_month": "2021-05",
+      "release_utc": "2021-06-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-07-13",
+      "development_block": "2021–2023",
+      "reference_month": "2021-06",
+      "release_utc": "2021-07-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.9",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-08-11",
+      "development_block": "2021–2023",
+      "reference_month": "2021-07",
+      "release_utc": "2021-08-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-09-14",
+      "development_block": "2021–2023",
+      "reference_month": "2021-08",
+      "release_utc": "2021-09-14T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-10-13",
+      "development_block": "2021–2023",
+      "reference_month": "2021-09",
+      "release_utc": "2021-10-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-11-10",
+      "development_block": "2021–2023",
+      "reference_month": "2021-10",
+      "release_utc": "2021-11-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.9",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-12-10",
+      "development_block": "2021–2023",
+      "reference_month": "2021-11",
+      "release_utc": "2021-12-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-01-12",
+      "development_block": "2021–2023",
+      "reference_month": "2021-12",
+      "release_utc": "2022-01-12T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-02-10",
+      "development_block": "2021–2023",
+      "reference_month": "2022-01",
+      "release_utc": "2022-02-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02102022.pdf",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-03-10",
+      "development_block": "2021–2023",
+      "reference_month": "2022-02",
+      "release_utc": "2022-03-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-04-12",
+      "development_block": "2021–2023",
+      "reference_month": "2022-03",
+      "release_utc": "2022-04-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "1.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-05-11",
+      "development_block": "2021–2023",
+      "reference_month": "2022-04",
+      "release_utc": "2022-05-11T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-06-10",
+      "development_block": "2021–2023",
+      "reference_month": "2022-05",
+      "release_utc": "2022-06-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "1.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-07-13",
+      "development_block": "2021–2023",
+      "reference_month": "2022-06",
+      "release_utc": "2022-07-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "1.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-08-10",
+      "development_block": "2021–2023",
+      "reference_month": "2022-07",
+      "release_utc": "2022-08-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": {
+        "consensus_percent": "0.2",
+        "source": "Reuters preview syndicated by KELO-AM",
+        "source_url": "https://kelo.com/2022/08/10/u-s-consumer-price-growth-expected-to-slow-due-to-lower-gasoline-costs/",
+        "published_displayed": "2022-08-10 00:05",
+        "published_at_utc": null,
+        "inferred_published_at_utc": "2022-08-10T05:05:00Z",
+        "evidence": "Syndicator displays a publication clock, and text is a preview. The page does not label the clock's zone. The UTC conversion assumes the Sioux Falls station's local time.",
+        "status": "preview_found_exact_publication_clock_unverified"
+      },
+      "missing_consensus_fields": [
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-09-13",
+      "development_block": "2021–2023",
+      "reference_month": "2022-08",
+      "release_utc": "2022-09-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-10-13",
+      "development_block": "2021–2023",
+      "reference_month": "2022-09",
+      "release_utc": "2022-10-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-11-10",
+      "development_block": "2021–2023",
+      "reference_month": "2022-10",
+      "release_utc": "2022-11-10T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-12-13",
+      "development_block": "2021–2023",
+      "reference_month": "2022-11",
+      "release_utc": "2022-12-13T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-01-12",
+      "development_block": "2021–2023",
+      "reference_month": "2022-12",
+      "release_utc": "2023-01-12T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-02-14",
+      "development_block": "2021–2023",
+      "reference_month": "2023-01",
+      "release_utc": "2023-02-14T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-03-14",
+      "development_block": "2021–2023",
+      "reference_month": "2023-02",
+      "release_utc": "2023-03-14T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-04-12",
+      "development_block": "2021–2023",
+      "reference_month": "2023-03",
+      "release_utc": "2023-04-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-05-10",
+      "development_block": "2021–2023",
+      "reference_month": "2023-04",
+      "release_utc": "2023-05-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-06-13",
+      "development_block": "2021–2023",
+      "reference_month": "2023-05",
+      "release_utc": "2023-06-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-07-12",
+      "development_block": "2021–2023",
+      "reference_month": "2023-06",
+      "release_utc": "2023-07-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-08-10",
+      "development_block": "2021–2023",
+      "reference_month": "2023-07",
+      "release_utc": "2023-08-10T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-09-13",
+      "development_block": "2021–2023",
+      "reference_month": "2023-08",
+      "release_utc": "2023-09-13T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-10-12",
+      "development_block": "2021–2023",
+      "reference_month": "2023-09",
+      "release_utc": "2023-10-12T12:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-11-14",
+      "development_block": "2021–2023",
+      "reference_month": "2023-10",
+      "release_utc": "2023-11-14T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-12-12",
+      "development_block": "2021–2023",
+      "reference_month": "2023-11",
+      "release_utc": "2023-12-12T13:30:00Z",
+      "release_time_evidence": "Release-day BLS notice, 08:30 New York embargo expiration",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+      "verified_consensus_mom_pct": null,
+      "verified_consensus_publication_utc": null,
+      "consensus_source_lead": null,
+      "missing_consensus_fields": [
+        "consensus_mom_pct",
+        "consensus_source_url",
+        "consensus_publication_utc",
+        "verified_pre_release_provenance"
+      ],
+      "bid_ask_coverage": "not requested while consensus gate is unmet",
+      "eligible_for_replay": false
+    }
+  ]
+}

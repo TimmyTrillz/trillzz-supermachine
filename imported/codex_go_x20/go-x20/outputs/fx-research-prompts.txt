@@ -1,0 +1,11 @@
+FX research prompts
+
+1. Screen for an edge that survives costs
+Use the existing FX tick-replay engine and experiment ledger. Propose up to three economically distinct, executable hypotheses that the ledger has not already ruled out. Explain what creates the edge and what would falsify it. Name the benchmark for each. Freeze the rules, parameter neighborhood, instruments, decision timestamps, bid/ask fill logic, spread, commission, slippage stress, verified swap source, drawdown limit, minimum evidence and total trial count before seeing results. Track exposure and turnover. Run the screen on development data, including matched randomized controls. Preserve each control's pair, direction, exposure and holding-time distribution as closely as possible. Document any matching tolerances and run every control through the same execution engine. Rank by stressed net P&L at matched risk, worst-cohort drawdown and stability across nearby settings. Give me the entire trial ledger, including failures. Select at most one finalist. Return NO CANDIDATE if none clears the screen.
+
+2. Confirm the finalist on genuinely untouched data
+Use the frozen finalist and the original benchmark. Audit the experiment ledger for prior date and symbol exposure. Lock one untouched chronological holdout and keep it out of all tuning, model selection and repeated retries. Validate timestamp ownership and verify that bid/ask fills, fees, financing, and account-rule inputs come from the intended sources. Run the holdout once, with a separate replay of the trade and financing ledger. Give base and stress P&L, max tick-marked drawdown, carry versus spot P&L, turnover, exposure, data gaps and a confidence interval for the paired daily P&L difference. Report PASS, FAIL or INSUFFICIENT EVIDENCE against the frozen gates. Research only. Keep trading and deployment disabled.
+
+Carry-specific benchmark
+For one carry filter, use the unfiltered carry rotation as the main baseline. Also draw pre-seeded random masks from the original eligible carry days. Match pair and side, active-day counts, holding-run lengths and turnover within each block, using tolerances defined before replay. Compare the filtered test to the whole random-control distribution rather than a single good or bad control. A cash-heavy filter must earn its improvement against comparably cash-heavy controls.
+

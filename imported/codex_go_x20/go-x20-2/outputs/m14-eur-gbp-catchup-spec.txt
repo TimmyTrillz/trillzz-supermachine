@@ -1,0 +1,36 @@
+M14 EUR/USD to GBP/USD catch-up, development specification
+Frozen 26 November 2026 before FX returns were loaded.
+
+Test whether an EUR/USD impulse against USD precedes a same-direction move
+in GBP/USD when GBP/USD has barely reacted. This is related to the registered
+M14 family, and distinct from the prior GBP-to-AUD, AUD-to-NZD and RBA-release
+tests. The fallback tests one rule only.
+
+Check at 08:30, 09:30, 10:30 and 11:30 New York on weekdays. At each check
+compare the last midpoint at or before the decision with the last midpoint
+at or before 30 minutes earlier. Both leg quotes must be no older than five
+seconds at both timestamps. EUR/USD must have moved at least 6 basis points
+and GBP/USD may have moved between zero and 2 basis points in the same
+direction, inclusive. The first qualifying check is the day's only signal.
+Buy GBP/USD if EUR/USD rose, sell if it fell. Schedule exit 30 minutes after
+the decision. Fixed 1,000 GBP units, research sizing. No overnight exposure.
+If the first signal has no valid fill, do not move it to another hour.
+
+Use actual recorded bid/ask, 0.7 pip commission per round trip, plus 250 ms
+and 0.2 pip per side at base, or 1,000 ms and 0.5 pip per side under stress.
+Quote-only uses immediate bid/ask, with no commission or extra slippage.
+Require available fills within five seconds and no quote gap over 15
+minutes in the execution window, for all scenarios. Record discarded
+signals and omit the same intervals in all comparisons. This is an FX
+research screen with a 300-pip stressed drawdown cap. The 1,000 GBP lot
+generally exceeds the legacy $1,000 notional cap, so a positive result
+would still require an executable sizing profile before promotion.
+
+Development blocks Feb-May and Jun-Oct 2026. January lacks the EUR/USD
+archive. These are reused research dates. Require at least 12 trades in
+each block, positive base and stress net in each, positive lower 95%
+five-session circular block-bootstrap bound on pooled stressed daily P&L,
+and at most 300 pips of pooled stressed tick drawdown. Report the matched
+opposite-direction placebo on identical signal dates and clock times with
+the same execution model. Require candidate stress net above placebo in
+each block. The placebo is a directional diagnostic. No holdout is opened.

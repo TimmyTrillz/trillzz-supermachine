@@ -1,0 +1,37 @@
+ARN-D2-02 / M21 point-in-time repair. Frozen 26 November 2026 before FX returns.
+
+Calendar and signal: recover the original 2023 and 2024 development calendar
+from the frozen AUD/USD feed and prior-weekday ATR eligibility; reconcile it
+to the 506 dates in the original causal audit. Read DGS2 and DGS10 as of the
+calendar day before the decision. Use the latest two joint, nonmissing dates
+on or before D-4. The latest may be no more than eight days old and the
+earlier observation may precede it by at most four calendar days. Short
+AUD/USD when the 10Y-minus-2Y curve steepens by at least 0.05 percentage
+points. Preserve the original floating-point eligibility for this repair;
+also report any disagreements against exact decimal five-basis-point logic.
+Count trade dates and cluster overlapping repeats by source shock date.
+
+Preserve original 08:00–16:00 London window, 20 completed broker-session
+daily ATR, 0.5 ATR stop and target, 1,000 units and one position per date.
+Use historical bid/ask ticks for execution. Base models 250 ms plus 0.2 pip
+adverse per market side, stress 1 second plus 0.5 pip. Charge a conservative
+modeled $0.14 per round trip in both. No rollover. Original internal caps
+are $1,000 aggregate gross notional and $12.50 nominal stop risk. Freeze a
+$30 stressed tick drawdown ceiling for this research screen. Require live
+quote observations within five seconds of scheduled entry and time exit,
+no gap beyond 15 minutes while held, and adverse stop gap treatment.
+Record censored paths without granting retrospective exits.
+
+All 506 dates require valid paired prior-day vintages, including dates with
+no qualifying rate pair. Preserve the original minima of 40 completed trades
+overall and 15 in each year. Require at least 20 distinct source shock dates
+overall and eight in each year, and tick-window coverage for every candidate
+entry and for its selected controls. A control is a proven non-signal day
+in the same year, quarter and weekday with the same London clock and size.
+Use the closest eligible days by calendar distance, then earlier date as
+tie-break, up to three controls per candidate. Reuse a control only as a
+matched comparison, not as an additional independent observation. Use
+the same ATR logic and costs on both. Report stressed annual P&L, pooled
+tick drawdown and paired uplift, resampling shock clusters, and require
+positive annual stressed P&L and uplift and positive lower 95% pooled
+paired bound for further research. No holdout data opened.

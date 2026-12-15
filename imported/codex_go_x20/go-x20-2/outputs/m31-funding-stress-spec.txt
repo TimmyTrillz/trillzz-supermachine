@@ -1,0 +1,34 @@
+ARN-D2-17 / M31 bid/ask development preflight. Frozen 26 November 2026.
+Original Arena 05_FROZEN_NEXT_BATCH.md and factory.funding_stress.
+2023 and 2024 reused development only, same 506 eligible AUD/USD dates.
+Inputs SOFR and DFF from ALFRED. DFF is the Board of Governors H.15
+series, daily seven-day. Join on nonmissing SOFR dates, with no EFFR
+substitution or filling. Reconstruct both series in the prior calendar
+day's vintage so no decision-day update can enter. Latest eligible
+paired observation age 4–8 calendar days, previous matched observation
+no more than four calendar days earlier. Use the original floating-point
+SOFR minus DFF >= 0.10 percentage points. Count a source observation
+once even if several trading days use it.
+
+Original exposure is short 1,000 AUD/USD, broker 10:00–18:00 per
+the original London+2 mapping, i.e. 08:00–16:00 Europe/London.
+Keep original 0.5 of prior 20 completed broker-day bid ATR for stop
+and target, $1,000 notional and $12.50 nominal stop-risk caps.
+Recorded bid/ask replaces Arena's synthetic spread. Keep its $0.07
+round-trip commission and adverse slippage of 0.1 pip base and
+0.2 pip stress per market fill. Apply 250 ms base and 1,000 ms
+stress latency for executable quotes, at most five seconds to fill
+and no holding-window quote gap greater than 15 minutes. No financing.
+
+Use the verified M21 timestamp-only preflight ledger, after reconciling
+calendar, raw archive hashes, and the quote audit clocks and gates.
+Use up to three proven no-signal and covered control dates in the same
+year, quarter and weekday, closest date first and earlier first on ties.
+Each control is a same-clock short under the same ATR, fill and cost
+rules. Require both vintages for all eligible decisions, all signal
+windows executable with at least one covered control each, at least
+40 matched dates and 20 distinct funding observations pooled, and at
+least 15 matched dates and 8 distinct observations per year. Only then
+run the existing bid/ask replay once. Measure base/stress P&L and tick
+drawdown by year, and paired stressed uplift clustered by rate date.
+Holdout sealed. M23 blocked. M55 v1 shelved.

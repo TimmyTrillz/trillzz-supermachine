@@ -1,0 +1,54 @@
+M55 / SON-SCR-M12 v1. AUD/USD midpoint reversal after a spread spike.
+The original registry records a data-blocked mechanism, so this is one
+implementation of it. The existing M23 decision remains blocked.
+
+Use the six existing HistData AUDUSD generic ASCII bid/ask ZIPs, fixed
+EST timestamps parsed by daily_breakout.load_month. May–July 2026 and
+August–October 2026 are reused development periods. Access only those
+archives. Holdout stays sealed.
+
+Observe one-second clocks from 08:00:00 through 11:29:59 New York time.
+Use the last valid bid/ask at or before each clock, age at most 2 seconds.
+Use the median spread of the five previous whole-minute clocks and the
+midpoint at clock minus 10 seconds. Each reference must have a valid
+bid/ask at most five seconds old. The spike requires actual ask minus
+bid at least 1.2 pips and at least three times that baseline, and a
+midpoint move at least two pips in either direction from the reference.
+For each spike check the next 30 one-second clocks. At the first fresh
+quote with spread at most max(1.25 times baseline, 0.5 pip), take the
+opposite side of the original move if at least 1.5 pips of the original
+move remains. If the episode fails, resume scanning 31 seconds after
+the original spike. Only the first qualifying episode per date counts,
+including if that signal fails the execution or matching preflight.
+
+Use 1,000 AUD, USD account, $0.10 per pip. The intended minimum order
+for this offline simulation is 1,000 AUD. Buy ask and sell bid. Schedule
+exit 115 seconds after signal confirmation. Require first valid quote at
+or after the modeled latency and within five seconds of each scheduled
+clock, a maximum actual hold of 120 seconds, and no holding-window quote
+gap over 15 seconds. Base uses 250 ms latency and 0.2 pip adverse slippage
+per side. Stress uses 1,000 ms and 0.5 pip per side. Both include observed
+bid/ask spread and 1.4 pips ($0.14) round-trip commission. No financing.
+
+A covered day has valid causal decision inputs at 90% or more of the
+12,600 scan clocks. Apply both execution models in the coverage audit.
+For each executable signal choose up to three covered control dates in
+the same period and weekday, at the same New York session second, with
+the same side, size, latency, costs and exit. Match the confirmation
+spread within 0.2 pip. Require usable causal inputs at the control clock
+and no qualifying spike in the inclusive previous 30 seconds. Select
+closest calendar dates first and earlier dates on a tie. Control dates
+may be reused across signal dates. Give each signal day equal weight
+and average its matched-control outcomes before subtracting.
+
+Require at least 45 covered weekdays and 20 distinct executable signal
+days with at least one matched control in each period. Freeze and save
+coverage and matches before calculating any returns. Advance only if
+base and stressed net and paired stressed uplift are positive in both
+periods, and pooled stressed tick drawdown is at most $30. Report the
+effect of excluding the most profitable signal day if replay runs.
+
+Reproduce from the go-x20-2 workspace using Python 3.11 with numpy,
+pandas and an IANA timezone database. Default runs preflight only.
+The --replay flag rebuilds and saves preflight before conditional replay.
+python work/m55_spread_reversal.py --replay

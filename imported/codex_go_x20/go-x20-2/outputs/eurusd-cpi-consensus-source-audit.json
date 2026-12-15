@@ -1,0 +1,1282 @@
+{
+  "decision": "BLOCKED",
+  "results": {
+    "2018–2020": {
+      "official_releases": 36,
+      "calendar_date_matches": 36,
+      "calendar_forecasts_present": 36,
+      "calendar_actual_matches": 36,
+      "public_previews_confirmed_before_release": 0,
+      "eligible_survey_export_rows": 0
+    },
+    "2021–2023": {
+      "official_releases": 36,
+      "calendar_date_matches": 36,
+      "calendar_forecasts_present": 36,
+      "calendar_actual_matches": 36,
+      "public_previews_confirmed_before_release": 2,
+      "eligible_survey_export_rows": 0
+    }
+  },
+  "holdout_opened": false,
+  "replay_run": false,
+  "original_spec_sha256": "c74f44ffef470ec838c61a379d83d6ed69938f820cdf393f092d100b739148d3",
+  "bls_manifest_sha256": "4adfae8ad2f19071c2ba1ec539d3e34f668292f3c358fd2e1764ca7e26656f2f",
+  "retrospective_calendar_sha256": "f4e92bca4168cfe6e4598d3d2a69ac933dfd6c7c94550e056498a418e3efaf5e",
+  "missing": "A single provider's headline CPI-U seasonally adjusted month-over-month survey medians, joined by reference month and release ID, with the publication or availability time of each exact vintage and enough revision history to identify the last value before the BLS release.",
+  "source_notes": {
+    "local_calendar": "Matched only by wall-date label. Midnight labels are not BLS release instants and have no forecast publication metadata.",
+    "public_previews": "Publication proves the stated value was public by that time, but does not identify the last survey update or supply an export.",
+    "Bloomberg": "https://www.prnewswire.com/news-releases/bloomberg-introduces-point-in-time-economic-data-to-power-quantitative-research-and-strategy-development-302765281.html",
+    "LSEG": "https://www.lseg.com/en/data-catalogue/economics/economic-macro-forecasts/reuters-polls-consensus",
+    "Trading Economics": "https://docs.tradingeconomics.com/economic_calendar/point-in-time/",
+    "connected_vendor": null
+  },
+  "reproduce": "python -B work/audit_cpi_consensus_sources.py",
+  "ledger": [
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-01-12",
+      "reference_month": "2017-12",
+      "release_utc": "2018-01-12T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01122018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-01-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-02-14",
+      "reference_month": "2018-01",
+      "release_utc": "2018-02-14T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02142018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-02-14T00:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.5",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-03-13",
+      "reference_month": "2018-02",
+      "release_utc": "2018-03-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03132018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-03-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-04-11",
+      "reference_month": "2018-03",
+      "release_utc": "2018-04-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04112018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-04-11T00:00:00+04:30",
+        "forecast_mom_pct": "0.0",
+        "actual_mom_pct": "-0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-05-10",
+      "reference_month": "2018-04",
+      "release_utc": "2018-05-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05102018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-05-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-06-12",
+      "reference_month": "2018-05",
+      "release_utc": "2018-06-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06122018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-06-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-07-12",
+      "reference_month": "2018-06",
+      "release_utc": "2018-07-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07122018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-07-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-08-10",
+      "reference_month": "2018-07",
+      "release_utc": "2018-08-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08102018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-08-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-09-13",
+      "reference_month": "2018-08",
+      "release_utc": "2018-09-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09132018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-09-13T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-10-11",
+      "reference_month": "2018-09",
+      "release_utc": "2018-10-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10112018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-10-11T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-11-14",
+      "reference_month": "2018-10",
+      "release_utc": "2018-11-14T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11142018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-11-14T00:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2018-12-12",
+      "reference_month": "2018-11",
+      "release_utc": "2018-12-12T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12122018.htm",
+      "historical_calendar": {
+        "raw_event_label": "2018-12-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.0",
+        "actual_mom_pct": "0.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-01-11",
+      "reference_month": "2018-12",
+      "release_utc": "2019-01-11T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01112019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-01-11T00:00:00+03:30",
+        "forecast_mom_pct": "-0.1",
+        "actual_mom_pct": "-0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-02-13",
+      "reference_month": "2019-01",
+      "release_utc": "2019-02-13T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02132019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-02-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-03-12",
+      "reference_month": "2019-02",
+      "release_utc": "2019-03-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03122019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-03-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-04-10",
+      "reference_month": "2019-03",
+      "release_utc": "2019-04-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04102019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-04-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-05-10",
+      "reference_month": "2019-04",
+      "release_utc": "2019-05-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05102019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-05-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-06-12",
+      "reference_month": "2019-05",
+      "release_utc": "2019-06-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06122019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-06-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-07-11",
+      "reference_month": "2019-06",
+      "release_utc": "2019-07-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07112019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-07-11T00:00:00+04:30",
+        "forecast_mom_pct": "0.0",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-08-13",
+      "reference_month": "2019-07",
+      "release_utc": "2019-08-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08132019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-08-13T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-09-12",
+      "reference_month": "2019-08",
+      "release_utc": "2019-09-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09122019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-09-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-10-10",
+      "reference_month": "2019-09",
+      "release_utc": "2019-10-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10102019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-10-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-11-13",
+      "reference_month": "2019-10",
+      "release_utc": "2019-11-13T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11132019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-11-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2019-12-11",
+      "reference_month": "2019-11",
+      "release_utc": "2019-12-11T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12112019.htm",
+      "historical_calendar": {
+        "raw_event_label": "2019-12-11T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-01-14",
+      "reference_month": "2019-12",
+      "release_utc": "2020-01-14T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01142020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-01-14T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-02-13",
+      "reference_month": "2020-01",
+      "release_utc": "2020-02-13T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02132020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-02-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-03-11",
+      "reference_month": "2020-02",
+      "release_utc": "2020-03-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03112020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-03-11T00:00:00+03:30",
+        "forecast_mom_pct": "0.0",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-04-10",
+      "reference_month": "2020-03",
+      "release_utc": "2020-04-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "-0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04102020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-04-10T00:00:00+04:30",
+        "forecast_mom_pct": "-0.3",
+        "actual_mom_pct": "-0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-05-12",
+      "reference_month": "2020-04",
+      "release_utc": "2020-05-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "-0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05122020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-05-12T00:00:00+04:30",
+        "forecast_mom_pct": "-0.7",
+        "actual_mom_pct": "-0.8",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-06-10",
+      "reference_month": "2020-05",
+      "release_utc": "2020-06-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06102020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-06-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.0",
+        "actual_mom_pct": "-0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-07-14",
+      "reference_month": "2020-06",
+      "release_utc": "2020-07-14T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07142020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-07-14T00:00:00+04:30",
+        "forecast_mom_pct": "0.5",
+        "actual_mom_pct": "0.6",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-08-12",
+      "reference_month": "2020-07",
+      "release_utc": "2020-08-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08122020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-08-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.6",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-09-11",
+      "reference_month": "2020-08",
+      "release_utc": "2020-09-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09112020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-09-11T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-10-13",
+      "reference_month": "2020-09",
+      "release_utc": "2020-10-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10132020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-10-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-11-12",
+      "reference_month": "2020-10",
+      "release_utc": "2020-11-12T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11122020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-11-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2020-12-10",
+      "reference_month": "2020-11",
+      "release_utc": "2020-12-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12102020.htm",
+      "historical_calendar": {
+        "raw_event_label": "2020-12-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-01-13",
+      "reference_month": "2020-12",
+      "release_utc": "2021-01-13T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01132021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-01-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-02-10",
+      "reference_month": "2021-01",
+      "release_utc": "2021-02-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02102021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-02-10T17:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-03-10",
+      "reference_month": "2021-02",
+      "release_utc": "2021-03-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03102021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-03-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-04-13",
+      "reference_month": "2021-03",
+      "release_utc": "2021-04-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04132021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-04-13T00:00:00+04:30",
+        "forecast_mom_pct": "0.5",
+        "actual_mom_pct": "0.6",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-05-12",
+      "reference_month": "2021-04",
+      "release_utc": "2021-05-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05122021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-05-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.8",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-06-10",
+      "reference_month": "2021-05",
+      "release_utc": "2021-06-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06102021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-06-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.6",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-07-13",
+      "reference_month": "2021-06",
+      "release_utc": "2021-07-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.9",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07132021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-07-13T00:00:00+04:30",
+        "forecast_mom_pct": "0.5",
+        "actual_mom_pct": "0.9",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-08-11",
+      "reference_month": "2021-07",
+      "release_utc": "2021-08-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08112021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-08-11T00:00:00+04:30",
+        "forecast_mom_pct": "0.5",
+        "actual_mom_pct": "0.5",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-09-14",
+      "reference_month": "2021-08",
+      "release_utc": "2021-09-14T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09142021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-09-14T00:00:00+04:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-10-13",
+      "reference_month": "2021-09",
+      "release_utc": "2021-10-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10132021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-10-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-11-10",
+      "reference_month": "2021-10",
+      "release_utc": "2021-11-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.9",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11102021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-11-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.6",
+        "actual_mom_pct": "0.9",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2021-12-10",
+      "reference_month": "2021-11",
+      "release_utc": "2021-12-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12102021.htm",
+      "historical_calendar": {
+        "raw_event_label": "2021-12-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.7",
+        "actual_mom_pct": "0.8",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-01-12",
+      "reference_month": "2021-12",
+      "release_utc": "2022-01-12T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01122022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-01-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.5",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-02-10",
+      "reference_month": "2022-01",
+      "release_utc": "2022-02-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02102022.pdf",
+      "historical_calendar": {
+        "raw_event_label": "2022-02-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.6",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-03-10",
+      "reference_month": "2022-02",
+      "release_utc": "2022-03-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.8",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03102022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-03-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.8",
+        "actual_mom_pct": "0.8",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-04-12",
+      "reference_month": "2022-03",
+      "release_utc": "2022-04-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "1.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04122022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-04-12T00:00:00+04:30",
+        "forecast_mom_pct": "1.2",
+        "actual_mom_pct": "1.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-05-11",
+      "reference_month": "2022-04",
+      "release_utc": "2022-05-11T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05112022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-05-11T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-06-10",
+      "reference_month": "2022-05",
+      "release_utc": "2022-06-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "1.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06102022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-06-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.7",
+        "actual_mom_pct": "1.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": {
+        "provider": "Reuters poll",
+        "reference_month": "2022-05",
+        "forecast_mom_pct": "0.7",
+        "publicly_available_no_later_than_utc": "2022-06-10T09:20:00Z",
+        "evidence": [
+          "https://fortune.com/2022/06/10/may-cpi-report-investors-fear-inflation-will-force-fed-to-raise-interest-rates-higher/",
+          "https://www.investing.com/news/economy/cpi-preview-searching-for-inflation-cooling-trends-2835456"
+        ],
+        "timing_basis": "Fortune public preview timestamp, 05:20 America/New_York; Reuters preview corroborates value."
+      },
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-07-13",
+      "reference_month": "2022-06",
+      "release_utc": "2022-07-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "1.3",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07132022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-07-13T00:00:00+04:30",
+        "forecast_mom_pct": "1.1",
+        "actual_mom_pct": "1.3",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-08-10",
+      "reference_month": "2022-07",
+      "release_utc": "2022-08-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08102022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-08-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": {
+        "provider": "Reuters poll",
+        "reference_month": "2022-07",
+        "forecast_mom_pct": "0.2",
+        "publicly_available_no_later_than_utc": "2022-08-10T05:05:34+00:00",
+        "evidence": [
+          "https://kelo.com/2022/08/10/u-s-consumer-price-growth-expected-to-slow-due-to-lower-gasoline-costs/"
+        ],
+        "timing_basis": "Reuters syndication datePublished and dateModified in page metadata.",
+        "evidence_sha256": "fab9dc479b982b50442b600d28684c0ac092ba49ebef09ccc1c017793b1ae0f6"
+      },
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-09-13",
+      "reference_month": "2022-08",
+      "release_utc": "2022-09-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09132022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-09-13T00:00:00+04:30",
+        "forecast_mom_pct": "-0.1",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-10-13",
+      "reference_month": "2022-09",
+      "release_utc": "2022-10-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10132022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-10-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-11-10",
+      "reference_month": "2022-10",
+      "release_utc": "2022-11-10T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11102022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-11-10T00:00:00+03:30",
+        "forecast_mom_pct": "0.6",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2022-12-13",
+      "reference_month": "2022-11",
+      "release_utc": "2022-12-13T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12132022.htm",
+      "historical_calendar": {
+        "raw_event_label": "2022-12-13T00:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-01-12",
+      "reference_month": "2022-12",
+      "release_utc": "2023-01-12T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "-0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_01122023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-01-12T00:00:00+03:30",
+        "forecast_mom_pct": "-0.1",
+        "actual_mom_pct": "-0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-02-14",
+      "reference_month": "2023-01",
+      "release_utc": "2023-02-14T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.5",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_02142023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-02-14T00:00:00+03:30",
+        "forecast_mom_pct": "0.5",
+        "actual_mom_pct": "0.5",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-03-14",
+      "reference_month": "2023-02",
+      "release_utc": "2023-03-14T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_03142023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-03-14T00:00:00+03:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-04-12",
+      "reference_month": "2023-03",
+      "release_utc": "2023-04-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_04122023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-04-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-05-10",
+      "reference_month": "2023-04",
+      "release_utc": "2023-05-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_05102023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-05-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.4",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-06-13",
+      "reference_month": "2023-05",
+      "release_utc": "2023-06-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_06132023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-06-13T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-07-12",
+      "reference_month": "2023-06",
+      "release_utc": "2023-07-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_07122023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-07-12T00:00:00+04:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-08-10",
+      "reference_month": "2023-07",
+      "release_utc": "2023-08-10T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.2",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_08102023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-08-10T00:00:00+04:30",
+        "forecast_mom_pct": "0.2",
+        "actual_mom_pct": "0.2",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-09-13",
+      "reference_month": "2023-08",
+      "release_utc": "2023-09-13T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.6",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_09132023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-09-13T00:00:00+04:30",
+        "forecast_mom_pct": "0.6",
+        "actual_mom_pct": "0.6",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-10-12",
+      "reference_month": "2023-09",
+      "release_utc": "2023-10-12T12:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.4",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_10122023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-10-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.3",
+        "actual_mom_pct": "0.4",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-11-14",
+      "reference_month": "2023-10",
+      "release_utc": "2023-11-14T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.0",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_11142023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-11-14T00:00:00+03:30",
+        "forecast_mom_pct": "0.1",
+        "actual_mom_pct": "0.0",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    },
+    {
+      "event_id": "BLS-CPI-U-MOM-SA-2023-12-12",
+      "reference_month": "2023-11",
+      "release_utc": "2023-12-12T13:30:00Z",
+      "first_print_headline_cpi_mom_sa_pct": "0.1",
+      "bls_first_print_url": "https://www.bls.gov/news.release/archives/cpi_12122023.htm",
+      "historical_calendar": {
+        "raw_event_label": "2023-12-12T00:00:00+03:30",
+        "forecast_mom_pct": "0.0",
+        "actual_mom_pct": "0.1",
+        "actual_matches_bls_first_print": true,
+        "forecast_publication_time": null
+      },
+      "confirmed_public_preview": null,
+      "usable_vendor_consensus_vintage": null,
+      "status": "missing latest identifiable pre-release survey vintage"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+AUD/USD after an intraday gold repricing, v1. Frozen before counting signals or returns.
+Use HistData XAU/EUR one-minute bid bars and verified AUD/USD ticks in
+2023 and 2024 only. At 08:00 London, compare XAU/EUR closes of the
+completed minutes ending exactly at 02:00 and 08:00. If the gold move
+is at least 0.20% in either direction, trade AUD/USD in the same direction
+from 08:00 to 16:00 London. Otherwise stay flat. Gold priced in euros
+limits the mechanical dependence on a shared USD denominator. The
+hypothesis is delayed commodity-linked AUD repricing after a large move.
+The registry's earlier M22 copper and WTI tests remain closed.
+
+Trade 1,000 AUD. Benchmark always long on the identical trade dates,
+with cash at $0. Observed bid/ask, $0.14 round trip, 250 ms latency and
+0.2 pip per fill base, 1000 ms and 0.5 pip stress. First quote by five
+seconds after each order clock. No holding gap greater than 15 minutes.
+No overnight positions. Require 40 usable and 35 matched weekdays per
+year before replay. Advance only on positive base and stress net and
+positive stressed uplift in both years, with pooled stressed drawdown
+at most $30. One conditional replay. Holdout sealed.
+Reproduce in go-x20-2 with python -B work/replay_audusd_gold_eur.py

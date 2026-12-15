@@ -1,0 +1,20 @@
+AUD/USD on crowded US Treasury bill auction days. Frozen before returns.
+On a weekday with at least two Treasury bill auctions announced on an
+earlier date, short 1,000 AUD/USD from 12:00 to 16:00 London. The local,
+hash-verified Treasury FiscalData export supplies auction and announcement
+dates. Use no auction results or same-day announcements. Hypothesis:
+concentrated short-term bill placement may increase USD demand around the
+auction window. The rejected coupon-auction and funding-spread rules stay closed.
+
+Use only the previously verified 08:00–16:00 AUD/USD dates from 2023–24.
+Baseline shorts the same size on the same date from 08:00 to 12:00 London.
+This compares two equal-duration windows; normal time-of-day drift can contribute.
+Require both paths executable, with at least 35 distinct matched dates per
+year. Actual bid/ask, $0.14 round trip, 250 ms and 0.2 pip per fill base,
+1000 ms and 0.5 pip stress. First quote by five seconds after each clock,
+no gap over 15 minutes. Cash is zero and no overnight financing applies.
+
+Require positive base and stressed net and positive stressed baseline
+uplift in both years, and pooled stressed strategy tick drawdown <= $30.
+One conditional replay. No sweep. Holdout sealed.
+Reproduce from go-x20-2 with python -B work/replay_audusd_tbill_calendar.py

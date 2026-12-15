@@ -1,0 +1,511 @@
+{
+  "mechanism": "M01",
+  "candidate": "USD/CHF eight-week own-return sign, Tuesday intraday session",
+  "clock": "Friday anchors 16:00 and Tuesday exposure 09:00\u201316:00 Europe/London",
+  "coverage_rule": "Both anchors within 5 seconds before cutoff and trade quotes within 5 seconds after clocks, base 250ms, stress 1000ms, maximum intra-window gap 15 min",
+  "period_role": "development, prior USDCHF market exposure elsewhere",
+  "calendar": {
+    "mar_may": {
+      "scheduled": 13,
+      "usable": 13
+    },
+    "jun_oct": {
+      "scheduled": 22,
+      "usable": 22
+    }
+  },
+  "archives": [
+    {
+      "archive": "USDCHF_202601.zip",
+      "sha256": "d7305369943011bc6e5d51750d523201fc9338b25ad628f9e8c2bc7a2a752df3",
+      "member": "DAT_ASCII_USDCHF_T_202601.csv",
+      "raw_rows": 1285495,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-01-01T22:04:01.134+00:00",
+      "last_utc": "2026-01-30T21:59:59.026+00:00"
+    },
+    {
+      "archive": "USDCHF_202602.zip",
+      "sha256": "afdee899d016fe9fa7201e0e3c7fa5b0f07adb32d0465325c08e5a748cd900b4",
+      "member": "DAT_ASCII_USDCHF_T_202602.csv",
+      "raw_rows": 1112371,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-02-01T22:00:05.922+00:00",
+      "last_utc": "2026-02-27T21:59:59.442+00:00"
+    },
+    {
+      "archive": "USDCHF_202603.zip",
+      "sha256": "7957ccd8984dcdaf7b1d1e37c62fb2756cfbd6132ad3a8f8956baa5c684db7cb",
+      "member": "DAT_ASCII_USDCHF_T_202603.csv",
+      "raw_rows": 1783269,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-03-01T22:00:01.179+00:00",
+      "last_utc": "2026-04-01T04:59:57.582+00:00"
+    },
+    {
+      "archive": "USDCHF_202604.zip",
+      "sha256": "4761f7c10853a251554c04acebc67f99dd796ec34c6ae2b94eb5cfaaafe22d12",
+      "member": "DAT_ASCII_USDCHF_T_202604.csv",
+      "raw_rows": 1383382,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-04-01T05:00:00.162+00:00",
+      "last_utc": "2026-05-01T04:59:48.474+00:00"
+    },
+    {
+      "archive": "USDCHF_202605.zip",
+      "sha256": "db3dbd57e3d5d44c176e62992b59d4991c92f1db406cb2447f57b5bf728bd276",
+      "member": "DAT_ASCII_USDCHF_T_202605.csv",
+      "raw_rows": 1146013,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 0,
+      "first_utc": "2026-05-01T05:00:00.598+00:00",
+      "last_utc": "2026-06-01T04:59:54.533+00:00"
+    },
+    {
+      "archive": "USDCHF_202606.zip",
+      "sha256": "ef34904e5a24ff6c479df6826f59162ded468a7146659a504c471016d75578a4",
+      "member": "DAT_ASCII_USDCHF_T_202606.csv",
+      "raw_rows": 1392178,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 9,
+      "first_utc": "2026-06-01T05:00:01.193+00:00",
+      "last_utc": "2026-07-01T04:59:42.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202607.zip",
+      "sha256": "72b03dc7d8af6038c0c385f60820a0da89c1ae82133ec754d527839f5643bc8f",
+      "member": "DAT_ASCII_USDCHF_T_202607.csv",
+      "raw_rows": 1340852,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 195,
+      "first_utc": "2026-07-01T05:00:00.000+00:00",
+      "last_utc": "2026-07-31T21:59:59.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202608.zip",
+      "sha256": "ecdfe176c62b77d0d75b9dcdd6d3f913147a2cc4b6be760b44f00a0938b12274",
+      "member": "DAT_ASCII_USDCHF_T_202608.csv",
+      "raw_rows": 1091557,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 122,
+      "first_utc": "2026-08-02T22:03:05.000+00:00",
+      "last_utc": "2026-09-01T04:59:59.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202609.zip",
+      "sha256": "084c8fdf2c9892231f30ae581bbc28b3b55c9ec9c73baeafe519a0c149fb6942",
+      "member": "DAT_ASCII_USDCHF_T_202609.csv",
+      "raw_rows": 1664486,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 69,
+      "first_utc": "2026-09-01T05:00:01.000+00:00",
+      "last_utc": "2026-10-01T04:59:58.000+00:00"
+    },
+    {
+      "archive": "USDCHF_202610.zip",
+      "sha256": "dfd493d129f562b3e5a9a6551a79475f034d6d5c9bdcc427c76be5221ac451bd",
+      "member": "DAT_ASCII_USDCHF_T_202610.csv",
+      "raw_rows": 2017659,
+      "invalid_quotes": 0,
+      "timestamp_inversions": 105,
+      "first_utc": "2026-10-01T05:00:00.000+00:00",
+      "last_utc": "2026-10-30T20:59:59.000+00:00"
+    }
+  ],
+  "price_returns_inspected": false,
+  "strategy_replay_run": false,
+  "holdout_opened": false,
+  "rows": [
+    {
+      "trade_date": "2026-03-03",
+      "entry_utc": "2026-03-03T09:00:00.000+00:00",
+      "exit_utc": "2026-03-03T16:00:00.000+00:00",
+      "old_anchor": "2026-01-02",
+      "new_anchor": "2026-02-27",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-03-10",
+      "entry_utc": "2026-03-10T09:00:00.000+00:00",
+      "exit_utc": "2026-03-10T16:00:00.000+00:00",
+      "old_anchor": "2026-01-09",
+      "new_anchor": "2026-03-06",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-03-17",
+      "entry_utc": "2026-03-17T09:00:00.000+00:00",
+      "exit_utc": "2026-03-17T16:00:00.000+00:00",
+      "old_anchor": "2026-01-16",
+      "new_anchor": "2026-03-13",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-03-24",
+      "entry_utc": "2026-03-24T09:00:00.000+00:00",
+      "exit_utc": "2026-03-24T16:00:00.000+00:00",
+      "old_anchor": "2026-01-23",
+      "new_anchor": "2026-03-20",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-03-31",
+      "entry_utc": "2026-03-31T08:00:00.000+00:00",
+      "exit_utc": "2026-03-31T15:00:00.000+00:00",
+      "old_anchor": "2026-01-30",
+      "new_anchor": "2026-03-27",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-04-07",
+      "entry_utc": "2026-04-07T08:00:00.000+00:00",
+      "exit_utc": "2026-04-07T15:00:00.000+00:00",
+      "old_anchor": "2026-02-06",
+      "new_anchor": "2026-04-03",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-04-14",
+      "entry_utc": "2026-04-14T08:00:00.000+00:00",
+      "exit_utc": "2026-04-14T15:00:00.000+00:00",
+      "old_anchor": "2026-02-13",
+      "new_anchor": "2026-04-10",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-04-21",
+      "entry_utc": "2026-04-21T08:00:00.000+00:00",
+      "exit_utc": "2026-04-21T15:00:00.000+00:00",
+      "old_anchor": "2026-02-20",
+      "new_anchor": "2026-04-17",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-04-28",
+      "entry_utc": "2026-04-28T08:00:00.000+00:00",
+      "exit_utc": "2026-04-28T15:00:00.000+00:00",
+      "old_anchor": "2026-02-27",
+      "new_anchor": "2026-04-24",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-05-05",
+      "entry_utc": "2026-05-05T08:00:00.000+00:00",
+      "exit_utc": "2026-05-05T15:00:00.000+00:00",
+      "old_anchor": "2026-03-06",
+      "new_anchor": "2026-05-01",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-05-12",
+      "entry_utc": "2026-05-12T08:00:00.000+00:00",
+      "exit_utc": "2026-05-12T15:00:00.000+00:00",
+      "old_anchor": "2026-03-13",
+      "new_anchor": "2026-05-08",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-05-19",
+      "entry_utc": "2026-05-19T08:00:00.000+00:00",
+      "exit_utc": "2026-05-19T15:00:00.000+00:00",
+      "old_anchor": "2026-03-20",
+      "new_anchor": "2026-05-15",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-05-26",
+      "entry_utc": "2026-05-26T08:00:00.000+00:00",
+      "exit_utc": "2026-05-26T15:00:00.000+00:00",
+      "old_anchor": "2026-03-27",
+      "new_anchor": "2026-05-22",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-06-02",
+      "entry_utc": "2026-06-02T08:00:00.000+00:00",
+      "exit_utc": "2026-06-02T15:00:00.000+00:00",
+      "old_anchor": "2026-04-03",
+      "new_anchor": "2026-05-29",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-06-09",
+      "entry_utc": "2026-06-09T08:00:00.000+00:00",
+      "exit_utc": "2026-06-09T15:00:00.000+00:00",
+      "old_anchor": "2026-04-10",
+      "new_anchor": "2026-06-05",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-06-16",
+      "entry_utc": "2026-06-16T08:00:00.000+00:00",
+      "exit_utc": "2026-06-16T15:00:00.000+00:00",
+      "old_anchor": "2026-04-17",
+      "new_anchor": "2026-06-12",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-06-23",
+      "entry_utc": "2026-06-23T08:00:00.000+00:00",
+      "exit_utc": "2026-06-23T15:00:00.000+00:00",
+      "old_anchor": "2026-04-24",
+      "new_anchor": "2026-06-19",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-06-30",
+      "entry_utc": "2026-06-30T08:00:00.000+00:00",
+      "exit_utc": "2026-06-30T15:00:00.000+00:00",
+      "old_anchor": "2026-05-01",
+      "new_anchor": "2026-06-26",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-07-07",
+      "entry_utc": "2026-07-07T08:00:00.000+00:00",
+      "exit_utc": "2026-07-07T15:00:00.000+00:00",
+      "old_anchor": "2026-05-08",
+      "new_anchor": "2026-07-03",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-07-14",
+      "entry_utc": "2026-07-14T08:00:00.000+00:00",
+      "exit_utc": "2026-07-14T15:00:00.000+00:00",
+      "old_anchor": "2026-05-15",
+      "new_anchor": "2026-07-10",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-07-21",
+      "entry_utc": "2026-07-21T08:00:00.000+00:00",
+      "exit_utc": "2026-07-21T15:00:00.000+00:00",
+      "old_anchor": "2026-05-22",
+      "new_anchor": "2026-07-17",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-07-28",
+      "entry_utc": "2026-07-28T08:00:00.000+00:00",
+      "exit_utc": "2026-07-28T15:00:00.000+00:00",
+      "old_anchor": "2026-05-29",
+      "new_anchor": "2026-07-24",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-08-04",
+      "entry_utc": "2026-08-04T08:00:00.000+00:00",
+      "exit_utc": "2026-08-04T15:00:00.000+00:00",
+      "old_anchor": "2026-06-05",
+      "new_anchor": "2026-07-31",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-08-11",
+      "entry_utc": "2026-08-11T08:00:00.000+00:00",
+      "exit_utc": "2026-08-11T15:00:00.000+00:00",
+      "old_anchor": "2026-06-12",
+      "new_anchor": "2026-08-07",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-08-18",
+      "entry_utc": "2026-08-18T08:00:00.000+00:00",
+      "exit_utc": "2026-08-18T15:00:00.000+00:00",
+      "old_anchor": "2026-06-19",
+      "new_anchor": "2026-08-14",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-08-25",
+      "entry_utc": "2026-08-25T08:00:00.000+00:00",
+      "exit_utc": "2026-08-25T15:00:00.000+00:00",
+      "old_anchor": "2026-06-26",
+      "new_anchor": "2026-08-21",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-09-01",
+      "entry_utc": "2026-09-01T08:00:00.000+00:00",
+      "exit_utc": "2026-09-01T15:00:00.000+00:00",
+      "old_anchor": "2026-07-03",
+      "new_anchor": "2026-08-28",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-09-08",
+      "entry_utc": "2026-09-08T08:00:00.000+00:00",
+      "exit_utc": "2026-09-08T15:00:00.000+00:00",
+      "old_anchor": "2026-07-10",
+      "new_anchor": "2026-09-04",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-09-15",
+      "entry_utc": "2026-09-15T08:00:00.000+00:00",
+      "exit_utc": "2026-09-15T15:00:00.000+00:00",
+      "old_anchor": "2026-07-17",
+      "new_anchor": "2026-09-11",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-09-22",
+      "entry_utc": "2026-09-22T08:00:00.000+00:00",
+      "exit_utc": "2026-09-22T15:00:00.000+00:00",
+      "old_anchor": "2026-07-24",
+      "new_anchor": "2026-09-18",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-09-29",
+      "entry_utc": "2026-09-29T08:00:00.000+00:00",
+      "exit_utc": "2026-09-29T15:00:00.000+00:00",
+      "old_anchor": "2026-07-31",
+      "new_anchor": "2026-09-25",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-10-06",
+      "entry_utc": "2026-10-06T08:00:00.000+00:00",
+      "exit_utc": "2026-10-06T15:00:00.000+00:00",
+      "old_anchor": "2026-08-07",
+      "new_anchor": "2026-10-02",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-10-13",
+      "entry_utc": "2026-10-13T08:00:00.000+00:00",
+      "exit_utc": "2026-10-13T15:00:00.000+00:00",
+      "old_anchor": "2026-08-14",
+      "new_anchor": "2026-10-09",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-10-20",
+      "entry_utc": "2026-10-20T08:00:00.000+00:00",
+      "exit_utc": "2026-10-20T15:00:00.000+00:00",
+      "old_anchor": "2026-08-21",
+      "new_anchor": "2026-10-16",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    },
+    {
+      "trade_date": "2026-10-27",
+      "entry_utc": "2026-10-27T09:00:00.000+00:00",
+      "exit_utc": "2026-10-27T16:00:00.000+00:00",
+      "old_anchor": "2026-08-28",
+      "new_anchor": "2026-10-23",
+      "old_anchor_quote_fresh": true,
+      "new_anchor_quote_fresh": true,
+      "tick_coverage": "covered",
+      "usable": true
+    }
+  ],
+  "m21_audit_sha256": "6840c682a69ca3f8949b07a035f6755e0763ceecd9d4d7d37fbb37c9651d9ed6",
+  "reproduce": "python -B \"C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\work\\m01_usdchf_quote_preflight.py\""
+}

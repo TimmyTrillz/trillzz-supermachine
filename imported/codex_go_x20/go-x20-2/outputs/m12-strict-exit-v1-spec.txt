@@ -1,0 +1,32 @@
+TOP-S011 / M12 strict-exit-v1 development preflight
+26 November 2026. No new returns opened before freezing this check.
+
+Recover the four original long legs AUD/USD, NZD/USD, EUR/USD and GBP/USD.
+The original decision bar starts 00:45 on the UTC+2/+3 European-DST
+research clock, with scheduled entry at 01:00 on that clock. Keep the
+original 1 x daily ATR stop and 2 x daily ATR target in the proposed replay.
+Version the exit change. Send the timed exit 5 seconds before 13:55 New York
+and require the fill by 13:55:00 New York and strictly before the official
+statement timestamp. Use the first recorded executable quote after latency.
+Mark unavailable timely fills as unresolved coverage. Never use a pre-gap
+reconstructed fill or post-statement fill for the pre-announcement estimate.
+
+Freeze development blocks Jan-May and Jun-Oct 2026, already used for other
+research. Count one observation per independent statement date after all four
+legs qualify. Require 10 usable dates per block before replay, a screening
+floor above the original eight dates per year. Keep legacy protected periods
+sealed. Verify first-quote availability within five seconds at both ends and
+reject a holding interval with a quote gap greater than 15 minutes for the
+coverage check. This preflight does not test ATR warm-up or the order of
+stop/target hits. Statement pages are indexed by the Federal Reserve 2026
+FOMC releases page. HistData archives use fixed EST in the existing parser.
+
+Freeze bid/ask execution with base 250 ms plus 0.2 pip each side, stress
+1,000 ms plus 0.5 pip each side and a conservative modeled $0.14 round-trip fee
+per 1,000-base-unit leg. Include no rollover if closed on the same broker
+session. Enforce the original internal $1,000 aggregate notional and $12.50
+nominal stop-risk cap, with a 1,000-base-unit lot increment. These are research
+assumptions. The book cannot be resized, subsetted or traded around a failed
+gate under this version. If data and sizing gates pass, match controls by
+weekday and both clock windows, freeze control sampling before opening outcomes,
+and report tick-marked drawdown and meeting-clustered paired uncertainty.

@@ -1,0 +1,104 @@
+{
+  "decision": "BLOCKED",
+  "source": "MetaQuotes-Demo local AUD/USD monthly files, decoded offline",
+  "alternate_native_reader_blocker": "Isolated portable terminal IPC initialization timed out",
+  "decoder": "pytkc 0.3.0, pinned wheel and native export parity check",
+  "calibration": {
+    "matching_timestamp_bid_ask_records": 183818,
+    "pilot_sha256": "b351ec27eaf9f0801632418f62fb0365aee1af60136af00a4bc0752c2a22498c",
+    "cache_sha256": "d2621d2dc49d9daca42fd46d5a53f0d20742c1b2224bca2abb9a0c26ceeab2f2"
+  },
+  "frozen_calendar_sha256": "ecc0df30016a76a9e0945a36436d01ee0583197e12b6e125a135f77827fb73a9",
+  "frozen_spec_sha256": "5ee59f5fff04e3e24751d87e674f018709074596ed6c0f9ab8aca02f17ffedea",
+  "frozen_signal_count": 57,
+  "failed_dates": [
+    "2024-01-15",
+    "2024-03-29"
+  ],
+  "ledger": [
+    {
+      "date": "2023-09-25",
+      "cache_month": "202309.tkc",
+      "cache_sha256": "bb7392c181c00ea471637c69b1dfc10d32b3189f060062084439b44d02de37ad",
+      "cache_rows": 1384017,
+      "clock_reference": {
+        "dukascopy_first_tick_utc": "2023-09-24T21:04:01.783+00:00",
+        "mt5_server_clock_open": "2023-09-25T00:01:07.824",
+        "dukascopy_prior_hour_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dukascopy_opening_hour_sha256": "f83fc5ad789499767eb20fccb0df804bfbbea30fe6713f82019f8da8348484e4",
+        "consistent_offsets_hours": [
+          3
+        ]
+      },
+      "entry_utc": "2023-09-25T07:00:00+00:00",
+      "exit_utc": "2023-09-25T15:00:00+00:00",
+      "offset_hours": 3,
+      "valid_rows": 18920,
+      "endpoint_wait_ms": {
+        "base_entry_wait_ms": 1791,
+        "stress_entry_wait_ms": 1791,
+        "base_exit_wait_ms": 312,
+        "stress_exit_wait_ms": 3147
+      },
+      "max_in_window_gap_ms": 41555,
+      "coverage": "covered"
+    },
+    {
+      "date": "2024-01-15",
+      "cache_month": "202401.tkc",
+      "cache_sha256": "d045dd60c3e493e50d6ccb95905a05eb88bba61e428963e4a4d48194d1f3c8b1",
+      "cache_rows": 1683290,
+      "clock_reference": {
+        "dukascopy_first_tick_utc": "2024-01-14T22:02:39.376+00:00",
+        "mt5_server_clock_open": "2024-01-15T00:01:28.229",
+        "dukascopy_prior_hour_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dukascopy_opening_hour_sha256": "e785457e2d52362f7a704326e3c078510677bfd051278515d1a08b87e7ebb881",
+        "consistent_offsets_hours": [
+          2
+        ]
+      },
+      "entry_utc": "2024-01-15T08:00:00+00:00",
+      "exit_utc": "2024-01-15T16:00:00+00:00",
+      "offset_hours": 2,
+      "valid_rows": 21365,
+      "endpoint_wait_ms": {
+        "base_entry_wait_ms": 671,
+        "stress_entry_wait_ms": 1121,
+        "base_exit_wait_ms": 653,
+        "stress_exit_wait_ms": 5039
+      },
+      "max_in_window_gap_ms": 30436,
+      "coverage": "stress lacks timely time exit"
+    },
+    {
+      "date": "2024-03-29",
+      "cache_month": "202403.tkc",
+      "cache_sha256": "bc700eb46c060d41d360b7dffbca73f8132b1bfdc8f90a508369e2d4c5cd2ba8",
+      "cache_rows": 1130952,
+      "clock_reference": {
+        "dukascopy_first_tick_utc": "2024-03-24T21:00:04.414+00:00",
+        "mt5_server_clock_open": "2024-03-25T00:00:38.150",
+        "dukascopy_prior_hour_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "dukascopy_opening_hour_sha256": "24a99c047ac5dcd0d85a5ac70ffad77cb5214f4d3f2fdfbd04cfd08e9ad4df8d",
+        "consistent_offsets_hours": [
+          3
+        ]
+      },
+      "entry_utc": "2024-03-29T08:00:00+00:00",
+      "exit_utc": "2024-03-29T16:00:00+00:00",
+      "offset_hours": 3,
+      "valid_rows": 3214,
+      "endpoint_wait_ms": {
+        "base_entry_wait_ms": 14305,
+        "stress_entry_wait_ms": 14305,
+        "base_exit_wait_ms": 18666,
+        "stress_exit_wait_ms": 18666
+      },
+      "max_in_window_gap_ms": 69176,
+      "coverage": "base lacks timely entry"
+    }
+  ],
+  "returns_run": false,
+  "holdout_opened": false,
+  "reproduce": "python -B \"C:\\Users\\joshp\\Documents\\Codex\\2026-11-26\\go-x20-2\\work\\m21_mt5_offline.py\""
+}
