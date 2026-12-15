@@ -1,4 +1,4 @@
-# PROJECT_STATE (live) — updated 2026-12-15 09:15 UTC
+# PROJECT_STATE (live) — updated 2026-12-15 10:15 UTC
 
 This is the live research state, published under TB-EXEC-005. The starter package's PROJECT_STATE.md on `main` is the original brief and is unchanged.
 
@@ -16,7 +16,7 @@ This is the live research state, published under TB-EXEC-005. The starter packag
 - Forward shadow tracker: 7 FX shadow candidates (AFX1, B22, B23, B24, C12, C20, C22); first forward bars 2026-12-14; no scored forward trades yet (FORWARD_DASHBOARD.md).
 - Costs: shared fx_costs v3 ($14/lot RT commission, timestamped pip conversion, broker-proxy spreads). Tick-cost collector from 2026-12-14; first export scheduled 2026-12-15 08:00 UTC.
 - Simulator: challenge_sim v4 (ChatGPT confirmed 31 tests).
-- EA: paper EA v0.18 (persistence defects from the A13 audit fixed in source, compiled, not tester-verified). A13 tester audit delivered 12-15 (`A13/`). Further tester runs need a portable MT5 copy: main laptop MT5 is reserved for the CVM demo bot (owner, "CVM only").
+- EA: paper EA v0.19 source in cloud, v0.18 on laptop (persistence defects from the A13 audit fixed in source, compiled, not tester-verified). A13 tester audit delivered 12-15 (`A13/`). Owner approved a portable MT5_TESTER copy (04:34 UTC); restart tests and full Run 2 rerun running there. Main laptop MT5 stays reserved for the CVM demo bot.
 
 ## Today (12-15)
 - TB-EXEC-006 executed tests so far: B31, B32, C25, C26, C27, C28, C28B (all NO-GO); B23 audit (downgraded); CVM rebuild (tiny edge); 7-candidate ranking (none qualifies); B forward-candidate date-cluster audit (watch-only); A13 audit delivered. Searches paused on usage limits ~02:00 and again ~04:40 UTC; they resume automatically.

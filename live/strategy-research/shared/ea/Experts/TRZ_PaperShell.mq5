@@ -5,7 +5,7 @@
 //| it refuses to run if Algo Trading is enabled (owner rule).        |
 //+------------------------------------------------------------------+
 #property strict
-#property version "0.18"
+#property version "0.19"
 #include <TRZ/RiskEngine.mqh>
 #include <TRZ/Strategy.mqh>
 #include <TRZ/PaperBroker.mqh>
@@ -95,7 +95,8 @@ string LastSig="";
 string StateSig(){ string s=StringFormat("%.2f|%.2f|%d|%d|%d|%d|%d|%s|%s|%d",Eng.balance,Eng.day_start_balance,(long)Eng.day,Eng.closed,Eng.trading_days,(long)Eng.last_trade,Brk.next_id,Eng.halted,Eng.frozen,ArraySize(Eng.pos)); return s; }
 void SaveIfChanged(){ string s=StateSig(); if(s!=LastSig){ SaveState(); LastSig=s; } }
 string LastFrozen="";
-void FrozenAlert(){ if(Eng.frozen!=LastFrozen){ if(Eng.frozen!=""){ string m="TRZ FROZEN: "+Eng.frozen+". Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept)."; Alert(m); Brk.Log("FROZEN","","",0,0,0,0,Eng.frozen);} else Brk.Log("UNFROZEN","","",0,0,0,0,"room restored"); LastFrozen=Eng.frozen; } }
+void FrozenAlert(){ if((Eng.frozen!="")!=(LastFrozen!="")){   // D 0.19: alert on frozen/unfrozen change only, not on every balance change
+  if(Eng.frozen!=""){ string m="TRZ FROZEN: "+Eng.frozen+". Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept)."; Alert(m); Brk.Log("FROZEN","","",0,0,0,0,Eng.frozen);} else Brk.Log("UNFROZEN","","",0,0,0,0,"room restored"); LastFrozen=Eng.frozen; } }
 // D 0.13: executable entry price for sizing (fills happen at ask/bid +- slippage, not at the bar close)
 double ExecPrice(string sym,int side){ double pt=SymbolInfoDouble(sym,SYMBOL_POINT); return (side>0?SymbolInfoDouble(sym,SYMBOL_ASK):SymbolInfoDouble(sym,SYMBOL_BID))+side*Eng.L.slip_points*pt; }
 int ModTF(string name){ for(int m=0;m<ArraySize(Mods);m++) if(Mods[m].Name()==name) return (int)Mods[m].Timeframe(); return -1; }

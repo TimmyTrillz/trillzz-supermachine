@@ -49,7 +49,8 @@ public:
          if(bid<=0 || ask<=0) continue;                                   // no quote (disconnect/restart): never mark at 0 (D 0.12)
          double mark=p.side>0?bid:ask; bool hit_stop=(p.side>0? mark<=p.stop : mark>=p.stop);
          bool hit_tgt=(p.target>0 && (p.side>0? mark>=p.target : mark<=p.target));
-         if((hit_stop || hit_tgt) && eng.CanClose(i)){ Close(i,hit_stop?"stop":"target"); n++; }
+         if(hit_stop || (hit_tgt && eng.CanClose(i))){   // D 0.19: a stop is broker-side and always fires; min hold applies to discretionary exits only
+            Close(i,hit_stop?"stop":"target"); n++; }
         }
       return n;
      }
