@@ -1,0 +1,176 @@
+{
+ "clock_convention_used": "NY_LOCAL",
+ "sample_months": [
+  201201,
+  201207,
+  201601,
+  201607
+ ],
+ "data_quality": [
+  {
+   "month": 201201,
+   "rows": 485971,
+   "duplicate_stamps": 0,
+   "non_monotonic": 0,
+   "ask_le_bid": 0,
+   "first_stamp": "2012-01-02 02:00:03.900000",
+   "last_stamp": "2012-01-31 23:59:56.410000",
+   "volume_all_zero": true,
+   "spread_pips_all": {
+    "50%": 2.0,
+    "90%": 2.0,
+    "99%": 2.0,
+    "max": 2.0
+   },
+   "clock_peak_stamp_minute": "19:55",
+   "clock_ticks_1955_vs_median": 3.76,
+   "clock_ticks_2055_vs_median": 0.97,
+   "us_dst_month": false,
+   "rollover_widest_median_spread_stamp_hour": 0
+  },
+  {
+   "month": 201207,
+   "rows": 501488,
+   "duplicate_stamps": 0,
+   "non_monotonic": 0,
+   "ask_le_bid": 0,
+   "first_stamp": "2012-07-01 17:00:06.047000",
+   "last_stamp": "2012-07-31 23:58:53.717000",
+   "volume_all_zero": true,
+   "spread_pips_all": {
+    "50%": 2.0,
+    "90%": 2.0,
+    "99%": 2.0,
+    "max": 2.0
+   },
+   "clock_peak_stamp_minute": "20:55",
+   "clock_ticks_1955_vs_median": 1.16,
+   "clock_ticks_2055_vs_median": 3.53,
+   "us_dst_month": true,
+   "rollover_widest_median_spread_stamp_hour": 0
+  },
+  {
+   "month": 201601,
+   "rows": 2192245,
+   "duplicate_stamps": 553,
+   "non_monotonic": 0,
+   "ask_le_bid": 0,
+   "first_stamp": "2016-01-03 17:00:16.493000",
+   "last_stamp": "2016-01-31 23:59:55.920000",
+   "volume_all_zero": true,
+   "spread_pips_all": {
+    "50%": 0.4,
+    "90%": 0.7,
+    "99%": 1.7,
+    "max": 7.0
+   },
+   "clock_peak_stamp_minute": "20:16",
+   "clock_ticks_1955_vs_median": 1.64,
+   "clock_ticks_2055_vs_median": 1.33,
+   "us_dst_month": false,
+   "rollover_widest_median_spread_stamp_hour": 17
+  },
+  {
+   "month": 201607,
+   "rows": 1429628,
+   "duplicate_stamps": 0,
+   "non_monotonic": 0,
+   "ask_le_bid": 0,
+   "first_stamp": "2016-07-01 00:00:04.260000",
+   "last_stamp": "2016-07-31 23:59:59.503000",
+   "volume_all_zero": true,
+   "spread_pips_all": {
+    "50%": 0.6,
+    "90%": 1.1,
+    "99%": 3.2,
+    "max": 7.0
+   },
+   "clock_peak_stamp_minute": "20:00",
+   "clock_ticks_1955_vs_median": 0.83,
+   "clock_ticks_2055_vs_median": 2.28,
+   "us_dst_month": true,
+   "rollover_widest_median_spread_stamp_hour": 17
+  }
+ ],
+ "event_counts_2010_2017": {
+  "ORDINARY": 1355,
+  "GOTOBI": 512,
+  "MONTH_END": 96,
+  "fixing_days": 1963
+ },
+ "complete_sample_days": 78,
+ "sample_days": 79,
+ "unsigned": {
+  "rms_cycle_pips": 7.907,
+  "median_abs_pre5_pips": 2.35
+ },
+ "mde": {
+  "all_fixing_days_n": 1963,
+  "all_days_mde_pips": 0.685,
+  "gotobi_plus_month_end_n": 608,
+  "special_days_mde_pips": 1.231,
+  "gotobi_only_n": 512,
+  "gotobi_only_mde_pips": 1.342,
+  "note": "MDE uses RMS (>= sd, conservative) of the unsigned long5/short5 cycle return from the 4 sample months"
+ },
+ "cost_by_era": {
+  "2012": {
+   "days": 40,
+   "median_mid": 78.09,
+   "median_spread_at_fix_pips": 2.0,
+   "p90_spread_at_fix": 2.0,
+   "median_spread_5m_before": 2.0,
+   "cycle_cost_median_pips": 6.586,
+   "of_which_spread": 4.0,
+   "of_which_commission": 2.186,
+   "slippage": 0.4,
+   "paper_gross_cycle_pips": 1.406,
+   "cost_to_gross_ratio": 4.69,
+   "gotobi_multiple_needed_for_gate": 9.37,
+   "gotobi_multiple_needed_to_break_even": 4.69
+  },
+  "2016": {
+   "days": 38,
+   "median_mid": 112.17,
+   "median_spread_at_fix_pips": 0.5,
+   "p90_spread_at_fix": 0.83,
+   "median_spread_5m_before": 0.55,
+   "cycle_cost_median_pips": 4.692,
+   "of_which_spread": 1.05,
+   "of_which_commission": 3.141,
+   "slippage": 0.4,
+   "paper_gross_cycle_pips": 2.019,
+   "cost_to_gross_ratio": 2.32,
+   "gotobi_multiple_needed_for_gate": 4.65,
+   "gotobi_multiple_needed_to_break_even": 2.32
+  }
+ },
+ "gate": {
+  "mde_rule": "special-day MDE <= 1.5 pips",
+  "mde_value": 1.231,
+  "mde_pass": true,
+  "cost_rule": "realistic cycle cost <= 0.5 x paper gross move (1.8 bp)",
+  "cost_pass_any_era": false,
+  "cost_pass_zero_commission": false,
+  "spread_plus_slip_only_ratio": 3.06
+ },
+ "feasibility": {
+  "contract_units_per_lot": 100000,
+  "base_currency": "USD",
+  "notional_0p01_usd": 1000.0,
+  "notional_cap_usd": 1000.0,
+  "fits_cap_alone": true,
+  "fits_cap_with_any_other_position": false,
+  "pip_value_0p01_usd_range": [
+   0.0831,
+   0.131
+  ],
+  "stop_pips_allowed_by_12p50": [
+   95.0,
+   150.0
+  ],
+  "margin_1to100_usd": 10.0,
+  "margin_1to30_usd": 33.33,
+  "verification_status": "Contract size 100,000 and 1:100 from FundedNext help pages (Opus OFFICIAL_BROKER_EVIDENCE.md); USDJPY min lot/step, spread, swap and commission lot basis NOT verified - owner must read the MT5 symbol specification"
+ }
+}

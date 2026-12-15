@@ -1,0 +1,209 @@
+{
+  "spec_sha256": "5cb62b34c7a34dca9c13ecb0edaa4b09298db47adbd0e2a8fe3f341f7d6ad983",
+  "candidates_sha256": "fde2edc56945b63220a0910a46ff9b634ac8839475293a00afdff1dd756759f9",
+  "ledger": [
+    {
+      "id": "D2-15",
+      "mechanism": "Treasury auction demand surprise proxy",
+      "family": "treasury_auction_demand_surprise",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 10,
+      "completed_trades": 10,
+      "distinct_source_or_event_dates": 10,
+      "base_net": 0.09,
+      "stress_net": -1.61,
+      "base_mean": 0.009,
+      "mean_R": -0.0303,
+      "base_pf": 1.0204,
+      "stress_pf": 0.704,
+      "trades_per_month": 0.417,
+      "base_closed_dd": 2.84,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": 0.91,
+      "base_2024": -0.82,
+      "base_dollars_per_month_sample": 0.0037,
+      "event_cluster_ci": [
+        -0.626,
+        0.68
+      ],
+      "five_day_daily_ci": [
+        -0.012088,
+        0.012894
+      ],
+      "top_3_cluster_net": 4.11,
+      "missing_feature": 0
+    }
+  ],
+  "details": {
+    "D2-15": {
+      "base": {
+        "signals": 10,
+        "trades": 10,
+        "risk_skips": 0,
+        "missing_entry": 0,
+        "censored": 0,
+        "net_usd": 0.09,
+        "gross_gain_usd": 4.51,
+        "gross_loss_usd": 4.42,
+        "profit_factor": 1.0204,
+        "win_pct": 40.0,
+        "mean_usd": 0.009,
+        "avg_win_usd": 1.1275,
+        "avg_loss_usd": -0.7367,
+        "mean_nominal_R": -0.0303,
+        "max_closed_equity_dd_usd": 2.84,
+        "max_floating_equity_dd_usd": null,
+        "closed_losing_streak": 3,
+        "worst_trade_usd": -1.7,
+        "avg_trades_month": 0.417,
+        "yearly": {
+          "2023": {
+            "trades": 9,
+            "net_usd": 0.91
+          },
+          "2024": {
+            "trades": 1,
+            "net_usd": -0.82
+          }
+        },
+        "monthly": {
+          "2023-01": 2.86,
+          "2023-02": -1.7,
+          "2023-03": 0.0,
+          "2023-04": 0.0,
+          "2023-05": -0.31,
+          "2023-06": 0.0,
+          "2023-07": 0.0,
+          "2023-08": 1.18,
+          "2023-09": 0.0,
+          "2023-10": -0.87,
+          "2023-11": 0.0,
+          "2023-12": -0.25,
+          "2024-01": 0.0,
+          "2024-02": 0.0,
+          "2024-03": 0.0,
+          "2024-04": 0.0,
+          "2024-05": 0.0,
+          "2024-06": 0.0,
+          "2024-07": 0.0,
+          "2024-08": 0.0,
+          "2024-09": 0.0,
+          "2024-10": 0.0,
+          "2024-11": -0.82,
+          "2024-12": 0.0
+        },
+        "worst_month": "2023-02",
+        "worst_month_pnl": -1.7,
+        "daily_mean_block_bootstrap_ci": [
+          -0.012088,
+          0.012894
+        ],
+        "fixed_path_extra_cost_headroom_usd_per_trade": 0.009,
+        "fixed_path_cost_headroom_warning": "proxy only; varying costs change exit path",
+        "exit_counts": {
+          "time": 10
+        },
+        "distinct_event_dates": 10,
+        "event_cluster_bootstrap_95_mean_per_trade": [
+          -0.626,
+          0.68
+        ],
+        "top_3_event_net_usd": 4.11,
+        "signal_input_missing": 0,
+        "fixed_round_trip_cost_proxy_usd": 0.24,
+        "fixed_path_gross_edge_proxy_usd": 0.249,
+        "gross_proxy_warning": "not actual gross; target fills and triggers vary with cost model",
+        "monthly_dollars_includes_zero_trade_months": true
+      },
+      "stress": {
+        "signals": 10,
+        "trades": 10,
+        "risk_skips": 0,
+        "missing_entry": 0,
+        "censored": 0,
+        "net_usd": -1.61,
+        "gross_gain_usd": 3.83,
+        "gross_loss_usd": 5.44,
+        "profit_factor": 0.704,
+        "win_pct": 40.0,
+        "mean_usd": -0.161,
+        "avg_win_usd": 0.9575,
+        "avg_loss_usd": -0.9067,
+        "mean_nominal_R": -0.0759,
+        "max_closed_equity_dd_usd": 4.2,
+        "max_floating_equity_dd_usd": null,
+        "closed_losing_streak": 3,
+        "worst_trade_usd": -1.87,
+        "avg_trades_month": 0.417,
+        "yearly": {
+          "2023": {
+            "trades": 9,
+            "net_usd": -0.62
+          },
+          "2024": {
+            "trades": 1,
+            "net_usd": -0.99
+          }
+        },
+        "monthly": {
+          "2023-01": 2.35,
+          "2023-02": -1.87,
+          "2023-03": 0.0,
+          "2023-04": 0.0,
+          "2023-05": -0.65,
+          "2023-06": 0.0,
+          "2023-07": 0.0,
+          "2023-08": 1.01,
+          "2023-09": 0.0,
+          "2023-10": -1.04,
+          "2023-11": 0.0,
+          "2023-12": -0.42,
+          "2024-01": 0.0,
+          "2024-02": 0.0,
+          "2024-03": 0.0,
+          "2024-04": 0.0,
+          "2024-05": 0.0,
+          "2024-06": 0.0,
+          "2024-07": 0.0,
+          "2024-08": 0.0,
+          "2024-09": 0.0,
+          "2024-10": 0.0,
+          "2024-11": -0.99,
+          "2024-12": 0.0
+        },
+        "worst_month": "2023-02",
+        "worst_month_pnl": -1.87,
+        "daily_mean_block_bootstrap_ci": [
+          -0.015709,
+          0.009388
+        ],
+        "fixed_path_extra_cost_headroom_usd_per_trade": 0.0,
+        "fixed_path_cost_headroom_warning": "proxy only; varying costs change exit path",
+        "exit_counts": {
+          "time": 10
+        },
+        "distinct_event_dates": 10,
+        "event_cluster_bootstrap_95_mean_per_trade": [
+          -0.796,
+          0.51
+        ],
+        "top_3_event_net_usd": 3.6,
+        "signal_input_missing": 0,
+        "fixed_round_trip_cost_proxy_usd": 0.41,
+        "fixed_path_gross_edge_proxy_usd": 0.249,
+        "gross_proxy_warning": "not actual gross; target fills and triggers vary with cost model",
+        "monthly_dollars_includes_zero_trade_months": true
+      }
+    }
+  },
+  "exclusions": {
+    "D2-15": {
+      "no_atr": 5,
+      "no_feature": 0,
+      "no_trigger": 96
+    }
+  }
+}

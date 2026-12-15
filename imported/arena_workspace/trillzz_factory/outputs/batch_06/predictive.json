@@ -1,0 +1,21 @@
+{
+  "D2-18": {
+    "signals": 15,
+    "complete_fixed_horizon": 15,
+    "missing_fixed_horizon": 0,
+    "signed_mean_bid_pips": 2.76,
+    "cluster_bootstrap_95_pips_unadjusted": [
+      -3.04,
+      8.06
+    ],
+    "warning": "post-signal bid movement; no null control, no causality, no stops or costs, ignores multiplicity"
+  },
+  "D2-19": {
+    "signals": 3,
+    "complete_fixed_horizon": 3,
+    "missing_fixed_horizon": 0,
+    "signed_mean_bid_pips": 22.3,
+    "cluster_bootstrap_95_pips_unadjusted": null,
+    "warning": "post-signal bid movement; no null control, no causality, no stops or costs, ignores multiplicity"
+  }
+}

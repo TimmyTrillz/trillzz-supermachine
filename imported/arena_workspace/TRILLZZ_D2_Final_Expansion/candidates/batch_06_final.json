@@ -1,0 +1,4 @@
+[
+ {"id":"D2-18","name":"RBA announcement cross-country delayed diffusion","family":"rba_nzd_spillover","handler":"rba_nzd_diffusion","data":["AUDUSD","NZDUSD","RBA_calendar"],"opportunities_per_year_prior":"3-15, at most 19 dates across 2023-24","event_clusters_prior":"one RBA meeting; dates may remain dependent","prior_commercial_note":"2.4/4.1 pips proxy; infrequent, 0.01 NZDUSD; likely unsuitable for $400/$200"},
+ {"id":"D2-19","name":"Leveraged-fund hot-market reversal","family":"leveraged_crowding_hot_market","handler":"leveraged_hot_reversal","data":["AUDUSD","cot_aud"],"opportunities_per_year_prior":"2-20","event_clusters_prior":"2-20 reports/year, regimes may cluster","prior_commercial_note":"0.01 AUDUSD, 2.4/4.1 pip proxy; no JPY funding data; target viability doubtful"}
+]

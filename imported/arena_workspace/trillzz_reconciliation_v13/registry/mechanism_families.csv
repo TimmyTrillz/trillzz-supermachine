@@ -1,0 +1,21 @@
+family_id,family,narrow_mechanisms,members,executed_members,best_status
+F01,Trend / time-series momentum,M01;M02,S001;S002,S001;S002,REJECTED
+F02,Cross-sectional currency momentum,M03,S008;S008R;D2-20,S008;S008R;D2-20,REJECTED
+F03,Benchmark-fix and month-end flow pressure,M04;M05;M06,S003;S004;S013;D2-06,S003;S013;D2-06,REJECTED
+F04,Session compression / breakout,M07,S005,S005,REJECTED
+F05,Close-substitute relative value,M09,S007,S007,REJECTED
+F06,Time-of-day market segmentation,M10,S009,S009,REJECTED
+F07,Order clustering at round numbers,M11,S010,S010,REJECTED
+F08,Monetary-policy announcement premium,M12,S011,S011,RESEARCH_ONLY
+F09,Scheduled macro-news transmission,M15;M18;M36,S012;D2-08;D2-11;D2-SLOT-SURP,S012;D2-08;D2-11,REJECTED
+F10,Interest-rate level / differential / shock,M19;M20;M21,S014;S018;S019;D2-01;D2-02;D2-05;D2-09,S018;S019;D2-01;D2-02;D2-05;D2-09,RESEARCH_ONLY
+F11,Commodity terms of trade,M22,S015;D2-07;D2-16;D2-SLOT-COM,D2-07;D2-16,REJECTED
+F12,Risk sentiment / safe-haven USD,M23;M24,S016;D2-03;D2-04;D2-10;D2-13,D2-03;D2-04;D2-10;D2-13,INCONCLUSIVE
+F13,Liquidity provision / short-horizon reversal,M08;M25;M26;M27;M28,S006;S017;H1_WEEKEND_REOPEN;A1;D1-C;D1-F,S006;S017;A1;D1-C;D1-F,REJECTED
+F14,Futures positioning (CFTC COT),M29;M30,D2-12;D2-19,D2-12;D2-19,INCONCLUSIVE
+F15,Dollar funding stress,M31,D2-17,,NOT_EXECUTED
+F18,Cross-market delayed information diffusion (lead-lag),M14;M33,D1-B;D3-MV;D2-18;D2-SLOT-XV,D1-B;D2-18,REJECTED
+F19,Option positioning / expiry pinning,M34,D1-OPT;D2-SLOT-OPT,,NOT_EXECUTED
+F20,Treasury auction flow,M16;M17,D2-14;D2-15,D2-14;D2-15,REJECTED
+F21,Signed customer order flow,M37,D2-SLOT-FLOW,,NOT_EXECUTED
+F22,Long-horizon currency value (reversal to fundamentals),M38,N7,N7,REJECTED

@@ -1,0 +1,9 @@
+strategy,scenario,period,unit,trade_count,net_usd,profit_factor,verdict,holdout_accessed,broker_costs_verified,deployment
+A1,base,2023-01-01 to 2024-12-31 (development),day,107,-36.7335,0.5276,REJECT_DEV,NO,NO,NO
+A1,stress,2023-01-01 to 2024-12-31 (development),day,107,-54.7635,0.3883,REJECT_DEV,NO,NO,NO
+D1-B,base,2023-01-01 to 2024-12-31 (development),day,9,2.7,2.33,INSUFFICIENT_EVENTS,NO,NO,NO
+D1-B,stress,2023-01-01 to 2024-12-31 (development),day,9,1.17,1.4317,INSUFFICIENT_EVENTS,NO,NO,NO
+D1-C,base,2023-01-01 to 2024-12-31 (development),week,5,0.71,1.6283,INSUFFICIENT_EVENTS; STRESS_NEGATIVE,NO,NO,NO
+D1-C,stress,2023-01-01 to 2024-12-31 (development),week,5,-0.14,0.9048,INSUFFICIENT_EVENTS; STRESS_NEGATIVE,NO,NO,NO
+D1-F,base,2023-01-01 to 2024-12-31 (development),week,38,3.9413,1.1156,REJECT_DEV,NO,NO,NO
+D1-F,stress,2023-01-01 to 2024-12-31 (development),week,38,-1.1928,0.9679,REJECT_DEV,NO,NO,NO

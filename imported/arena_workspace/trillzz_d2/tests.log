@@ -1,0 +1,17 @@
+test_ambiguous_is_stop (test_original_d1.TestD1.test_ambiguous_is_stop) ... ok
+test_censor_after_gap (test_original_d1.TestD1.test_censor_after_gap) ... ok
+test_gap_stop_worse_price (test_original_d1.TestD1.test_gap_stop_worse_price) ... ok
+test_long_fee_and_spread (test_original_d1.TestD1.test_long_fee_and_spread) ... ok
+test_notional_skip (test_original_d1.TestD1.test_notional_skip) ... ok
+test_short_fee_and_spread (test_original_d1.TestD1.test_short_fee_and_spread) ... ok
+test_signal_causal_to_future_mutation (test_original_d1.TestD1.test_signal_causal_to_future_mutation) ... ok
+test_stop_risk_skip (test_original_d1.TestD1.test_stop_risk_skip) ... ok
+test_all_series_end_before_holdout (test_d2.TestD2.test_all_series_end_before_holdout) ... ok
+test_execution_exit_no_hindsight (test_d2.TestD2.test_execution_exit_no_hindsight) ... ok
+test_missing_stale (test_d2.TestD2.test_missing_stale) ... ok
+test_strict_macro_lag (test_d2.TestD2.test_strict_macro_lag) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.241s
+
+OK

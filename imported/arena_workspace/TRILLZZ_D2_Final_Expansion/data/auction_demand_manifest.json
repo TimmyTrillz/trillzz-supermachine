@@ -1,0 +1,14 @@
+{
+  "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/od/auctions_query?fields=auction_date%2Cannouncemt_date%2Csecurity_type%2Csecurity_term%2Cbid_to_cover_ratio&filter=auction_date%3Agte%3A2022-01-01%2Cauction_date%3Alte%3A2024-12-31&page%5Bsize%5D=10000&sort=auction_date",
+  "sha256": "5da96f5b6968bd5a547ef621f8f07923ed19b72b46446d5944b725bf4b23a70e",
+  "retrieved_utc": "2026-11-20T15:57:48.803833+00:00",
+  "rows": 1252,
+  "fields": [
+    "auction_date",
+    "announcemt_date",
+    "security_type",
+    "security_term",
+    "bid_to_cover_ratio"
+  ],
+  "per_event_result_time": "not recorded"
+}

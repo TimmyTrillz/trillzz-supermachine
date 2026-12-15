@@ -1,0 +1,100 @@
+{
+ "AUDUSD": {
+  "parts_present": [
+   "001",
+   "002",
+   "003",
+   "004",
+   "005",
+   "006"
+  ],
+  "parts_expected": 6,
+  "first": "2022-10-27 06:45:00",
+  "last_pre2025": "2024-12-31 23:45:00",
+  "rows_pre2025": 54166,
+  "reached_post2024": true,
+  "stopped_in_part": "003",
+  "header": "broker_time,symbol,open_bid,high_bid,low_bid,close_bid,tick_volume,spread_points,real_volume,point,digits",
+  "part_sha256": {
+   "001": "b9442e33e20329ebd7983a3413f6f0b7472296ac60bcd6cea57cff5c06738832",
+   "002": "eb9421c58f254999b70efe47cb426fb717ac058b48b27f7bd4348dcc534efcf0",
+   "003": "0fe3885eb42a86ab9461f809532d7a5c73249b8f6e3f08e7016dd678818307ff",
+   "004": "d6d26c9ee547b0555ad8b8f164c458c190d4789424fee7fc014f3f41da67b850",
+   "005": "672939fa2d5a9b5e06eec25c22a6d209fa0a128000ef68b5fbb7fa37e4c33721",
+   "006": "0a7fcd47f81f083ee8a028ee87965346b153a333b10a7833ccdd48cc81de9dbf"
+  },
+  "complete_parts": true
+ },
+ "EURUSD": {
+  "parts_present": [
+   "001",
+   "002",
+   "003",
+   "004",
+   "005",
+   "006"
+  ],
+  "parts_expected": 6,
+  "first": "2022-10-27 06:15:00",
+  "last_pre2025": "2024-12-31 23:45:00",
+  "rows_pre2025": 54168,
+  "reached_post2024": true,
+  "stopped_in_part": "003",
+  "header": "broker_time,symbol,open_bid,high_bid,low_bid,close_bid,tick_volume,spread_points,real_volume,point,digits",
+  "part_sha256": {
+   "001": "862bb1ddd7d2f600be778d2923cd0196ed7dc43ad894275c34799704c20623d0",
+   "002": "8e9c2982d01d861f92b6754ab8f4162921a671d1b212b0749f5e26e4d03116ea",
+   "003": "9ff86a1f118e8de1ffd22ae072bc8e992dc2935a1255e2fee88dfa9a3daa2e0b",
+   "004": "ccc102d9dda0ee454b98b4c2fe1d122640a3ed6b054154ad1f6bd3773ec8caa5",
+   "005": "e4cbb777423563fc082b99b17685e6b52c46a1aaaea356675dc5d6d67a33743d",
+   "006": "1d5a5caaf859ad9344e912d3893b7261e4f2bfa997a9ea28bf4bfb55f8ccf830"
+  },
+  "complete_parts": true
+ },
+ "GBPUSD": {
+  "parts_present": [
+   "001",
+   "002",
+   "003",
+   "004",
+   "005",
+   "006"
+  ],
+  "parts_expected": 6,
+  "first": "2022-10-21 08:30:00",
+  "last_pre2025": "2024-12-31 23:45:00",
+  "rows_pre2025": 54545,
+  "reached_post2024": true,
+  "stopped_in_part": "003",
+  "header": "broker_time,symbol,open_bid,high_bid,low_bid,close_bid,tick_volume,spread_points,real_volume,point,digits",
+  "part_sha256": {
+   "001": "5ef309e35cf84754be6766df5350f714afd054241d9ae81c4e5531dcd2f3e16b",
+   "002": "67cbe054baf06e6e3e8a43f344b7f628ed2062cce4be181b7e1ae854cadebdf6",
+   "003": "2fba735542aba8bf351fc1106e9f2e25689b5405758429431d0fe819773f1de4",
+   "004": "5e56b5d1e7b5ef4815566f4fd0936c8faf4121aec44b30387ab7affffeac3792",
+   "005": "2e0efd2ec84cdd0e9f75b39b1cfb9c9605fec2e2191a1fab56b2fa17f0bf1223",
+   "006": "cf28c7c8cd51364107c784b110b8654a2b363a237b9c535eec5e46e1a1112489"
+  },
+  "complete_parts": true
+ },
+ "NZDUSD": {
+  "parts_present": [
+   "001",
+   "002",
+   "005"
+  ],
+  "parts_expected": 6,
+  "first": "2022-10-27 11:30:00",
+  "last_pre2025": "2024-04-16 21:15:00",
+  "rows_pre2025": 36542,
+  "reached_post2024": true,
+  "stopped_in_part": "005",
+  "header": "broker_time,symbol,open_bid,high_bid,low_bid,close_bid,tick_volume,spread_points,real_volume,point,digits",
+  "part_sha256": {
+   "001": "84ea20112f8ffa842a532204fb6fc037d0280aecfd403ec849477ea541873234",
+   "002": "54e0c748e1fbdf9bb26e925d96ae58f09649456a358c1b4a7b87cca59ceb8456",
+   "005": "6e76eb825731708c4c2490febd39a4d11a3800ed14777bc6f4fa201c321473d7"
+  },
+  "complete_parts": false
+ }
+}

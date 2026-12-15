@@ -1,0 +1,39 @@
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-14",
+      "mechanism": "Treasury auction before macro announcement",
+      "family": "auction_pre_news_pressure",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 18,
+      "completed_trades": 18,
+      "distinct_source_or_event_dates": 18,
+      "base_net": -2.78,
+      "stress_net": -5.84,
+      "base_mean": -0.1544,
+      "mean_R": -0.0621,
+      "base_pf": 0.571,
+      "stress_pf": 0.3379,
+      "trades_per_month": 0.75,
+      "base_closed_dd": 4.65,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": -0.97,
+      "base_2024": -1.81,
+      "base_dollars_per_month_sample": -0.1158,
+      "event_cluster_ci": [
+        -0.43056,
+        0.16
+      ],
+      "five_day_daily_ci": [
+        -0.015728,
+        0.005383
+      ],
+      "top_3_cluster_net": 3.15,
+      "missing_feature": 0
+    }
+  ]
+}

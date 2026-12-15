@@ -1,0 +1,48 @@
+{
+  "price": {
+    "weekday_dates_observed": 568,
+    "weekday_dates_under_96_bars": 17,
+    "weekday_missing_vs_full_96_grid": 362,
+    "missing_grid_warning": "includes holidays and session boundaries, not all unexpected gaps",
+    "symbol": "AUDUSD",
+    "first": "2022-10-27 06:45:00",
+    "last": "2024-12-31 23:45:00",
+    "rows": 54166,
+    "fields": [
+      "symbol",
+      "open_bid",
+      "high_bid",
+      "low_bid",
+      "close_bid",
+      "tick_volume",
+      "spread_points",
+      "real_volume",
+      "point",
+      "digits"
+    ],
+    "timezone": "broker naive, assumed London+2",
+    "frequency": "15min, gaps present",
+    "bid_only": true
+  },
+  "macro": {
+    "WTI": {
+      "first": "2022-01-03",
+      "last": "2024-12-26",
+      "nonmissing": 746,
+      "vintage": "latest, not point-in-time"
+    }
+  },
+  "cot": {
+    "first": "2022-01-04",
+    "last": "2024-12-31",
+    "nonmissing": 157,
+    "frequency": "weekly positions; assumed availability lag"
+  },
+  "calendar": {
+    "rows": 48,
+    "first": "2023-01-06",
+    "last": "2024-12-11",
+    "time": "08:30 ET",
+    "vintage": "retrospective official calendar"
+  }
+}

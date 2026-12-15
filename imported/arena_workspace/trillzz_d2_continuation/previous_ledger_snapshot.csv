@@ -1,0 +1,6 @@
+id,mechanism,completed,verdict,base_trades,base_net_usd,stress_net_usd,base_pf,base_mean_usd,avg_trades_month,ci95_daily_low,ci95_daily_high,eligible_final_holdout,broker_costs_verified
+D2-01,Front-end Treasury yield shock,True,REJECT_DEV,199,-118.8345,-146.294,0.5475,-0.5972,8.292,-0.358961,-0.096338,False,False
+D2-02,Treasury curve steepening shock,True,INCONCLUSIVE,57,33.6668,20.1352,1.9381,0.5906,2.375,-0.003218,0.142477,False,False
+D2-03,US equity selloff / risk-off,True,INCONCLUSIVE,42,15.619,11.1765,1.4296,0.3719,1.75,-0.028361,0.093986,False,False
+D2-04,Equity implied-volatility term backwardation,True,INCONCLUSIVE,1,2.833,2.833,,2.833,0.042,0.0,0.016282,False,False
+D2-05,US inflation-breakeven increase,True,REJECT_DEV,9,0.7033,-0.8973,1.0652,0.0781,0.375,-0.028253,0.032406,False,False

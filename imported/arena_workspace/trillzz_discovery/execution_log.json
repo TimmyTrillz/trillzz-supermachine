@@ -1,0 +1,445 @@
+{
+  "spec_sha256": "d96673143ed7bcf6ee82860b6c697442bc747d6bad2abffc1d6d6f6b54baf9f9",
+  "data_missing_diagnostics": {
+    "missing_previous_day_or_atr": 15,
+    "missing_signal_hours": 2,
+    "missing_monday_open": 1,
+    "missing_week_inputs": 6
+  },
+  "results": {
+    "D1-B": {
+      "base": {
+        "2023": {
+          "signals": 5,
+          "trades": 5,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 2.18,
+          "mean": 0.436,
+          "ci95_iid": null,
+          "profit_factor": 3.7949,
+          "gross_profit": 2.96,
+          "gross_loss": 0.78,
+          "win_pct": 60.0,
+          "max_closed_equity_dd": 0.55,
+          "best": 1.69,
+          "worst": -0.55,
+          "exit_counts": {
+            "time": 5
+          }
+        },
+        "2024": {
+          "signals": 4,
+          "trades": 4,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 0.52,
+          "mean": 0.13,
+          "ci95_iid": null,
+          "profit_factor": 1.416,
+          "gross_profit": 1.77,
+          "gross_loss": 1.25,
+          "win_pct": 50.0,
+          "max_closed_equity_dd": 1.25,
+          "best": 1.58,
+          "worst": -0.66,
+          "exit_counts": {
+            "time": 4
+          }
+        },
+        "all": {
+          "signals": 9,
+          "trades": 9,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 2.7,
+          "mean": 0.3,
+          "ci95_iid": null,
+          "profit_factor": 2.33,
+          "gross_profit": 4.73,
+          "gross_loss": 2.03,
+          "win_pct": 55.56,
+          "max_closed_equity_dd": 1.25,
+          "best": 1.69,
+          "worst": -0.66,
+          "exit_counts": {
+            "time": 9
+          }
+        }
+      },
+      "stress": {
+        "2023": {
+          "signals": 5,
+          "trades": 5,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 1.33,
+          "mean": 0.266,
+          "ci95_iid": null,
+          "profit_factor": 2.1875,
+          "gross_profit": 2.45,
+          "gross_loss": 1.12,
+          "win_pct": 60.0,
+          "max_closed_equity_dd": 0.72,
+          "best": 1.52,
+          "worst": -0.72,
+          "exit_counts": {
+            "time": 5
+          }
+        },
+        "2024": {
+          "signals": 4,
+          "trades": 4,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": -0.16,
+          "mean": -0.04,
+          "ci95_iid": null,
+          "profit_factor": 0.8994,
+          "gross_profit": 1.43,
+          "gross_loss": 1.59,
+          "win_pct": 50.0,
+          "max_closed_equity_dd": 1.59,
+          "best": 1.41,
+          "worst": -0.83,
+          "exit_counts": {
+            "time": 4
+          }
+        },
+        "all": {
+          "signals": 9,
+          "trades": 9,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 1.17,
+          "mean": 0.13,
+          "ci95_iid": null,
+          "profit_factor": 1.4317,
+          "gross_profit": 3.88,
+          "gross_loss": 2.71,
+          "win_pct": 55.56,
+          "max_closed_equity_dd": 1.59,
+          "best": 1.52,
+          "worst": -0.83,
+          "exit_counts": {
+            "time": 9
+          }
+        }
+      }
+    },
+    "D1-C": {
+      "base": {
+        "2023": {
+          "signals": 3,
+          "trades": 3,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 0.6,
+          "mean": 0.2,
+          "ci95_iid": null,
+          "profit_factor": 2.1111,
+          "gross_profit": 1.14,
+          "gross_loss": 0.54,
+          "win_pct": 66.67,
+          "max_closed_equity_dd": 0.54,
+          "best": 0.86,
+          "worst": -0.54,
+          "exit_counts": {
+            "time": 3
+          }
+        },
+        "2024": {
+          "signals": 2,
+          "trades": 2,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 0.11,
+          "mean": 0.055,
+          "ci95_iid": null,
+          "profit_factor": 1.1864,
+          "gross_profit": 0.7,
+          "gross_loss": 0.59,
+          "win_pct": 50.0,
+          "max_closed_equity_dd": 0.59,
+          "best": 0.7,
+          "worst": -0.59,
+          "exit_counts": {
+            "time": 2
+          }
+        },
+        "all": {
+          "signals": 5,
+          "trades": 5,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 0.71,
+          "mean": 0.142,
+          "ci95_iid": null,
+          "profit_factor": 1.6283,
+          "gross_profit": 1.84,
+          "gross_loss": 1.13,
+          "win_pct": 60.0,
+          "max_closed_equity_dd": 0.85,
+          "best": 0.86,
+          "worst": -0.59,
+          "exit_counts": {
+            "time": 5
+          }
+        }
+      },
+      "stress": {
+        "2023": {
+          "signals": 3,
+          "trades": 3,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 0.09,
+          "mean": 0.03,
+          "ci95_iid": null,
+          "profit_factor": 1.1268,
+          "gross_profit": 0.8,
+          "gross_loss": 0.71,
+          "win_pct": 66.67,
+          "max_closed_equity_dd": 0.71,
+          "best": 0.69,
+          "worst": -0.71,
+          "exit_counts": {
+            "time": 3
+          }
+        },
+        "2024": {
+          "signals": 2,
+          "trades": 2,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": -0.23,
+          "mean": -0.115,
+          "ci95_iid": null,
+          "profit_factor": 0.6974,
+          "gross_profit": 0.53,
+          "gross_loss": 0.76,
+          "win_pct": 50.0,
+          "max_closed_equity_dd": 0.76,
+          "best": 0.53,
+          "worst": -0.76,
+          "exit_counts": {
+            "time": 2
+          }
+        },
+        "all": {
+          "signals": 5,
+          "trades": 5,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": -0.14,
+          "mean": -0.028,
+          "ci95_iid": null,
+          "profit_factor": 0.9048,
+          "gross_profit": 1.33,
+          "gross_loss": 1.47,
+          "win_pct": 60.0,
+          "max_closed_equity_dd": 1.36,
+          "best": 0.69,
+          "worst": -0.76,
+          "exit_counts": {
+            "time": 5
+          }
+        }
+      }
+    },
+    "D1-F": {
+      "base": {
+        "2023": {
+          "signals": 18,
+          "trades": 18,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 5.8375,
+          "mean": 0.3243,
+          "ci95_iid": null,
+          "profit_factor": 1.355,
+          "gross_profit": 22.2795,
+          "gross_loss": 16.442,
+          "win_pct": 50.0,
+          "max_closed_equity_dd": 9.7915,
+          "best": 4.1205,
+          "worst": -3.3427,
+          "exit_counts": {
+            "time": 9,
+            "target": 5,
+            "stop": 4
+          }
+        },
+        "2024": {
+          "signals": 20,
+          "trades": 20,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": -1.8962,
+          "mean": -0.0948,
+          "ci95_iid": [
+            -0.9552,
+            0.7604
+          ],
+          "profit_factor": 0.8926,
+          "gross_profit": 15.7618,
+          "gross_loss": 17.658,
+          "win_pct": 55.0,
+          "max_closed_equity_dd": 7.4022,
+          "best": 2.6932,
+          "worst": -3.2065,
+          "exit_counts": {
+            "time": 13,
+            "stop": 4,
+            "target": 3
+          }
+        },
+        "all": {
+          "signals": 38,
+          "trades": 38,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 3.9413,
+          "mean": 0.1037,
+          "ci95_iid": [
+            -0.6163,
+            0.8259
+          ],
+          "profit_factor": 1.1156,
+          "gross_profit": 38.0413,
+          "gross_loss": 34.1,
+          "win_pct": 52.63,
+          "max_closed_equity_dd": 9.878,
+          "best": 4.1205,
+          "worst": -3.3427,
+          "exit_counts": {
+            "time": 22,
+            "target": 8,
+            "stop": 8
+          }
+        }
+      },
+      "stress": {
+        "2023": {
+          "signals": 18,
+          "trades": 18,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": 4.2675,
+          "mean": 0.2371,
+          "ci95_iid": null,
+          "profit_factor": 1.2462,
+          "gross_profit": 21.5995,
+          "gross_loss": 17.332,
+          "win_pct": 50.0,
+          "max_closed_equity_dd": 11.0215,
+          "best": 4.1205,
+          "worst": -3.3528,
+          "exit_counts": {
+            "time": 9,
+            "target": 5,
+            "stop": 4
+          }
+        },
+        "2024": {
+          "signals": 20,
+          "trades": 20,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": -5.4603,
+          "mean": -0.273,
+          "ci95_iid": [
+            -1.1569,
+            0.6133
+          ],
+          "profit_factor": 0.7251,
+          "gross_profit": 14.4017,
+          "gross_loss": 19.862,
+          "win_pct": 55.0,
+          "max_closed_equity_dd": 8.8023,
+          "best": 2.6932,
+          "worst": -3.2165,
+          "exit_counts": {
+            "time": 12,
+            "stop": 5,
+            "target": 3
+          }
+        },
+        "all": {
+          "signals": 38,
+          "trades": 38,
+          "risk_skipped": 0,
+          "no_entry": 0,
+          "censored": 0,
+          "net": -1.1928,
+          "mean": -0.0314,
+          "ci95_iid": [
+            -0.7668,
+            0.7074
+          ],
+          "profit_factor": 0.9679,
+          "gross_profit": 36.0012,
+          "gross_loss": 37.194,
+          "win_pct": 52.63,
+          "max_closed_equity_dd": 14.672,
+          "best": 4.1205,
+          "worst": -3.3528,
+          "exit_counts": {
+            "time": 21,
+            "stop": 9,
+            "target": 8
+          }
+        }
+      }
+    }
+  },
+  "ledger": [
+    {
+      "branch": "D1-B",
+      "result_status": "INSUFFICIENT_EVENTS",
+      "trade_count": 9,
+      "base_net": 2.7,
+      "stress_net": 1.17,
+      "censored_base": 0,
+      "prior_exact_duplicate": "not established; compared with supplied catalog",
+      "deployment": "NO"
+    },
+    {
+      "branch": "D1-C",
+      "result_status": "INSUFFICIENT_EVENTS",
+      "trade_count": 5,
+      "base_net": 0.71,
+      "stress_net": -0.14,
+      "censored_base": 0,
+      "prior_exact_duplicate": "not established; compared with supplied catalog",
+      "deployment": "NO"
+    },
+    {
+      "branch": "D1-F",
+      "result_status": "REJECT_DEV",
+      "trade_count": 38,
+      "base_net": 3.9413,
+      "stress_net": -1.1928,
+      "censored_base": 0,
+      "prior_exact_duplicate": "not established; compared with supplied catalog",
+      "deployment": "NO"
+    }
+  ]
+}

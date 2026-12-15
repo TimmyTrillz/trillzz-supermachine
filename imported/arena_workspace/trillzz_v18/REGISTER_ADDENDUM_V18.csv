@@ -1,0 +1,10 @@
+id,type,mechanism_id,family,relation,status,data,note
+X1,stage0_gate,M41,F24 Japanese settlement-day USD demand,new family,CLOSED_GATE_FAILED_COST,HistData USDJPY 4 months 2012/2016,cost 2.3x gross (C14) / 1.5x (C07); preserved unchanged
+K1-K10,preflight,various,various,see trillzz_v16/discovery/preflight_v16.csv,DO_NOT_RUN or BLOCKED,none,v16
+RC-33,multiple_testing,all executed,all,lower-bound universe,NO_EVIDENCED_EDGE,2023-24 dev (contaminated),White RC p 0.59 / Hansen SPA p 0.32 (C14)
+X3,replication,M10,F06 time-of-day segmentation,REPLICATION_OF S009-AP (exact frozen spec; only eval window + data interface),REJECT (no gross predictability: -1.19 pips/trade gross; C14 -$1674.88; 0/8 years positive),HistData AUDUSD/NZDUSD ticks 2010-2017 (independent; post-publication),frozen X3_FROZEN_SPEC.md sha c44cb16e before any 2010-17 return
+V18-screen-1,screened_not_run,M27,F13 weekend reopen,H1 / D1-C,NOT_RUN,,economics already failed (needed 11.1 pips gross vs 4.9 plausible ceiling); extra data does not change it
+V18-screen-2,screened_not_run,M37*,F21 order flow (tick-test proxy),new family proxy,NOT_RUN,,quote-tick direction is not signed order flow; plausible 15-60 min gross << 2.6-pip C14 round trip
+V18-screen-3,screened_not_run,M12,F08 FOMC pre-announcement (S011 AUD/NZD legs),research-only,NOT_RUN,,P0 capacity $12-16/yr even at biased dev mean; cannot change the deployment decision
+V18-screen-4,screened_not_run,M40*,F08 RBA pre-announcement,sibling of S011,NOT_RUN,,Brusa-Savor-Wilson (2020 RFS; from memory) find the pre-announcement premium is Fed-specific; G3 fails
+V18-screen-5,screened_not_run,various,D2-03/D2-10/D2-19 macro screens,inconclusive,NOT_RUN,,need S&P / HY OAS / COT history 2010-2017 (not approved / not on disk)

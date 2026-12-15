@@ -1,0 +1,39 @@
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-16",
+      "mechanism": "Crude oil import-cost shock",
+      "family": "crude_oil_import_cost",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 46,
+      "completed_trades": 46,
+      "distinct_source_or_event_dates": 31,
+      "base_net": 2.7065,
+      "stress_net": -17.6668,
+      "base_mean": 0.0588,
+      "mean_R": 0.0134,
+      "base_pf": 1.0695,
+      "stress_pf": 0.628,
+      "trades_per_month": 1.917,
+      "base_closed_dd": 10.057,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": -0.0202,
+      "base_2024": 2.7268,
+      "base_dollars_per_month_sample": 0.1128,
+      "event_cluster_ci": [
+        -0.42687,
+        0.54257
+      ],
+      "five_day_daily_ci": [
+        -0.038903,
+        0.048221
+      ],
+      "top_3_cluster_net": 9.0525,
+      "missing_feature": 0
+    }
+  ]
+}

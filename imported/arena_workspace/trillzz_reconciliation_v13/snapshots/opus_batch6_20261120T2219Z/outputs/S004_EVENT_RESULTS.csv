@@ -1,0 +1,2 @@
+status,event_days,pairs,note
+GATE_FAILED_NOT_RUN,0,AUDUSD;EURUSD;GBPUSD;NZDUSD,"Power gate failed (Q1: 24 independent month-ends < 60; Q3: no free daily equity data for EUR/GBP/AUD/NZD). No event-study return was computed; see S004_POWER_GATE.md and outputs/s004/s004_power_gate.json."

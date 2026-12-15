@@ -1,0 +1,93 @@
+{
+  "limitations": "RETROSPECTIVE ASSOCIATION, not an actual executable backtest. Noon fixing only; original execution, margin, stops, risk, intraday and swap not modeled; current-vintage macro. Earlier data are not chronologically forward validation.",
+  "input_exclusions": {
+    "weekend_or_holiday": 274,
+    "missing_macro": 0
+  },
+  "reports": {
+    "D2-02": {
+      "signals": 72,
+      "five_day_block_bootstrap_95_mean": [
+        -0.9078,
+        1.8135
+      ],
+      "distinct_macro_observation_dates": 33,
+      "gross_usd": 47.0,
+      "net_cost_proxy_usd": 29.72,
+      "net_per_event": 0.4128,
+      "event_cluster_bootstrap_95_mean": [
+        -0.7739,
+        1.6616
+      ],
+      "years": {
+        "2018": {
+          "n": 10,
+          "gross_usd": 2.6,
+          "net_proxy": 0.2
+        },
+        "2019": {
+          "n": 1,
+          "gross_usd": 4.0,
+          "net_proxy": 3.76
+        },
+        "2020": {
+          "n": 18,
+          "gross_usd": 12.7,
+          "net_proxy": 8.38
+        },
+        "2021": {
+          "n": 19,
+          "gross_usd": 19.7,
+          "net_proxy": 15.14
+        },
+        "2022": {
+          "n": 24,
+          "gross_usd": 8.0,
+          "net_proxy": 2.24
+        }
+      }
+    },
+    "D2-03": {
+      "signals": 145,
+      "five_day_block_bootstrap_95_mean": [
+        -0.9471,
+        1.1812
+      ],
+      "distinct_macro_observation_dates": 67,
+      "gross_usd": 50.5,
+      "net_cost_proxy_usd": 15.7,
+      "net_per_event": 0.1083,
+      "event_cluster_bootstrap_95_mean": [
+        -0.8869,
+        1.1134
+      ],
+      "years": {
+        "2018": {
+          "n": 25,
+          "gross_usd": 9.6,
+          "net_proxy": 3.6
+        },
+        "2019": {
+          "n": 10,
+          "gross_usd": 5.8,
+          "net_proxy": 3.4
+        },
+        "2020": {
+          "n": 35,
+          "gross_usd": 36.8,
+          "net_proxy": 28.4
+        },
+        "2021": {
+          "n": 15,
+          "gross_usd": -19.5,
+          "net_proxy": -23.1
+        },
+        "2022": {
+          "n": 60,
+          "gross_usd": 17.8,
+          "net_proxy": 3.4
+        }
+      }
+    }
+  }
+}

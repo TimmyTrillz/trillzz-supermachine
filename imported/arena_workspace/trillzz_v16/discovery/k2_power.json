@@ -1,0 +1,23 @@
+{
+ "rms_4day_aud_pips": 126.0,
+ "rms_4day_basket_pct": 1.218,
+ "mde": {
+  "n=152": {
+   "mde_aud_pips": 39.2,
+   "mde_basket_pct": 0.379
+  },
+  "n=76": {
+   "mde_aud_pips": 55.5,
+   "mde_basket_pct": 0.537
+  }
+ },
+ "plausible_delayed_move_aud_pips": [
+  5,
+  19
+ ],
+ "plausible_delayed_move_basket_pct": [
+  0.06,
+  0.25
+ ],
+ "note": "MDE uses RMS of unconditional non-overlapping 4-day returns (unsigned); plausible range from search summaries, papers not read in full"
+}

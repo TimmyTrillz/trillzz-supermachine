@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-11-20",
+  "completed_d2_screens": 16,
+  "stage_b_advancing": 0,
+  "next_frozen_id": "D2-17",
+  "state": "BLOCKED_MISSING_DATA",
+  "missing_inputs": [
+    "SOFR 2022-24",
+    "DFF 2022-24"
+  ],
+  "preregistered_spec": "05_FROZEN_NEXT_BATCH.md",
+  "config": "candidates/batch_05_queued.json",
+  "command": "python factory.py --batch candidates/batch_05_queued.json --spec 05_FROZEN_NEXT_BATCH.md --outdir outputs/batch_05_queued",
+  "note": "Do not count a blocked run. Command preflights now and executes automatically once authorized bounded data are installed. Do not bypass HTTP 403. Additional eight slots remain unassigned (D2-17 is not counted).",
+  "causal_command": "python causal_rebuild.py --fetch",
+  "causal_note": "Only after lawful availability resumes. Stop on 403/429; never substitute missing days with zero signals.",
+  "remaining_unfilled_d2_slots": 9,
+  "unassigned_d2_slots": 8,
+  "reserved_but_blocked_d2_slots": 1
+}

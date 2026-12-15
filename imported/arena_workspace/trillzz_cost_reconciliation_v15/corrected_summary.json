@@ -1,0 +1,28 @@
+{
+ "extra_per_round_trip_usd": 0.07,
+ "n7": {
+  "base_annual_pct_orig": -2.679,
+  "extra_cost_annual_pct": 0.0076,
+  "base_annual_pct_corrected": -2.687,
+  "note": "turnover only ~4 position changes/yr; financing markup dominates; classification unchanged (UNDERPOWERED_UNRESOLVED)"
+ },
+ "x1": {
+  "mid": 112.17,
+  "pip_definition": "1 pip = 0.01 JPY",
+  "notional_0p01": "1,000 USD",
+  "usd_per_pip_0p01": 0.0892,
+  "round_trips": 2,
+  "totals": {
+   "half_spread_cost_pips": 1.075,
+   "slippage_pips": 0.4,
+   "commission_usd": 0.28,
+   "commission_pips": 3.14,
+   "total_pips": 4.615
+  },
+  "paper_gross_pips": 2.019,
+  "ratio_official_per_side": 2.29,
+  "ratio_if_old_arena_0p07_per_RT": 1.51,
+  "gate": "cost <= 0.5 x gross",
+  "verdict_unchanged": "FAIL under either commission reading"
+ }
+}

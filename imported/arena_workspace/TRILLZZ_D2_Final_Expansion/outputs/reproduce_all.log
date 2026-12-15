@@ -1,0 +1,332 @@
+test_auction_uses_only_prior_six (test_factory.FactoryTests.test_auction_uses_only_prior_six) ... ok
+test_cot_lag_and_side (test_factory.FactoryTests.test_cot_lag_and_side) ... ok
+test_duplicate_families_rejected (test_factory.FactoryTests.test_duplicate_families_rejected) ... ok
+test_duplicate_ids_rejected (test_factory.FactoryTests.test_duplicate_ids_rejected) ... ok
+test_funding_spread_direction (test_factory.FactoryTests.test_funding_spread_direction) ... ok
+test_future_macro_mutation_irrelevant (test_factory.FactoryTests.test_future_macro_mutation_irrelevant) ... ok
+test_handler_whitelist (test_factory.FactoryTests.test_handler_whitelist) ... ok
+test_news_does_not_use_future_bar (test_factory.FactoryTests.test_news_does_not_use_future_bar) ... ok
+test_news_missing_window_fails_closed (test_factory.FactoryTests.test_news_missing_window_fails_closed) ... ok
+test_us_uk_dst_mismatch (test_factory.FactoryTests.test_us_uk_dst_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.027s
+
+OK
+test_ambiguous_is_stop (test_original_d1.TestD1.test_ambiguous_is_stop) ... ok
+test_censor_after_gap (test_original_d1.TestD1.test_censor_after_gap) ... ok
+test_gap_stop_worse_price (test_original_d1.TestD1.test_gap_stop_worse_price) ... ok
+test_long_fee_and_spread (test_original_d1.TestD1.test_long_fee_and_spread) ... ok
+test_notional_skip (test_original_d1.TestD1.test_notional_skip) ... ok
+test_short_fee_and_spread (test_original_d1.TestD1.test_short_fee_and_spread) ... ok
+test_signal_causal_to_future_mutation (test_original_d1.TestD1.test_signal_causal_to_future_mutation) ... ok
+test_stop_risk_skip (test_original_d1.TestD1.test_stop_risk_skip) ... ok
+test_all_series_end_before_holdout (test_d2.TestD2.test_all_series_end_before_holdout) ... ok
+test_execution_exit_no_hindsight (test_d2.TestD2.test_execution_exit_no_hindsight) ... ok
+test_missing_stale (test_d2.TestD2.test_missing_stale) ... ok
+test_strict_macro_lag (test_d2.TestD2.test_strict_macro_lag) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.229s
+
+OK
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-09",
+      "mechanism": "US real yield shock",
+      "family": "us_real_yield",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 177,
+      "completed_trades": 175,
+      "distinct_source_or_event_dates": 96,
+      "base_net": -72.1515,
+      "stress_net": -100.0448,
+      "base_mean": -0.4123,
+      "mean_R": -0.1302,
+      "base_pf": 0.6414,
+      "stress_pf": 0.543,
+      "trades_per_month": 7.292,
+      "base_closed_dd": 83.034,
+      "floating_dd": "unknown",
+      "censored": 1,
+      "missing_entry": 1,
+      "base_2023": -29.3432,
+      "base_2024": -42.8082,
+      "base_dollars_per_month_sample": -3.0063,
+      "event_cluster_ci": [
+        -0.74245,
+        -0.08353
+      ],
+      "five_day_daily_ci": [
+        -0.25649,
+        -0.021513
+      ],
+      "top_3_cluster_net": 16.8583,
+      "missing_feature": 0
+    },
+    {
+      "id": "D2-10",
+      "mechanism": "High-yield credit distress",
+      "family": "corporate_credit_distress",
+      "completed": true,
+      "decision": "INCONCLUSIVE",
+      "signals": 13,
+      "completed_trades": 13,
+      "distinct_source_or_event_dates": 7,
+      "base_net": 6.2473,
+      "stress_net": 5.0373,
+      "base_mean": 0.4806,
+      "mean_R": 0.1448,
+      "base_pf": 1.7347,
+      "stress_pf": 1.5467,
+      "trades_per_month": 0.542,
+      "base_closed_dd": 3.618,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": 0.0,
+      "base_2024": 6.2473,
+      "base_dollars_per_month_sample": 0.2603,
+      "event_cluster_ci": null,
+      "five_day_daily_ci": [
+        -0.006243,
+        0.033795
+      ],
+      "top_3_cluster_net": 8.1775,
+      "missing_feature": 229
+    },
+    {
+      "id": "D2-11",
+      "mechanism": "Post-announcement information diffusion",
+      "family": "bls_post_news_diffusion",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 36,
+      "completed_trades": 36,
+      "distinct_source_or_event_dates": 36,
+      "base_net": -12.5887,
+      "stress_net": -17.9655,
+      "base_mean": -0.3497,
+      "mean_R": -0.1237,
+      "base_pf": 0.7116,
+      "stress_pf": 0.6252,
+      "trades_per_month": 1.5,
+      "base_closed_dd": 18.2055,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": -2.5875,
+      "base_2024": -10.0012,
+      "base_dollars_per_month_sample": -0.5245,
+      "event_cluster_ci": [
+        -1.14776,
+        0.45902
+      ],
+      "five_day_daily_ci": [
+        -0.077013,
+        0.029093
+      ],
+      "top_3_cluster_net": 12.2175,
+      "missing_feature": 0
+    },
+    {
+      "id": "D2-12",
+      "mechanism": "Dealer futures inventory shock",
+      "family": "dealer_cot_inventory",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 146,
+      "completed_trades": 145,
+      "distinct_source_or_event_dates": 49,
+      "base_net": -65.5167,
+      "stress_net": -86.3158,
+      "base_mean": -0.4518,
+      "mean_R": -0.1419,
+      "base_pf": 0.6251,
+      "stress_pf": 0.5411,
+      "trades_per_month": 6.042,
+      "base_closed_dd": 76.5127,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 1,
+      "base_2023": -37.9952,
+      "base_2024": -27.5215,
+      "base_dollars_per_month_sample": -2.7299,
+      "event_cluster_ci": [
+        -0.80738,
+        -0.10139
+      ],
+      "five_day_daily_ci": [
+        -0.233304,
+        -0.022326
+      ],
+      "top_3_cluster_net": 15.5678,
+      "missing_feature": 197
+    },
+    {
+      "id": "D2-13",
+      "mechanism": "Equity implied-realized variance premium",
+      "family": "equity_variance_premium",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 200,
+      "completed_trades": 198,
+      "distinct_source_or_event_dates": 123,
+      "base_net": -126.3372,
+      "stress_net": -153.4835,
+      "base_mean": -0.6381,
+      "mean_R": -0.1945,
+      "base_pf": 0.5243,
+      "stress_pf": 0.4565,
+      "trades_per_month": 8.25,
+      "base_closed_dd": 131.276,
+      "floating_dd": "unknown",
+      "censored": 1,
+      "missing_entry": 1,
+      "base_2023": -59.8282,
+      "base_2024": -66.509,
+      "base_dollars_per_month_sample": -5.2641,
+      "event_cluster_ci": [
+        -0.92152,
+        -0.34193
+      ],
+      "five_day_daily_ci": [
+        -0.36962,
+        -0.119169
+      ],
+      "top_3_cluster_net": 15.868,
+      "missing_feature": 0
+    }
+  ]
+}
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-14",
+      "mechanism": "Treasury auction before macro announcement",
+      "family": "auction_pre_news_pressure",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 18,
+      "completed_trades": 18,
+      "distinct_source_or_event_dates": 18,
+      "base_net": -2.78,
+      "stress_net": -5.84,
+      "base_mean": -0.1544,
+      "mean_R": -0.0621,
+      "base_pf": 0.571,
+      "stress_pf": 0.3379,
+      "trades_per_month": 0.75,
+      "base_closed_dd": 4.65,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": -0.97,
+      "base_2024": -1.81,
+      "base_dollars_per_month_sample": -0.1158,
+      "event_cluster_ci": [
+        -0.43056,
+        0.16
+      ],
+      "five_day_daily_ci": [
+        -0.015728,
+        0.005383
+      ],
+      "top_3_cluster_net": 3.15,
+      "missing_feature": 0
+    }
+  ]
+}
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-15",
+      "mechanism": "Treasury auction demand surprise proxy",
+      "family": "treasury_auction_demand_surprise",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 10,
+      "completed_trades": 10,
+      "distinct_source_or_event_dates": 10,
+      "base_net": 0.09,
+      "stress_net": -1.61,
+      "base_mean": 0.009,
+      "mean_R": -0.0303,
+      "base_pf": 1.0204,
+      "stress_pf": 0.704,
+      "trades_per_month": 0.417,
+      "base_closed_dd": 2.84,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": 0.91,
+      "base_2024": -0.82,
+      "base_dollars_per_month_sample": 0.0037,
+      "event_cluster_ci": [
+        -0.626,
+        0.68
+      ],
+      "five_day_daily_ci": [
+        -0.012088,
+        0.012894
+      ],
+      "top_3_cluster_net": 4.11,
+      "missing_feature": 0
+    }
+  ]
+}
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-16",
+      "mechanism": "Crude oil import-cost shock",
+      "family": "crude_oil_import_cost",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 46,
+      "completed_trades": 46,
+      "distinct_source_or_event_dates": 31,
+      "base_net": 2.7065,
+      "stress_net": -17.6668,
+      "base_mean": 0.0588,
+      "mean_R": 0.0134,
+      "base_pf": 1.0695,
+      "stress_pf": 0.628,
+      "trades_per_month": 1.917,
+      "base_closed_dd": 10.057,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": -0.0202,
+      "base_2024": 2.7268,
+      "base_dollars_per_month_sample": 0.1128,
+      "event_cluster_ci": [
+        -0.42687,
+        0.54257
+      ],
+      "five_day_daily_ci": [
+        -0.038903,
+        0.048221
+      ],
+      "top_3_cluster_net": 9.0525,
+      "missing_feature": 0
+    }
+  ]
+}
+{
+  "eligible_total_days": 506,
+  "days_examined": 506,
+  "days_with_evaluated_or_no_eligible_pair": 58,
+  "days_missing_or_not_examined": 448,
+  "evaluated_signal_days": 57,
+  "full_stream_rebuilt": false,
+  "stop_reason": null,
+  "interpretation": "partial selected-event snapshots are NOT representative, cannot be used as a complete historical P&L; day-level vintage does not prove intraday publication."
+}
+count 16 decisions {'REJECT_DEV': 12, 'INCONCLUSIVE': 4}

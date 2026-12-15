@@ -1,0 +1,48 @@
+{
+ "trades": 4090,
+ "invariant_pass_counts": {
+  "spec_side": 4090,
+  "spec_entry_0100": 4090,
+  "spec_signal_bar_0045": 4090,
+  "spec_hold32": 4090,
+  "spec_deadline_0900": 4090,
+  "stop_eq_target": 4090,
+  "stop_matches_independent_atr": 4090,
+  "entry_matches_open": 4090,
+  "exit_matches_independent": 4090
+ },
+ "pnl_pips_max_abs_diff": 2.842170943040401e-14,
+ "mismatches": [],
+ "mismatch_count": 0,
+ "eligible_signal_bars": 4095,
+ "totals": {
+  "ZERO": {
+   "trades": 4090,
+   "total_usd": -486.83,
+   "mean_pips": -1.1903
+  },
+  "BASE_C07": {
+   "trades": 4090,
+   "total_usd": -1388.58,
+   "mean_pips": -2.6951
+  },
+  "BASE_C14": {
+   "trades": 4090,
+   "total_usd": -1674.88,
+   "mean_pips": -2.6951
+  },
+  "STRESS_C14": {
+   "trades": 4090,
+   "total_usd": -2143.49,
+   "mean_pips": -3.8408
+  }
+ },
+ "claims_confirmed": {
+  "ZERO": true,
+  "BASE_C07": true,
+  "BASE_C14": true,
+  "STRESS_C14": true
+ },
+ "gross_expectancy_pips_confirmed": true,
+ "same_trade_set_all_costs": true
+}

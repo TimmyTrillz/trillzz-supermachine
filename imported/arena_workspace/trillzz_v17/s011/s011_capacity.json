@@ -1,0 +1,95 @@
+{
+ "events": 16,
+ "events_per_year": 8.0,
+ "legs": 64,
+ "max_stop_pips": 123.0,
+ "nominal_risk_per_0p01_leg_usd": 12.6,
+ "max_lots_per_leg_under_12p50": 0.01,
+ "per_symbol": {
+  "AUDUSD": {
+   "net_c07": 25.2,
+   "net_c14": 24.08,
+   "mean_notional": 660.73
+  },
+  "EURUSD": {
+   "net_c07": 36.43,
+   "net_c14": 35.31,
+   "mean_notional": 1080.07
+  },
+  "GBPUSD": {
+   "net_c07": 31.99,
+   "net_c14": 30.87,
+   "mean_notional": 1261.77
+  },
+  "NZDUSD": {
+   "net_c07": 33.49,
+   "net_c14": 32.37,
+   "mean_notional": 606.82
+  }
+ },
+ "scenarios": [
+  {
+   "scenario": "P0 best single leg (AUD)",
+   "approved": true,
+   "legs": [
+    "AUDUSD"
+   ],
+   "gross_notional_usd": 661.0,
+   "lots_per_leg": 0.01,
+   "dev_net_c14_2y": 24.08,
+   "per_year_if_dev_mean_persisted": 12.04,
+   "years_to_400_upper_bound": 33.2,
+   "years_to_200_upper_bound": 16.6
+  },
+  {
+   "scenario": "P0 alt single leg (NZD)",
+   "approved": true,
+   "legs": [
+    "NZDUSD"
+   ],
+   "gross_notional_usd": 607.0,
+   "lots_per_leg": 0.01,
+   "dev_net_c14_2y": 32.37,
+   "per_year_if_dev_mean_persisted": 16.19,
+   "years_to_400_upper_bound": 24.7,
+   "years_to_200_upper_bound": 12.4
+  },
+  {
+   "scenario": "N2500 AUD+NZD",
+   "approved": false,
+   "legs": [
+    "AUDUSD",
+    "NZDUSD"
+   ],
+   "gross_notional_usd": 1268.0,
+   "lots_per_leg": 0.01,
+   "dev_net_c14_2y": 56.45,
+   "per_year_if_dev_mean_persisted": 28.23,
+   "years_to_400_upper_bound": 14.2,
+   "years_to_200_upper_bound": 7.1
+  },
+  {
+   "scenario": "N5000 all four legs",
+   "approved": false,
+   "legs": [
+    "AUDUSD",
+    "NZDUSD",
+    "EURUSD",
+    "GBPUSD"
+   ],
+   "gross_notional_usd": 3609.0,
+   "lots_per_leg": 0.01,
+   "dev_net_c14_2y": 122.63,
+   "per_year_if_dev_mean_persisted": 61.31,
+   "years_to_400_upper_bound": 6.5,
+   "years_to_200_upper_bound": 3.3
+  }
+ ],
+ "funded_news_rule_note": "Opus audit: if FOMC is on the high-impact list, funded-stage 4-leg net falls from $127.11 to $25.94 (wins x0.4)",
+ "timing_conflicts": [
+  "entry 01:00 broker = inside the 00:00-02:00 settlement window",
+  "4 same-direction USD legs = one-sided exposure rule",
+  "exit at the statement minute = funded news rule"
+ ],
+ "statistics": "t 2.07 on daily P&L; Reality Check p 0.59 and SPA p 0.32 across 33 tried strategies (edge_test/)"
+}

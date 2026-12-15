@@ -1,0 +1,66 @@
+{
+ "lock": {
+  "spec": "research/N7_VALUE_FROZEN.md",
+  "spec_sha256": "9b1f6d9812edffd1cf4b8b30a166f6d042b6b4f68a7a65b96d3c660d9f85fd1d",
+  "gate_results_sha256": "399370290cd112d85e0ba6b9c2ae8d3654ff803d395d9904ad0bdee9cbda41c6",
+  "frozen_utc": "2026-11-20T22:19:50Z"
+ },
+ "months": 218,
+ "first_signal": "2004-07",
+ "last_signal": "2022-08",
+ "gross": {
+  "mean_month": -0.000645,
+  "annual_pct": -0.774,
+  "nw_t": -0.416,
+  "ci95_annual_pct": [
+   -4.43,
+   2.88
+  ],
+  "n": 218
+ },
+ "base": {
+  "mean_month": -0.002233,
+  "annual_pct": -2.679,
+  "nw_t": -1.438,
+  "ci95_annual_pct": [
+   -6.33,
+   0.97
+  ],
+  "n": 218
+ },
+ "stress": {
+  "mean_month": -0.003814,
+  "annual_pct": -4.576,
+  "nw_t": -2.457,
+  "ci95_annual_pct": [
+   -8.23,
+   -0.93
+  ],
+  "n": 218
+ },
+ "halves_base_annual_pct": [
+  -2.114,
+  -3.234
+ ],
+ "alpha_vs_long_foreign_basket": {
+  "alpha_annual_pct": -2.72,
+  "alpha_t": -1.52,
+  "beta": -0.154,
+  "n": 218
+ },
+ "per_currency_gross_annual_pct_descriptive": {
+  "DEXUSAL": -2.429,
+  "DEXUSEU": -1.358,
+  "DEXUSNZ": 0.207,
+  "DEXUSUK": 0.482
+ },
+ "position_changes_per_year": 3.96,
+ "share_months_long_foreign": {
+  "DEXUSAL": 0.417,
+  "DEXUSEU": 0.486,
+  "DEXUSNZ": 0.422,
+  "DEXUSUK": 0.656
+ },
+ "decision": "NOT_SUPPORTED",
+ "account": "NOT EXECUTABLE UNDER P0 (unstopped monthly hold); research only; not a validated candidate"
+}

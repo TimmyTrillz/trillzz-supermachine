@@ -1,0 +1,203 @@
+test_claims_positive_favors_buy (test_continuation.Tests.test_claims_positive_favors_buy) ... ok
+test_copper_lag_and_direction (test_continuation.Tests.test_copper_lag_and_direction) ... ok
+test_future_claims_do_not_change_signal (test_continuation.Tests.test_future_claims_do_not_change_signal) ... ok
+test_stale_values_not_used (test_continuation.Tests.test_stale_values_not_used) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.007s
+
+OK
+test_ambiguous_is_stop (test_original_d1.TestD1.test_ambiguous_is_stop) ... ok
+test_censor_after_gap (test_original_d1.TestD1.test_censor_after_gap) ... ok
+test_gap_stop_worse_price (test_original_d1.TestD1.test_gap_stop_worse_price) ... ok
+test_long_fee_and_spread (test_original_d1.TestD1.test_long_fee_and_spread) ... ok
+test_notional_skip (test_original_d1.TestD1.test_notional_skip) ... ok
+test_short_fee_and_spread (test_original_d1.TestD1.test_short_fee_and_spread) ... ok
+test_signal_causal_to_future_mutation (test_original_d1.TestD1.test_signal_causal_to_future_mutation) ... ok
+test_stop_risk_skip (test_original_d1.TestD1.test_stop_risk_skip) ... ok
+test_all_series_end_before_holdout (test_d2.TestD2.test_all_series_end_before_holdout) ... ok
+test_execution_exit_no_hindsight (test_d2.TestD2.test_execution_exit_no_hindsight) ... ok
+test_missing_stale (test_d2.TestD2.test_missing_stale) ... ok
+test_strict_macro_lag (test_d2.TestD2.test_strict_macro_lag) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.177s
+
+OK
+{
+  "missing": {
+    "no_atr": 15,
+    "macro_unavailable": {
+      "D2-07": 0,
+      "D2-08": 0
+    }
+  },
+  "ledger": [
+    {
+      "id": "D2-06",
+      "mechanism": "Daily post-fix inventory unwinding",
+      "completed": true,
+      "status": "REJECT_DEV",
+      "signals": 506,
+      "trades": 503,
+      "distinct_feature_observation_dates": 503,
+      "base_net": -82.664,
+      "stress_net": -162.591,
+      "mean_usd": -0.1643,
+      "mean_R": -0.0564,
+      "profit_factor": 0.7478,
+      "trades_per_month": 20.958,
+      "closed_drawdown_usd": 100.5277,
+      "floating_drawdown": "NOT_OBSERVED",
+      "censored": 0,
+      "missing_entry": 3,
+      "daily_CI": [
+        -0.285432,
+        -0.029969
+      ]
+    },
+    {
+      "id": "D2-07",
+      "mechanism": "Copper terms-of-trade shock",
+      "completed": true,
+      "status": "REJECT_DEV",
+      "signals": 101,
+      "trades": 100,
+      "distinct_feature_observation_dates": 5,
+      "base_net": -58.5242,
+      "stress_net": -72.7525,
+      "mean_usd": -0.5852,
+      "mean_R": -0.1883,
+      "profit_factor": 0.5649,
+      "trades_per_month": 4.167,
+      "closed_drawdown_usd": 66.9987,
+      "floating_drawdown": "NOT_OBSERVED",
+      "censored": 1,
+      "missing_entry": 0,
+      "daily_CI": [
+        -0.21578,
+        -0.01525
+      ]
+    },
+    {
+      "id": "D2-08",
+      "mechanism": "US initial-claims labor shock",
+      "completed": true,
+      "status": "REJECT_DEV",
+      "signals": 10,
+      "trades": 10,
+      "distinct_feature_observation_dates": 2,
+      "base_net": -10.4357,
+      "stress_net": -11.6557,
+      "mean_usd": -1.0436,
+      "mean_R": -0.3519,
+      "profit_factor": 0.2043,
+      "trades_per_month": 0.417,
+      "closed_drawdown_usd": 11.6257,
+      "floating_drawdown": "NOT_OBSERVED",
+      "censored": 0,
+      "missing_entry": 0,
+      "daily_CI": [
+        -0.050117,
+        0.0
+      ]
+    }
+  ]
+}
+{
+  "limitations": "RETROSPECTIVE ASSOCIATION, not an actual executable backtest. Noon fixing only; original execution, margin, stops, risk, intraday and swap not modeled; current-vintage macro. Earlier data are not chronologically forward validation.",
+  "input_exclusions": {
+    "weekend_or_holiday": 274,
+    "missing_macro": 0
+  },
+  "reports": {
+    "D2-02": {
+      "signals": 72,
+      "five_day_block_bootstrap_95_mean": [
+        -0.9078,
+        1.8135
+      ],
+      "distinct_macro_observation_dates": 33,
+      "gross_usd": 47.0,
+      "net_cost_proxy_usd": 29.72,
+      "net_per_event": 0.4128,
+      "event_cluster_bootstrap_95_mean": [
+        -0.7739,
+        1.6616
+      ],
+      "years": {
+        "2018": {
+          "n": 10,
+          "gross_usd": 2.6,
+          "net_proxy": 0.2
+        },
+        "2019": {
+          "n": 1,
+          "gross_usd": 4.0,
+          "net_proxy": 3.76
+        },
+        "2020": {
+          "n": 18,
+          "gross_usd": 12.7,
+          "net_proxy": 8.38
+        },
+        "2021": {
+          "n": 19,
+          "gross_usd": 19.7,
+          "net_proxy": 15.14
+        },
+        "2022": {
+          "n": 24,
+          "gross_usd": 8.0,
+          "net_proxy": 2.24
+        }
+      }
+    },
+    "D2-03": {
+      "signals": 145,
+      "five_day_block_bootstrap_95_mean": [
+        -0.9471,
+        1.1812
+      ],
+      "distinct_macro_observation_dates": 67,
+      "gross_usd": 50.5,
+      "net_cost_proxy_usd": 15.7,
+      "net_per_event": 0.1083,
+      "event_cluster_bootstrap_95_mean": [
+        -0.8869,
+        1.1134
+      ],
+      "years": {
+        "2018": {
+          "n": 25,
+          "gross_usd": 9.6,
+          "net_proxy": 3.6
+        },
+        "2019": {
+          "n": 10,
+          "gross_usd": 5.8,
+          "net_proxy": 3.4
+        },
+        "2020": {
+          "n": 35,
+          "gross_usd": 36.8,
+          "net_proxy": 28.4
+        },
+        "2021": {
+          "n": 15,
+          "gross_usd": -19.5,
+          "net_proxy": -23.1
+        },
+        "2022": {
+          "n": 60,
+          "gross_usd": 17.8,
+          "net_proxy": 3.4
+        }
+      }
+    }
+  }
+}
+requests 116 ok 116 failures 0
+status                   values_match_latest  threshold_retained
+ok                       True                 True                  56
+observation_unavailable  NaN                  NaN                    2

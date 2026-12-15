@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-20T15:01:48.723024+00:00",
+  "limited_probes_not_full_event_audit": true,
+  "requests": [
+    {
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=SP500&vintage_date=2023-06-01&cosd=2023-01-01&coed=2023-06-01",
+      "status": 404,
+      "requested_vintage": "2023-06-01",
+      "stored_response": false
+    },
+    {
+      "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=SP500&vintage_date=2024-07-01&cosd=2024-01-01&coed=2024-07-01",
+      "status": 404,
+      "requested_vintage": "2024-07-01",
+      "stored_response": false
+    }
+  ]
+}

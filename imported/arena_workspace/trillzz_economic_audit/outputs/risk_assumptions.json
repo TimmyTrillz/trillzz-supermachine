@@ -1,0 +1,33 @@
+{
+  "hypothetical_not_approved": true,
+  "account_start": 5000,
+  "fixed_risk_no_compounding": true,
+  "distribution": "iid +/-1R with probability p=(1+assumed NET expectation)/2; costs already included in R outcome",
+  "max_trades_per_day": 2,
+  "max_days": 250,
+  "seed": 5105,
+  "paths": 20000,
+  "daily_breach": -200,
+  "overall_firm_breach": -400,
+  "internal_daily_pause": -50,
+  "internal_overall_shutdown": -150,
+  "positive_profit_target": true,
+  "min_trading_days": 2,
+  "phase_reset": "each target modelled separately at initial 5000",
+  "not_modelled": [
+    "intra-trade floating equity",
+    "slippage gaps beyond 1R",
+    "news adjustment",
+    "variable spread",
+    "partial fills",
+    "weekends",
+    "serial dependence",
+    "correlated positions",
+    "account-specific size, leverage and terms",
+    "minimum lot quantization",
+    "market unavailability",
+    "minimum trading days for older accounts",
+    "reward payouts"
+  ],
+  "warning": "not calibrated to any tested strategy; distribution, independence and assumed edge dominate; no actual challenge success probabilities"
+}

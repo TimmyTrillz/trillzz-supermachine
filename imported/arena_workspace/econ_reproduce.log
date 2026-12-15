@@ -1,0 +1,88 @@
+test_censor_and_ambiguous_stop (test_research20.Research20Tests.test_censor_and_ambiguous_stop) ... ok
+test_frozen (test_research20.Research20Tests.test_frozen) ... ok
+test_gap_stop (test_research20.Research20Tests.test_gap_stop) ... ok
+test_rank_uses_only_two_predecision_fridays (test_research20.Research20Tests.test_rank_uses_only_two_predecision_fridays) ... ok
+test_rollover_triple (test_research20.Research20Tests.test_rollover_triple) ... ok
+test_all_unresolved_when_horizon_too_short (test_risk.RiskTests.test_all_unresolved_when_horizon_too_short) ... ok
+test_certain_win (test_risk.RiskTests.test_certain_win) ... ok
+test_probability_partition (test_risk.RiskTests.test_probability_partition) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.017s
+
+OK
+{
+  "id": "D2-20",
+  "decision": "REJECT_DEV",
+  "scenario": "NOT APPROVED; research only, gross-notional policy violated",
+  "missing": {
+    "rank_missing": 0,
+    "atr_missing": 3,
+    "known_end_beyond_2024": 1
+  },
+  "modes": {
+    "base": {
+      "signals": 101,
+      "completed_weeks": 97,
+      "incomplete_weeks": 4,
+      "net_usd": -7.775,
+      "mean_usd": -0.08015,
+      "mean_R": 0.0056,
+      "net_CI_weekblock_95_per_portfolio": [
+        -1.23765,
+        1.02899
+      ],
+      "closed_dd_usd": 66.265,
+      "yearly": {
+        "2023": {
+          "completed": 49,
+          "net": -17.9005
+        },
+        "2024": {
+          "completed": 48,
+          "net": 10.1255
+        }
+      },
+      "actual_policy_feasible_events": 0,
+      "median_gross_notional_usd": 1749.96,
+      "mean_initial_nominal_risk_usd": 14.156
+    },
+    "stress": {
+      "signals": 101,
+      "completed_weeks": 97,
+      "incomplete_weeks": 4,
+      "net_usd": -57.929,
+      "mean_usd": -0.59721,
+      "mean_R": -0.03339,
+      "net_CI_weekblock_95_per_portfolio": [
+        -1.73482,
+        0.52786
+      ],
+      "closed_dd_usd": 77.206,
+      "yearly": {
+        "2023": {
+          "completed": 49,
+          "net": -35.0405
+        },
+        "2024": {
+          "completed": 48,
+          "net": -22.8885
+        }
+      },
+      "actual_policy_feasible_events": 0,
+      "median_gross_notional_usd": 1750.11,
+      "mean_initial_nominal_risk_usd": 14.176
+    }
+  },
+  "predictive": {
+    "complete_unstopped_weeks": 97,
+    "mean_difference_bp": 7.17603,
+    "five_week_ci_bp": [
+      -10.76258,
+      24.10575
+    ]
+  },
+  "spec_sha256": "8f5f1533bb8858e5fbc7470b84e9eaa61bcb9c761a13f4d041c50c6a3f6ef0b7"
+}
+/home/user/trillzz_economic_audit/build_ledger.py:4: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  pd.concat([x,pd.DataFrame([row])],ignore_index=True).to_csv(out/'cumulative_ledger_with_d20.csv',index=False)

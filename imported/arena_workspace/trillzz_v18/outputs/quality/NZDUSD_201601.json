@@ -1,0 +1,44 @@
+{
+ "pair": "NZDUSD",
+ "month": 201601,
+ "sha256": "3962ec43d3de977551522a24e295ebc247fc9689e31414245cca0de233f4c215",
+ "rows": 1465379,
+ "first": "2016-01-03 17:00:23.993000",
+ "last": "2016-01-31 23:59:57.920000",
+ "non_monotonic": 0,
+ "duplicate_stamps": 242,
+ "ask_le_bid": 0,
+ "negative_or_zero_price": 0,
+ "spread_pips": {
+  "p1": 0.2,
+  "p50": 0.8,
+  "p90": 1.3,
+  "p99": 3.1,
+  "max": 14.0
+ },
+ "share_spread_constant_mode": 0.199,
+ "abnormal_spread_gt20pips": 0,
+ "volume_all_zero": true,
+ "ticks_per_weekday": {
+  "min": 44469,
+  "median": 70668,
+  "max": 89807,
+  "days": 20
+ },
+ "gaps_gt_5min_in_liquid_hours": 0,
+ "clock_days": 16,
+ "clock_informative_days(peak>=1.5x median)": 16,
+ "clock_match_share": {
+  "FIXED_EST": 1.0,
+  "NY_LOCAL": 1.0,
+  "EU_DST_SHIFT": 1.0
+ },
+ "clock_by_regime": {
+  "us0_eu0": {
+   "FIXED_EST": 1.0,
+   "NY_LOCAL": 1.0,
+   "EU_DST_SHIFT": 1.0,
+   "days": 16
+  }
+ }
+}

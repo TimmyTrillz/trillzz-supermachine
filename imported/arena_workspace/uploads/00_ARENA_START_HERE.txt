@@ -1,0 +1,56 @@
+ARENA RESEARCH TRANSFER — START HERE
+Date: 2026-11-20
+
+PROVENANCE AND HONEST LIMITS
+The original ZIP files are not accepted by Arena, so this directory contains compatible text,
+CSV, JSON and media representations. Original ZIP source file SHA-256 values appear in
+00_SOURCE_ARCHIVE_SHA256.txt; individual original entry hashes appear in 00_FILE_INVENTORY.json.
+DO NOT claim that a translated text packet is the unchanged original ZIP.
+The original outputs(4).zip is an OUTPUTS-ONLY snapshot, NOT a complete runnable tester.
+Treat the newer OPUS_V4 code / DATA / tests as a DISTINCT VERSION, not as proof that it is
+byte-identical to the old v2/v3 code.
+
+BASIC FILES TO UPLOAD TO ARENA FIRST
+  00_ARENA_START_HERE.txt
+  00_SOURCE_ARCHIVE_SHA256.txt
+  00_FILE_INVENTORY.csv (or .json)
+  UPLOAD_PACKETS/OPUS_V4_SOURCE_*.txt
+  UPLOAD_PACKETS/OPUS_V4_TESTS_*.txt
+  UPLOAD_PACKETS/OPUS_V4_DOCS_CONFIG_*.txt
+  UPLOAD_PACKETS/OPUS_V4_RESULTS_EVIDENCE_*.txt
+  UPLOAD_PACKETS/OUT4_ORIGINAL_RESULTS_EVIDENCE_*.txt
+  DATA_CSV/*.csv and *.txt (verify four pairs and actual date coverage first)
+  UPLOAD_PACKETS/R01_MARKET_DATA_*.txt for source metadata
+
+Individual source script text is also in SOURCE_FILES_TXT/; prefer the combined packets
+unless Arena asks for a particular file. Every copied file/path is inventoried.
+
+IMPORTANT RISK AND VALIDATION WARNING
+Reported OPUS V4 S011 historical result: $122.60, 64 trades, research only, not funded-eligible.
+This is an earlier reported result, NOT an independent rerun by this converter.
+The exact 2:00pm New York announcement-time causal exit / M15 bar ambiguity remains unresolved.
+Do not trade, declare a proven edge, or unseal 2025+ holdout based on this package.
+
+MISSING BROKER ITEMS (USER MUST FETCH FROM THE ACTUAL FUNDEDNEXT MT5 ACCOUNT)
+Official/current FundedNext rule version and written EA clarification, broker server timezone,
+contract size, volume minimum/step, tick and pip value, margin, stop-distance/freeze rules,
+actual commission/swap, observed historical spread and bid/ask or tick-level execution records.
+A MetaQuotes-Demo symbol-spec screenshot alone does not establish FundedNext's specification.
+Do NOT upload account usernames, passwords, session tokens or secret account files.
+The converter excludes obvious secret filenames; inspect output text packets manually for embedded keys.
+
+DOES ARENA EXECUTE CODE?
+Reading a .txt dump of Python files is not the same as running the Python engine. To verify
+results, an executable environment must reconstruct the original directory tree from the
+inventory and run the original tests and backtest commands. Arena must say explicitly
+whether it has actual code execution, filesystem, and supplied data access.
+
+FILE COUNTS
+Archives found: 2
+Source archives missing: HANDOFF_TRILLZZ_TRUE_OPUS_ENGINE_V4_20261120.zip, outputs(4).zip
+Text packets: 2
+DATA CSV parts: 37
+Inventory entries: 14
+
+ARCHIVE TAGS
+OPUS_V4 = newer v4 full handoff; OUT4_ORIGINAL = older outputs-only ZIP; R01_MARKET_DATA = separate MT5 historical M15 export. Do not silently merge versions.

@@ -1,0 +1,71 @@
+{
+ "scope": "Known registry only (Opus S001-S019 + Arena A1/D1/D2). Coverage INCOMPLETE: see coverage_gaps.csv. No global-novelty claim.",
+ "executed_implementations": 40,
+ "executed_implementations_by_lineage": {
+  "ARENA": 23,
+  "OPUS": 16,
+  "V13": 1
+ },
+ "executed_implementations_ids": [
+  "S001",
+  "S002",
+  "S003",
+  "S005",
+  "S006",
+  "S007",
+  "S008",
+  "S008R",
+  "S009",
+  "S010",
+  "S011",
+  "S012",
+  "S013",
+  "S017",
+  "S018",
+  "S019",
+  "A1",
+  "D1-B",
+  "D1-C",
+  "D1-F",
+  "D2-01",
+  "D2-02",
+  "D2-03",
+  "D2-04",
+  "D2-05",
+  "D2-06",
+  "D2-07",
+  "D2-08",
+  "D2-09",
+  "D2-10",
+  "D2-11",
+  "D2-12",
+  "D2-13",
+  "D2-14",
+  "D2-15",
+  "D2-16",
+  "D2-18",
+  "D2-19",
+  "D2-20",
+  "N7"
+ ],
+ "economically_distinct_narrow_mechanisms_executed": 29,
+ "economically_distinct_broad_families_executed": 17,
+ "narrow_mechanisms_registered_incl_blocked": 35,
+ "implementations_that_repeat_an_earlier_mechanism": [
+  "D2-06",
+  "D2-11",
+  "D2-20"
+ ],
+ "first_executions_of_previously_blocked_catalogue_ideas": [
+  "S019",
+  "D2-03",
+  "D2-07"
+ ],
+ "independently_validated_candidates": 0,
+ "research_only": [
+  "S011",
+  "S019"
+ ],
+ "opus_trial_ledger_config_scenario_rows": 479,
+ "opus_trial_ledger_sha256": "b677aad00c4cd9d1d2840d8f4b1d38d1eafb53cc4605c65f867390604b723221"
+}

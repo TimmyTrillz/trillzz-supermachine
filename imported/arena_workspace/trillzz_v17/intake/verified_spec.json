@@ -1,0 +1,470 @@
+{
+ "generated_utc": "2026-11-24T16:01:12Z",
+ "gate_inputs_complete": false,
+ "commission_scenario": "UNRESOLVED_KEEP_C07_AND_C14",
+ "commission_evidence": {
+  "source": null,
+  "usd_per_side_at_0p01": null,
+  "charged_on_open": null,
+  "charged_on_close": null,
+  "evidence_note": null
+ },
+ "symbol_spec": {
+  "AUDUSD": {
+   "contract_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "digits": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_value_deposit_ccy": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_min": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_step": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_max": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_currency": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_calc_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_initial_rate": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_type": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_long": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_short": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_3day_weekday": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "stops_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "freeze_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "spread_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "source": {
+    "value": "MT5_SPECIFICATION_FUNDEDNEXT",
+    "status": "VERIFIED_ACCOUNT"
+   },
+   "observed_on_utc": {
+    "value": null,
+    "status": "MISSING"
+   }
+  },
+  "NZDUSD": {
+   "contract_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "digits": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_value_deposit_ccy": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_min": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_step": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_max": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_currency": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_calc_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_initial_rate": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_type": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_long": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_short": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_3day_weekday": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "stops_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "freeze_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "spread_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "source": {
+    "value": "MT5_SPECIFICATION_FUNDEDNEXT",
+    "status": "VERIFIED_ACCOUNT"
+   },
+   "observed_on_utc": {
+    "value": null,
+    "status": "MISSING"
+   }
+  },
+  "EURUSD": {
+   "contract_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "digits": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_value_deposit_ccy": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_min": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_step": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_max": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_currency": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_calc_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_initial_rate": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_type": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_long": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_short": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_3day_weekday": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "stops_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "freeze_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "spread_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "source": {
+    "value": "MT5_SPECIFICATION_FUNDEDNEXT",
+    "status": "VERIFIED_ACCOUNT"
+   },
+   "observed_on_utc": {
+    "value": null,
+    "status": "MISSING"
+   }
+  },
+  "GBPUSD": {
+   "contract_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "digits": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_value_deposit_ccy": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_min": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_step": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_max": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_currency": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_calc_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_initial_rate": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_type": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_long": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_short": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_3day_weekday": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "stops_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "freeze_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "spread_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "source": {
+    "value": "MT5_SPECIFICATION_FUNDEDNEXT",
+    "status": "VERIFIED_ACCOUNT"
+   },
+   "observed_on_utc": {
+    "value": null,
+    "status": "MISSING"
+   }
+  },
+  "USDJPY": {
+   "contract_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "digits": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_size": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "tick_value_deposit_ccy": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_min": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_step": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "volume_max": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_currency": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_calc_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "margin_initial_rate": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_type": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_long": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_short": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "swap_3day_weekday": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "stops_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "freeze_level_points": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "spread_mode": {
+    "value": null,
+    "status": "MISSING"
+   },
+   "source": {
+    "value": "MT5_SPECIFICATION_FUNDEDNEXT",
+    "status": "VERIFIED_ACCOUNT"
+   },
+   "observed_on_utc": {
+    "value": null,
+    "status": "MISSING"
+   }
+  }
+ },
+ "account": {
+  "A1_account_type": null,
+  "A1_account_size_usd": null,
+  "A1_phase": null,
+  "A2_platform": null,
+  "A2_server_name": null,
+  "A3_leverage": null,
+  "A4_deposit_currency": null,
+  "A5_server_utc_offset_hours": null,
+  "A5_observed_on_utc": null,
+  "A6_daily_loss_reset_server_time": null,
+  "C_commission_resolution": {
+   "source": null,
+   "usd_per_side_at_0p01": null,
+   "charged_on_open": null,
+   "charged_on_close": null,
+   "evidence_note": null
+  }
+ },
+ "live_spread_stats": {},
+ "historical_broker_spreads": {},
+ "refused_tick_files_outside_2023_2024": [],
+ "missing_symbol_fields": [
+  "AUDUSD.contract_size",
+  "AUDUSD.volume_min",
+  "AUDUSD.volume_step",
+  "AUDUSD.digits",
+  "AUDUSD.swap_long",
+  "AUDUSD.swap_short",
+  "AUDUSD.margin_initial_rate",
+  "NZDUSD.contract_size",
+  "NZDUSD.volume_min",
+  "NZDUSD.volume_step",
+  "NZDUSD.digits",
+  "NZDUSD.swap_long",
+  "NZDUSD.swap_short",
+  "NZDUSD.margin_initial_rate",
+  "EURUSD.contract_size",
+  "EURUSD.volume_min",
+  "EURUSD.volume_step",
+  "EURUSD.digits",
+  "EURUSD.swap_long",
+  "EURUSD.swap_short",
+  "EURUSD.margin_initial_rate",
+  "GBPUSD.contract_size",
+  "GBPUSD.volume_min",
+  "GBPUSD.volume_step",
+  "GBPUSD.digits",
+  "GBPUSD.swap_long",
+  "GBPUSD.swap_short",
+  "GBPUSD.margin_initial_rate",
+  "USDJPY.contract_size",
+  "USDJPY.volume_min",
+  "USDJPY.volume_step",
+  "USDJPY.digits",
+  "USDJPY.swap_long",
+  "USDJPY.swap_short",
+  "USDJPY.margin_initial_rate"
+ ],
+ "missing_account_fields": [
+  "A1_account_type",
+  "A3_leverage",
+  "A4_deposit_currency",
+  "A5_server_utc_offset_hours"
+ ],
+ "issues": []
+}

@@ -1,0 +1,38 @@
+{
+ "commission": [
+  "AMBIGUOUS_OFFICIAL",
+  "https://fundednext.com/general-rules/cfds/symbols-and-conditions: Stellar Lite \"$7 on Forex and Oil\"; \"Commission charged per side, fixed by account model\". Lot basis NOT stated."
+ ],
+ "leverage": [
+  "VERIFIED_OFFICIAL",
+  "same page: Stellar Lite challenge and funded forex 1:100"
+ ],
+ "triple_swap_day": [
+  "VERIFIED_OFFICIAL",
+  "same page: \"3x swap is charged on Wednesday for Forex\""
+ ],
+ "swap_rates": [
+  "HYPOTHETICAL",
+  "page: \"Calculated on the interest rate difference\"; per-symbol values only in MT5 symbol spec - unknown"
+ ],
+ "contract_size": [
+  "AMBIGUOUS_OFFICIAL",
+  "FundedNext help centre: contract size 100,000 (Opus OFFICIAL_BROKER_EVIDENCE.md); not per-symbol verified"
+ ],
+ "min_lot_step": [
+  "HYPOTHETICAL",
+  "0.01 / 0.01 assumed; not on the official page"
+ ],
+ "spreads_4pairs": [
+  "OBSERVED_THIRD_PARTY",
+  "HistData 2023-24 minute-sampled medians/p90 by session (Opus EXECUTION_COST_DISTRIBUTIONS.csv)"
+ ],
+ "spread_usdjpy": [
+  "OBSERVED_THIRD_PARTY",
+  "HistData USDJPY 2016-01/07 sample, all-day median 0.4-0.6 pip (trillzz_x1_stage0); era-limited"
+ ],
+ "slippage": [
+  "HYPOTHETICAL",
+  "0.1 pip per 0.01-lot market fill (base), 0.2 (stress)"
+ ]
+}

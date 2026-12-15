@@ -1,0 +1,237 @@
+{
+  "archives": [
+    {
+      "label": "R01_MARKET_DATA",
+      "original_filename": "TRZ_RESEARCH_R01(2).zip",
+      "bytes": 6050950,
+      "archive_sha256": "9da817abaa7e0c45365e5812d3747c35a55a14ea4679cb3c4bedf007c5b7016b"
+    },
+    {
+      "label": "OPUS_CLEAN_BASELINE",
+      "original_filename": "TRILLZZ_TRUE_OPUS_CLEAN_START_20261120.zip",
+      "bytes": 3211523,
+      "archive_sha256": "72c320d7ad67268bc2c52620b30c914ff2b4d285b14656a2b8b2035883a45269"
+    }
+  ],
+  "files": [
+    {
+      "archive": "R01_MARKET_DATA",
+      "path": "TRZ_RESEARCH_R01/AUDUSD_M15_BID.csv",
+      "size_bytes": 8201279,
+      "source_sha256": "d419eb74477594160ef85229e9496b52998dfc8dc73c29f29889a7a18c44bda2",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_AUDUSD_M15_BID.csv__b05ef581__PART_001_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_AUDUSD_M15_BID.csv__b05ef581__PART_002_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_AUDUSD_M15_BID.csv__b05ef581__PART_003_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_AUDUSD_M15_BID.csv__b05ef581__PART_004_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_AUDUSD_M15_BID.csv__b05ef581__PART_005_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_AUDUSD_M15_BID.csv__b05ef581__PART_006_OF_006.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "d419eb74477594160ef85229e9496b52998dfc8dc73c29f29889a7a18c44bda2"
+    },
+    {
+      "archive": "R01_MARKET_DATA",
+      "path": "TRZ_RESEARCH_R01/CONTRACT_SNAPSHOT.csv",
+      "size_bytes": 518,
+      "source_sha256": "2a117774ec1ef60d9dcea7366367e5f454a29ae9b0a5769d9c4f8bc76d813d47",
+      "category": "DATA",
+      "status": "CSV_EXPORTED",
+      "arena_files": [
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_CONTRACT_SNAPSHOT.csv__5381df2e__PART_001_OF_001.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "2a117774ec1ef60d9dcea7366367e5f454a29ae9b0a5769d9c4f8bc76d813d47"
+    },
+    {
+      "archive": "R01_MARKET_DATA",
+      "path": "TRZ_RESEARCH_R01/EURUSD_M15_BID.csv",
+      "size_bytes": 8198119,
+      "source_sha256": "45352ad3f3f793799833f62da2869243c8cfe01f82c5142e131c3c18d802d6ee",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_EURUSD_M15_BID.csv__b8463618__PART_001_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_EURUSD_M15_BID.csv__b8463618__PART_002_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_EURUSD_M15_BID.csv__b8463618__PART_003_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_EURUSD_M15_BID.csv__b8463618__PART_004_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_EURUSD_M15_BID.csv__b8463618__PART_005_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_EURUSD_M15_BID.csv__b8463618__PART_006_OF_006.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "45352ad3f3f793799833f62da2869243c8cfe01f82c5142e131c3c18d802d6ee"
+    },
+    {
+      "archive": "R01_MARKET_DATA",
+      "path": "TRZ_RESEARCH_R01/GBPUSD_M15_BID.csv",
+      "size_bytes": 8248000,
+      "source_sha256": "d2d722deb560a5753bd0471c35b306d892e2f568ed0a9c3e9567896a019ada35",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_GBPUSD_M15_BID.csv__5820f94f__PART_001_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_GBPUSD_M15_BID.csv__5820f94f__PART_002_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_GBPUSD_M15_BID.csv__5820f94f__PART_003_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_GBPUSD_M15_BID.csv__5820f94f__PART_004_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_GBPUSD_M15_BID.csv__5820f94f__PART_005_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_GBPUSD_M15_BID.csv__5820f94f__PART_006_OF_006.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "d2d722deb560a5753bd0471c35b306d892e2f568ed0a9c3e9567896a019ada35"
+    },
+    {
+      "archive": "R01_MARKET_DATA",
+      "path": "TRZ_RESEARCH_R01/NZDUSD_M15_BID.csv",
+      "size_bytes": 8207180,
+      "source_sha256": "2e23e6b8c924add8e4996f6472ff40236d49651f9da6e946705b53bbee77beec",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_NZDUSD_M15_BID.csv__222a4afe__PART_001_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_NZDUSD_M15_BID.csv__222a4afe__PART_002_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_NZDUSD_M15_BID.csv__222a4afe__PART_003_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_NZDUSD_M15_BID.csv__222a4afe__PART_004_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_NZDUSD_M15_BID.csv__222a4afe__PART_005_OF_006.csv",
+        "DATA_CSV\\R01_MARKET_DATA__TRZ_RESEARCH_R01_NZDUSD_M15_BID.csv__222a4afe__PART_006_OF_006.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "2e23e6b8c924add8e4996f6472ff40236d49651f9da6e946705b53bbee77beec"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/CHALLENGE.md",
+      "size_bytes": 7596,
+      "source_sha256": "1036c5aab47481d3e62c94b7067a02655d3bf7c3b2d75f02313bd99f5466e320",
+      "category": "DOCS_CONFIG",
+      "status": "TEXT_PACKET",
+      "arena_files": [
+        "UPLOAD_PACKETS/OPUS_CLEAN_BASELINE_DOCS_CONFIG_*.txt"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "1036c5aab47481d3e62c94b7067a02655d3bf7c3b2d75f02313bd99f5466e320"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/DATA/AUDUSD_M15_BID_DEV_ONLY.csv",
+      "size_bytes": 4451174,
+      "source_sha256": "5a84eaaa1566c725bd0a1048593445d957dce7162f9803dde8d2c31f7e78a219",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_AUDUSD_M15_BID_DEV_ONLY.csv__efe3280c__PART_001_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_AUDUSD_M15_BID_DEV_ONLY.csv__efe3280c__PART_002_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_AUDUSD_M15_BID_DEV_ONLY.csv__efe3280c__PART_003_OF_003.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "5a84eaaa1566c725bd0a1048593445d957dce7162f9803dde8d2c31f7e78a219"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/DATA/EURUSD_M15_BID_DEV_ONLY.csv",
+      "size_bytes": 4453779,
+      "source_sha256": "bcfddaa6d3415fe94f567721dc54410a24ae739eac11fd9eb41019ddd8ca5d67",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_EURUSD_M15_BID_DEV_ONLY.csv__202a9f4a__PART_001_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_EURUSD_M15_BID_DEV_ONLY.csv__202a9f4a__PART_002_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_EURUSD_M15_BID_DEV_ONLY.csv__202a9f4a__PART_003_OF_003.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "bcfddaa6d3415fe94f567721dc54410a24ae739eac11fd9eb41019ddd8ca5d67"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/DATA/GBPUSD_M15_BID_DEV_ONLY.csv",
+      "size_bytes": 4492603,
+      "source_sha256": "14b7135f4635bc28ee8312fe9adcf81663a95639b53d5b773e1e71260da585b6",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_GBPUSD_M15_BID_DEV_ONLY.csv__6a6b3abd__PART_001_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_GBPUSD_M15_BID_DEV_ONLY.csv__6a6b3abd__PART_002_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_GBPUSD_M15_BID_DEV_ONLY.csv__6a6b3abd__PART_003_OF_003.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "14b7135f4635bc28ee8312fe9adcf81663a95639b53d5b773e1e71260da585b6"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/DATA/NZDUSD_M15_BID_DEV_ONLY.csv",
+      "size_bytes": 4452273,
+      "source_sha256": "eae48714fd30f33473c1b903525781b22da4140d839634652b75b264fe4e03bc",
+      "category": "DATA",
+      "status": "CSV_SPLIT_BY_LINES",
+      "arena_files": [
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_NZDUSD_M15_BID_DEV_ONLY.csv__8a15d145__PART_001_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_NZDUSD_M15_BID_DEV_ONLY.csv__8a15d145__PART_002_OF_003.csv",
+        "DATA_CSV\\OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_NZDUSD_M15_BID_DEV_ONLY.csv__8a15d145__PART_003_OF_003.csv"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "eae48714fd30f33473c1b903525781b22da4140d839634652b75b264fe4e03bc"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/FIRST_MESSAGE_OPUS.txt",
+      "size_bytes": 1483,
+      "source_sha256": "0ba78adad07ce94d7b572256c4775e2f849e11e4fd0810e69ccc0c82226128b7",
+      "category": "RESULTS_EVIDENCE",
+      "status": "TEXT_PACKET",
+      "arena_files": [
+        "UPLOAD_PACKETS/OPUS_CLEAN_BASELINE_RESULTS_EVIDENCE_*.txt"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "0ba78adad07ce94d7b572256c4775e2f849e11e4fd0810e69ccc0c82226128b7"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/SHA256_MANIFEST.txt",
+      "size_bytes": 732,
+      "source_sha256": "c380037cd9a90a08d9e92946e81721e90791185f60108de8d0a69faf244374a0",
+      "category": "DOCS_CONFIG",
+      "status": "TEXT_PACKET",
+      "arena_files": [
+        "UPLOAD_PACKETS/OPUS_CLEAN_BASELINE_DOCS_CONFIG_*.txt"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "c380037cd9a90a08d9e92946e81721e90791185f60108de8d0a69faf244374a0"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/SOURCE_REFERENCES.md",
+      "size_bytes": 2875,
+      "source_sha256": "625d084617e37ff7293a935bb1af99237dcfc104a8a6ea4da060285a8fd78c5a",
+      "category": "DOCS_CONFIG",
+      "status": "TEXT_PACKET",
+      "arena_files": [
+        "UPLOAD_PACKETS/OPUS_CLEAN_BASELINE_DOCS_CONFIG_*.txt"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "625d084617e37ff7293a935bb1af99237dcfc104a8a6ea4da060285a8fd78c5a"
+    },
+    {
+      "archive": "OPUS_CLEAN_BASELINE",
+      "path": "TRILLZZ_TRUE_OPUS_100/START_HERE.txt",
+      "size_bytes": 2045,
+      "source_sha256": "fef3ef1615534a9049edbcd0b5ebd5315b7dfed90bf5a1526d66d63b7a3b5a2b",
+      "category": "RESULTS_EVIDENCE",
+      "status": "TEXT_PACKET",
+      "arena_files": [
+        "UPLOAD_PACKETS/OPUS_CLEAN_BASELINE_RESULTS_EVIDENCE_*.txt"
+      ],
+      "encoding": "utf-8-sig",
+      "exported_text_sha256": "fef3ef1615534a9049edbcd0b5ebd5315b7dfed90bf5a1526d66d63b7a3b5a2b"
+    }
+  ],
+  "missing": [
+    "HANDOFF_TRILLZZ_TRUE_OPUS_ENGINE_V4_20261120.zip",
+    "outputs(4).zip"
+  ],
+  "output_counts": {
+    "DATA": 9,
+    "DOCS_CONFIG": 3,
+    "RESULTS_EVIDENCE": 2
+  }
+}

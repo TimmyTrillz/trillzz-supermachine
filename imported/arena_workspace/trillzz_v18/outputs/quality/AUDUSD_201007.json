@@ -1,0 +1,37 @@
+{
+ "pair": "AUDUSD",
+ "month": 201007,
+ "sha256": "f223b0815e90cbf95bf9f37c3b7e21f427cca6b4504c22e99335147c5472dac6",
+ "rows": 313149,
+ "first": "2010-07-01 00:00:08",
+ "last": "2010-07-30 16:59:54",
+ "non_monotonic": 0,
+ "duplicate_stamps": 45613,
+ "ask_le_bid": 0,
+ "negative_or_zero_price": 0,
+ "spread_pips": {
+  "p1": 2.0,
+  "p50": 5.0,
+  "p90": 5.0,
+  "p99": 5.0,
+  "max": 5.0
+ },
+ "share_spread_constant_mode": 0.876,
+ "abnormal_spread_gt20pips": 0,
+ "volume_all_zero": true,
+ "ticks_per_weekday": {
+  "min": 8339,
+  "median": 13336,
+  "max": 31091,
+  "days": 22
+ },
+ "gaps_gt_5min_in_liquid_hours": 0,
+ "clock_days": 17,
+ "clock_informative_days(peak>=1.5x median)": 0,
+ "clock_match_share": {
+  "FIXED_EST": null,
+  "NY_LOCAL": null,
+  "EU_DST_SHIFT": null
+ },
+ "clock_by_regime": {}
+}

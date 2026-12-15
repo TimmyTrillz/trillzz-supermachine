@@ -1,0 +1,97 @@
+{
+  "AUDUSD": {
+    "rows_total": 54166,
+    "rows_2023_2024": 49722,
+    "first": "2022-10-27 06:45:00",
+    "last": "2024-12-31 23:45:00",
+    "valid_previous_atr_days": 507,
+    "duplicates": 0,
+    "lot_001_quote_notional_min_usd": 617.95,
+    "lot_001_quote_notional_max_usd": 715.3,
+    "days_001_over_1000_limit_pct": 0.0,
+    "input_hashes": {
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_AUDUSD_M15_BID_DEV_ONLY.csv__efe3280c__PART_001_OF_003.csv": "b9442e33e20329ebd7983a3413f6f0b7472296ac60bcd6cea57cff5c06738832",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_AUDUSD_M15_BID_DEV_ONLY.csv__efe3280c__PART_002_OF_003.csv": "eb9421c58f254999b70efe47cb426fb717ac058b48b27f7bd4348dcc534efcf0",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_AUDUSD_M15_BID_DEV_ONLY.csv__efe3280c__PART_003_OF_003.csv": "8e5fdabb8201d55744c34d3dedf04ae5083d4e39b5dbbf73a67a8cadc5428347"
+    },
+    "warning": "bid M15 only; exact broker, clock, commission, spreads, contract and minimum lot unverified",
+    "nzd_common_M15_bars_2023_2024": 49714,
+    "observed_weekdays": 521,
+    "weekday_dates_under_96_bars": 14,
+    "weekday_missing_bar_count_vs_full_96_grid": 294,
+    "weekday_expected_dates_absent": 1,
+    "gaps_greater_than_15min_all_sessions": 110,
+    "gap_caveat": "Includes expected weekends and holidays; not all gaps are faults."
+  },
+  "NZDUSD": {
+    "rows_total": 54166,
+    "rows_2023_2024": 49740,
+    "first": "2022-10-27 11:30:00",
+    "last": "2024-12-31 23:45:00",
+    "valid_previous_atr_days": 507,
+    "duplicates": 0,
+    "lot_001_quote_notional_min_usd": 558.82,
+    "lot_001_quote_notional_max_usd": 653.48,
+    "days_001_over_1000_limit_pct": 0.0,
+    "input_hashes": {
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_NZDUSD_M15_BID_DEV_ONLY.csv__8a15d145__PART_001_OF_003.csv": "84ea20112f8ffa842a532204fb6fc037d0280aecfd403ec849477ea541873234",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_NZDUSD_M15_BID_DEV_ONLY.csv__8a15d145__PART_002_OF_003.csv": "54e0c748e1fbdf9bb26e925d96ae58f09649456a358c1b4a7b87cca59ceb8456",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_NZDUSD_M15_BID_DEV_ONLY.csv__8a15d145__PART_003_OF_003.csv": "c8a21d593fec6ec6f6fea6aff6916cbfabedc2a659a23b9bc90646bdb7c1e506"
+    },
+    "warning": "bid M15 only; exact broker, clock, commission, spreads, contract and minimum lot unverified",
+    "observed_weekdays": 521,
+    "weekday_dates_under_96_bars": 14,
+    "weekday_missing_bar_count_vs_full_96_grid": 276,
+    "weekday_expected_dates_absent": 1,
+    "gaps_greater_than_15min_all_sessions": 115,
+    "gap_caveat": "Includes expected weekends and holidays; not all gaps are faults."
+  },
+  "EURUSD": {
+    "rows_total": 54168,
+    "rows_2023_2024": 49721,
+    "first": "2022-10-27 06:15:00",
+    "last": "2024-12-31 23:45:00",
+    "valid_previous_atr_days": 507,
+    "duplicates": 0,
+    "lot_001_quote_notional_min_usd": 1033.99,
+    "lot_001_quote_notional_max_usd": 1127.19,
+    "days_001_over_1000_limit_pct": 100.0,
+    "input_hashes": {
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_EURUSD_M15_BID_DEV_ONLY.csv__202a9f4a__PART_001_OF_003.csv": "862bb1ddd7d2f600be778d2923cd0196ed7dc43ad894275c34799704c20623d0",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_EURUSD_M15_BID_DEV_ONLY.csv__202a9f4a__PART_002_OF_003.csv": "8e9c2982d01d861f92b6754ab8f4162921a671d1b212b0749f5e26e4d03116ea",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_EURUSD_M15_BID_DEV_ONLY.csv__202a9f4a__PART_003_OF_003.csv": "9d1c8b8bf098b50bb3d6ca2ef7ccdae4333fe9c94a8d7255403e2d3c0147bb56"
+    },
+    "warning": "bid M15 only; exact broker, clock, commission, spreads, contract and minimum lot unverified",
+    "nzd_common_M15_bars_2023_2024": 49712,
+    "observed_weekdays": 521,
+    "weekday_dates_under_96_bars": 14,
+    "weekday_missing_bar_count_vs_full_96_grid": 295,
+    "weekday_expected_dates_absent": 1,
+    "gaps_greater_than_15min_all_sessions": 109,
+    "gap_caveat": "Includes expected weekends and holidays; not all gaps are faults."
+  },
+  "GBPUSD": {
+    "rows_total": 54545,
+    "rows_2023_2024": 49723,
+    "first": "2022-10-21 08:30:00",
+    "last": "2024-12-31 23:45:00",
+    "valid_previous_atr_days": 507,
+    "duplicates": 0,
+    "lot_001_quote_notional_min_usd": 1181.19,
+    "lot_001_quote_notional_max_usd": 1342.74,
+    "days_001_over_1000_limit_pct": 100.0,
+    "input_hashes": {
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_GBPUSD_M15_BID_DEV_ONLY.csv__6a6b3abd__PART_001_OF_003.csv": "5ef309e35cf84754be6766df5350f714afd054241d9ae81c4e5531dcd2f3e16b",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_GBPUSD_M15_BID_DEV_ONLY.csv__6a6b3abd__PART_002_OF_003.csv": "67cbe054baf06e6e3e8a43f344b7f628ed2062cce4be181b7e1ae854cadebdf6",
+      "OPUS_CLEAN_BASELINE__TRILLZZ_TRUE_OPUS_100_DATA_GBPUSD_M15_BID_DEV_ONLY.csv__6a6b3abd__PART_003_OF_003.csv": "e50b7798dc205119af214db6048f0508873e89504abb3d935df38e7ce2056e91"
+    },
+    "warning": "bid M15 only; exact broker, clock, commission, spreads, contract and minimum lot unverified",
+    "nzd_common_M15_bars_2023_2024": 49714,
+    "observed_weekdays": 521,
+    "weekday_dates_under_96_bars": 14,
+    "weekday_missing_bar_count_vs_full_96_grid": 293,
+    "weekday_expected_dates_absent": 1,
+    "gaps_greater_than_15min_all_sessions": 109,
+    "gap_caveat": "Includes expected weekends and holidays; not all gaps are faults."
+  }
+}

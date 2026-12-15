@@ -1,0 +1,4 @@
+id,mechanism,completed,status,signals,trades,distinct_feature_observation_dates,base_net,stress_net,mean_usd,mean_R,profit_factor,trades_per_month,closed_drawdown_usd,floating_drawdown,censored,missing_entry,daily_CI
+D2-06,Daily post-fix inventory unwinding,True,REJECT_DEV,506,503,503,-82.664,-162.591,-0.1643,-0.0564,0.7478,20.958,100.5277,NOT_OBSERVED,0,3,"[-0.285432, -0.029969]"
+D2-07,Copper terms-of-trade shock,True,REJECT_DEV,101,100,5,-58.5242,-72.7525,-0.5852,-0.1883,0.5649,4.167,66.9987,NOT_OBSERVED,1,0,"[-0.21578, -0.01525]"
+D2-08,US initial-claims labor shock,True,REJECT_DEV,10,10,2,-10.4357,-11.6557,-1.0436,-0.3519,0.2043,0.417,11.6257,NOT_OBSERVED,0,0,"[-0.050117, 0.0]"

@@ -1,0 +1,172 @@
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-09",
+      "mechanism": "US real yield shock",
+      "family": "us_real_yield",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 177,
+      "completed_trades": 175,
+      "distinct_source_or_event_dates": 96,
+      "base_net": -72.1515,
+      "stress_net": -100.0448,
+      "base_mean": -0.4123,
+      "mean_R": -0.1302,
+      "base_pf": 0.6414,
+      "stress_pf": 0.543,
+      "trades_per_month": 7.292,
+      "base_closed_dd": 83.034,
+      "floating_dd": "unknown",
+      "censored": 1,
+      "missing_entry": 1,
+      "base_2023": -29.3432,
+      "base_2024": -42.8082,
+      "base_dollars_per_month_sample": -3.0063,
+      "event_cluster_ci": [
+        -0.74245,
+        -0.08353
+      ],
+      "five_day_daily_ci": [
+        -0.25649,
+        -0.021513
+      ],
+      "top_3_cluster_net": 16.8583,
+      "missing_feature": 0
+    },
+    {
+      "id": "D2-10",
+      "mechanism": "High-yield credit distress",
+      "family": "corporate_credit_distress",
+      "completed": true,
+      "decision": "INCONCLUSIVE",
+      "signals": 13,
+      "completed_trades": 13,
+      "distinct_source_or_event_dates": 7,
+      "base_net": 6.2473,
+      "stress_net": 5.0373,
+      "base_mean": 0.4806,
+      "mean_R": 0.1448,
+      "base_pf": 1.7347,
+      "stress_pf": 1.5467,
+      "trades_per_month": 0.542,
+      "base_closed_dd": 3.618,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": 0.0,
+      "base_2024": 6.2473,
+      "base_dollars_per_month_sample": 0.2603,
+      "event_cluster_ci": null,
+      "five_day_daily_ci": [
+        -0.006243,
+        0.033795
+      ],
+      "top_3_cluster_net": 8.1775,
+      "missing_feature": 229
+    },
+    {
+      "id": "D2-11",
+      "mechanism": "Post-announcement information diffusion",
+      "family": "bls_post_news_diffusion",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 36,
+      "completed_trades": 36,
+      "distinct_source_or_event_dates": 36,
+      "base_net": -12.5887,
+      "stress_net": -17.9655,
+      "base_mean": -0.3497,
+      "mean_R": -0.1237,
+      "base_pf": 0.7116,
+      "stress_pf": 0.6252,
+      "trades_per_month": 1.5,
+      "base_closed_dd": 18.2055,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": -2.5875,
+      "base_2024": -10.0012,
+      "base_dollars_per_month_sample": -0.5245,
+      "event_cluster_ci": [
+        -1.14776,
+        0.45902
+      ],
+      "five_day_daily_ci": [
+        -0.077013,
+        0.029093
+      ],
+      "top_3_cluster_net": 12.2175,
+      "missing_feature": 0
+    },
+    {
+      "id": "D2-12",
+      "mechanism": "Dealer futures inventory shock",
+      "family": "dealer_cot_inventory",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 146,
+      "completed_trades": 145,
+      "distinct_source_or_event_dates": 49,
+      "base_net": -65.5167,
+      "stress_net": -86.3158,
+      "base_mean": -0.4518,
+      "mean_R": -0.1419,
+      "base_pf": 0.6251,
+      "stress_pf": 0.5411,
+      "trades_per_month": 6.042,
+      "base_closed_dd": 76.5127,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 1,
+      "base_2023": -37.9952,
+      "base_2024": -27.5215,
+      "base_dollars_per_month_sample": -2.7299,
+      "event_cluster_ci": [
+        -0.80738,
+        -0.10139
+      ],
+      "five_day_daily_ci": [
+        -0.233304,
+        -0.022326
+      ],
+      "top_3_cluster_net": 15.5678,
+      "missing_feature": 197
+    },
+    {
+      "id": "D2-13",
+      "mechanism": "Equity implied-realized variance premium",
+      "family": "equity_variance_premium",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 200,
+      "completed_trades": 198,
+      "distinct_source_or_event_dates": 123,
+      "base_net": -126.3372,
+      "stress_net": -153.4835,
+      "base_mean": -0.6381,
+      "mean_R": -0.1945,
+      "base_pf": 0.5243,
+      "stress_pf": 0.4565,
+      "trades_per_month": 8.25,
+      "base_closed_dd": 131.276,
+      "floating_dd": "unknown",
+      "censored": 1,
+      "missing_entry": 1,
+      "base_2023": -59.8282,
+      "base_2024": -66.509,
+      "base_dollars_per_month_sample": -5.2641,
+      "event_cluster_ci": [
+        -0.92152,
+        -0.34193
+      ],
+      "five_day_daily_ci": [
+        -0.36962,
+        -0.119169
+      ],
+      "top_3_cluster_net": 15.868,
+      "missing_feature": 0
+    }
+  ]
+}

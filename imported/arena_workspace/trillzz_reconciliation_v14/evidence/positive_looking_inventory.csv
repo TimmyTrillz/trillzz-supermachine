@@ -1,0 +1,24 @@
+id,what_looked_positive,n_trades_or_events,independent_obs,base_net_usd,stress_net_usd,classification,why_not_a_validated_edge,P0_executable,source
+S008,PRIMARY 2023-24 two-leg momentum,122 trades,~82 weeks,61.32,45.24,INVALID_RESULT,"Leg-drop bug in 42/82 weeks; corrected S008R -124.59; also REJECT_VAL on 2024",NO (two legs > $1,000),snapshot TRIAL_LEDGER.csv; S008_PAIR_INTEGRITY_AUDIT.md
+S011,FOMC-day short USD (v4 clock-corrected),64 legs,16 event days,122.60,positive in all frozen sensitivity rows,RESEARCH_ONLY_NON_DEPLOYABLE,"Day p=0.043 vs multiplicity threshold 0.0014; sign test p=0.105; 2024 rests on 2 confounded days (CPI 2024-06-12, election 2024-11-07); 16 events",NO (4 legs $3.5-3.7k gross; funded-stage rule conflicts),snapshot S011_FINAL_INDEPENDENT_READINESS.md
+S011 variants,VARIANT_1/2@v2 (+169.27 / +106.81),64 legs,16 days,169.27,161.58,POST_HOC_SENSITIVITY,Variants chosen after primary; never frozen candidates,NO,snapshot TRIAL_LEDGER.csv
+S019,Equal-weight carry theoretical +3.44%/yr (2000-2022),~270 months,~270 months,75.04 per yr theoretical at 0.01,S3 -66.09 per yr,RESEARCH_ONLY_NON_DEPLOYABLE,"Holm p 0.0247 fails 0.0026; no value beyond USD exposure (p 0.31); executable proxy n.s.; negative under 0.5 pip/night swap",NO (basket > $1,000; stops hit 56-70% under P1),snapshot CARRY_FINAL_VERDICT.md; memory v11
+S003,ZERO-cost diagnostic +173.87,2072 trades,~500 days,173.87 (gross),net negative,GROSS_POSITIVE_BELOW_COST,"0.84 pip/trade gross vs 2.4-pip base round trip; D2-06 (duplicate) also rejected",YES per trade; net negative,snapshot TRIAL_LEDGER.csv
+S005,ZERO-cost diagnostic +87.70,913 trades,~500 days,87.70 (gross),net negative,GROSS_POSITIVE_BELOW_COST,0.96 pip/trade gross vs 2.4-pip cost,YES per trade; net negative,snapshot TRIAL_LEDGER.csv
+S006,ZERO-cost diagnostic +13.53,2504 trades,~500 days,13.53 (gross),net negative,GROSS_POSITIVE_BELOW_COST,0.05 pip/trade gross,YES per trade; net negative,snapshot TRIAL_LEDGER.csv
+S012,PRIMARY@v2 base +2.22,135 trades,~70 release days,2.22,negative,REJECTED_ON_VALIDATION,REJECT_VAL; 2024 net -44.01; D2-11 duplicate rejected,YES,snapshot TRIAL_LEDGER.csv
+S017,Benchmark rows (+5.29 / +29.94 zero-cost),11-14 events,11-14,25.21 (benchmark),primary negative,DIAGNOSTIC_BENCHMARK_ONLY,Benchmarks are not the registered rule; primary failed all 5 gates,YES,snapshot TRIAL_LEDGER.csv
+D2-02,Curve steepening,57,33 dates,33.67,20.14,PIT_DEFECT_NOT_EVIDENCE,"Point-in-time vintage reconstruction covers 58/506 days; 2 selected obs missing from prior-day vintages",YES per trade,cumulative_ledger_with_d20.csv; alfred_selected_event_audit.csv
+D2-03,US equity selloff -> sell AUD,42,22 dates,15.62,11.18,INCONCLUSIVE_INSUFFICIENT_SAMPLE,"<40 trades, <20 clusters rule borderline; block CI crosses 0; S&P input licence-restricted; 2023-24 explored",YES (AUD 0.01),cumulative_ledger_with_d20.csv
+D2-10,HY credit distress,13,7 dates,6.25,5.04,INCONCLUSIVE_INSUFFICIENT_SAMPLE,"All trades in 2024; top-3 dates exceed total; ICE data licence-restricted",YES,cumulative_ledger_with_d20.csv
+D2-19,Leveraged-fund hot reversal,3,3,5.42,5.08,INCONCLUSIVE_INSUFFICIENT_SAMPLE,3 trades,YES,cumulative_ledger_with_d20.csv
+D2-04,VIX backwardation,1,1,2.83,2.83,INCONCLUSIVE_INSUFFICIENT_SAMPLE,1 trade,YES,cumulative_ledger_with_d20.csv
+D1-B,GBP->AUD catch-up,9,9,2.70,1.17,INCONCLUSIVE_INSUFFICIENT_SAMPLE,9 events,YES,trillzz_discovery/trial_ledger.csv
+D1-C,Weekend gap fade,5,5,0.71,-0.14,REJECTED_ON_STRESS,Stress negative; 5 events,YES,trillzz_discovery/trial_ledger.csv
+D1-F,Friday fade,38,38,3.94,-1.19,REJECTED_ON_STRESS,Stress negative; CI crosses 0,YES,trillzz_discovery/trial_ledger.csv
+D2-05,Breakeven increase,9,9,0.70,-0.90,REJECTED_ON_STRESS,Stress negative,YES,cumulative_ledger_with_d20.csv
+D2-15,Auction demand surprise,10,10,0.09,-1.61,REJECTED_ON_STRESS,Stress negative,YES,cumulative_ledger_with_d20.csv
+D2-16,Oil import cost,46,31,2.71,-17.67,REJECTED_ON_STRESS,Stress negative,YES,cumulative_ledger_with_d20.csv
+D2-18,RBA -> NZD diffusion,15,15,0.54,-2.01,REJECTED_ON_STRESS,Stress negative,YES,cumulative_ledger_with_d20.csv
+D2-20,Mean per-week R +0.0056 (base),97 weeks,97,-7.78,-57.93,REJECTED (ratio artefact),Dollar net negative; child of S008; 0 weeks P0-executable,NO,cumulative_ledger_with_d20.csv
+PORTFOLIO_6,One P0 account of the 6 non-rejected Arena screens,61 admitted,~45 dates,23.05,15.71,SELECTION_BIASED_COMBINATION,"Members chosen because dev P&L was positive; same 2023-24 data; ~$11.5/yr",YES (one account),v14 portfolio/shared_account_results.csv

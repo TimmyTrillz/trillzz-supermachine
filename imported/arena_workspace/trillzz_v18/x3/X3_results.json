@@ -1,0 +1,588 @@
+{
+ "lock": {
+  "spec": "X3_FROZEN_SPEC.md",
+  "sha256": "c44cb16e1107b02cfaa4538e8987d27080d51c6c5446e2df1c0e012122f0de00",
+  "frozen_utc": "2026-11-24T16:25:32Z",
+  "returns_computed_before_freeze": false,
+  "implementation_note": {
+   "file": "X3_IMPLEMENTATION_NOTE.md",
+   "sha256": "22c3e4eb4ec0f27528607f49943d4c99e1ad06b8321dc1c21092105ab6247405",
+   "recorded_utc": "2026-11-24T17:36:18Z",
+   "returns_computed_before_note": false
+  }
+ },
+ "implementation_note": "X3_IMPLEMENTATION_NOTE.md",
+ "signals": 4095,
+ "accepted": 4095,
+ "gross_mean_pips_per_trade": -1.19,
+ "gross_daily_nw_t": -2.042,
+ "base_c14_cost_pips_per_trade": 2.905,
+ "observed_spreads_h09_floating_years": {
+  "AUDUSD": 0.5,
+  "NZDUSD": 0.8
+ },
+ "years_positive_base_c14": 0,
+ "decision": "REJECT (no gross predictability)",
+ "results": {
+  "ZERO": {
+   "trades": 4090,
+   "win_rate": 0.4677,
+   "profit_factor": 0.902,
+   "total_usd": -486.83,
+   "expectancy_usd": -0.119,
+   "expectancy_pips": -1.19,
+   "max_closed_dd_usd": 674.98,
+   "daily_nw_t": -2.042,
+   "daily_mean_ci95_usd": [
+    -0.4666,
+    -0.0009
+   ],
+   "by_year": {
+    "2010": {
+     "trades": 476,
+     "usd": 70.5
+    },
+    "2011": {
+     "trades": 516,
+     "usd": 66.38
+    },
+    "2012": {
+     "trades": 516,
+     "usd": -110.84
+    },
+    "2013": {
+     "trades": 516,
+     "usd": -1.81
+    },
+    "2014": {
+     "trades": 514,
+     "usd": -89.56
+    },
+    "2015": {
+     "trades": 518,
+     "usd": -157.12
+    },
+    "2016": {
+     "trades": 518,
+     "usd": -190.9
+    },
+    "2017": {
+     "trades": 516,
+     "usd": -73.48
+    }
+   },
+   "by_pair": {
+    "AUDUSD": -231.66,
+    "NZDUSD": -255.17
+   },
+   "floating_years_only_2015_2017": {
+    "trades": 1552,
+    "win_rate": 0.4497,
+    "profit_factor": 0.765,
+    "total_usd": -421.5,
+    "expectancy_usd": -0.2716,
+    "expectancy_pips": -2.716,
+    "max_closed_dd_usd": 442.65,
+    "daily_nw_t": -3.475,
+    "daily_mean_ci95_usd": [
+     -0.8507,
+     -0.2344
+    ],
+    "by_year": {
+     "2015": {
+      "trades": 518,
+      "usd": -157.12
+     },
+     "2016": {
+      "trades": 518,
+      "usd": -190.9
+     },
+     "2017": {
+      "trades": 516,
+      "usd": -73.48
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -268.29,
+     "NZDUSD": -153.21
+    }
+   },
+   "synthetic_years_only_2010_2014": {
+    "trades": 2538,
+    "win_rate": 0.4787,
+    "profit_factor": 0.979,
+    "total_usd": -65.33,
+    "expectancy_usd": -0.0257,
+    "expectancy_pips": -0.257,
+    "max_closed_dd_usd": 264.5,
+    "daily_nw_t": -0.321,
+    "daily_mean_ci95_usd": [
+     -0.3627,
+     0.283
+    ],
+    "by_year": {
+     "2010": {
+      "trades": 476,
+      "usd": 70.5
+     },
+     "2011": {
+      "trades": 516,
+      "usd": 66.38
+     },
+     "2012": {
+      "trades": 516,
+      "usd": -110.84
+     },
+     "2013": {
+      "trades": 516,
+      "usd": -1.81
+     },
+     "2014": {
+      "trades": 514,
+      "usd": -89.56
+     }
+    },
+    "by_pair": {
+     "AUDUSD": 36.63,
+     "NZDUSD": -101.96
+    }
+   }
+  },
+  "BASE_C07": {
+   "trades": 4090,
+   "win_rate": 0.4333,
+   "profit_factor": 0.746,
+   "total_usd": -1388.58,
+   "expectancy_usd": -0.3395,
+   "expectancy_pips": -2.695,
+   "max_closed_dd_usd": 1439.28,
+   "daily_nw_t": -5.827,
+   "daily_mean_ci95_usd": [
+    -0.9068,
+    -0.4394
+   ],
+   "by_year": {
+    "2010": {
+     "trades": 476,
+     "usd": -39.12
+    },
+    "2011": {
+     "trades": 516,
+     "usd": -43.68
+    },
+    "2012": {
+     "trades": 516,
+     "usd": -225.53
+    },
+    "2013": {
+     "trades": 516,
+     "usd": -114.28
+    },
+    "2014": {
+     "trades": 514,
+     "usd": -197.7
+    },
+    "2015": {
+     "trades": 518,
+     "usd": -266.88
+    },
+    "2016": {
+     "trades": 518,
+     "usd": -315.19
+    },
+    "2017": {
+     "trades": 516,
+     "usd": -186.2
+    }
+   },
+   "by_pair": {
+    "AUDUSD": -650.87,
+    "NZDUSD": -737.71
+   },
+   "floating_years_only_2015_2017": {
+    "trades": 1552,
+    "win_rate": 0.4149,
+    "profit_factor": 0.614,
+    "total_usd": -768.27,
+    "expectancy_usd": -0.495,
+    "expectancy_pips": -4.25,
+    "max_closed_dd_usd": 780.19,
+    "daily_nw_t": -6.302,
+    "daily_mean_ci95_usd": [
+     -1.2985,
+     -0.6801
+    ],
+    "by_year": {
+     "2015": {
+      "trades": 518,
+      "usd": -266.88
+     },
+     "2016": {
+      "trades": 518,
+      "usd": -315.19
+     },
+     "2017": {
+      "trades": 516,
+      "usd": -186.2
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -429.05,
+     "NZDUSD": -339.22
+    }
+   },
+   "synthetic_years_only_2010_2014": {
+    "trades": 2538,
+    "win_rate": 0.4444,
+    "profit_factor": 0.821,
+    "total_usd": -620.31,
+    "expectancy_usd": -0.2444,
+    "expectancy_pips": -1.744,
+    "max_closed_dd_usd": 671.01,
+    "daily_nw_t": -3.054,
+    "daily_mean_ci95_usd": [
+     -0.7979,
+     -0.1545
+    ],
+    "by_year": {
+     "2010": {
+      "trades": 476,
+      "usd": -39.12
+     },
+     "2011": {
+      "trades": 516,
+      "usd": -43.68
+     },
+     "2012": {
+      "trades": 516,
+      "usd": -225.53
+     },
+     "2013": {
+      "trades": 516,
+      "usd": -114.28
+     },
+     "2014": {
+      "trades": 514,
+      "usd": -197.7
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -221.82,
+     "NZDUSD": -398.49
+    }
+   }
+  },
+  "BASE_C14": {
+   "trades": 4090,
+   "win_rate": 0.4227,
+   "profit_factor": 0.702,
+   "total_usd": -1674.88,
+   "expectancy_usd": -0.4095,
+   "expectancy_pips": -2.695,
+   "max_closed_dd_usd": 1706.4,
+   "daily_nw_t": -7.029,
+   "daily_mean_ci95_usd": [
+    -1.0467,
+    -0.5791
+   ],
+   "by_year": {
+    "2010": {
+     "trades": 476,
+     "usd": -72.44
+    },
+    "2011": {
+     "trades": 516,
+     "usd": -79.8
+    },
+    "2012": {
+     "trades": 516,
+     "usd": -261.65
+    },
+    "2013": {
+     "trades": 516,
+     "usd": -150.4
+    },
+    "2014": {
+     "trades": 514,
+     "usd": -233.68
+    },
+    "2015": {
+     "trades": 518,
+     "usd": -303.14
+    },
+    "2016": {
+     "trades": 518,
+     "usd": -351.45
+    },
+    "2017": {
+     "trades": 516,
+     "usd": -222.32
+    }
+   },
+   "by_pair": {
+    "AUDUSD": -794.16,
+    "NZDUSD": -880.72
+   },
+   "floating_years_only_2015_2017": {
+    "trades": 1552,
+    "win_rate": 0.4021,
+    "profit_factor": 0.574,
+    "total_usd": -876.91,
+    "expectancy_usd": -0.565,
+    "expectancy_pips": -4.25,
+    "max_closed_dd_usd": 888.55,
+    "daily_nw_t": -7.193,
+    "daily_mean_ci95_usd": [
+     -1.4385,
+     -0.8201
+    ],
+    "by_year": {
+     "2015": {
+      "trades": 518,
+      "usd": -303.14
+     },
+     "2016": {
+      "trades": 518,
+      "usd": -351.45
+     },
+     "2017": {
+      "trades": 516,
+      "usd": -222.32
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -483.37,
+     "NZDUSD": -393.54
+    }
+   },
+   "synthetic_years_only_2010_2014": {
+    "trades": 2538,
+    "win_rate": 0.4354,
+    "profit_factor": 0.777,
+    "total_usd": -797.97,
+    "expectancy_usd": -0.3144,
+    "expectancy_pips": -1.744,
+    "max_closed_dd_usd": 829.49,
+    "daily_nw_t": -3.93,
+    "daily_mean_ci95_usd": [
+     -0.9375,
+     -0.2939
+    ],
+    "by_year": {
+     "2010": {
+      "trades": 476,
+      "usd": -72.44
+     },
+     "2011": {
+      "trades": 516,
+      "usd": -79.8
+     },
+     "2012": {
+      "trades": 516,
+      "usd": -261.65
+     },
+     "2013": {
+      "trades": 516,
+      "usd": -150.4
+     },
+     "2014": {
+      "trades": 514,
+      "usd": -233.68
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -310.79,
+     "NZDUSD": -487.18
+    }
+   }
+  },
+  "STRESS_C14": {
+   "trades": 4090,
+   "win_rate": 0.4076,
+   "profit_factor": 0.637,
+   "total_usd": -2143.49,
+   "expectancy_usd": -0.5241,
+   "expectancy_pips": -3.841,
+   "max_closed_dd_usd": 2156.12,
+   "daily_nw_t": -9.053,
+   "daily_mean_ci95_usd": [
+    -1.2739,
+    -0.8108
+   ],
+   "by_year": {
+    "2010": {
+     "trades": 476,
+     "usd": -122.74
+    },
+    "2011": {
+     "trades": 516,
+     "usd": -154.34
+    },
+    "2012": {
+     "trades": 516,
+     "usd": -316.71
+    },
+    "2013": {
+     "trades": 516,
+     "usd": -207.03
+    },
+    "2014": {
+     "trades": 514,
+     "usd": -289.94
+    },
+    "2015": {
+     "trades": 518,
+     "usd": -363.42
+    },
+    "2016": {
+     "trades": 518,
+     "usd": -412.48
+    },
+    "2017": {
+     "trades": 516,
+     "usd": -276.83
+    }
+   },
+   "by_pair": {
+    "AUDUSD": -1009.17,
+    "NZDUSD": -1134.32
+   },
+   "floating_years_only_2015_2017": {
+    "trades": 1552,
+    "win_rate": 0.384,
+    "profit_factor": 0.514,
+    "total_usd": -1052.73,
+    "expectancy_usd": -0.6783,
+    "expectancy_pips": -5.383,
+    "max_closed_dd_usd": 1063.93,
+    "daily_nw_t": -8.694,
+    "daily_mean_ci95_usd": [
+     -1.6607,
+     -1.0502
+    ],
+    "by_year": {
+     "2015": {
+      "trades": 518,
+      "usd": -363.42
+     },
+     "2016": {
+      "trades": 518,
+      "usd": -412.48
+     },
+     "2017": {
+      "trades": 516,
+      "usd": -276.83
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -557.91,
+     "NZDUSD": -494.82
+    }
+   },
+   "synthetic_years_only_2010_2014": {
+    "trades": 2538,
+    "win_rate": 0.422,
+    "profit_factor": 0.709,
+    "total_usd": -1090.76,
+    "expectancy_usd": -0.4298,
+    "expectancy_pips": -2.898,
+    "max_closed_dd_usd": 1103.39,
+    "daily_nw_t": -5.405,
+    "daily_mean_ci95_usd": [
+     -1.1653,
+     -0.5275
+    ],
+    "by_year": {
+     "2010": {
+      "trades": 476,
+      "usd": -122.74
+     },
+     "2011": {
+      "trades": 516,
+      "usd": -154.34
+     },
+     "2012": {
+      "trades": 516,
+      "usd": -316.71
+     },
+     "2013": {
+      "trades": 516,
+      "usd": -207.03
+     },
+     "2014": {
+      "trades": 514,
+      "usd": -289.94
+     }
+    },
+    "by_pair": {
+     "AUDUSD": -451.26,
+     "NZDUSD": -639.5
+    }
+   }
+  },
+  "OBSERVED_SPREAD_C14": {
+   "trades": 1552,
+   "win_rate": 0.4162,
+   "profit_factor": 0.62,
+   "total_usd": -755.25,
+   "expectancy_usd": -0.4866,
+   "expectancy_pips": -3.466,
+   "max_closed_dd_usd": 767.19,
+   "daily_nw_t": -6.237,
+   "daily_mean_ci95_usd": [
+    -1.2794,
+    -0.6645
+   ],
+   "by_year": {
+    "2015": {
+     "trades": 518,
+     "usd": -267.72
+    },
+    "2016": {
+     "trades": 518,
+     "usd": -303.84
+    },
+    "2017": {
+     "trades": 516,
+     "usd": -183.69
+    }
+   },
+   "by_pair": {
+    "AUDUSD": -422.49,
+    "NZDUSD": -332.76
+   }
+  }
+ },
+ "p0_account": {
+  "BASE_C07": {
+   "trades": 2047,
+   "refused_risk_over_12p50": 92,
+   "net_usd": -641.27,
+   "usd_per_year": -80.16,
+   "max_closed_dd_usd": 195.89,
+   "shutdown_150_hit_on": "2014-03-13",
+   "daily_pause_possible": false,
+   "note": "one 0.01 AUD trade per day; max single-day loss <= its stop risk"
+  },
+  "BASE_C14": {
+   "trades": 2047,
+   "refused_risk_over_12p50": 97,
+   "net_usd": -801.32,
+   "usd_per_year": -100.16,
+   "max_closed_dd_usd": 179.37,
+   "shutdown_150_hit_on": "2013-01-02",
+   "daily_pause_possible": false,
+   "note": "one 0.01 AUD trade per day; max single-day loss <= its stop risk"
+  },
+  "STRESS_C14": {
+   "trades": 2047,
+   "refused_risk_over_12p50": 103,
+   "net_usd": -1005.63,
+   "usd_per_year": -125.7,
+   "max_closed_dd_usd": 169.17,
+   "shutdown_150_hit_on": "2012-06-29",
+   "daily_pause_possible": false,
+   "note": "one 0.01 AUD trade per day; max single-day loss <= its stop risk"
+  }
+ }
+}

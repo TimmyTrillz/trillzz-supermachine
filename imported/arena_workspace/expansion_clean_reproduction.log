@@ -1,0 +1,56 @@
+test_cot_source_timing (test_expansion.ExpansionTest.test_cot_source_timing) ... ok
+test_dates_and_clock (test_expansion.ExpansionTest.test_dates_and_clock) ... ok
+test_locks (test_expansion.ExpansionTest.test_locks) ... ok
+test_signal_requires_complete_bars (test_expansion.ExpansionTest.test_signal_requires_complete_bars) ... ok
+test_auction_uses_only_prior_six (test_factory.FactoryTests.test_auction_uses_only_prior_six) ... ok
+test_cot_lag_and_side (test_factory.FactoryTests.test_cot_lag_and_side) ... ok
+test_duplicate_families_rejected (test_factory.FactoryTests.test_duplicate_families_rejected) ... ok
+test_duplicate_ids_rejected (test_factory.FactoryTests.test_duplicate_ids_rejected) ... ok
+test_funding_spread_direction (test_factory.FactoryTests.test_funding_spread_direction) ... ok
+test_future_macro_mutation_irrelevant (test_factory.FactoryTests.test_future_macro_mutation_irrelevant) ... ok
+test_handler_whitelist (test_factory.FactoryTests.test_handler_whitelist) ... ok
+test_news_does_not_use_future_bar (test_factory.FactoryTests.test_news_does_not_use_future_bar) ... ok
+test_news_missing_window_fails_closed (test_factory.FactoryTests.test_news_missing_window_fails_closed) ... ok
+test_us_uk_dst_mismatch (test_factory.FactoryTests.test_us_uk_dst_mismatch) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.034s
+
+OK
+   id                                        mechanism                        family  completed     decision  signals  completed_trades  distinct_source_or_event_dates  base_net  stress_net  base_mean  mean_R  base_pf  stress_pf  trades_per_month  base_closed_dd floating_dd  censored  missing_entry  base_2023  base_2024  base_dollars_per_month_sample    event_cluster_ci     five_day_daily_ci  top_3_cluster_net  missing_feature
+D2-18 RBA announcement cross-country delayed diffusion             rba_nzd_spillover       True   REJECT_DEV       15                15                              15      0.54       -2.01     0.0360  0.0223   1.0874     0.7258             0.625            2.69     unknown         0              0       -0.1       0.64                         0.0225 [-0.53933, 0.56603] [-0.015537, 0.016534]               4.69                0
+D2-19               Leveraged-fund hot-market reversal leveraged_crowding_hot_market       True INCONCLUSIVE        3                 3                               3      5.42        5.08     1.8067  0.6088      NaN        NaN             0.125            0.00     unknown         0              0        0.0       5.42                         0.2258                 NaN       [0.0, 0.024387]               5.42                1
+{
+  "D2-18": {
+    "signals": 15,
+    "complete_fixed_horizon": 15,
+    "missing_fixed_horizon": 0,
+    "signed_mean_bid_pips": 2.76,
+    "cluster_bootstrap_95_pips_unadjusted": [
+      -3.04,
+      8.06
+    ],
+    "warning": "post-signal bid movement; no null control, no causality, no stops or costs, ignores multiplicity"
+  },
+  "D2-19": {
+    "signals": 3,
+    "complete_fixed_horizon": 3,
+    "missing_fixed_horizon": 0,
+    "signed_mean_bid_pips": 22.3,
+    "cluster_bootstrap_95_pips_unadjusted": null,
+    "warning": "post-signal bid movement; no null control, no causality, no stops or costs, ignores multiplicity"
+  }
+}
+{
+  "D2-18": {
+    "no_atr": 0,
+    "no_feature": 0,
+    "no_trigger": 4
+  },
+  "D2-19": {
+    "no_atr": 1,
+    "no_feature": 1,
+    "no_trigger": 99
+  }
+}
+count 18 decisions {'REJECT_DEV': 13, 'INCONCLUSIVE': 5}

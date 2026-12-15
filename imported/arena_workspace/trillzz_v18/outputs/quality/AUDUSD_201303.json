@@ -1,0 +1,37 @@
+{
+ "pair": "AUDUSD",
+ "month": 201303,
+ "sha256": "3a6cd681e56577938dba7b6a2766144c5ed633732950f0cde2bbca290f8930e2",
+ "rows": 793506,
+ "first": "2013-03-01 00:00:02.247000",
+ "last": "2013-03-31 23:59:47.127000",
+ "non_monotonic": 0,
+ "duplicate_stamps": 0,
+ "ask_le_bid": 0,
+ "negative_or_zero_price": 0,
+ "spread_pips": {
+  "p1": 2.0,
+  "p50": 2.0,
+  "p90": 2.0,
+  "p99": 2.0,
+  "max": 2.0
+ },
+ "share_spread_constant_mode": 1.0,
+ "abnormal_spread_gt20pips": 0,
+ "volume_all_zero": true,
+ "ticks_per_weekday": {
+  "min": 9341,
+  "median": 36094,
+  "max": 45197,
+  "days": 21
+ },
+ "gaps_gt_5min_in_liquid_hours": 2,
+ "clock_days": 16,
+ "clock_informative_days(peak>=1.5x median)": 0,
+ "clock_match_share": {
+  "FIXED_EST": null,
+  "NY_LOCAL": null,
+  "EU_DST_SHIFT": null
+ },
+ "clock_by_regime": {}
+}

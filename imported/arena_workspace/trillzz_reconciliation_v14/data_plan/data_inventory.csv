@@ -1,0 +1,19 @@
+dataset,location,coverage_pre2025,granularity,fields,authorised_status,used_by,limitations
+FX M15 bid 4 pairs (dev),Opus DATA/ ; Arena uploads OPUS_CLEAN_BASELINE parts,2022-10-27..2024-12-31,M15,bid OHLC + spread_points + tick_volume,AUTHORISED dev data,S001-S013; A1; D1; D2,Bid only; ~26 months; ~500 trading days; synthetic spread costs
+R01 MT5 export 4 pairs,Arena uploads R01_MARKET_DATA,2022-10-21..2024-12-31 then CONTINUES INTO PROTECTED 2025+,M15,bid OHLC + spread_points,QUARANTINED (contains holdout; NZD parts 3/6 missing),none,Adds no pre-2025 history beyond dev data; MetaQuotes-Demo server not FundedNext; scan stopped at first post-2024 row
+R01 contract snapshot,Arena uploads,n/a,static,contract size / min lot 0.01 / step / tick value,READ,v14 inventory,MetaQuotes-Demo spec; tick_value 0.743 implies non-USD deposit currency; NOT FundedNext spec
+HistData tick bid/ask sample,Opus external_data/raw_ticks (local only),13-17 sampled months per pair 2018-03..2024-11,tick,bid/ask,AUTHORISED (owner-approved download; terms checked),v11-v12 cost audit; S004 gate,Sampled months only; EU-DST stamps 2019-24; NY-local 2018; not redistributed
+FRED H.10 daily FX (DEXUSAL/EU/NZ/UK),Opus external_data/raw,1999-01-04..2022-09-30,daily noon NY,spot,AUTHORISED,S019; N7,No intraday; ends 2022-09
+DEXUSAL older copy,Arena trillzz_d2_continuation/older_data,2017..2022,daily,spot,AUTHORISED,D2 older diagnostic,AUD only
+BIS / BoE / ECB / Fed policy rates,Opus external_data/raw,1999 (and earlier)..2024-12-31,daily,policy rate,AUTHORISED,S018; S019; N7,Policy rate is not the 1M forward/swap rate
+US rates & inflation (DGS2 DGS10 T10YIE),Arena engine/macro_data + older_data,2017..2024-12-31,daily,yield,AUTHORISED (latest vintage),D2-01/02/05/09,Latest vintage; ALFRED vintages only for 58/506 days
+VIX / VXV,Arena engine/macro_data,2022..2024-12-31,daily,index,AUTHORISED,D2-04/13,
+S&P 500,Arena engine/macro_data; Opus equity sample (Q4 2024 only),2017..2024-12-31,daily close,index,LICENCE-RESTRICTED (no redistribution),D2-03/13; S004 gate,Redistribution needs permission
+ICE BofA HY OAS,Arena engine/macro_data,2023-11-20..2024-12-31,daily,spread,LICENCE-RESTRICTED; rolling window,D2-10,Most of 2023 missing
+WTI / copper / initial claims,Arena engine/macro_data; d2_continuation/new_macro,2022..2024,daily / monthly / weekly,price / level,AUTHORISED (WTI via pinned mirror),D2-07/08/16,Release-time and vintage unverified
+CFTC COT AUD (TFF),Arena trillzz_factory/data,2022..2024,weekly,positions,AUTHORISED (official),D2-12/19,AUD only; release lag assumed
+Treasury auctions,Arena trillzz_factory/data,2022-12..2024-12,per auction,results,AUTHORISED (official),D2-14/15,Result-publication time assumed
+BLS release calendar,Arena trillzz_factory/data,2023-2024,event dates,dates,AUTHORISED (retrospective),D2-11; gate N3,Retrospective
+RBA / FOMC calendars,code (expansion.py) / Opus S011 audit,2023-2024,event dates,dates,AUTHORISED,D2-18; S011,
+ALFRED DGS10/DGS2 vintages,Arena factory data/alfred_snapshots,58 selected days,daily vintage,yield,AUTHORISED (partial; further fetch 403),D2-02 audit,448/506 days missing
+Melvin-Prins 2013 text,Opus external_data/literature (local only),n/a,paper,text,READ ONLY,S004,Draft not published version

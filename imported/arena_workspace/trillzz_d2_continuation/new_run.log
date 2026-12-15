@@ -1,0 +1,80 @@
+{
+  "missing": {
+    "no_atr": 15,
+    "macro_unavailable": {
+      "D2-07": 0,
+      "D2-08": 0
+    }
+  },
+  "ledger": [
+    {
+      "id": "D2-06",
+      "mechanism": "Daily post-fix inventory unwinding",
+      "completed": true,
+      "status": "REJECT_DEV",
+      "signals": 506,
+      "trades": 503,
+      "distinct_feature_observation_dates": 503,
+      "base_net": -82.664,
+      "stress_net": -162.591,
+      "mean_usd": -0.1643,
+      "mean_R": -0.0564,
+      "profit_factor": 0.7478,
+      "trades_per_month": 20.958,
+      "closed_drawdown_usd": 100.5277,
+      "floating_drawdown": "NOT_OBSERVED",
+      "censored": 0,
+      "missing_entry": 3,
+      "daily_CI": [
+        -0.285432,
+        -0.029969
+      ]
+    },
+    {
+      "id": "D2-07",
+      "mechanism": "Copper terms-of-trade shock",
+      "completed": true,
+      "status": "REJECT_DEV",
+      "signals": 101,
+      "trades": 100,
+      "distinct_feature_observation_dates": 5,
+      "base_net": -58.5242,
+      "stress_net": -72.7525,
+      "mean_usd": -0.5852,
+      "mean_R": -0.1883,
+      "profit_factor": 0.5649,
+      "trades_per_month": 4.167,
+      "closed_drawdown_usd": 66.9987,
+      "floating_drawdown": "NOT_OBSERVED",
+      "censored": 1,
+      "missing_entry": 0,
+      "daily_CI": [
+        -0.21578,
+        -0.01525
+      ]
+    },
+    {
+      "id": "D2-08",
+      "mechanism": "US initial-claims labor shock",
+      "completed": true,
+      "status": "REJECT_DEV",
+      "signals": 10,
+      "trades": 10,
+      "distinct_feature_observation_dates": 2,
+      "base_net": -10.4357,
+      "stress_net": -11.6557,
+      "mean_usd": -1.0436,
+      "mean_R": -0.3519,
+      "profit_factor": 0.2043,
+      "trades_per_month": 0.417,
+      "closed_drawdown_usd": 11.6257,
+      "floating_drawdown": "NOT_OBSERVED",
+      "censored": 0,
+      "missing_entry": 0,
+      "daily_CI": [
+        -0.050117,
+        0.0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "pre_rejected": [],
+  "ledger": [
+    {
+      "id": "D2-15",
+      "mechanism": "Treasury auction demand surprise proxy",
+      "family": "treasury_auction_demand_surprise",
+      "completed": true,
+      "decision": "REJECT_DEV",
+      "signals": 10,
+      "completed_trades": 10,
+      "distinct_source_or_event_dates": 10,
+      "base_net": 0.09,
+      "stress_net": -1.61,
+      "base_mean": 0.009,
+      "mean_R": -0.0303,
+      "base_pf": 1.0204,
+      "stress_pf": 0.704,
+      "trades_per_month": 0.417,
+      "base_closed_dd": 2.84,
+      "floating_dd": "unknown",
+      "censored": 0,
+      "missing_entry": 0,
+      "base_2023": 0.91,
+      "base_2024": -0.82,
+      "base_dollars_per_month_sample": 0.0037,
+      "event_cluster_ci": [
+        -0.626,
+        0.68
+      ],
+      "five_day_daily_ci": [
+        -0.012088,
+        0.012894
+      ],
+      "top_3_cluster_net": 4.11,
+      "missing_feature": 0
+    }
+  ]
+}

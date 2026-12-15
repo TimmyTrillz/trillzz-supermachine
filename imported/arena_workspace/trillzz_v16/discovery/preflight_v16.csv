@@ -1,0 +1,11 @@
+id,idea,family,G1,G2,G3,G3b,G4,G5,decision
+K1,FOMC-cycle even-week dollar pattern,F08 sibling (S011),SIBLING_NEW_NARROW,PASS on 1999-2017 (~490 weeks),FAIL: no FX evidence found (Cieslak-Morse-Vissing-Jorgensen 2019 is equities),,PASS AUD/NZD 0.01,FAIL: FOMC calendar 1999-2017 not on disk,DO_NOT_RUN
+K2,Delayed dollar adjustment to FOMC-day 2y-yield news (Roussanov-Wang 2024 WP; Fed IFDP 2017),"F08/F09 sibling (S011, S012, D2-01)",SIBLING_NEW_NARROW,PASS on 1999-2017 (~152 scheduled meetings),PLAUSIBLE but thin: delayed move ~5-19 pips AUD vs 2.6-3.1-pip cost; paper finds it 2000-2008 only,FAIL: MDE 39.2 pips (all meetings) / 55.5 pips (|dy|>=5bp) vs plausible <= 19 pips,"PASS AUD 0.01, 4-day hold, stop <= 110 pips",FAIL: FOMC dates and DGS2 1999-2016 not on disk (free; need owner approval),DO_NOT_RUN (underpowered even with data)
+K3,Turn-of-month dollar flows (daily),F03 month-end flows (S004/S013),FAIL: owner excluded fixing/month-end-flow variations,PASS (228 month-ends),n/a,,PASS,PASS,DO_NOT_RUN
+K4,12-month time-series momentum on H.10,F01 M01 (S001),FAIL: same narrow mechanism (N8),PASS,n/a,,FAIL monthly unstopped,PASS,DO_NOT_RUN
+K5,Day-of-week seasonality,none,PASS,PASS,FAIL: no economic mechanism,,PASS,PASS,DO_NOT_RUN
+K6,Multi-currency COT positioning (EUR/GBP/NZD/JPY),"F14 sibling (D2-12, D2-19)",SIBLING,PASS weekly,"weak (D2-12 rejected, D2-19 3 trades)",,PASS,FAIL: only AUD COT on disk,DO_NOT_RUN
+K7,Non-US central-bank decision own-currency drift,"F09/F18 siblings (S012, D2-11, D2-18)",SIBLING,FAIL in dev (~60 events 2023-24),weak,,PASS,FAIL: ECB/BoE/RBNZ calendars absent,DO_NOT_RUN
+K8,Spread-widening liquidity-shock reversal (dev spread_points),"F13 sibling (S017, A1, D1-C)",FAIL: liquidity-reversal family exhausted,PASS,n/a,,PASS,PASS,DO_NOT_RUN
+K9,Options pinning / order flow / funding stress / consensus surprises,F19/F21/F15/M36,PASS,?,plausible,,?,FAIL: data not lawfully on disk (paid or blocked),DO_NOT_RUN
+K10,S011 constraint-compliant single-pair FOMC pre-announcement,"F08 (S011) - validation, not discovery",NOT NEW,needs independent data,PLAUSIBLE (MTSV 2017),,"PASS if AUD/NZD 0.01, entry after 02:00 server, exit >=5 min pre-statement",FAIL: independent data = reserved 2018-22 or protected 2025+,BLOCKED (protocol decision)

@@ -1,0 +1,140 @@
+{
+ "signal_parity": {
+  "x3_path": 1037,
+  "opus": 1036,
+  "identical": false,
+  "only_x3": 1,
+  "only_opus": 0,
+  "opus_signal_column": "signal_bar_open"
+ },
+ "engine_parity": {
+  "v4_trades": 1037,
+  "v1_trades": 1036,
+  "matched_entries": 1036,
+  "unmatched": 1,
+  "same_entry_price": 1036,
+  "same_exit_reason": 1036,
+  "pnl_pips_abs_diff_median": 0.0,
+  "trades_pnl_differs": 3,
+  "note": "v1 counted printed bars for time exits; v4 counts clock slots (Opus v4 fix). Differences confined to windows with missing bars."
+ },
+ "data_interface_parity": {
+  "months": 16,
+  "all_best_lag_zero": true,
+  "median_abs_close_diff_pips": 0.2,
+  "per_month": [
+   {
+    "pair": "AUDUSD",
+    "month": 202302,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.5,
+    "bars_compared": 1724
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202305,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.5,
+    "bars_compared": 1564
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202308,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.5,
+    "bars_compared": 2207
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202311,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.1,
+    "bars_compared": 2108
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202402,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.2,
+    "bars_compared": 2016
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202405,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.2,
+    "bars_compared": 2180
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202408,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.1,
+    "bars_compared": 2084
+   },
+   {
+    "pair": "AUDUSD",
+    "month": 202411,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.1,
+    "bars_compared": 1984
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202302,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.4,
+    "bars_compared": 1720
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202305,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.3,
+    "bars_compared": 1564
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202308,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.3,
+    "bars_compared": 2207
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202311,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.4,
+    "bars_compared": 2108
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202402,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.2,
+    "bars_compared": 2016
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202405,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.2,
+    "bars_compared": 2180
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202408,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.2,
+    "bars_compared": 2084
+   },
+   {
+    "pair": "NZDUSD",
+    "month": 202411,
+    "best_lag_quarter_hours": 0,
+    "median_abs_close_diff_pips": 0.1,
+    "bars_compared": 1928
+   }
+  ]
+ }
+}
