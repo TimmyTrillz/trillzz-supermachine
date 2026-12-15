@@ -27,6 +27,9 @@ different times. That only works if every chat knows what the others are doing.
   diversification with trillzz-challenge-math: combined Sharpe rises only if the edges are uncorrelated.
 
 ## 3. MT5 safety when a live bot runs
+- **Owner decision 2026-12-15: the main MT5 (`C:\Program Files\MetaTrader 5`) is reserved for CVM.** Strategy Tester and any
+  other work use a separate portable copy. Before telling the owner to switch Algo Trading on, check the terminal log for a
+  running test, and have them select File > Profiles > Default first.
 - **Find out what is running first.** Check whether terminal64 is running and which terminal (there can be more than
   one; one is not ours). Ask the chat that owns the live EA before any MT5 action.
 - **Never:**

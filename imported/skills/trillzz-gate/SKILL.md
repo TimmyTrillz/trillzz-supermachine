@@ -57,6 +57,10 @@ python -I ~/.claude/skills/trillzz-gate/scripts/seal.py outputs/<round>/<NAME>_P
 It writes `<NAME>_SEAL_SHA256.txt` next to it and refuses to overwrite an existing seal. The gate script must
 re-hash the preregistration and refuse on mismatch (see `src/mt5_expanded_gates.py::check_seal`).
 
+**Event and calendar ideas MUST seal a placebo rule** (lesson from M84, 2026-12-15): the event days must beat the same
+trade on ordinary days AND on the same weekday one week earlier. Also seal a both-halves-positive check. Beating random
+directions alone does not show that the event matters.
+
 ## 6. Run and decide
 - FAIL -> mechanism closed at this horizon; record it; no returns inspected; no rescue variants.
 - PASS -> exactly ONE hypothesis may be frozen (strategy spec + signal file) before any return is looked at.

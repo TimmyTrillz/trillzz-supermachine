@@ -61,3 +61,7 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `chat_memory/OPUS_1/owner-target-steady-growth.md` | 2044 | `c11d0ad07eb2b0017bdfb9c045fd481848ab2c8ce28abab6c1f5322495714d11` |
 | `chat_memory/OPUS_1/trillzz-project-state.md` | 12084 | `0d71108cccb8786aafbfc8559d8947030dfd1069b133314deff019d27ffef6f4` |
 | `CLAUDE_TRUE_OPUS.md` | 5564 | `764247cade79b8439464f7aa68dddae86e6fd60198594907c73ac2842eddf25e` |
+
+## Update 2026-12-15
+
+Refreshed `imported/skills` from the owner PC (read-only copy). Raw market data, MT5 .ini files, new .ex5 binaries and tester account reports are left out.
