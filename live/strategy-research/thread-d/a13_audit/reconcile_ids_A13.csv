@@ -1,0 +1,6 @@
+run,seed,rows,acted_total,acted_new,dup_ids,seed_ids_repeated,strategy_open,strategy_skip_marked,stale_skip,identity_ok,pend,pend_resolved_or_open_at_end
+run1,-,11549,9272,9272,0,0,31,9241,0,True,2235,n/a
+run1_wiring,-,15,5,5,0,0,5,0,0,True,5,n/a
+run2_wiring,run1_wiring,12,7,2,0,0,2,0,0,True,2,n/a
+run3,-,1508,998,998,0,0,316,682,0,True,193,n/a
+run4,run3,1624,2079,1081,0,0,321,760,0,True,221,n/a

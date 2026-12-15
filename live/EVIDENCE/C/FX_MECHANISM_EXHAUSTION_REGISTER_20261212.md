@@ -45,4 +45,11 @@ unless items 1-2 become feasible; any new idea must name a mechanism absent from
 
 ## Update 16:10 UTC
 - X18 tested (C23, results/C23_RESULT_20261212.md): daily 2y yield differentials -> NO_EDGE_SHOWN.
-- X15: C24 pre-registered (PREREG_C24, sha 06cdd430) and coded; runs once >= 5 days of tick spreads exist (check 2026-12-21).
+- X15: C24 pre-registered (PREREG_C24, sha 06cdd430) and coded; runs once >= 5 days of tick spreads exist (check moved to 2026-12-22 06:00 UTC: the 0 UTC hour has only 4 non-week-open days before 21 Dec).
+
+## Update 2026-12-15 (TB-EXEC-005)
+- X15 owner corrected to Search C (C24 pre-registered; B's post-fix leg closed). C24 check moved to 2026-12-22 06:00 UTC because the
+  tick table's hour-0 row excludes Mondays (week_open), so 5 Tuesday-Friday Tokyo mornings exist only after 22 Dec.
+- New X29 Japan MOF weekly portfolio flows -> JPY (C25) and X30 SNB sight deposits -> CHF (C26): both NO_EDGE_SHOWN, 0/32.
+  Result: results/C25_C26_RESULT_20261215.md. Totals now: 30 mechanisms, NO_EDGE 21, REAL_BELOW_COST 4, DATA_LIMITED 1 (X15),
+  UNDERPOWERED 1, ARTIFACT 1, OPEN_IN_B 2.

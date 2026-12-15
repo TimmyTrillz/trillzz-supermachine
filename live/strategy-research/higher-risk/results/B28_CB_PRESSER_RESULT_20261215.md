@@ -17,3 +17,10 @@ Not validated; not optimised. No 2025-26 data opened.
 Frozen B28 rule (follow, q0.15, 90-min window) on RBA minutes 2010-24 and BoE minutes 2010-15 (229 events, 83 trades):
 H6 -0.025 R (t -0.5, 7/15 years), H2 -0.020 R; stress -0.04 R. The lead does not carry over to minutes releases.
 B-NM8 stays an unconfirmed, ECB-driven near-miss; no further variants of it will be run on 2010-24 data.
+
+## Adversarial checks on B-NM8 (F q0.15 H6, pooled 2010-24, v3 base; no new variants)
+Pooled 319 trades +0.133 R (t 2.83). Drop top 3/5/10 trades: +0.104 (t 2.34) / +0.090 (2.08) / +0.061 (1.45).
+ECB: +0.391 R in 2010-17 (62) but only +0.033 R in 2018-24 (46); the V result comes from BoE/RBA/SNB (ex-ECB pooled +0.079, t 1.5).
+The "ECB-driven" effect did not persist after 2017. Event times verified against entry times (ECB 13:30/14:30 UTC by DST,
+14:00/15:00 UTC after the July 2022 schedule change). Verdict unchanged: NO-GO, fragile lead, keep only as a forward shadow idea.
+## B30 (IMM expiry, sha 3d2d6f2c): NO-GO. Fade -0.03 R (t -1.2), follow -0.08 R (t -3.3), 179 trades.

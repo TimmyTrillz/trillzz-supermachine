@@ -1,0 +1,20 @@
+SOURCES for data/flows_20261215 (downloaded unmodified via Python urllib)
+file | url | downloaded_utc | bytes | sha256
+mof_index.html | https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/index.htm | 2026-12-15T01:38:03Z | 22619 | a0825d6c5b68fbf0d36bcce9e2df98211a3e8ce679507621de9ba155c5027906
+mof_index_ja.html | https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/data.htm | 2026-12-15T01:38:04Z | 25130 | d95168f3ba855582147b41248bb8c323fb85b5c7c4200eae70140b7c2a623f28
+mof_week.csv | https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.csv | 2026-12-15T01:38:05Z | 258488 | 30ee4508361421dacfb8b01d41bcf6dd524128b08f86cc0d7a39404247877254
+mof_week_latest_release_en.pdf | https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf | 2026-12-15T01:38:08Z | 117971 | d122d8e86304978e46e7e8662e1518b61f8bf4f5bb98e844be6d7454d08ae043
+mof_release_schedule_en.html | https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/schedule.htm | 2026-12-15T01:38:09Z | 22210 | 12d65a9c79c6a83d021c22c19d0d3c6c77819deef1d7a3663feaa4f764391a57
+snb_snbgwdchfsgw_data_en.csv | https://data.snb.ch/api/cube/snbgwdchfsgw/data/csv/en | 2026-12-15T01:38:10Z | 418764 | 71e018516189d5f647bd9e14b6605b2e5480eff1a2cf8954f3b1c87683f638db
+snb_snbgwdchfsgw_dimensions_en.json | https://data.snb.ch/api/cube/snbgwdchfsgw/dimensions/en | 2026-12-15T01:38:10Z | 277 | 1a32ebfdc8cd80dfb370b99336d73092b5a7af9ee64e4d43a3dc7dfe0be05def
+snb_snbgwdchfsgw_lastUpdate.json | https://data.snb.ch/api/cube/snbgwdchfsgw/lastUpdate | 2026-12-15T01:38:10Z | 65 | fb0d73503edd0104c93ef66d6b18fdeceb97a0770a6c96bf44ea48fa2d0f7cc2
+
+NOTES (written by Claude 2026-12-15; data files are untouched)
+- mof_week.csv: Shift-JIS (cp932). Unit 100 million JPY. 1,144 weekly rows, week 2005-01-02..01-08 to 2026-11-29..12-05 ("Final Update December 10, 2026").
+  23 cols: Period; Assets (residents' outward): equity+fund acq/disp/net, long-term debt acq/disp/net, subtotal net, short-term debt acq/disp/net, total net;
+  Liabilities (non-residents' inward): same 11 columns. Note 1: from Jan 2014 open-end investment trusts moved from long-term debt into equity+fund shares (series break).
+  Only one file found (no archive files on EN or JA page). Latest-revision values only, not point-in-time vintages.
+- mof_release_schedule_en.html: release dates (mostly Thursday, some Friday after holidays); no time of day on the page (8:50 JST is the usual MOF time, NOT verified from these files).
+- snb_snbgwdchfsgw_data_en.csv: header says PublishingDate 2026-12-14 10:00; lastUpdate.json editionDate 20261214_1000. Daily calendar grid, values only on Fridays, CHF millions.
+  GI (domestic banks' sight deposits) 936 values 2009-01-09..2026-12-11; TG (total) and UEB (other sight deposits) 800 values 2011-08-19..2026-12-11.
+  Publication time inferred from PublishingDate only (Monday 10:00, Swiss local time presumably); no separate schedule page saved (data portal pages are JavaScript-only).

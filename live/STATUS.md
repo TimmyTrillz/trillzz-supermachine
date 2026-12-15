@@ -1,5 +1,7 @@
 # Project status — updated 2026-12-15 01:40 UTC
 
+**2026-12-15 01:52 UTC: owner directive TB-EXEC-006, profitability first** (`DIRECTIVES/TB-EXEC-006.md`). A = recover the strongest previously positive after-cost strategies; B = distinct short-duration FX with executed backtests; C = structural/behavioural/institutional FX mechanisms; D = A13 validation and critical safety defects only. Every cycle must produce an executed or recovered profitability result (docs and dashboards do not count). B23 long-term only (drop-top-5 dates: +18.117R to +1.793R). Do not repeat M80, M82, M83, F8, S17, S18 without a documented correction.
+
 **2026-12-15 01:32 UTC: owner directive TB-EXEC-005** (`DIRECTIVES/TB-EXEC-005.md`) after ChatGPT's central audit. New roles: A = historical candidate recovery (B23 audit, long-term candidate only); B = short-duration FX discovery (do not repeat Codex S17A/B, S17 robustness, S18); C = structural research (report C24 status); D = A13 tester-audit recovery (top engineering priority). Allocation 50% discovery, 25% backtesting, 15% adversarial validation, 10% EA engineering. Live state: `PROJECT_STATE.md`; owners: `org/ROLES.md`; open work: `org/QUEUE.md`; scheduled jobs: `JOBS.md`; A13 package: `A13/` (pending from D). No thread was active from 12-12 16:15 to 12-15 01:32 UTC.
 
 **Goal:** a bot that passes the $5K FundedNext Stellar Lite challenge (P1 +$400, P2 +$200, $200 daily loss limit, $4,600 floor, no time limit), free data only.
