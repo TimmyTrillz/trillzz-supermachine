@@ -1,0 +1,46 @@
+{
+ "seals": [
+  "2751cf8288e1e8d20e29322b9942317e3332dd190f19c1daf03dec91775dd88b",
+  "e0d195f537eeeb83d18b0e5749f6f17381ff7a2f718f3c89143a9aedc4ea569e"
+ ],
+ "events": 103,
+ "trades": 103,
+ "skipped": [],
+ "gross": 101.29,
+ "net_FN": 79.14,
+ "net_C14": 66.27,
+ "win_rate": 0.553,
+ "z_twin": 1.717,
+ "mc_p": 0.042,
+ "net_minus_best5": 21.36,
+ "annual_sharpe": 0.376,
+ "by_year": {
+  "2010": -3.34,
+  "2011": -39.68,
+  "2012": 6.77,
+  "2013": 25.21,
+  "2014": -1.93,
+  "2015": 12.58,
+  "2016": -3.59,
+  "2017": 22.0,
+  "2018": 6.41,
+  "2019": 13.29,
+  "2020": 34.14,
+  "2021": -2.91,
+  "2022": 10.2
+ },
+ "years_pos": 8,
+ "exits": {
+  "time 11:45 ET": 99,
+  "stop": 4
+ },
+ "pass6m_1pct": 0.0,
+ "luck6m_1pct": 0.0,
+ "criteria": {
+  "W1_net_pos": true,
+  "W2_twin": true,
+  "W3_years_8of13": true,
+  "W4_minus_best5_pos": true
+ },
+ "WIN": true
+}

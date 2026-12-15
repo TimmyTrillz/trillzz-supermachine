@@ -1354,3 +1354,11 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `skills/trillzz-status/scripts/status_facts.py` | 2542 | `6849708d72a52ff43c5e92aabd7d2ab44515f863066090c2c02ebe1f8a49555c` |
 | `skills/trillzz-team/LANES.md` | 8642 | `4cf34a90fe7aa8e738036c094bfa2e03c013c31978d303ce0150bc456b587e93` |
 | `skills/trillzz-team/SKILL.md` | 4002 | `96563116adcb1709effe28af33681ccaa96b7f93df89f901272d0578d77cac57` |
+
+## Update 2026-12-15: December results (M82-M85)
+
+Copied read-only from the same source folder; originals untouched. Adds the M82, M83, M84 and M85 plans, seals, code, results and trade logs, the self-audit, the two recovery reports and the updated TRIAL_LEDGER.csv.
+
+- M82, M83 and M85 failed. M84 passed its sealed rules but then failed a placebo audit and is RESEARCH ONLY: do not run its EA.
+- Left out: the compiled M84 `.ex5` and its compile log. No raw price data or account details are included.
+- The shared registry and skills in this branch are still the 2026-11-27 copies.

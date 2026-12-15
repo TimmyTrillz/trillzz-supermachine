@@ -1,0 +1,48 @@
+{
+ "label": "DIAGNOSTIC AFTER RESULT - cannot change the sealed verdict",
+ "fomc_2010_2022": {
+  "n": 103,
+  "gross": 101.29,
+  "net": 79.14,
+  "mean_gross": 0.983,
+  "t": 1.73
+ },
+ "placebo_all_other_TueWedThu": {
+  "n": 1905,
+  "gross": 124.44,
+  "net": -285.14,
+  "mean_gross": 0.065,
+  "t": 0.41
+ },
+ "placebo_one_week_before": {
+  "n": 102,
+  "gross": 197.42,
+  "net": 175.49,
+  "mean_gross": 1.935,
+  "t": 2.82
+ },
+ "p_random_103_placebo_days_beat_fomc": 0.08535,
+ "seen_2023_2024_info_only": {
+  "n": 16,
+  "gross": 41.17,
+  "net": 37.73,
+  "mean_gross": 2.573,
+  "t": 2.39
+ },
+ "halves": {
+  "2010-2016": {
+   "n": 56,
+   "gross": 8.06,
+   "net": -3.98,
+   "mean_gross": 0.144,
+   "t": 0.16
+  },
+  "2017-2022": {
+   "n": 47,
+   "gross": 93.23,
+   "net": 83.13,
+   "mean_gross": 1.984,
+   "t": 3.33
+  }
+ }
+}

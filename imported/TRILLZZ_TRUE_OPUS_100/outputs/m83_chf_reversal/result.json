@@ -1,0 +1,32 @@
+{
+ "seal": "920c970d28ba6aa59447e261ea2c79367a90708e153f9dc34332a2d08b8ebb32",
+ "test_2012_2017": {
+  "trades": 1345,
+  "trades_per_month": 18.7,
+  "gross": 178.93,
+  "net": -115.29,
+  "z_twin": 0.935,
+  "annual_sharpe": -0.246,
+  "years_pos": 2,
+  "years": 6,
+  "by_year": {
+   "2012": 3.04,
+   "2013": -81.64,
+   "2014": 73.48,
+   "2015": -25.75,
+   "2016": -78.08,
+   "2017": -6.34
+  },
+  "twin_mc_p": 0.184,
+  "net_at_C14": -305.96,
+  "pass6m_strategy": 0.16,
+  "pass6m_luck": 0.206
+ },
+ "criteria": {
+  "W1_net_pos": false,
+  "W2_twin": false,
+  "W3_years_4of6": false,
+  "W4_2x_luck": false
+ },
+ "WIN": false
+}
