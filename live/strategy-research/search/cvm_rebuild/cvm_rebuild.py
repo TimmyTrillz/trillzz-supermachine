@@ -9,6 +9,7 @@ import glob, sys, numpy as np, pandas as pd
 sys.path.insert(0,'/mnt/project-files/strategy-research/shared/costs'); import fx_costs as F
 D='/mnt/user-data/uploads/trillzz-shared/data/mt5_hist_copy_20261212/'
 CUR=['AUD','NZD','GBP','JPY','CHF','CAD','EUR']; SYM={'AUD':'AUDUSD','NZD':'NZDUSD','GBP':'GBPUSD','JPY':'USDJPY','CHF':'USDCHF','CAD':'USDCAD','EUR':'EURUSD'}
+MK={'EURUSD':0.085,'AUDUSD':0.425,'GBPUSD':0.12,'NZDUSD':0.195,'USDJPY':0.035,'USDCHF':0.045,'USDCAD':0.06}
 SEAL_SPREAD={'EURUSD':1.0,'AUDUSD':1.2,'GBPUSD':1.4,'NZDUSD':1.6,'USDJPY':1.0,'USDCHF':1.5,'USDCAD':1.5}
 def load(s):
     d=pd.concat([pd.read_csv(f) for f in sorted(glob.glob(D+f'{s}_M15_*.csv'))],ignore_index=True)
@@ -82,7 +83,7 @@ def pnl(c,p,xt,xpx,mode,how):
         days=(xt-p['entry_t']).total_seconds()/86400; r=inp.loc[p['month']]; gap=(r[f'rate_{c}']-r['rate_USD'])/100
         notional=1000.0*p['entry_px'] if s.endswith('USD') else 1000.0
         acc=p['dir']*gap*notional*days/365 if np.isfinite(gap) else 0.0
-        sw=acc-days*0.5*F.pip(s)*upu          # markup proxy 0.5 pip/night (OPUS: today's MT5 markup)
+        sw=acc-int(days)*MK[s]*F.pip(s)*upu        # OPUS published per-night markup table (v2: was a 0.5 pip proxy)
     else:
         sw=-F.swap_pips(s,p['entry_t'],xt,pd_,'base',price=p['entry_px'])*F.pip(s)*upu
     return dict(cur=c,sym=s,dir=p['dir'],month=str(p['month']),entry_t=p['entry_t'],exit_t=xt,how=how,gross=gross,cost=p['cost'],swap=sw,net=gross-p['cost']+sw)

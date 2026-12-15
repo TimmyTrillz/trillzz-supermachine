@@ -68,3 +68,8 @@ e6b3c1923afe1dd51c891572089415f93ea8890ccf96f6d743f45535085535a5  thread-c/data/
 47f95b1b87f04c3d44b65a4c029cdbd849295b47c8471924ca90352bd2d08d27  thread-c/code/c28.py
 565b41ff7f2505514c4d53b200242abeb7f21387dae4bc673e4fc45e2ddf917c  thread-c/data/usdfund/fred_DCPF3M.csv
 5cadbc736e6368c0a6e888cbab704d99f99ee0af130a57c4178856b822edd8b0  thread-c/data/usdfund/fred_DTB3.csv
+4f35d8432a5ed593b3acb633b27d8b2632c674b7fee5abc97d70dd90a1239239  thread-c/PREREG_C28B_FUNDING_STRESS_PRE2010_20261215.md
+7b6aa02cf789be6afed66cf84daead5e375881ad64961cac63f001d917331357  thread-c/results/C28B_RESULT_20261215.md
+d79af2846eb7ca8c8edc398525d4994aba9ee7c329496887077cf9456b29d53f  thread-c/results/C28B_ledger.csv
+aa80eda6a731d6629ddcfec5f74466542e7dc31ca691102020ab7aede2a69b43  thread-c/code/c28b.py
+NOTE 2026-12-15 04:40: thread-c/data/{flows,cbbs,usdfund,fred_h10} copies were cut at 2024-12-31 (sealed holdout); hashes above for those data files refer to the raw downloads, which remain on the laptop only. Trimmed hashes: thread-c/data/*/SHA256_TRIMMED_2024.txt. C25-C28B signals rebuilt from trimmed files are identical (all used data <= 2024).

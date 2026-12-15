@@ -12,6 +12,7 @@
 - [thread-c-avenues.md](thread-c-avenues.md): thread C new-avenue results from C4 on
 - [thread-c-structural.md](thread-c-structural.md): Search C structural research from TB-EXEC-005 (C24 status, C25/C26 flows)
 - [search-d-portfolio.md](search-d-portfolio.md): Search D portfolio/sizing/EA-engineering results
+- [ea-a13-audit.md](ea-a13-audit.md): paper EA A13 tester audit, D13R reruns, v0.15 persistence fixes
 - [search-b-fx.md](search-b-fx.md): Search B results from batch 24 on (FX mean reversion, central-bank events)
 - [fx-costs.md](fx-costs.md): shared FX cost model v3 (commission, timestamp conversion, proxy source, sensitivity)
 - [chatgpt-mirror.md](chatgpt-mirror.md): hourly GitHub mirror of all work for the owner's ChatGPT project

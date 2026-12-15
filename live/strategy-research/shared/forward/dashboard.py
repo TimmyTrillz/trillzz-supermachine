@@ -73,7 +73,7 @@ def main():
     data_to=max([m.index.max() for m in M.values()],default=None)
     now=pd.Timestamp.now('UTC').strftime('%Y-%m-%d %H:%M UTC')
     o=[f'# Forward shadow dashboard (NO ORDERS, research only)','',f'Generated {now}. Forward window starts {start.date()}; data to {data_to if data_to is not None else "n/a (no export yet)"}.',
-       'All 7 are shadow observations, NOT validated strategies. Cost model fx_costs v3 base tier; spreads = MetaQuotes-Demo broker proxy, not FundedNext.',
+       'ALL 7 ARE WATCH-ONLY (2026-12-15, TB-EXEC-005/006 audits): no challenge or capital use. B22/B23/B24 rest on 3-5 news dates (Search B + Search A audits); C22 fails 2013-17; C12/C20/CVM date-level t < 1.2. Shadow observations, NOT validated strategies. Cost model fx_costs v3 base tier; spreads = MetaQuotes-Demo broker proxy, not FundedNext.',
        f'Cost source: {F.SOURCE} ({"tick-measured p50/p90" if F.SOURCE=="ticks" else "estimated: public raw-spread survey + M15 bar-minimum hour widening"}).','',
        '## 1. Long-run profitability (after-cost expectancy)','',
        '| Candidate | Engine | Closed | Open | Blocked | Mean net R | 95% CI | Cum R | Mean gross R | Mean exp. cost (pips) | Baseline 2018-24 mean R (n) | Divergence z | Gate (>=30, mean>0, t>=1.5) |',

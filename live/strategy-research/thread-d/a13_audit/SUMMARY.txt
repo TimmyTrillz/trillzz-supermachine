@@ -1,0 +1,76 @@
+A13 PAPER-EA TESTER AUDIT - Search D (TB-EXEC-005 steps 1-9, scope cut by TB-EXEC-006)
+Written 2026-12-15 UTC. Paper/tester only: no orders, no live account, no 2025-26 data.
+
+SCOPE
+A13 = A's Strategy Tester runs of EA v0.13 (+ TEST_pressure H1 load generator, not a strategy) on
+EURUSD/GBPUSD/USDJPY 2024 real ticks, MetaQuotes-Demo history, laptop MT5 build 6410.
+
+1. PROCESSES / OUTPUTS BEFORE RETRY: no terminal64/metatester64/metaeditor64 running; Algo flag 0
+   in common.ini at check time; a leftover terminal Files\TRZ_PAPER (identical to A13 run1 output)
+   was moved to ea_test_D13R\recon\preexisting_Files_TRZ_PAPER_moved_20261215 (README says how to restore).
+2. ORIGINALS PRESERVED: all 59 files in laptop ea_test_A13 unchanged (rehashed). Cloud copy:
+   thread-d/a13_audit/evidence (hashes in EVIDENCE_SHA256.txt).
+3. HASHES: A13 sources = v0.13 logic exactly (diff vs shared v0.13/v0.14: only include path, version,
+   TestPressure module). RiskEngine/Strategy include hashes = v0.13 (46975730, 4DA66BBF);
+   PaperBroker differs from shared only by include path. Terminal Include\TRZ_TESTA13 hashes matched.
+   EX5: run logs show TESTA13.ex5 51,404 B and RESUME.ex5 51,048 B were tested; the RESUME.ex5 now in
+   ea_test_A13\Experts (51,840 B) was recompiled 20:28 UTC 12 Dec AFTER runs 1-4. Recompiling identical
+   source changes size/hash, so ex5 bytes cannot prove source identity; source hashes + compile logs do.
+   No .set files were used (inputs are in the INIs). Retry INI out\run2_retry differs from config\run2.ini
+   (Report line moved into [TesterInputs], ReplaceReport dropped).
+4. RUN 2 (RESUME of run1, 2024-07-01..12-31, $37.50): launched 5x on 12 Dec. 16:26, 18:38, 19:32,
+   19:42: EA never loaded. 20:28 launch completed at 22:02 but its output was never collected (sandbox
+   since overwritten). D13R rerun R2 reached 2024-12-13 22:00 (~95% of the period) before the safety
+   guard closed the terminal at 04:18 UTC 15 Dec when Algo Trading was switched on for the owner's CVM bot.
+   R2 partial: starts frozen at 4649.88 (as run1 ended); only 4 keep-alive trades, 5 FROZEN re-alerts,
+   8,038 floor-guard skips, 0 strategy opens. Frozen state survives a 6-month resume.
+5. RUNS 3/4: run3 = TESTA13, 2024-01-01..01-20, $5 risk, pressure on: seed run (316 opens).
+   run4 = RESUME, 2024-01-15..02-10, seeded with run3 state/acted: deliberate OVERLAPPING replay
+   (time goes back 5 days) to prove no duplicate entries: 0 opens inside the replayed period.
+   run1/run2_wiring = D1 wiring-test restart chain (H1 then H2 2024).
+6. RUN 5 (manual state, D13R, RESUME build, 2024-01-22..01-27, $5):
+   R5A frozen seed 4655 (room $5 < $10 min) -> 1 FROZEN alert, 2 opens before freeze took hold
+     (room check counts balance only; see defect list), end 4654.66.
+   R5B restored open EURUSD long -> closed by time exit on first step (00:00:30, +1.02): hold bars
+     counted from the saved entry time after restart (F5 fixed).
+   R5C corrupt state.csv -> loaded as balance 0.00, froze, 0 opens. Fails safe by accident; state.bak
+     never read. DEFECT 1.
+   R5D missing state.csv with acted.csv -> INVALID (tester delivered no seed files); by code inspection
+     v0.13/v0.14 silently restart at InpStartBalance 5000 (fail-open). DEFECT 1.
+   R5E1 -> R5E2 restart during rollover window: 8 pending signals from 21:00-23:00 lost, none in R5E2
+     acted ids; only the last bar re-emitted. DEFECT 2.
+7. F1-F5 vs SIGNAL IDS AND EVENTS (reconcile_ids_A13.csv, f4_output.txt):
+   identity new acted ids == strategy OPENs + marked SKIPs holds exactly in run1, run1_wiring,
+   run2_wiring, run3, run4; 0 duplicate ids; seed ids kept as prefix, never repeated.
+   F1 D1 midnight signals: PEND at 00:00 -> OPEN at 01:00 (run1_wiring 5/5). FIXED.
+   F2 floor lock without alert: FROZEN alert raised (run1, R2, R5A). FIXED (re-alerts on each
+      keep-alive balance change: cosmetic).
+   F3 save every tick: save-on-change in code; not directly observable in outputs. FIXED (code).
+   F4 sizing ignores costs: planned worst loss <= risk on every one of 675 opens; realised losses
+      above risk (-41.17, -38.86 on $37.50) are stop gaps of 23-30 points. FIXED.
+   F5 hold bars after restart: R5B. FIXED.
+   Gap: paper_log has no signal-id column (reconciliation is count-based).
+   R2 partial: one refused USDJPY signal (2024.12.13 13:00) is logged but missing from acted.csv:
+      MarkActed ignored write failures. DEFECT 3.
+8. PERSISTENCE / FROZEN / PENDING: defects 1-3 confirmed; frozen survives restart and 6 months;
+   pending expiry works in-session (run1 353, R2 307 'pending expired'), but the queue is lost on restart.
+   Minor: keep-alive trades while frozen take balance below floor+buffer by cents (4649.88 < 4650);
+   'stale quote' refusals drop a signal without recording it.
+FIXES (source only, compile verified, NOT yet tester-verified):
+   v0.15 (sha ee163916): state.csv validated, falls back to state.bak, else HALT + alert and never
+     overwrite; pending queue persisted in TRZ_PAPER\pending.csv. Compiled 0 errors (ex5 6E72836C).
+   v0.16 (sha 8542897a): MarkActed retries and HALTS if acted.csv cannot be written (never fills an
+     unrecorded id); day=0 state accepted; nothing consumed while halted on persistence failure;
+     StateBad and pending queue reset on re-init; bad state.csv moved aside after .bak recovery.
+   Tester verification of v0.16 and a full R2 rerun need a separate portable MT5 copy (owner rule
+   "CVM only" reserves the main terminal); owner OK requested.
+PACKAGES: cloud thread-d/a13_audit/ea_test_A13_audit.zip (A13 evidence copy, analysis, D13R kit,
+   this summary). Full laptop package incl. D13R outputs: trillzz-shared\ea_test_A13_audit.zip
+   (712,649 B, sha256 E13099A3B0E97F732FF64D825F73B055960311174DC2A55112DAA7485FEA375D, before v016 added).
+
+UPDATE 2026-12-15 (later): v0.15 and v0.16 had defects found in review before any test; superseded.
+   v0.17 (sha 5dbd82ec) added locked-file halts but dropped the CSV separator (would halt on every restart).
+   v0.18 (sha 33bbe62e) = v0.17 + separator restored. Compiled 0 errors, ex5 AFFF992E. Not run.
+   First v0.18 test when a portable MT5 is approved: plain stop/restart, then R5B/R5C/R5E/R2.
+   Laptop package now: trillzz-shared\ea_test_A13_audit.zip 916,000 B,
+   sha256 DD32588F5B5A170D7F4E08370C7DCB525AF444EEC85F40C95186E40C5ECBD372 (v016-v018 included).

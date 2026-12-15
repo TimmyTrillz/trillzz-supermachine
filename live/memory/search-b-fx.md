@@ -16,4 +16,6 @@ description: Search B results from batch 24 on (FX mean reversion + central-bank
 - B29 (sha 63985845): frozen B28 rule on RBA minutes 2010-24 + BoE minutes 2010-15: 83 trades, -0.02 R, FAILED. B-NM8 unconfirmed; no more 2010-24 variants of it.
 - B-NM8 adversarial: ECB part +0.39 R 2010-17 but +0.03 R 2018-24; drop top 10 -> t 1.45. B30 IMM expiry flow: NO-GO. Tick-spread re-check of B-NM5 scheduled 09:15 UTC Dec 15.
 - TB-EXEC-006 (owner 01:52 Dec 15): every cycle must end in an executed backtest or a documented blocker + next avenue. LANES.md in TimmyTrillz/trillzz-team is NOT accessible (add_repo denied). B31 quiet-day (no FF High news) same-day reversion FX7: NO-GO (V -0.11..-0.15 R). PITFALL: families2 Ctx.days starts at import-time T0 2015; use explicit day ranges.
+- B32 M12 pre-FOMC short USD intraday: NO-GO (t 1.1-1.4). Prior register (sm-vk branch research/combined_attempt_register.csv) has no other testable short-duration FX item; Friday squaring closed (M28, M96).
+- 04:15 Dec 15 date-cluster audit: FWD-B22/B23/B24 profits rest on 3-5 event dates (drop top 5 dates kills each); recommended watch-only to A.
 - 15:30 sent A 3 frozen FX near-misses for the forward paper tracker: fx23 R|FX18|k1.5|news_follow|H10|s2.5; fx24 CB|C2|H10|s2.5; fx22 N|CPI|d0.2|opp|60m (M15 straddle).

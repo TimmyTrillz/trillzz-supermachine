@@ -55,3 +55,4 @@ unless items 1-2 become feasible; any new idea must name a mechanism absent from
   UNDERPOWERED 1, ARTIFACT 1, OPEN_IN_B 2.
 - 2026-12-15 X31 Fed vs ECB balance sheets -> EURUSD (C27): NO_EDGE (sign flips 2010-17 vs 2018-24). 31 mechanisms, NO_EDGE 22.
 - 2026-12-15 X32 USD funding stress (C28, old M31 unblocked with FRED CP data): UNDERPOWERED crisis-conditional lead; follow V +0.19 R but top-5 days carry it. 32 mechanisms.
+- 2026-12-15 X32 -> NO_EDGE after C28B: frozen rule on unused 1999-2009 data +0.004 R, day-t 0.03, 2008 -36.8 R.

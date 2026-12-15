@@ -1,0 +1,110 @@
+--- archive/ea_v014_20261215/Experts/TRZ_PaperShell.mq5	2026-12-15 04:19:47.004801000 +0000
++++ ea/Experts/TRZ_PaperShell.mq5	2026-12-15 04:20:17.286587000 +0000
+@@ -5,7 +5,7 @@
+ //| it refuses to run if Algo Trading is enabled (owner rule).        |
+ //+------------------------------------------------------------------+
+ #property strict
+-#property version "0.14"
++#property version "0.15"
+ #include <TRZ/RiskEngine.mqh>
+ #include <TRZ/Strategy.mqh>
+ #include <TRZ/PaperBroker.mqh>
+@@ -51,8 +51,29 @@
+   }
+ // ---- D 0.13: pending queue for signals refused only by a time window (D1 bars close at server midnight = rollover block)
+ TRZSignal PendSig[]; string PendId[]; datetime PendExp[];
+-void AddPending(const TRZSignal &s, string id){ int n=ArraySize(PendId); ArrayResize(PendSig,n+1); ArrayResize(PendId,n+1); ArrayResize(PendExp,n+1); PendSig[n]=s; PendId[n]=id; PendExp[n]=TimeTradeServer()+InpMaxPendingHours*3600; }
+-void DropPending(int i){ int n=ArraySize(PendId); for(int k=i;k<n-1;k++){ PendSig[k]=PendSig[k+1]; PendId[k]=PendId[k+1]; PendExp[k]=PendExp[k+1]; } ArrayResize(PendSig,n-1); ArrayResize(PendId,n-1); ArrayResize(PendExp,n-1); }
++void SavePending()   // D 0.15: queue survives a restart (A13 audit: in-memory queue was lost)
++  {
++   int h=FileOpen("TRZ_PAPER\\pending.tmp",FILE_WRITE|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE){ Print("TRZ: pending save failed ",GetLastError()); return; }
++   for(int i=0;i<ArraySize(PendId);i++) FileWrite(h,PendId[i],PendSig[i].symbol,PendSig[i].side,PendSig[i].entry,PendSig[i].stop,PendSig[i].target,PendSig[i].max_hold_bars,PendSig[i].risk,PendSig[i].module,(long)PendExp[i]);
++   FileClose(h);
++   if(!FileMove("TRZ_PAPER\\pending.tmp",0,"TRZ_PAPER\\pending.csv",FILE_REWRITE)) Print("TRZ: pending save failed ",GetLastError());
++  }
++void LoadPending()   // expired or already-acted entries are dropped by the normal queue loop in Step()
++  {
++   if(!FileIsExist("TRZ_PAPER\\pending.csv")) return;
++   int h=FileOpen("TRZ_PAPER\\pending.csv",FILE_READ|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE) return;
++   while(!FileIsEnding(h))
++     {
++      string id=FileReadString(h); if(id=="" || StringFind(id,"|")<0){ if(FileIsEnding(h)) break; continue; }
++      TRZSignal g; g.symbol=FileReadString(h); g.side=(int)FileReadNumber(h); g.entry=FileReadNumber(h); g.stop=FileReadNumber(h); g.target=FileReadNumber(h);
++      g.max_hold_bars=(int)FileReadNumber(h); g.risk=FileReadNumber(h); g.module=FileReadString(h); datetime ex=(datetime)(long)FileReadNumber(h);
++      if(g.symbol=="" || (g.side!=1 && g.side!=-1) || g.stop<=0 || ex<=0) continue;
++      int n=ArraySize(PendId); ArrayResize(PendSig,n+1); ArrayResize(PendId,n+1); ArrayResize(PendExp,n+1); PendSig[n]=g; PendId[n]=id; PendExp[n]=ex;
++     }
++   FileClose(h);
++  }
++void AddPending(const TRZSignal &s, string id){ int n=ArraySize(PendId); ArrayResize(PendSig,n+1); ArrayResize(PendId,n+1); ArrayResize(PendExp,n+1); PendSig[n]=s; PendId[n]=id; PendExp[n]=TimeTradeServer()+InpMaxPendingHours*3600; SavePending(); }
++void DropPending(int i){ int n=ArraySize(PendId); for(int k=i;k<n-1;k++){ PendSig[k]=PendSig[k+1]; PendId[k]=PendId[k+1]; PendExp[k]=PendExp[k+1]; } ArrayResize(PendSig,n-1); ArrayResize(PendId,n-1); ArrayResize(PendExp,n-1); SavePending(); }
+ bool IsTimeWindow(string why){ return why=="rollover window" || why=="weekend" || why=="week-open block" || why=="Friday cutoff"; }
+ // ---- D 0.13: save only when state changed
+ string LastSig="";
+@@ -103,7 +124,7 @@
+    Eng.L.min_risk=InpMinRisk; Eng.L.max_ccy_risk=InpMaxCcyRisk; Eng.L.max_notional=InpMaxNotional; Eng.L.max_spread_pips=InpMaxSpreadPips; Eng.L.commission_side=InpCommissionSide;
+    Eng.balance=InpStartBalance; Eng.day_start_balance=InpStartBalance;
+    Brk=new CTRZPaperBroker(GetPointer(Eng));
+-   LoadState(); LoadActed();
++   LoadState(); LoadActed(); LoadPending();
+    // register modules here (each is a separate include once validated)
+    ArrayResize(Mods,1); Mods[0]=new CTRZWiringTest(InpEnableWiringTest);
+    for(int m=0;m<ArraySize(Mods);m++)
+@@ -171,8 +192,10 @@
+    Brk.Open(s,1,lots,stop,0,0,"keepalive");
+   }
+ // ---- persistence (restart-safe) ----
++bool StateBad=false;   // D 0.15: set when no valid state could be loaded; entries halted, files left untouched for the owner
+ void SaveState()
+   {
++   if(StateBad) return;   // D 0.15: never overwrite an unreadable state with defaults
+    int h=FileOpen("TRZ_PAPER\\state.tmp",FILE_WRITE|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE) return;   // atomic: write tmp, then move
+    FileWrite(h,Eng.balance,Eng.day_start_balance,(long)Eng.day,Eng.closed,Eng.quick,Eng.trading_days,(long)Eng.last_trade,(long)Eng.last_tday,Eng.halted,Brk.next_id);
+    for(int i=0;i<ArraySize(Eng.pos);i++){ TRZPos p=Eng.pos[i]; FileWrite(h,p.id,p.symbol,p.side,p.lots,p.entry,p.stop,p.target,(long)p.opened,p.module,p.max_hold_bars,p.bars_held); }
+@@ -180,19 +203,38 @@
+    if(FileIsExist("TRZ_PAPER\\state.csv")) FileCopy("TRZ_PAPER\\state.csv",0,"TRZ_PAPER\\state.bak",FILE_REWRITE);
+    if(!FileMove("TRZ_PAPER\\state.tmp",0,"TRZ_PAPER\\state.csv",FILE_REWRITE)) Print("TRZ: state save failed ",GetLastError());
+   }
+-void LoadState()
++bool ReadStateFile(string f)
+   {
+-   if(!FileIsExist("TRZ_PAPER\\state.csv")) return;
+-   int h=FileOpen("TRZ_PAPER\\state.csv",FILE_READ|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE) return;
+-   Eng.balance=FileReadNumber(h); Eng.day_start_balance=FileReadNumber(h); Eng.day=(datetime)(long)FileReadNumber(h);
+-   Eng.closed=(int)FileReadNumber(h); Eng.quick=(int)FileReadNumber(h); Eng.trading_days=(int)FileReadNumber(h);
+-   Eng.last_trade=(datetime)(long)FileReadNumber(h); Eng.last_tday=(datetime)(long)FileReadNumber(h); Eng.halted=FileReadString(h); Brk.next_id=(long)FileReadNumber(h);
+-   while(!FileIsEnding(h))
++   if(!FileIsExist(f)) return false;
++   int h=FileOpen(f,FILE_READ|FILE_CSV|FILE_ANSI,','); if(h==INVALID_HANDLE) return false;
++   double bal=FileReadNumber(h), ds=FileReadNumber(h); long dy=(long)FileReadNumber(h);
++   int cl=(int)FileReadNumber(h), qk=(int)FileReadNumber(h), td=(int)FileReadNumber(h);
++   long lt=(long)FileReadNumber(h), ltd=(long)FileReadNumber(h); string hl=FileReadString(h); long nid=(long)FileReadNumber(h);
++   bool ok=(bal>Eng.L.floor_*0.5 && bal<1e6 && ds>Eng.L.floor_*0.5 && ds<1e6 && dy>0 && cl>=0 && td>=0 && nid>=1);
++   TRZPos tmp[]; ArrayResize(tmp,0);
++   while(ok && !FileIsEnding(h))
+      {
+       TRZPos p; p.id=(long)FileReadNumber(h); if(FileIsEnding(h) && p.id==0) break;
+       p.symbol=FileReadString(h); p.side=(int)FileReadNumber(h); p.lots=FileReadNumber(h); p.entry=FileReadNumber(h); p.stop=FileReadNumber(h);
+       p.target=FileReadNumber(h); p.opened=(datetime)(long)FileReadNumber(h); p.module=FileReadString(h); p.max_hold_bars=(int)FileReadNumber(h); p.bars_held=(int)FileReadNumber(h);
+-      int n=ArraySize(Eng.pos); ArrayResize(Eng.pos,n+1); Eng.pos[n]=p;
++      if(p.id<=0 || p.symbol=="" || (p.side!=1 && p.side!=-1) || p.lots<=0 || p.entry<=0 || p.stop<=0 || p.opened<=0){ ok=false; break; }
++      int n=ArraySize(tmp); ArrayResize(tmp,n+1); tmp[n]=p;
+      }
+    FileClose(h);
++   if(!ok) return false;
++   Eng.balance=bal; Eng.day_start_balance=ds; Eng.day=(datetime)dy; Eng.closed=cl; Eng.quick=qk; Eng.trading_days=td;
++   Eng.last_trade=(datetime)lt; Eng.last_tday=(datetime)ltd; Eng.halted=hl; Brk.next_id=nid;
++   ArrayResize(Eng.pos,ArraySize(tmp)); for(int k=0;k<ArraySize(tmp);k++) Eng.pos[k]=tmp[k];
++   return true;
++  }
++void LoadState()
++  {
++   bool hasState=FileIsExist("TRZ_PAPER\\state.csv"), hasBak=FileIsExist("TRZ_PAPER\\state.bak");
++   bool hasActed=false;
++   if(FileIsExist("TRZ_PAPER\\acted.csv")){ int h=FileOpen("TRZ_PAPER\\acted.csv",FILE_READ|FILE_TXT|FILE_ANSI); if(h!=INVALID_HANDLE){ while(!FileIsEnding(h)) if(FileReadString(h)!=""){ hasActed=true; break; } FileClose(h); } }
++   if(!hasState && !hasBak && !hasActed) return;                 // genuine first start
++   if(ReadStateFile("TRZ_PAPER\\state.csv")) return;
++   if(ReadStateFile("TRZ_PAPER\\state.bak")){ Print("TRZ: state.csv unreadable, recovered from state.bak"); Alert("TRZ: state.csv unreadable, recovered from state.bak (check the last trade before it)."); return; }
++   StateBad=true; Eng.halted="state unreadable";
++   Alert("TRZ HALTED: no valid state.csv/state.bak but this EA has history (acted.csv). Entries stopped; files left untouched. Owner must restore state.");
+   }
