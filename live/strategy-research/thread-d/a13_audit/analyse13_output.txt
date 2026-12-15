@@ -1,0 +1,178 @@
+== run1: 11549 rows 2024.01.01 00:00:00 .. 2024.06.28 23:00:00
+      10  ('CLOSE', 'TEST_pressure', 'stop')
+      21  ('CLOSE', 'TEST_pressure', 'time exit')
+       3  ('CLOSE', 'keepalive', 'keepalive done')
+       4  ('FROZEN', '', '')
+       1  ('INIT', '', '')
+      31  ('OPEN', 'TEST_pressure', '')
+       3  ('OPEN', 'keepalive', '')
+      78  ('PEND', 'TEST_pressure', 'Friday cutoff')
+    1927  ('PEND', 'TEST_pressure', 'rollover window')
+     225  ('PEND', 'TEST_pressure', 'week-open block')
+       5  ('PEND', 'wiring_test', 'rollover window')
+      54  ('SKIP', 'TEST_pressure', 'daily loss guard')
+    8606  ('SKIP', 'TEST_pressure', 'floor guard')
+     353  ('SKIP', 'TEST_pressure', 'pending expired')
+     143  ('SKIP', 'TEST_pressure', 'price already beyond stop')
+      80  ('SKIP', 'TEST_pressure', 'symbol already open')
+       5  ('SKIP', 'wiring_test', 'floor guard')
+  state: 4649.880297181056,4649.880297181056,1719532800,34,0,6,1716177720,1716163200,,35 | open at end: []
+  acted ids 9272 duplicates 0 | min balance 4649.88 min equity 4649.88
+  frozen rows:
+    2024.01.04 12:00:00 FROZEN balance 4650.50 leaves $0.50 above floor+buffer (< $10.00 min risk)
+    2024.02.19 05:00:00 FROZEN balance 4650.24 leaves $0.24 above floor+buffer (< $10.00 min risk)
+    2024.04.04 05:00:00 FROZEN balance 4650.05 leaves $0.05 above floor+buffer (< $10.00 min risk)
+    2024.05.20 05:00:01 FROZEN balance 4649.88 leaves $-0.12 above floor+buffer (< $10.00 min risk)
+  stops: 10 worst:
+    (-41.17, '2024.01.03 17:01:00', ('USDJPY', 'TEST_pressure'), 'lots 0.23 held 0:01:00 fill 33 pts past stop, of which 3 simulated slippage, 30 price jump; commission 3.22')
+    (-38.86, '2024.01.02 00:00:07', ('USDJPY', 'TEST_pressure'), 'lots 0.22 held 20:00:07 fill 26 pts past stop, of which 3 simulated slippage, 23 price jump; commission 3.08')
+    (-36.66, '2024.01.02 01:48:02', ('USDJPY', 'TEST_pressure'), 'lots 0.31 held 0:48:02 fill 9 pts past stop, of which 3 simulated slippage, 6 price jump; commission 4.34')
+    (-36.3, '2024.01.03 16:27:30', ('USDJPY', 'TEST_pressure'), 'lots 0.23 held 0:27:30 fill 3 pts past stop, of which 3 simulated slippage, 0 price jump; commission 3.22')
+    (-35.46, '2024.01.02 10:13:38', ('USDJPY', 'TEST_pressure'), 'lots 0.22 held 1:13:38 fill 5 pts past stop, of which 3 simulated slippage, 2 price jump; commission 3.08')
+  stopped losses above $37.5: [(-41.17, '2024.01.03 17:01:00', ('USDJPY', 'TEST_pressure'), 'lots 0.23 held 0:01:00 fill 33 pts past stop, of which 3 simulated slippage, 30 price jump; commission 3.22'), (-38.86, '2024.01.02 00:00:07', ('USDJPY', 'TEST_pressure'), 'lots 0.22 held 20:00:07 fill 26 pts past stop, of which 3 simulated slippage, 23 price jump; commission 3.08')]
+  D1 wiring rows:
+    2024.01.30 00:00:00 PEND side -1 1.083110 0.00 rollover window
+    2024.01.30 01:00:00 SKIP side -1 1.083300 0.00 floor guard
+    2024.03.15 00:00:00 PEND side 1 1.088740 0.00 rollover window
+    2024.03.15 01:00:00 SKIP side 1 1.088500 0.00 floor guard
+    2024.04.12 00:00:00 PEND side -1 1.072480 0.00 rollover window
+    2024.04.12 01:00:00 SKIP side -1 1.072510 0.00 floor guard
+    2024.05.23 00:00:00 PEND side 1 1.082470 0.00 rollover window
+    2024.05.23 01:00:00 SKIP side 1 1.082450 0.00 floor guard
+    2024.06.28 00:00:00 PEND side -1 1.069960 0.00 rollover window
+    2024.06.28 01:00:00 SKIP side -1 1.070460 0.00 floor guard
+  PEND ids never decided: 16 [('2024.06.28 20:00:00', 'EURUSD', 'rollover window'), ('2024.06.28 20:00:00', 'GBPUSD', 'rollover window'), ('2024.06.28 20:00:00', 'USDJPY', 'rollover window'), ('2024.06.28 21:00:00', 'EURUSD', 'rollover window'), ('2024.06.28 21:00:00', 'GBPUSD', 'rollover window'), ('2024.06.28 21:00:00', 'USDJPY', 'rollover window'), ('2024.06.28 22:00:00', 'EURUSD', 'rollover window'), ('2024.06.28 22:00:00', 'GBPUSD', 'rollover window'), ('2024.06.28 22:00:00', 'USDJPY', 'rollover window'), ('2024.06.28 23:00:00', 'EURUSD', 'rollover window'), ('2024.06.28 23:00:00', 'USDJPY', 'rollover window'), ('2024.06.28 23:00:00', 'GBPUSD', 'rollover window')]
+  >1 open per symbol per hour: []
+  worst closed day 2024.01.02 -148.96 | days with closes 6 | sum pnl -350.11
+== run1_wiring: 15 rows 2024.01.01 00:00:00 .. 2024.06.28 01:00:00
+       1  ('CLOSE', 'wiring_test', 'stop')
+       3  ('CLOSE', 'wiring_test', 'time exit')
+       1  ('INIT', '', '')
+       5  ('OPEN', 'wiring_test', '')
+       5  ('PEND', 'wiring_test', 'rollover window')
+  state: 4996.670000000002,4996.670000000002,1719532800,4,0,4,1719536400,1717632000,,6 | open at end: ['5,EURUSD,-1,0.03,1.07046,1.082137142857143,0.0,1719536400,wiring_test,10,0']
+  acted ids 5 duplicates 0 | min balance 4984.22 min equity 4983.65
+  frozen rows:
+  stops: 1 worst:
+    (-30.99, '2024.03.28 11:10:04', ('EURUSD', 'wiring_test'), 'lots 0.03 held 13 days, 10:10:04 fill 4 pts past stop, of which 3 simulated slippage, 1 price jump; commission 0.42')
+  stopped losses above $37.5: []
+  D1 wiring rows:
+    2024.01.30 00:00:00 PEND side -1 1.083110 0.00 rollover window
+    2024.01.30 01:00:00 OPEN side -1 1.083300 0.00 
+    2024.02.13 00:00:00 CLOSE side -1 1.077290 17.61 time exit
+    2024.03.15 00:00:00 PEND side 1 1.088740 0.00 rollover window
+    2024.03.15 01:00:00 OPEN side 1 1.088500 0.00 
+    2024.03.28 11:10:04 CLOSE side 1 1.078310 -30.99 stop
+    2024.04.12 00:00:00 PEND side -1 1.072480 0.00 rollover window
+    2024.04.12 01:00:00 OPEN side -1 1.072510 0.00 
+    2024.04.26 00:00:00 CLOSE side -1 1.073170 -2.40 time exit
+    2024.05.23 00:00:00 PEND side 1 1.082470 0.00 rollover window
+    2024.05.23 01:00:00 OPEN side 1 1.082450 0.00 
+    2024.06.06 00:00:00 CLOSE side 1 1.086740 12.45 time exit
+    2024.06.28 00:00:00 PEND side -1 1.069960 0.00 rollover window
+    2024.06.28 01:00:00 OPEN side -1 1.070460 0.00 
+  PEND ids never decided: 0 []
+  >1 open per symbol per hour: []
+  worst closed day 2024.03.28 -30.99 | days with closes 4 | sum pnl -3.33
+== run2_wiring: 12 rows 2024.07.01 00:00:00 .. 2024.12.16 04:02:00
+       2  ('CLOSE', 'keepalive', 'keepalive done')
+       2  ('CLOSE', 'wiring_test', 'stop')
+       1  ('CLOSE', 'wiring_test', 'time exit')
+       1  ('INIT', '', '')
+       2  ('OPEN', 'keepalive', '')
+       2  ('OPEN', 'wiring_test', '')
+       2  ('PEND', 'wiring_test', 'rollover window')
+  state: 4954.240000000003,4954.240000000003,1735516800,9,0,9,1734321720,1734307200,,10 | open at end: []
+  acted ids 7 duplicates 0 | min balance 4932.81 min equity 4932.27
+  frozen rows:
+  stops: 2 worst:
+    (-35.64, '2024.07.05 06:02:34', ('EURUSD', 'wiring_test'), 'opened in previous run')
+    (-28.14, '2024.07.30 15:59:46', ('EURUSD', 'wiring_test'), 'lots 0.03 held 8 days, 11:59:46 fill 4 pts past stop, of which 3 simulated slippage, 1 price jump; commission 0.42')
+  stopped losses above $37.5: []
+  D1 wiring rows:
+    2024.07.05 06:02:34 CLOSE side -1 1.082200 -35.64 stop
+    2024.07.22 00:00:01 PEND side 1 1.089030 0.00 rollover window
+    2024.07.22 04:00:00 OPEN side 1 1.089430 0.00 
+    2024.07.30 15:59:46 CLOSE side 1 1.080190 -28.14 stop
+    2024.10.16 00:00:35 PEND side -1 1.088870 0.00 rollover window
+    2024.10.16 01:00:00 OPEN side -1 1.089110 0.00 
+    2024.10.30 00:00:00 CLOSE side -1 1.081710 21.78 time exit
+  PEND ids never decided: 0 []
+  >1 open per symbol per hour: []
+  worst closed day 2024.07.05 -35.64 | days with closes 5 | sum pnl -42.43
+  RESUME from run1_wiring: prev header 4996.670000000002,4996.670000000002,1719532800,4,0,4,1719536400,1717632000,,6 | INIT balance=4996.67 modules=2
+   old ids kept as prefix True | new 2 | old ids repeated 0
+   first rows:
+     2024.07.01 00:00:00,2024.07.01 00:00:00,INIT,,,0,0.00,0.000000,0.00,4996.67,4993.55,4996.67,balance=4996.67 modules=2
+     2024.07.05 06:02:34,2024.07.05 06:02:34,CLOSE,EURUSD,wiring_test,-1,0.03,1.082200,-35.64,4961.03,4961.03,4996.67,stop
+     2024.07.22 00:00:01,2024.07.22 00:00:01,PEND,EURUSD,wiring_test,1,0.00,1.089030,0.00,4961.03,4961.03,4961.03,rollover window
+     2024.07.22 04:00:00,2024.07.22 04:00:00,OPEN,EURUSD,wiring_test,1,0.03,1.089430,0.00,4961.03,4960.91,4961.03,stop=1.080227 target=0.000000
+     2024.07.30 15:59:46,2024.07.30 15:59:46,CLOSE,EURUSD,wiring_test,1,0.03,1.080190,-28.14,4932.89,4932.89,4961.03,stop
+     2024.09.13 15:59:46,2024.09.13 15:59:46,OPEN,EURUSD,keepalive,1,0.01,1.109380,0.00,4932.89,4932.82,4932.89,stop=1.104350 target=0.000000
+     2024.09.13 16:01:50,2024.09.13 16:01:50,CLOSE,EURUSD,keepalive,1,0.01,1.109440,-0.08,4932.81,4932.81,4932.89,keepalive done
+   rows inside the replayed period: 0 | opens in it: [] | same symbol+hour as before: 0
+== run3: 1508 rows 2024.01.01 00:00:00 .. 2024.01.19 23:00:00
+     104  ('CLOSE', 'TEST_pressure', 'stop')
+     212  ('CLOSE', 'TEST_pressure', 'time exit')
+       1  ('INIT', '', '')
+     316  ('OPEN', 'TEST_pressure', '')
+       5  ('PEND', 'TEST_pressure', 'Friday cutoff')
+     170  ('PEND', 'TEST_pressure', 'rollover window')
+      18  ('PEND', 'TEST_pressure', 'week-open block')
+      27  ('SKIP', 'TEST_pressure', 'pending expired')
+      16  ('SKIP', 'TEST_pressure', 'price already beyond stop')
+     639  ('SKIP', 'TEST_pressure', 'symbol already open')
+  state: 4787.160508759594,4813.263945740218,1705622400,316,0,14,1705696782,1705622400,,317 | open at end: []
+  acted ids 998 duplicates 0 | min balance 4787.16 min equity 4787.16
+  frozen rows:
+  stops: 104 worst:
+    (-7.07, '2024.01.11 15:30:02', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 1:30:02 fill 120 pts past stop, of which 3 simulated slippage, 117 price jump; commission 0.42')
+    (-5.37, '2024.01.03 17:01:00', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:01:00 fill 33 pts past stop, of which 3 simulated slippage, 30 price jump; commission 0.42')
+    (-5.3, '2024.01.02 00:00:07', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 20:00:07 fill 26 pts past stop, of which 3 simulated slippage, 23 price jump; commission 0.42')
+    (-5.14, '2024.01.18 15:30:00', ('EURUSD', 'TEST_pressure'), 'lots 0.02 held 0:30:00 fill 40 pts past stop, of which 3 simulated slippage, 37 price jump; commission 0.28')
+    (-5.13, '2024.01.02 14:20:07', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:20:07 fill 20 pts past stop, of which 3 simulated slippage, 17 price jump; commission 0.42')
+  stopped losses above $5: [(-7.07, '2024.01.11 15:30:02', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 1:30:02 fill 120 pts past stop, of which 3 simulated slippage, 117 price jump; commission 0.42'), (-5.37, '2024.01.03 17:01:00', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:01:00 fill 33 pts past stop, of which 3 simulated slippage, 30 price jump; commission 0.42'), (-5.3, '2024.01.02 00:00:07', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 20:00:07 fill 26 pts past stop, of which 3 simulated slippage, 23 price jump; commission 0.42'), (-5.14, '2024.01.18 15:30:00', ('EURUSD', 'TEST_pressure'), 'lots 0.02 held 0:30:00 fill 40 pts past stop, of which 3 simulated slippage, 37 price jump; commission 0.28'), (-5.13, '2024.01.02 14:20:07', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:20:07 fill 20 pts past stop, of which 3 simulated slippage, 17 price jump; commission 0.42'), (-5.07, '2024.01.10 02:39:59', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 1:39:59 fill 13 pts past stop, of which 3 simulated slippage, 10 price jump; commission 0.42'), (-5.04, '2024.01.04 09:14:13', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 2:14:12 fill 18 pts past stop, of which 3 simulated slippage, 15 price jump; commission 0.42'), (-5.03, '2024.01.02 02:21:57', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:21:57 fill 14 pts past stop, of which 3 simulated slippage, 11 price jump; commission 0.42')]
+  D1 wiring rows:
+  PEND ids never decided: 14 [('2024.01.19 19:00:00', 'GBPUSD', 'Friday cutoff'), ('2024.01.19 20:00:00', 'GBPUSD', 'rollover window'), ('2024.01.19 20:00:00', 'EURUSD', 'rollover window'), ('2024.01.19 21:00:00', 'EURUSD', 'rollover window'), ('2024.01.19 21:00:00', 'GBPUSD', 'rollover window'), ('2024.01.19 21:00:00', 'USDJPY', 'rollover window'), ('2024.01.19 22:00:00', 'EURUSD', 'rollover window'), ('2024.01.19 22:00:00', 'USDJPY', 'rollover window'), ('2024.01.19 22:00:00', 'GBPUSD', 'rollover window'), ('2024.01.19 23:00:00', 'EURUSD', 'rollover window'), ('2024.01.19 23:00:00', 'GBPUSD', 'rollover window'), ('2024.01.19 23:00:00', 'USDJPY', 'rollover window')]
+  >1 open per symbol per hour: []
+  worst closed day 2024.01.11 -60.35 | days with closes 14 | sum pnl -212.86
+== run4: 1624 rows 2024.01.15 00:00:00 .. 2024.02.09 23:00:00
+      87  ('CLOSE', 'TEST_pressure', 'stop')
+     234  ('CLOSE', 'TEST_pressure', 'time exit')
+       1  ('INIT', '', '')
+     321  ('OPEN', 'TEST_pressure', '')
+       7  ('PEND', 'TEST_pressure', 'Friday cutoff')
+     186  ('PEND', 'TEST_pressure', 'rollover window')
+      27  ('PEND', 'TEST_pressure', 'week-open block')
+       1  ('PEND', 'wiring_test', 'rollover window')
+      36  ('SKIP', 'TEST_pressure', 'pending expired')
+      23  ('SKIP', 'TEST_pressure', 'price already beyond stop')
+     700  ('SKIP', 'TEST_pressure', 'symbol already open')
+       1  ('SKIP', 'wiring_test', 'symbol already open')
+  state: 4696.542518570558,4696.755315088207,1707436800,637,0,29,1707512400,1707436800,,638 | open at end: []
+  acted ids 2079 duplicates 0 | min balance 4678.28 min equity 4682.14
+  frozen rows:
+  stops: 87 worst:
+    (-6.32, '2024.01.25 15:30:02', ('GBPUSD', 'TEST_pressure'), 'lots 0.02 held 2:30:02 fill 99 pts past stop, of which 3 simulated slippage, 96 price jump; commission 0.28')
+    (-5.64, '2024.02.05 17:01:00', ('GBPUSD', 'TEST_pressure'), 'lots 0.02 held 0:01:00 fill 65 pts past stop, of which 3 simulated slippage, 62 price jump; commission 0.28')
+    (-5.3, '2024.02.09 15:31:06', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:31:06 fill 40 pts past stop, of which 3 simulated slippage, 37 price jump; commission 0.42')
+    (-5.06, '2024.02.02 15:30:02', ('EURUSD', 'TEST_pressure'), 'lots 0.02 held 2:30:02 fill 36 pts past stop, of which 3 simulated slippage, 33 price jump; commission 0.28')
+    (-5.04, '2024.02.02 15:30:01', ('GBPUSD', 'TEST_pressure'), 'lots 0.02 held 2:30:01 fill 35 pts past stop, of which 3 simulated slippage, 32 price jump; commission 0.28')
+  stopped losses above $5: [(-6.32, '2024.01.25 15:30:02', ('GBPUSD', 'TEST_pressure'), 'lots 0.02 held 2:30:02 fill 99 pts past stop, of which 3 simulated slippage, 96 price jump; commission 0.28'), (-5.64, '2024.02.05 17:01:00', ('GBPUSD', 'TEST_pressure'), 'lots 0.02 held 0:01:00 fill 65 pts past stop, of which 3 simulated slippage, 62 price jump; commission 0.28'), (-5.3, '2024.02.09 15:31:06', ('USDJPY', 'TEST_pressure'), 'lots 0.03 held 0:31:06 fill 40 pts past stop, of which 3 simulated slippage, 37 price jump; commission 0.42'), (-5.06, '2024.02.02 15:30:02', ('EURUSD', 'TEST_pressure'), 'lots 0.02 held 2:30:02 fill 36 pts past stop, of which 3 simulated slippage, 33 price jump; commission 0.28'), (-5.04, '2024.02.02 15:30:01', ('GBPUSD', 'TEST_pressure'), 'lots 0.02 held 2:30:01 fill 35 pts past stop, of which 3 simulated slippage, 32 price jump; commission 0.28')]
+  D1 wiring rows:
+    2024.01.30 00:00:00 PEND side -1 1.083110 0.00 rollover window
+    2024.01.30 01:00:00 SKIP side -1 1.083300 0.00 symbol already open
+  PEND ids never decided: 13 [('2024.02.09 19:00:00', 'USDJPY', 'Friday cutoff'), ('2024.02.09 20:00:00', 'EURUSD', 'rollover window'), ('2024.02.09 20:00:00', 'USDJPY', 'rollover window'), ('2024.02.09 21:00:00', 'EURUSD', 'rollover window'), ('2024.02.09 21:00:00', 'GBPUSD', 'rollover window'), ('2024.02.09 21:00:00', 'USDJPY', 'rollover window'), ('2024.02.09 22:00:00', 'EURUSD', 'rollover window'), ('2024.02.09 22:00:00', 'GBPUSD', 'rollover window'), ('2024.02.09 22:00:00', 'USDJPY', 'rollover window'), ('2024.02.09 23:00:00', 'EURUSD', 'rollover window'), ('2024.02.09 23:00:00', 'USDJPY', 'rollover window'), ('2024.02.09 23:00:00', 'GBPUSD', 'rollover window')]
+  >1 open per symbol per hour: []
+  worst closed day 2024.01.30 -28.77 | days with closes 15 | sum pnl -90.56
+  RESUME from run3: prev header 4787.160508759594,4813.263945740218,1705622400,316,0,14,1705696782,1705622400,,317 | INIT balance=4787.16 modules=2
+   old ids kept as prefix True | new 1081 | old ids repeated 0
+   first rows:
+     2024.01.15 00:00:00,2024.01.15 00:00:00,INIT,,,0,0.00,0.000000,0.00,4787.16,4787.16,4813.26,balance=4787.16 modules=2
+     2024.01.19 19:00:00,2024.01.19 19:00:00,PEND,EURUSD,TEST_pressure,1,0.00,1.088690,0.00,4787.16,4787.16,4787.16,Friday cutoff
+     2024.01.19 19:00:00,2024.01.19 19:00:00,PEND,GBPUSD,TEST_pressure,1,0.00,1.267560,0.00,4787.16,4787.16,4787.16,Friday cutoff
+     2024.01.19 20:00:00,2024.01.19 20:00:00,PEND,GBPUSD,TEST_pressure,-1,0.00,1.268740,0.00,4787.16,4787.16,4787.16,rollover window
+     2024.01.19 20:00:00,2024.01.19 20:00:00,PEND,EURUSD,TEST_pressure,-1,0.00,1.088930,0.00,4787.16,4787.16,4787.16,rollover window
+     2024.01.19 21:00:00,2024.01.19 21:00:00,PEND,EURUSD,TEST_pressure,1,0.00,1.089270,0.00,4787.16,4787.16,4787.16,rollover window
+     2024.01.19 21:00:00,2024.01.19 21:00:00,PEND,GBPUSD,TEST_pressure,1,0.00,1.268840,0.00,4787.16,4787.16,4787.16,rollover window
+   rows inside the replayed period: 14 | opens in it: [] | same symbol+hour as before: 0

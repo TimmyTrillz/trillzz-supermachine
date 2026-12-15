@@ -1,5 +1,16 @@
 # Search D: combined portfolio and bot engineering — decision log
 
-Date (UTC) | Candidate | Decision | Reason | Evidence
+Filled 2026-12-15 01:45 UTC by the mirror thread from Search D's own result files and memory/search-d-portfolio.md.
+Search D will append new rows itself (A13 audit rows are pending from Search D under TB-EXEC-005). Paper/tester only; no live orders.
+
+Date (UTC) | Item | Decision | Reason | Evidence
 ---|---|---|---|---
-(none filed yet)
+2026-12-12 | D1 portfolio K1+E1+K2+K3 ($37.50, max 4) | REJECTED | OOS 2022-24 +0.17 R, 6.9 trades/mo, 365-day pass 8%; K3 is drift (always-long control alone passes more) | thread-d/PREREG_D1_PORTFOLIO_20261212.md (sha 1f3ea8e2), thread-d/D1_D2_RESULT_20261212.md, results/D1_scores.csv
+2026-12-12 | D2 sizing rules (12 rules) | REJECTED | breach ~0% under guard, best 1-yr pass ~23% base / ~11% stress, expected net after fee negative; sizing can't fix a slow stream | thread-d/PREREG_D2_SIZING_20261212.md (sha fb543d7d), results/D2_sizing.csv
+2026-12-12 | TB-EXEC-002 report: D1 bot vs control | REJECTED (combination hides drift) | D1 11.5% 1-yr pass vs always-long control 16.7%; 14-day payout 0% for all | results/D_REPORT_TBEXEC002.csv
+2026-12-12 | Keep-alive / maintenance trades | KEPT as engine feature | removes inactivity fails at <$1/yr, no pass gain | results/D4_MAINTENANCE.csv, D3_D4_RESULT_20261212.md
+2026-12-12 | Stock components (K1/E1/K2/K3) | DROPPED | owner forex-only rule 13:41 | memory/search-d-portfolio.md
+2026-12-12 | D3 reconcile on shared sim v4 (10 seeds) | RECORDED | A best near-miss 6.5% vs D1 11.4% vs control 17.4%; report multi-seed | results/D3_SEEDS_v4.csv, D3_RECONCILE_*.csv
+2026-12-12 | Paper EA v0.11 -> v0.14 (dedupe, atomic state, guards, fail-closed, exposure caps) | BUILT, tester only | v0.12 tester run found 5 defects, fixed in v0.13; v0.14 adds fail-closed and caps. Algo Trading kept off | memory/search-d-portfolio.md; shared/ea/, shared/risk_engine/
+2026-12-12 | D5 forward-candidate reconciliation | RECORDED | engine takes 55-85% of each shadow candidate's signals; B22 bot subset -0.10 R; B24/C22 one-bet sizing | thread-d/D5_FORWARD_RECONCILE_20261212.md, results/D5_FORWARD_RECONCILE.csv
+2026-12-15 | A13 tester evidence recovery | OPEN (TB-EXEC-005, Search D owns) | hashes, Run 2-5 coverage, F1-F5 reconciliation, SUMMARY.txt + ea_test_A13_audit.zip pending | DIRECTIVES/TB-EXEC-005.md

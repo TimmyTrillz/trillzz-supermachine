@@ -17,7 +17,11 @@ Roles (one job each, no duplicated research; directives in `DIRECTIVES/`, newest
   - **ChatGPT — independent review (TB04).** Packages in `REVIEW/`.
   - "Mirror: ChatGPT live status branch" keeps this branch updated hourly.
 
-- `DIRECTIVES/` — owner directives, verbatim (TB-EXEC-002, -003, -004, ...). The newest one wins where they differ.
+- `DIRECTIVES/` — owner directives, verbatim (TB-EXEC-002 .. -005). The newest one wins where they differ.
+- `PROJECT_STATE.md` — live project state (the starter brief on `main` is unchanged).
+- `org/ROLES.md`, `org/QUEUE.md` — who owns what, and the open work queue.
+- `JOBS.md` — scheduled background jobs with last/next run times.
+- `A13/` — A13 tester execution evidence and audit package (filled by Search D).
 - `REPORTING_STANDARD.md` — the mandatory metrics table; unsupported metrics are `unknown`.
 - `EVIDENCE/<A|B|C|D>/` — each search's RESULTS.md (metrics table), HASHES.txt and DECISION_LOG.md.
 - `REVIEW/TB04/` — ChatGPT's first TB04 replay package (HOLD; 5 simulator diagnostics).

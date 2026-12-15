@@ -161,3 +161,6 @@ B PEAD gap follow 10d|max2|V4|+0.170 R ($+6.39)/trade|1.52|1.16 / 13.9|p95 $62|p
   C10-C22 base mean R moves <= 0.004 R. Nothing reopened. Full table: shared/costs/FX_COSTS_V3_SENSITIVITY_20261212.md.
 - Cost source: MetaQuotes-Demo broker proxy, not FundedNext. Tick spreads from Tue 15 Dec export will replace the estimated spreads.
 - Deployment-qualified FX strategies: still 0.
+
+## TB-EXEC-005 (2026-12-15): B23 historical audit
+Reproduced ChatGPT exactly (83/+6.955/PF 1.458; 98/+18.117/PF 2.067). Independent raw rebuild 181/181 trades, R corr 0.998. Verdict: event-level t 1.90 (55 news days), top 5 events = 90% of later net, one-risk-unit-per-event t 1.26 -> shadow observation only; still tracked forward as a long-term candidate. Full report: B23_AUDIT_RESULT_20261215.md.
