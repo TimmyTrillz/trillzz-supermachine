@@ -1,0 +1,605 @@
+﻿CS	0	15:30:59.485	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:30:59.487	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 0 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:30:59.488	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:30:59.490	Startup	cloud network mode is off
+CS	0	15:30:59.490	Startup	initialization finished
+CS	0	15:33:58.031	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:33:58.033	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:33:58.036	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:33:58.038	Startup	cloud network mode is off
+CS	0	15:33:58.038	Startup	initialization finished
+CS	0	15:33:58.149	Tester	expert file added: Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA.ex5. 44846 bytes loaded
+CS	0	15:33:58.151	Tester	1422 Mb available, 17 blocks set for ticks generating
+CS	0	15:33:58.151	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	15:33:58.151	Tester	successfully initialized
+CS	0	15:33:58.151	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	15:33:58.157	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:33:58.158	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:33:58.186	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	15:33:58.186	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	15:33:58.197	Ticks	EURUSD: ticks synchronization started
+CS	0	15:33:58.197	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	15:33:58.197	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	15:33:58.226	History	EURUSD,H1: history cache allocated for 9344 bars and contains 6207 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:33:58.226	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:33:58.258	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	15:33:58.259	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA.ex5 from 2024.01.01 00:00 to 2024.06.30 00:00 started with inputs:
+CS	0	15:33:58.259	Tester	  InpRiskPerTrade=37.5
+CS	0	15:33:58.259	Tester	  InpMaxOpen=4
+CS	0	15:33:58.259	Tester	  InpMaxOpenRisk=150
+CS	0	15:33:58.259	Tester	  InpDailyBuffer=40.0
+CS	0	15:33:58.259	Tester	  InpFloorBuffer=50.0
+CS	0	15:33:58.259	Tester	  InpKillBuffer=20.0
+CS	0	15:33:58.259	Tester	  InpKeepAliveDays=45
+CS	0	15:33:58.259	Tester	  InpStartBalance=5000.0
+CS	0	15:33:58.259	Tester	  InpEnableWiringTest=true
+CS	0	15:33:58.259	Tester	  InpEnableTestPressure=true
+CS	0	15:33:58.259	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	15:33:58.259	Tester	  InpMaxQuoteAgeSec=300
+CS	0	15:33:58.259	Tester	  InpMaxSignalLateMin=60
+CS	0	15:33:58.268	Symbols	GBPUSD: symbol to be synchronized
+CS	0	15:33:58.268	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:33:58.268	Symbols	USDJPY: symbol to be synchronized
+CS	0	15:33:58.269	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:33:59.475	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	15:33:59.499	History	EURUSD,Daily: history cache allocated for 391 bars and contains 260 bars from 2023.01.02 00:00 to 2023.12.29 00:00
+CS	0	15:33:59.499	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	15:33:59.659	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.137
+CS	0	15:33:59.659	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:33:59.660	Ticks	GBPUSD: ticks synchronization started
+CS	0	15:34:00.879	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.219
+CS	0	15:34:00.879	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:34:00.923	History	GBPUSD,H1: history cache allocated for 9345 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:34:00.923	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:34:01.089	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.145
+CS	0	15:34:01.089	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:34:01.091	Ticks	USDJPY: ticks synchronization started
+CS	0	15:34:02.370	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.281
+CS	0	15:34:02.370	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:34:02.397	History	USDJPY,H1: history cache allocated for 9345 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:34:02.397	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	15:34:03.373	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:34:04.783	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:36:54.259	Tester	final balance 5000.00 USD
+CS	0	15:36:54.292	Tester	1148 Mb memory used including 3 Mb of history data, 832 Mb of tick data
+CS	0	15:36:54.292	Tester	test Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA.ex5 on EURUSD,H1 thread finished
+CS	0	15:36:54.348	127.0.0.1	tester forced to close
+CS	0	15:36:54.348	127.0.0.1	prepare for shutdown
+CS	0	15:36:54.348	127.0.0.1	stop immediately
+CS	0	15:36:54.348	127.0.0.1	shutdown finished
+CS	0	15:36:54.596	Server	MetaTester 5 stopped
+CS	0	15:37:25.679	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:37:25.680	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:37:25.683	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:37:25.685	Startup	cloud network mode is off
+CS	0	15:37:25.685	Startup	initialization finished
+CS	0	15:37:25.868	Tester	expert file added: Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5. 44998 bytes loaded
+CS	0	15:37:25.869	Tester	file added: Files\TRZ_PAPER\state.csv. 83 bytes loaded
+CS	0	15:37:25.871	Tester	file added: Files\TRZ_PAPER\acted.csv. 362183 bytes loaded
+CS	0	15:37:25.874	Tester	1727 Mb available, 20 blocks set for ticks generating
+CS	0	15:37:25.874	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	15:37:25.874	Tester	successfully initialized
+CS	0	15:37:25.874	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	15:37:25.884	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:37:25.884	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:37:25.906	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.003
+CS	0	15:37:25.906	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	15:37:25.922	Ticks	EURUSD: ticks synchronization started
+CS	0	15:37:25.923	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	15:37:25.923	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	15:37:25.988	History	EURUSD,H1: history cache allocated for 12472 bars and contains 9300 bars from 2023.01.02 07:00 to 2024.06.28 23:00
+CS	0	15:37:25.988	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:37:26.003	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	15:37:26.003	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5 from 2024.07.01 00:00 to 2024.12.31 00:00 started with inputs:
+CS	0	15:37:26.003	Tester	  InpRiskPerTrade=37.5
+CS	0	15:37:26.003	Tester	  InpMaxOpen=4
+CS	0	15:37:26.003	Tester	  InpMaxOpenRisk=150
+CS	0	15:37:26.003	Tester	  InpDailyBuffer=40.0
+CS	0	15:37:26.003	Tester	  InpFloorBuffer=50.0
+CS	0	15:37:26.003	Tester	  InpKillBuffer=20.0
+CS	0	15:37:26.003	Tester	  InpKeepAliveDays=45
+CS	0	15:37:26.003	Tester	  InpStartBalance=5000.0
+CS	0	15:37:26.003	Tester	  InpEnableWiringTest=true
+CS	0	15:37:26.003	Tester	  InpEnableTestPressure=true
+CS	0	15:37:26.003	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	15:37:26.003	Tester	  InpMaxQuoteAgeSec=300
+CS	0	15:37:26.003	Tester	  InpMaxSignalLateMin=60
+CS	0	15:37:26.341	Symbols	GBPUSD: symbol to be synchronized
+CS	0	15:37:26.342	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:37:26.342	Symbols	USDJPY: symbol to be synchronized
+CS	0	15:37:26.342	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:37:27.241	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	15:37:27.284	History	EURUSD,Daily: history cache allocated for 521 bars and contains 389 bars from 2023.01.02 00:00 to 2024.06.28 00:00
+CS	0	15:37:27.289	History	EURUSD,Daily: 1 bar from 2024.07.01 00:00 added
+CS	0	15:37:27.289	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	15:37:27.468	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.149
+CS	0	15:37:27.468	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:37:27.472	Ticks	GBPUSD: ticks synchronization started
+CS	0	15:37:28.715	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.250
+CS	0	15:37:28.715	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:37:28.762	History	GBPUSD,H1: history cache allocated for 12473 bars and contains 9301 bars from 2023.01.02 07:00 to 2024.06.28 23:00
+CS	0	15:37:28.765	History	GBPUSD,H1: 1 bar from 2024.07.01 00:00 added
+CS	0	15:37:28.765	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:37:28.923	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.136
+CS	0	15:37:28.923	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:37:28.925	Ticks	USDJPY: ticks synchronization started
+CS	0	15:37:30.208	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.297
+CS	0	15:37:30.208	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:37:30.261	History	USDJPY,H1: history cache allocated for 12473 bars and contains 9301 bars from 2023.01.02 07:00 to 2024.06.28 23:00
+CS	0	15:37:30.266	History	USDJPY,H1: 1 bar from 2024.07.01 00:00 added
+CS	0	15:37:30.266	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	15:37:30.983	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:37:31.954	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:39:48.078	Tester	final balance 5000.00 USD
+CS	0	15:39:48.090	Tester	EURUSD,H1: 6556900 ticks, 3120 bars generated. Environment synchronized in 0:00:00.058. Test passed in 0:02:22.211 (including ticks preprocessing 0:00:02.578).
+CS	0	15:39:48.090	Tester	EURUSD: generate 6556901 ticks in 0:00:00.906, passed to tester 6556901 ticks
+CS	0	15:39:48.090	Tester	GBPUSD: generate 7045703 ticks in 0:00:00.703, passed to tester 7045702 ticks
+CS	0	15:39:48.090	Tester	710 Mb memory used including 3 Mb of history data, 512 Mb of tick data
+CS	0	15:39:48.090	Tester	test Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5 on EURUSD,H1 thread finished
+CS	0	15:39:48.141	127.0.0.1	tester forced to close
+CS	0	15:39:48.141	127.0.0.1	prepare for shutdown
+CS	0	15:39:48.141	127.0.0.1	stop immediately
+CS	0	15:39:48.141	127.0.0.1	shutdown finished
+CS	0	15:39:48.449	Server	MetaTester 5 stopped
+CS	0	15:40:26.698	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:40:26.700	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:40:26.702	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:40:26.704	Startup	cloud network mode is off
+CS	0	15:40:26.704	Startup	initialization finished
+CS	0	15:40:26.792	Tester	expert file added: Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA.ex5. 44846 bytes loaded
+CS	0	15:40:26.794	Tester	1728 Mb available, 21 blocks set for ticks generating
+CS	0	15:40:26.794	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	15:40:26.794	Tester	successfully initialized
+CS	0	15:40:26.794	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	15:40:26.801	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:40:26.802	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:40:26.820	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.003
+CS	0	15:40:26.820	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	15:40:26.832	Ticks	EURUSD: ticks synchronization started
+CS	0	15:40:26.832	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	15:40:26.832	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	15:40:26.863	History	EURUSD,H1: history cache allocated for 6567 bars and contains 6207 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:40:26.863	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:40:26.890	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	15:40:26.890	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA.ex5 from 2024.01.01 00:00 to 2024.01.20 00:00 started with inputs:
+CS	0	15:40:26.890	Tester	  InpRiskPerTrade=5
+CS	0	15:40:26.890	Tester	  InpMaxOpen=4
+CS	0	15:40:26.890	Tester	  InpMaxOpenRisk=150
+CS	0	15:40:26.890	Tester	  InpDailyBuffer=40.0
+CS	0	15:40:26.890	Tester	  InpFloorBuffer=50.0
+CS	0	15:40:26.890	Tester	  InpKillBuffer=20.0
+CS	0	15:40:26.890	Tester	  InpKeepAliveDays=45
+CS	0	15:40:26.890	Tester	  InpStartBalance=5000.0
+CS	0	15:40:26.890	Tester	  InpEnableWiringTest=true
+CS	0	15:40:26.890	Tester	  InpEnableTestPressure=true
+CS	0	15:40:26.890	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	15:40:26.890	Tester	  InpMaxQuoteAgeSec=300
+CS	0	15:40:26.890	Tester	  InpMaxSignalLateMin=60
+CS	0	15:40:26.899	Symbols	GBPUSD: symbol to be synchronized
+CS	0	15:40:26.900	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:40:26.900	Symbols	USDJPY: symbol to be synchronized
+CS	0	15:40:26.900	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:40:27.170	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	15:40:27.196	History	EURUSD,Daily: history cache allocated for 275 bars and contains 260 bars from 2023.01.02 00:00 to 2023.12.29 00:00
+CS	0	15:40:27.196	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	15:40:27.400	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.167
+CS	0	15:40:27.400	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:40:27.404	Ticks	GBPUSD: ticks synchronization started
+CS	0	15:40:28.696	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.297
+CS	0	15:40:28.696	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:40:28.724	History	GBPUSD,H1: history cache allocated for 6568 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:40:28.724	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:40:28.875	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.125
+CS	0	15:40:28.875	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:40:28.877	Ticks	USDJPY: ticks synchronization started
+CS	0	15:40:30.139	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.265
+CS	0	15:40:30.139	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:40:30.169	History	USDJPY,H1: history cache allocated for 6568 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:40:30.169	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	15:40:30.414	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:40:30.720	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:41:32.043	Tester	final balance 5000.00 USD
+CS	0	15:41:32.054	Tester	EURUSD,H1: 3625832 ticks, 336 bars generated. Environment synchronized in 0:00:00.046. Test passed in 0:01:05.256 (including ticks preprocessing 0:00:00.813).
+CS	0	15:41:32.054	Tester	EURUSD: generate 3625832 ticks in 0:00:00.266, passed to tester 3625832 ticks
+CS	0	15:41:32.054	Tester	GBPUSD: generate 3141965 ticks in 0:00:00.250, passed to tester 3141965 ticks
+CS	0	15:41:32.054	Tester	USDJPY: generate 3906488 ticks in 0:00:00.297, passed to tester 3906488 ticks
+CS	0	15:41:32.054	Tester	541 Mb memory used including 1.88 Mb of history data, 256 Mb of tick data
+CS	0	15:41:32.055	Tester	test Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA.ex5 on EURUSD,H1 thread finished
+CS	0	15:41:32.101	127.0.0.1	tester forced to close
+CS	0	15:41:32.101	127.0.0.1	prepare for shutdown
+CS	0	15:41:32.101	127.0.0.1	stop immediately
+CS	0	15:41:32.101	127.0.0.1	shutdown finished
+CS	0	15:41:32.348	Server	MetaTester 5 stopped
+CS	0	15:41:59.948	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:41:59.950	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 2 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:41:59.953	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:41:59.956	Startup	cloud network mode is off
+CS	0	15:41:59.956	Startup	initialization finished
+CS	0	15:42:00.521	Tester	expert file added: Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5. 44998 bytes loaded
+CS	0	15:42:00.522	Tester	file added: Files\TRZ_PAPER\state.csv. 84 bytes loaded
+CS	0	15:42:00.524	Tester	file added: Files\TRZ_PAPER\acted.csv. 39429 bytes loaded
+CS	0	15:42:00.527	Tester	2760 Mb available, 34 blocks set for ticks generating
+CS	0	15:42:00.527	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	15:42:00.528	Tester	successfully initialized
+CS	0	15:42:00.528	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	15:42:00.537	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:42:00.538	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:42:00.559	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.003
+CS	0	15:42:00.559	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	15:42:00.570	Ticks	EURUSD: ticks synchronization started
+CS	0	15:42:00.570	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	15:42:00.570	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	15:42:00.608	History	EURUSD,H1: history cache allocated for 6903 bars and contains 6423 bars from 2023.01.02 07:00 to 2024.01.12 23:00
+CS	0	15:42:00.608	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:42:00.641	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	15:42:00.641	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5 from 2024.01.15 00:00 to 2024.02.10 00:00 started with inputs:
+CS	0	15:42:00.641	Tester	  InpRiskPerTrade=5
+CS	0	15:42:00.641	Tester	  InpMaxOpen=4
+CS	0	15:42:00.641	Tester	  InpMaxOpenRisk=150
+CS	0	15:42:00.641	Tester	  InpDailyBuffer=40.0
+CS	0	15:42:00.641	Tester	  InpFloorBuffer=50.0
+CS	0	15:42:00.641	Tester	  InpKillBuffer=20.0
+CS	0	15:42:00.641	Tester	  InpKeepAliveDays=45
+CS	0	15:42:00.641	Tester	  InpStartBalance=5000.0
+CS	0	15:42:00.641	Tester	  InpEnableWiringTest=true
+CS	0	15:42:00.641	Tester	  InpEnableTestPressure=true
+CS	0	15:42:00.641	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	15:42:00.641	Tester	  InpMaxQuoteAgeSec=300
+CS	0	15:42:00.641	Tester	  InpMaxSignalLateMin=60
+CS	0	15:42:00.663	Symbols	GBPUSD: symbol to be synchronized
+CS	0	15:42:00.664	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:42:00.664	Symbols	USDJPY: symbol to be synchronized
+CS	0	15:42:00.665	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:42:01.158	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	15:42:01.215	History	EURUSD,Daily: history cache allocated for 289 bars and contains 269 bars from 2023.01.02 00:00 to 2024.01.12 00:00
+CS	0	15:42:01.231	History	EURUSD,Daily: 1 bar from 2024.01.15 00:00 added
+CS	0	15:42:01.231	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	15:42:01.371	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.130
+CS	0	15:42:01.371	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:42:01.377	Ticks	GBPUSD: ticks synchronization started
+CS	0	15:42:02.440	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.062
+CS	0	15:42:02.440	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:42:02.515	History	GBPUSD,H1: history cache allocated for 6904 bars and contains 6424 bars from 2023.01.02 07:00 to 2024.01.12 23:00
+CS	0	15:42:02.530	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:42:02.667	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.129
+CS	0	15:42:02.667	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:42:02.671	Ticks	USDJPY: ticks synchronization started
+CS	0	15:42:03.730	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.062
+CS	0	15:42:03.730	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:42:03.783	History	USDJPY,H1: history cache allocated for 6904 bars and contains 6424 bars from 2023.01.02 07:00 to 2024.01.12 23:00
+CS	0	15:42:03.783	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	15:42:04.140	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:42:04.548	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:42:53.888	Tester	final balance 5000.00 USD
+CS	0	15:42:53.895	Tester	EURUSD,H1: 4742302 ticks, 480 bars generated. Environment synchronized in 0:00:00.061. Test passed in 0:00:53.363 (including ticks preprocessing 0:00:01.218).
+CS	0	15:42:53.895	Tester	EURUSD: generate 4742302 ticks in 0:00:00.484, passed to tester 4742302 ticks
+CS	0	15:42:53.895	Tester	GBPUSD: generate 4161248 ticks in 0:00:00.343, passed to tester 4161248 ticks
+CS	0	15:42:53.895	Tester	USDJPY: generate 5163518 ticks in 0:00:00.391, passed to tester 5163518 ticks
+CS	0	15:42:53.895	Tester	645 Mb memory used including 1.88 Mb of history data, 320 Mb of tick data
+CS	0	15:42:53.896	Tester	test Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5 on EURUSD,H1 thread finished
+CS	0	15:42:53.939	127.0.0.1	tester forced to close
+CS	0	15:42:53.939	127.0.0.1	prepare for shutdown
+CS	0	15:42:53.939	127.0.0.1	stop immediately
+CS	0	15:42:53.939	127.0.0.1	shutdown finished
+CS	0	15:42:54.179	Server	MetaTester 5 stopped
+CS	0	15:43:19.831	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:43:19.833	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 2 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:43:19.834	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:43:19.836	Startup	cloud network mode is off
+CS	0	15:43:19.836	Startup	initialization finished
+CS	0	15:43:20.035	Tester	expert file added: Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5. 44998 bytes loaded
+CS	0	15:43:20.037	Tester	file added: Files\TRZ_PAPER\state.csv. 152 bytes loaded
+CS	0	15:43:20.038	Tester	file added: Files\TRZ_PAPER\acted.csv. 39429 bytes loaded
+CS	0	15:43:20.041	Tester	2679 Mb available, 32 blocks set for ticks generating
+CS	0	15:43:20.041	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	15:43:20.041	Tester	successfully initialized
+CS	0	15:43:20.041	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	15:43:20.048	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:43:20.049	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:43:20.063	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+CS	0	15:43:20.063	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	15:43:20.071	Ticks	EURUSD: ticks synchronization started
+CS	0	15:43:20.071	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	15:43:20.071	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	15:43:20.101	History	EURUSD,H1: history cache allocated for 6663 bars and contains 6543 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+CS	0	15:43:20.101	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:43:20.123	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	15:43:20.124	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00 started with inputs:
+CS	0	15:43:20.124	Tester	  InpRiskPerTrade=5
+CS	0	15:43:20.124	Tester	  InpMaxOpen=4
+CS	0	15:43:20.124	Tester	  InpMaxOpenRisk=150
+CS	0	15:43:20.124	Tester	  InpDailyBuffer=40.0
+CS	0	15:43:20.124	Tester	  InpFloorBuffer=50.0
+CS	0	15:43:20.124	Tester	  InpKillBuffer=20.0
+CS	0	15:43:20.124	Tester	  InpKeepAliveDays=45
+CS	0	15:43:20.124	Tester	  InpStartBalance=5000.0
+CS	0	15:43:20.124	Tester	  InpEnableWiringTest=true
+CS	0	15:43:20.124	Tester	  InpEnableTestPressure=true
+CS	0	15:43:20.124	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	15:43:20.124	Tester	  InpMaxQuoteAgeSec=300
+CS	0	15:43:20.124	Tester	  InpMaxSignalLateMin=60
+CS	0	15:43:20.132	Symbols	GBPUSD: symbol to be synchronized
+CS	0	15:43:20.133	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:43:20.133	Symbols	USDJPY: symbol to be synchronized
+CS	0	15:43:20.133	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:43:20.236	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	15:43:20.279	History	EURUSD,Daily: history cache allocated for 279 bars and contains 274 bars from 2023.01.02 00:00 to 2024.01.19 00:00
+CS	0	15:43:20.297	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	15:43:20.423	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.121
+CS	0	15:43:20.423	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:43:20.426	Ticks	GBPUSD: ticks synchronization started
+CS	0	15:43:21.478	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.062
+CS	0	15:43:21.478	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:43:21.515	History	GBPUSD,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+CS	0	15:43:21.515	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:43:21.639	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.121
+CS	0	15:43:21.639	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:43:21.641	Ticks	USDJPY: ticks synchronization started
+CS	0	15:43:22.673	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.032
+CS	0	15:43:22.673	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:43:22.712	History	USDJPY,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+CS	0	15:43:22.729	History	USDJPY,H1: 1 bar from 2024.01.22 00:00 added
+CS	0	15:43:22.729	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	15:43:22.820	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:43:22.943	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:43:41.258	Tester	final balance 5000.00 USD
+CS	0	15:43:41.264	Tester	EURUSD,H1: 1232656 ticks, 120 bars generated. Environment synchronized in 0:00:00.036. Test passed in 0:00:21.221 (including ticks preprocessing 0:00:00.266).
+CS	0	15:43:41.264	Tester	3871258 total ticks for all symbols
+CS	0	15:43:41.264	Tester	EURUSD: generate 1232656 ticks in 0:00:00.094, passed to tester 1232656 ticks
+CS	0	15:43:41.264	Tester	GBPUSD: generate 1114734 ticks in 0:00:00.078, passed to tester 1114734 ticks
+CS	0	15:43:41.264	Tester	USDJPY: generate 1523869 ticks in 0:00:00.094, passed to tester 1523868 ticks
+CS	0	15:43:41.264	Tester	416 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+CS	0	15:43:41.264	Tester	test Experts\TRZ_TEST_A\TRZ_PaperShell_TESTA_RESUME.ex5 on EURUSD,H1 thread finished
+CS	0	15:43:41.306	127.0.0.1	tester forced to close
+CS	0	15:43:41.307	127.0.0.1	prepare for shutdown
+CS	0	15:43:41.307	127.0.0.1	stop immediately
+CS	0	15:43:41.307	127.0.0.1	shutdown finished
+CS	0	15:43:41.630	Server	MetaTester 5 stopped
+CS	0	15:50:15.822	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	15:50:15.824	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 2 / 13 Gb memory, 186 / 474 Gb disk, UAC, GMT+0
+CS	0	15:50:15.826	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	15:50:15.829	Startup	cloud network mode is off
+CS	0	15:50:15.829	Startup	initialization finished
+CS	0	15:50:16.012	Tester	expert file added: Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5. 51404 bytes loaded
+CS	0	15:50:16.015	Tester	2378 Mb available, 29 blocks set for ticks generating
+CS	0	15:50:16.015	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	15:50:16.015	Tester	successfully initialized
+CS	0	15:50:16.015	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	15:50:16.021	Symbols	EURUSD: symbol to be synchronized
+CS	0	15:50:16.022	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:50:16.037	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	15:50:16.037	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	15:50:16.045	Ticks	EURUSD: ticks synchronization started
+CS	0	15:50:16.045	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	15:50:16.045	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	15:50:16.071	History	EURUSD,H1: history cache allocated for 9344 bars and contains 6207 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:50:16.071	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:50:16.100	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	15:50:16.100	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5 from 2024.01.01 00:00 to 2024.06.30 00:00 started with inputs:
+CS	0	15:50:16.100	Tester	  InpRiskPerTrade=37.5
+CS	0	15:50:16.100	Tester	  InpMaxOpen=4
+CS	0	15:50:16.100	Tester	  InpMaxOpenRisk=150
+CS	0	15:50:16.100	Tester	  InpDailyBuffer=40.0
+CS	0	15:50:16.100	Tester	  InpFloorBuffer=50.0
+CS	0	15:50:16.100	Tester	  InpKillBuffer=20.0
+CS	0	15:50:16.100	Tester	  InpKeepAliveDays=45
+CS	0	15:50:16.100	Tester	  InpStartBalance=5000.0
+CS	0	15:50:16.100	Tester	  InpEnableWiringTest=true
+CS	0	15:50:16.100	Tester	  InpEnableTestPressure=true
+CS	0	15:50:16.100	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	15:50:16.100	Tester	  InpMaxQuoteAgeSec=300
+CS	0	15:50:16.100	Tester	  InpMaxSignalLateMin=60
+CS	0	15:50:16.100	Tester	  InpMaxPendingHours=6
+CS	0	15:50:16.100	Tester	  InpMinRisk=10.0
+CS	0	15:50:16.110	Symbols	GBPUSD: symbol to be synchronized
+CS	0	15:50:16.110	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:50:16.110	Symbols	USDJPY: symbol to be synchronized
+CS	0	15:50:16.111	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	15:50:17.286	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	15:50:17.323	History	EURUSD,Daily: history cache allocated for 391 bars and contains 260 bars from 2023.01.02 00:00 to 2023.12.29 00:00
+CS	0	15:50:17.324	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	15:50:17.461	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.126
+CS	0	15:50:17.461	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:50:17.463	Ticks	GBPUSD: ticks synchronization started
+CS	0	15:50:18.504	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.031
+CS	0	15:50:18.504	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:50:18.527	History	GBPUSD,H1: history cache allocated for 9345 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:50:18.527	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	15:50:18.664	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.133
+CS	0	15:50:18.665	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	15:50:18.667	Ticks	USDJPY: ticks synchronization started
+CS	0	15:50:19.712	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.047
+CS	0	15:50:19.712	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	15:50:19.737	History	USDJPY,H1: history cache allocated for 9345 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	15:50:19.737	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	15:50:20.792	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:50:21.978	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	15:50:28.947	TRZ_PaperShell_TESTA13 (EURUSD,H1)	2024.01.04 12:00:00   Alert: TRZ FROZEN: balance 4650.50 leaves $0.50 above floor+buffer (< $10.00 min risk). Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept).
+CS	0	15:53:51.224	TRZ_PaperShell_TESTA13 (EURUSD,H1)	2024.02.19 05:00:00   Alert: TRZ FROZEN: balance 4650.24 leaves $0.24 above floor+buffer (< $10.00 min risk). Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept).
+CS	0	16:02:57.895	TRZ_PaperShell_TESTA13 (EURUSD,H1)	2024.04.04 05:00:00   Alert: TRZ FROZEN: balance 4650.05 leaves $0.05 above floor+buffer (< $10.00 min risk). Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept).
+CS	0	16:10:07.469	TRZ_PaperShell_TESTA13 (EURUSD,H1)	2024.05.20 05:00:01   Alert: TRZ FROZEN: balance 4649.88 leaves $-0.12 above floor+buffer (< $10.00 min risk). Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept).
+CS	0	16:18:19.014	Tester	final balance 5000.00 USD
+CS	0	16:18:19.039	Tester	1149 Mb memory used including 3 Mb of history data, 832 Mb of tick data
+CS	0	16:18:19.041	Tester	test Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5 on EURUSD,H1 thread finished
+CS	0	16:18:20.757	127.0.0.1	tester forced to close
+CS	0	16:18:20.758	127.0.0.1	prepare for shutdown
+CS	0	16:18:20.758	127.0.0.1	stop immediately
+CS	0	16:18:20.758	127.0.0.1	shutdown finished
+CS	0	16:18:21.003	Server	MetaTester 5 stopped
+CS	0	16:18:58.529	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	16:18:58.531	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 182 / 474 Gb disk, UAC, GMT+0
+CS	0	16:18:58.533	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	16:18:58.536	Startup	cloud network mode is off
+CS	0	16:18:58.536	Startup	initialization finished
+CS	0	16:18:59.014	Tester	expert file added: Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5. 51404 bytes loaded
+CS	0	16:18:59.018	Tester	1694 Mb available, 20 blocks set for ticks generating
+CS	0	16:18:59.018	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	16:18:59.018	Tester	successfully initialized
+CS	0	16:18:59.019	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	16:18:59.026	Symbols	EURUSD: symbol to be synchronized
+CS	0	16:18:59.026	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:18:59.627	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	16:18:59.627	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	16:18:59.639	Ticks	EURUSD: ticks synchronization started
+CS	0	16:18:59.640	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	16:18:59.640	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	16:18:59.676	History	EURUSD,H1: history cache allocated for 9344 bars and contains 6207 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	16:18:59.676	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	16:18:59.710	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	16:18:59.710	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5 from 2024.01.01 00:00 to 2024.06.30 00:00 started with inputs:
+CS	0	16:18:59.711	Tester	  InpRiskPerTrade=37.5
+CS	0	16:18:59.711	Tester	  InpMaxOpen=4
+CS	0	16:18:59.711	Tester	  InpMaxOpenRisk=150
+CS	0	16:18:59.711	Tester	  InpDailyBuffer=40.0
+CS	0	16:18:59.711	Tester	  InpFloorBuffer=50.0
+CS	0	16:18:59.711	Tester	  InpKillBuffer=20.0
+CS	0	16:18:59.711	Tester	  InpKeepAliveDays=45
+CS	0	16:18:59.711	Tester	  InpStartBalance=5000.0
+CS	0	16:18:59.711	Tester	  InpEnableWiringTest=true
+CS	0	16:18:59.711	Tester	  InpEnableTestPressure=false
+CS	0	16:18:59.711	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	16:18:59.711	Tester	  InpMaxQuoteAgeSec=300
+CS	0	16:18:59.711	Tester	  InpMaxSignalLateMin=60
+CS	0	16:18:59.711	Tester	  InpMaxPendingHours=6
+CS	0	16:18:59.711	Tester	  InpMinRisk=10.0
+CS	0	16:18:59.723	Symbols	GBPUSD: symbol to be synchronized
+CS	0	16:18:59.723	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:18:59.723	Symbols	USDJPY: symbol to be synchronized
+CS	0	16:18:59.724	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:19:01.179	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	16:19:01.212	History	EURUSD,Daily: history cache allocated for 391 bars and contains 260 bars from 2023.01.02 00:00 to 2023.12.29 00:00
+CS	0	16:19:01.212	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	16:20:03.033	Tester	final balance 5000.00 USD
+CS	0	16:20:03.042	Tester	499 Mb memory used including 1.41 Mb of history data, 320 Mb of tick data
+CS	0	16:20:03.042	Tester	test Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5 on EURUSD,H1 thread finished
+CS	0	16:20:03.083	127.0.0.1	tester forced to close
+CS	0	16:20:03.083	127.0.0.1	prepare for shutdown
+CS	0	16:20:03.083	127.0.0.1	stop immediately
+CS	0	16:20:03.083	127.0.0.1	shutdown finished
+CS	0	16:20:03.400	Server	MetaTester 5 stopped
+CS	0	16:21:13.152	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	16:21:13.153	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 182 / 474 Gb disk, UAC, GMT+0
+CS	0	16:21:13.156	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	16:21:13.158	Startup	cloud network mode is off
+CS	0	16:21:13.158	Startup	initialization finished
+CS	0	16:21:13.240	Tester	expert file added: Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13_RESUME.ex5. 51048 bytes loaded
+CS	0	16:21:13.242	Tester	file added: Files\TRZ_PAPER\state.csv. 155 bytes loaded
+CS	0	16:21:13.243	Tester	file added: Files\TRZ_PAPER\acted.csv. 185 bytes loaded
+CS	0	16:21:13.246	Tester	1959 Mb available, 24 blocks set for ticks generating
+CS	0	16:21:13.246	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	16:21:13.246	Tester	successfully initialized
+CS	0	16:21:13.247	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	16:21:13.253	Symbols	EURUSD: symbol to be synchronized
+CS	0	16:21:13.253	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:21:13.266	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+CS	0	16:21:13.266	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	16:21:13.273	Ticks	EURUSD: ticks synchronization started
+CS	0	16:21:13.274	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	16:21:13.274	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	16:21:13.323	History	EURUSD,H1: history cache allocated for 12472 bars and contains 9300 bars from 2023.01.02 07:00 to 2024.06.28 23:00
+CS	0	16:21:13.323	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	16:21:13.332	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	16:21:13.332	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.07.01 00:00 to 2024.12.31 00:00 started with inputs:
+CS	0	16:21:13.332	Tester	  InpRiskPerTrade=37.5
+CS	0	16:21:13.332	Tester	  InpMaxOpen=4
+CS	0	16:21:13.332	Tester	  InpMaxOpenRisk=150
+CS	0	16:21:13.332	Tester	  InpDailyBuffer=40.0
+CS	0	16:21:13.332	Tester	  InpFloorBuffer=50.0
+CS	0	16:21:13.332	Tester	  InpKillBuffer=20.0
+CS	0	16:21:13.332	Tester	  InpKeepAliveDays=45
+CS	0	16:21:13.332	Tester	  InpStartBalance=5000.0
+CS	0	16:21:13.332	Tester	  InpEnableWiringTest=true
+CS	0	16:21:13.332	Tester	  InpEnableTestPressure=false
+CS	0	16:21:13.332	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	16:21:13.332	Tester	  InpMaxQuoteAgeSec=300
+CS	0	16:21:13.332	Tester	  InpMaxSignalLateMin=60
+CS	0	16:21:13.332	Tester	  InpMaxPendingHours=6
+CS	0	16:21:13.332	Tester	  InpMinRisk=10.0
+CS	0	16:21:13.343	Symbols	GBPUSD: symbol to be synchronized
+CS	0	16:21:13.344	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:21:13.344	Symbols	USDJPY: symbol to be synchronized
+CS	0	16:21:13.344	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:21:14.097	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	16:21:14.131	History	EURUSD,Daily: history cache allocated for 521 bars and contains 389 bars from 2023.01.02 00:00 to 2024.06.28 00:00
+CS	0	16:21:14.135	History	EURUSD,Daily: 1 bar from 2024.07.01 00:00 added
+CS	0	16:21:14.135	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	16:21:42.375	Tester	final balance 5000.00 USD
+CS	0	16:21:42.392	Tester	EURUSD,H1: 6556900 ticks, 3120 bars generated. Environment synchronized in 0:00:00.072. Test passed in 0:00:30.381 (including ticks preprocessing 0:00:00.750).
+CS	0	16:21:42.392	Tester	321 Mb memory used including 1.41 Mb of history data, 192 Mb of tick data
+CS	0	16:21:42.392	Tester	test Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13_RESUME.ex5 on EURUSD,H1 thread finished
+CS	0	16:21:42.467	127.0.0.1	tester forced to close
+CS	0	16:21:42.468	127.0.0.1	prepare for shutdown
+CS	0	16:21:42.468	127.0.0.1	stop immediately
+CS	0	16:21:42.468	127.0.0.1	shutdown finished
+CS	0	16:21:42.725	Server	MetaTester 5 stopped
+CS	0	16:22:14.710	Startup	MetaTester 5 build 6410, 12 Dec 2026
+CS	0	16:22:14.712	Startup	Windows 11 build 26300, 8 x AMD Ryzen 5 7520U with Radeon, AVX2, 1 / 13 Gb memory, 182 / 474 Gb disk, UAC, GMT+0
+CS	0	16:22:14.714	Server	MetaTester 5 started on 127.0.0.1:3001
+CS	0	16:22:14.718	Startup	cloud network mode is off
+CS	0	16:22:14.718	Startup	initialization finished
+CS	0	16:22:14.887	Tester	expert file added: Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5. 51404 bytes loaded
+CS	0	16:22:14.891	Tester	1777 Mb available, 21 blocks set for ticks generating
+CS	0	16:22:14.891	Tester	initial deposit 5000.00 USD, leverage 1:100
+CS	0	16:22:14.891	Tester	successfully initialized
+CS	0	16:22:14.891	Tester	AMD Ryzen 5 7520U with Radeon, 14069 MB
+CS	0	16:22:14.899	Symbols	EURUSD: symbol to be synchronized
+CS	0	16:22:14.900	Symbols	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:22:14.920	History	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+CS	0	16:22:14.920	History	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CS	0	16:22:14.930	Ticks	EURUSD: ticks synchronization started
+CS	0	16:22:14.930	Ticks	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CS	0	16:22:14.930	Ticks	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+CS	0	16:22:14.959	History	EURUSD,H1: history cache allocated for 6567 bars and contains 6207 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	16:22:14.959	History	EURUSD,H1: history begins from 2023.01.02 07:00
+CS	0	16:22:14.991	Tester	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+CS	0	16:22:14.991	Tester	EURUSD,H1: testing of Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5 from 2024.01.01 00:00 to 2024.01.20 00:00 started with inputs:
+CS	0	16:22:14.991	Tester	  InpRiskPerTrade=5
+CS	0	16:22:14.991	Tester	  InpMaxOpen=4
+CS	0	16:22:14.991	Tester	  InpMaxOpenRisk=150
+CS	0	16:22:14.991	Tester	  InpDailyBuffer=40.0
+CS	0	16:22:14.991	Tester	  InpFloorBuffer=50.0
+CS	0	16:22:14.991	Tester	  InpKillBuffer=20.0
+CS	0	16:22:14.991	Tester	  InpKeepAliveDays=45
+CS	0	16:22:14.991	Tester	  InpStartBalance=5000.0
+CS	0	16:22:14.991	Tester	  InpEnableWiringTest=true
+CS	0	16:22:14.991	Tester	  InpEnableTestPressure=true
+CS	0	16:22:14.991	Tester	  InpKeepAliveSymbol=EURUSD
+CS	0	16:22:14.991	Tester	  InpMaxQuoteAgeSec=300
+CS	0	16:22:14.991	Tester	  InpMaxSignalLateMin=60
+CS	0	16:22:14.991	Tester	  InpMaxPendingHours=6
+CS	0	16:22:14.991	Tester	  InpMinRisk=10.0
+CS	0	16:22:15.000	Symbols	GBPUSD: symbol to be synchronized
+CS	0	16:22:15.000	Symbols	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:22:15.000	Symbols	USDJPY: symbol to be synchronized
+CS	0	16:22:15.001	Symbols	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+CS	0	16:22:15.303	Ticks	EURUSD : real ticks begin from 2023.01.02 00:00:00
+CS	0	16:22:15.326	History	EURUSD,Daily: history cache allocated for 275 bars and contains 260 bars from 2023.01.02 00:00 to 2023.12.29 00:00
+CS	0	16:22:15.326	History	EURUSD,Daily: history begins from 2023.01.02 00:00
+CS	0	16:22:15.859	History	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.384
+CS	0	16:22:15.859	History	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	16:22:15.861	Ticks	GBPUSD: ticks synchronization started
+CS	0	16:22:20.243	Ticks	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:04.375
+CS	0	16:22:20.243	Ticks	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	16:22:20.290	History	GBPUSD,H1: history cache allocated for 6568 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	16:22:20.290	History	GBPUSD,H1: history begins from 2023.01.02 07:00
+CS	0	16:22:20.496	History	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.161
+CS	0	16:22:20.496	History	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+CS	0	16:22:20.498	Ticks	USDJPY: ticks synchronization started
+CS	0	16:22:23.943	Ticks	USDJPY: load 34 bytes of tick data to synchronize in 0:00:03.453
+CS	0	16:22:23.943	Ticks	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+CS	0	16:22:23.971	History	USDJPY,H1: history cache allocated for 6568 bars and contains 6208 bars from 2023.01.02 07:00 to 2023.12.29 23:00
+CS	0	16:22:23.971	History	USDJPY,H1: history begins from 2023.01.02 07:00
+CS	0	16:22:24.215	Ticks	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+CS	0	16:22:24.516	Ticks	USDJPY : real ticks begin from 2024.01.02 00:00:00
+CS	0	16:23:24.745	Tester	final balance 5000.00 USD
+CS	0	16:23:24.771	Tester	EURUSD,H1: 3625832 ticks, 336 bars generated. Environment synchronized in 0:00:00.056. Test passed in 0:01:09.877 (including ticks preprocessing 0:00:00.843).
+CS	0	16:23:24.771	Tester	EURUSD: generate 3625832 ticks in 0:00:00.297, passed to tester 3625832 ticks
+CS	0	16:23:24.771	Tester	GBPUSD: generate 3141965 ticks in 0:00:00.234, passed to tester 3141965 ticks
+CS	0	16:23:24.771	Tester	USDJPY: generate 3906488 ticks in 0:00:00.312, passed to tester 3906488 ticks
+CS	0	16:23:24.771	Tester	541 Mb memory used including 1.88 Mb of history data, 256 Mb of tick data
+CS	0	16:23:24.771	Tester	test Experts\TRZ_TEST_A13\TRZ_PaperShell_TESTA13.ex5 on EURUSD,H1 thread finished
+CS	0	16:23:24.891	127.0.0.1	tester forced to close
+CS	0	16:23:24.892	127.0.0.1	prepare for shutdown
+CS	0	16:23:24.892	127.0.0.1	stop immediately
+CS	0	16:23:24.892	127.0.0.1	shutdown finished
+CS	0	16:23:25.199	Server	MetaTester 5 stopped

@@ -1,0 +1,142 @@
+D13R SUMMARY (laptop, 2026-12-15). Counts from out/<run>/paper_log.csv and acted.csv. Paper/tester only.
+
+=== R5A ===
+rows 441 (excl. header) | first 2024.01.22 00:00:00 | last 2024.01.26 23:00:00 | malformed(<13 fields) 0
+balance start 4655.00 end 4654.66 | equity end 4654.66 | day_start end 4654.66
+acted ids: total lines 348, unique 348, duplicates 0, seed 0, new 348, seed ids missing 0
+       2 CLOSE | TEST_pressure | time exit
+       1 FROZEN | - | balance 4654.66 leaves $4.66 above floor+buffer (< $10.00 min risk)
+       1 INIT | - | balance=...
+       2 OPEN | TEST_pressure | stop=<varies> target=<varies>
+      77 PEND | TEST_pressure | rollover window
+       9 PEND | TEST_pressure | week-open block
+       3 PEND | TEST_pressure | Friday cutoff
+     327 SKIP | TEST_pressure | floor guard
+      11 SKIP | TEST_pressure | price already beyond stop
+       8 SKIP | TEST_pressure | symbol already open
+FROZEN/UNFROZEN/HALT/WARN/kill rows: 1
+  2024.01.22 10:00:00,2024.01.22 10:00:00,FROZEN,,,0,0.00,0.000000,0.00,4654.66,4654.66,4655.00,balance 4654.66 leaves $4.66 above floor+buffer (< $10.00 min risk)
+
+=== R5B ===
+rows 537 (excl. header) | first 2024.01.22 00:00:00 | last 2024.01.26 23:00:00 | malformed(<13 fields) 0
+balance start 4787.16 end 4743.44 | equity end 4743.44 | day_start end 4765.70
+acted ids: total lines 352, unique 352, duplicates 0, seed 0, new 352, seed ids missing 0
+      78 CLOSE | TEST_pressure | time exit
+      35 CLOSE | TEST_pressure | stop
+       1 INIT | - | balance=...
+     112 OPEN | TEST_pressure | stop=<varies> target=<varies>
+      62 PEND | TEST_pressure | rollover window
+       9 PEND | TEST_pressure | week-open block
+     232 SKIP | TEST_pressure | symbol already open
+       8 SKIP | TEST_pressure | price already beyond stop
+FROZEN/UNFROZEN/HALT/WARN/kill rows: 0
+
+=== R5C ===
+rows 439 (excl. header) | first 2024.01.22 00:00:00 | last 2024.01.26 23:00:00 | malformed(<13 fields) 0
+balance start 0.00 end 0.00 | equity end 0.00 | day_start end 0.00
+acted ids: total lines 1346, unique 1346, duplicates 0, seed 998, new 348, seed ids missing 0
+       1 FROZEN | - | balance 0.00 leaves $-4650.00 above floor+buffer (< $10.00 min risk)
+       1 INIT | - | balance=...
+      77 PEND | TEST_pressure | rollover window
+       9 PEND | TEST_pressure | week-open block
+       3 PEND | TEST_pressure | Friday cutoff
+     337 SKIP | TEST_pressure | floor guard
+      11 SKIP | TEST_pressure | price already beyond stop
+FROZEN/UNFROZEN/HALT/WARN/kill rows: 1
+  2024.01.22 04:00:00,2024.01.22 04:00:00,FROZEN,,,0,0.00,0.000000,0.00,0.00,0.00,0.00,balance 0.00 leaves $-4650.00 above floor+buffer (< $10.00 min risk)
+
+=== R5E1 ===
+rows 108 (excl. header) | first 2024.01.22 00:00:00 | last 2024.01.22 23:00:00 | malformed(<13 fields) 0
+balance start 4787.16 end 4765.22 | equity end 4765.22 | day_start end 4787.16
+acted ids: total lines 1064, unique 1064, duplicates 0, seed 998, new 66, seed ids missing 0
+      14 CLOSE | TEST_pressure | time exit
+       5 CLOSE | TEST_pressure | stop
+       1 INIT | - | balance=...
+      19 OPEN | TEST_pressure | stop=<varies> target=<varies>
+      13 PEND | TEST_pressure | rollover window
+       9 PEND | TEST_pressure | week-open block
+      44 SKIP | TEST_pressure | symbol already open
+       3 SKIP | TEST_pressure | price already beyond stop
+FROZEN/UNFROZEN/HALT/WARN/kill rows: 0
+
+=== R5E2 ===
+rows 421 (excl. header) | first 2024.01.23 00:00:00 | last 2024.01.26 23:00:00 | malformed(<13 fields) 0
+balance start 4765.22 end 4742.42 | equity end 4742.42 | day_start end 4764.69
+acted ids: total lines 1342, unique 1342, duplicates 0, seed 1064, new 278, seed ids missing 0
+      63 CLOSE | TEST_pressure | time exit
+      30 CLOSE | TEST_pressure | stop
+       1 INIT | - | balance=...
+      93 OPEN | TEST_pressure | stop=<varies> target=<varies>
+      49 PEND | TEST_pressure | rollover window
+     180 SKIP | TEST_pressure | symbol already open
+       5 SKIP | TEST_pressure | price already beyond stop
+FROZEN/UNFROZEN/HALT/WARN/kill rows: 0
+
+=== R2_PARTIAL_ABORTED ===
+rows 10722 (excl. header) | first 2024.07.01 00:00:00 | last 2024.12.13 22:00:00 | malformed(<13 fields) 0
+balance start 4649.88 end 4648.82 | equity end 4648.82 | day_start end 4648.82
+acted ids: total lines 17895, unique 17895, duplicates 0, seed 9272, new 8623, seed ids missing 0
+       4 CLOSE | keepalive | keepalive done
+       1 FROZEN | - | balance 4649.88 leaves $-0.12 above floor+buffer (< $10.00 min risk)
+       1 FROZEN | - | balance 4649.65 leaves $-0.35 above floor+buffer (< $10.00 min risk)
+       1 FROZEN | - | balance 4649.35 leaves $-0.65 above floor+buffer (< $10.00 min risk)
+       1 FROZEN | - | balance 4649.06 leaves $-0.94 above floor+buffer (< $10.00 min risk)
+       1 FROZEN | - | balance 4648.82 leaves $-1.18 above floor+buffer (< $10.00 min risk)
+       1 INIT | - | balance=...
+       4 OPEN | keepalive | stop=<varies> target=<varies>
+    1794 PEND | TEST_pressure | rollover window
+     216 PEND | TEST_pressure | week-open block
+      72 PEND | TEST_pressure | Friday cutoff
+       2 PEND | wiring_test | rollover window
+    8038 SKIP | TEST_pressure | floor guard
+     307 SKIP | TEST_pressure | pending expired
+     268 SKIP | TEST_pressure | price already beyond stop
+       9 SKIP | TEST_pressure | symbol already open
+       2 SKIP | wiring_test | floor guard
+FROZEN/UNFROZEN/HALT/WARN/kill rows: 5
+  2024.07.01 04:00:00,2024.07.01 04:00:00,FROZEN,,,0,0.00,0.000000,0.00,4649.88,4649.88,4649.88,balance 4649.88 leaves $-0.12 above floor+buffer (< $10.00 min risk)
+  2024.07.04 05:00:00,2024.07.04 05:00:00,FROZEN,,,0,0.00,0.000000,0.00,4649.65,4649.65,4649.88,balance 4649.65 leaves $-0.35 above floor+buffer (< $10.00 min risk)
+  2024.08.19 05:00:00,2024.08.19 05:00:00,FROZEN,,,0,0.00,0.000000,0.00,4649.35,4649.35,4649.65,balance 4649.35 leaves $-0.65 above floor+buffer (< $10.00 min risk)
+  2024.10.03 05:00:00,2024.10.03 05:00:00,FROZEN,,,0,0.00,0.000000,0.00,4649.06,4649.06,4649.35,balance 4649.06 leaves $-0.94 above floor+buffer (< $10.00 min risk)
+  2024.11.18 05:00:00,2024.11.18 05:00:00,FROZEN,,,0,0.00,0.000000,0.00,4648.82,4648.82,4649.06,balance 4648.82 leaves $-1.18 above floor+buffer (< $10.00 min risk)
+
+=== R5B restored EURUSD position: first EURUSD CLOSE ===
+2024.01.22 00:00:30,2024.01.22 00:00:30,CLOSE,EURUSD,TEST_pressure,1,0.02,1.089650,1.02,4788.18,4788.18,4787.16,time exit
+
+=== R5E1 PEND rows after 2024.01.22 19:00 ===
+2024.01.22 21:00:00,2024.01.22 21:00:00,PEND,GBPUSD,TEST_pressure,1,0.00,1.271320,0.00,4767.46,4766.58,4787.16,rollover window
+2024.01.22 21:00:00,2024.01.22 21:00:00,PEND,USDJPY,TEST_pressure,1,0.00,148.100000,0.00,4767.46,4766.58,4787.16,rollover window
+2024.01.22 22:00:00,2024.01.22 22:00:00,PEND,EURUSD,TEST_pressure,-1,0.00,1.088450,0.00,4765.22,4765.22,4787.16,rollover window
+2024.01.22 22:00:00,2024.01.22 22:00:00,PEND,GBPUSD,TEST_pressure,-1,0.00,1.270450,0.00,4765.22,4765.22,4787.16,rollover window
+2024.01.22 22:00:01,2024.01.22 22:00:01,PEND,USDJPY,TEST_pressure,-1,0.00,148.025000,0.00,4765.22,4765.22,4787.16,rollover window
+2024.01.22 23:00:00,2024.01.22 23:00:00,PEND,EURUSD,TEST_pressure,1,0.00,1.088520,0.00,4765.22,4765.22,4787.16,rollover window
+2024.01.22 23:00:00,2024.01.22 23:00:00,PEND,GBPUSD,TEST_pressure,1,0.00,1.270970,0.00,4765.22,4765.22,4787.16,rollover window
+2024.01.22 23:00:00,2024.01.22 23:00:00,PEND,USDJPY,TEST_pressure,1,0.00,148.061000,0.00,4765.22,4765.22,4787.16,rollover window
+
+=== R5E2 first 15 rows ===
+2024.01.23 00:00:00,2024.01.23 00:00:00,INIT,,,0,0.00,0.000000,0.00,4765.22,4765.22,4787.16,balance=4765.22 modules=2
+2024.01.23 00:00:00,2024.01.23 00:00:00,PEND,EURUSD,TEST_pressure,-1,0.00,1.088130,0.00,4765.22,4765.22,4765.22,rollover window
+2024.01.23 00:00:00,2024.01.23 00:00:00,PEND,GBPUSD,TEST_pressure,-1,0.00,1.270270,0.00,4765.22,4765.22,4765.22,rollover window
+2024.01.23 00:00:00,2024.01.23 00:00:00,PEND,USDJPY,TEST_pressure,-1,0.00,148.096000,0.00,4765.22,4765.22,4765.22,rollover window
+2024.01.23 01:00:00,2024.01.23 01:00:00,OPEN,USDJPY,TEST_pressure,-1,0.02,147.972000,0.00,4765.22,4765.05,4765.22,stop=148.299000 target=0.000000
+2024.01.23 01:00:00,2024.01.23 01:00:00,OPEN,GBPUSD,TEST_pressure,-1,0.03,1.271010,0.00,4765.22,4764.21,4765.22,stop=1.272300 target=0.000000
+2024.01.23 01:00:00,2024.01.23 01:00:00,OPEN,EURUSD,TEST_pressure,-1,0.02,1.088130,0.00,4765.22,4764.09,4765.22,stop=1.090160 target=0.000000
+2024.01.23 01:00:00,2024.01.23 01:00:00,SKIP,EURUSD,TEST_pressure,1,0.00,1.088220,0.00,4765.22,4764.57,4765.22,symbol already open
+2024.01.23 01:00:00,2024.01.23 01:00:00,SKIP,GBPUSD,TEST_pressure,1,0.00,1.271160,0.00,4765.22,4764.57,4765.22,symbol already open
+2024.01.23 01:00:00,2024.01.23 01:00:00,SKIP,USDJPY,TEST_pressure,1,0.00,147.988000,0.00,4765.22,4764.57,4765.22,symbol already open
+2024.01.23 02:00:00,2024.01.23 02:00:00,SKIP,EURUSD,TEST_pressure,-1,0.00,1.087700,0.00,4765.22,4764.57,4765.22,symbol already open
+2024.01.23 02:00:00,2024.01.23 02:00:00,SKIP,USDJPY,TEST_pressure,-1,0.00,148.140000,0.00,4765.22,4764.57,4765.22,symbol already open
+2024.01.23 02:00:00,2024.01.23 02:00:00,SKIP,GBPUSD,TEST_pressure,-1,0.00,1.270540,0.00,4765.22,4764.65,4765.22,symbol already open
+2024.01.23 03:00:00,2024.01.23 03:00:00,SKIP,EURUSD,TEST_pressure,1,0.00,1.088350,0.00,4765.22,4761.53,4765.22,symbol already open
+2024.01.23 03:00:00,2024.01.23 03:00:00,SKIP,GBPUSD,TEST_pressure,1,0.00,1.271470,0.00,4765.22,4761.51,4765.22,symbol already open
+
+=== acted ids with bar time 2024.01.22 19:00 to 2024.01.23 01:00 ===
+R5E1: EURUSD|2024.01.22 19:00; GBPUSD|2024.01.22 19:00; USDJPY|2024.01.22 19:00; EURUSD|2024.01.22 20:00
+R5E2: EURUSD|2024.01.22 19:00; GBPUSD|2024.01.22 19:00; USDJPY|2024.01.22 19:00; EURUSD|2024.01.22 20:00; USDJPY|2024.01.22 23:00; GBPUSD|2024.01.22 23:00; EURUSD|2024.01.22 23:00; EURUSD|2024.01.23 00:00; GBPUSD|2024.01.23 00:00; USDJPY|2024.01.23 00:00; EURUSD|2024.01.23 01:00; USDJPY|2024.01.23 01:00; GBPUSD|2024.01.23 01:00
+R5C: USDJPY|2024.01.22 23:00; GBPUSD|2024.01.22 23:00; EURUSD|2024.01.22 23:00; USDJPY|2024.01.22 22:00; GBPUSD|2024.01.22 22:00; EURUSD|2024.01.22 22:00; USDJPY|2024.01.22 21:00; GBPUSD|2024.01.22 21:00; EURUSD|2024.01.22 21:00; USDJPY|2024.01.22 20:00; GBPUSD|2024.01.22 20:00; EURUSD|2024.01.22 20:00; USDJPY|2024.01.22 19:00; GBPUSD|2024.01.22 19:00; EURUSD|2024.01.22 19:00; EURUSD|2024.01.23 00:00; GBPUSD|2024.01.23 00:00; USDJPY|2024.01.23 00:00; EURUSD|2024.01.23 01:00; USDJPY|2024.01.23 01:00; GBPUSD|2024.01.23 01:00
+R5A: USDJPY|2024.01.22 23:00; GBPUSD|2024.01.22 23:00; EURUSD|2024.01.22 23:00; USDJPY|2024.01.22 22:00; GBPUSD|2024.01.22 22:00; EURUSD|2024.01.22 22:00; USDJPY|2024.01.22 21:00; GBPUSD|2024.01.22 21:00; EURUSD|2024.01.22 21:00; USDJPY|2024.01.22 20:00; GBPUSD|2024.01.22 20:00; EURUSD|2024.01.22 20:00; USDJPY|2024.01.22 19:00; GBPUSD|2024.01.22 19:00; EURUSD|2024.01.22 19:00; EURUSD|2024.01.23 00:00; GBPUSD|2024.01.23 00:00; USDJPY|2024.01.23 00:00; EURUSD|2024.01.23 01:00; USDJPY|2024.01.23 01:00; GBPUSD|2024.01.23 01:00
+
+=== FINDINGS ===
+1. R5E1 -> R5E2 (v0.13 test build): 8 pending signals LOST on restart, not re-entered: bar 20:00 GBPUSD,USDJPY; bar 21:00 EURUSD,GBPUSD,USDJPY; bar 22:00 EURUSD,GBPUSD,USDJPY (2024.01.22). None is in R5E2 acted.csv; the 3 PEND rows at 2024.01.23 00:00 are the new 23:00 bar.
+2. R2 partial: 8624 SKIP rows but 8623 new acted ids. Missing id: TEST_pressure|USDJPY|2024.12.13 13:00 (SKIP floor guard logged 14:00:00). MarkActed() returns silently if acted.csv cannot be opened; a failed open is consistent with this but not proven.
+3. R5A, R5B, R5E1, R5E2: OPEN + SKIP rows equal new acted ids exactly (R5C too: 348).

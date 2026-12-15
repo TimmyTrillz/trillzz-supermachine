@@ -1,0 +1,396 @@
+﻿EN	0	01:41:23.602	Tester	Local network farm switched off
+MS	0	01:41:23.602	Tester	Cloud servers switched off
+LD	3	01:41:23.973	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+RH	3	01:41:23.975	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+DL	3	01:41:24.893	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+IP	3	01:41:24.894	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+DF	0	01:41:26.385	Tester	"TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5" X64
+JF	3	01:41:26.385	Tester	custom group settings applied from file 'MQL5\Profiles\Tester\Groups\MetaQuotes-Demo_demo.txt'
+HS	0	01:41:27.092	Tester	EURUSD: history data begins from 2006.08.25 00:00
+RP	0	01:41:29.054	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+MI	0	01:41:29.054	Tester	EURUSD: preliminary downloading of history ticks completed
+PE	0	01:41:29.054	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+QN	0	01:41:29.055	Tester	EURUSD: history data begins from 2006.08.25 00:00
+CD	0	01:41:29.055	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+PE	0	01:41:29.055	Tester	EURUSD: preliminary downloading of history ticks completed
+IQ	0	01:41:29.055	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+EK	0	01:41:29.073	Core 2	agent process started on 127.0.0.1:3001
+LL	0	01:41:29.073	Core 2	connecting to 127.0.0.1:3001
+QI	0	01:41:29.594	Core 2	connected
+JF	0	01:41:29.609	Tester	EURUSD,H1 (MetaQuotes-Demo): testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00
+JG	0	01:41:29.639	Core 2	common synchronization completed
+NQ	0	01:41:30.110	Core 2	EURUSD: ticks synchronized already [43 bytes]
+JI	0	01:41:33.888	Core 2	GBPUSD: ticks synchronized already [43 bytes]
+FS	0	01:41:37.178	Core 2	USDJPY: ticks synchronized already [43 bytes]
+DI	0	01:41:43.282	Core 2	MetaTester 5 started on 127.0.0.1:3001
+OD	0	01:41:43.282	Core 2	cloud network mode is off
+RG	0	01:41:43.282	Core 2	initialization finished
+FM	0	01:41:43.282	Core 2	1478 bytes of tester parameters loaded
+EJ	0	01:41:43.282	Core 2	7876 bytes of input parameters loaded
+JL	0	01:41:43.282	Core 2	51163 bytes of symbols list loaded (13134 symbols)
+FG	0	01:41:43.282	Core 2	expert file added: Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5. 51824 bytes loaded
+FH	0	01:41:43.282	Core 2	2346 Mb available, 28 blocks set for ticks generating
+DR	0	01:41:43.282	Core 2	initial deposit 5000.00 USD, leverage 1:100
+MJ	0	01:41:43.282	Core 2	successfully initialized
+PP	0	01:41:43.282	Core 2	115 Kb of total initialization data received
+DH	0	01:41:43.282	Core 2	AMD Ryzen 5 7520U with Radeon, 14069 MB
+LL	0	01:41:43.282	Core 2	EURUSD: symbol to be synchronized
+CI	0	01:41:43.282	Core 2	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+LR	0	01:41:43.282	Core 2	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.001
+FM	0	01:41:43.282	Core 2	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+QK	0	01:41:43.282	Core 2	EURUSD: ticks synchronization started
+JL	0	01:41:43.282	Core 2	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+IS	0	01:41:43.282	Core 2	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+LF	0	01:41:43.282	Core 2	EURUSD,H1: history cache allocated for 6663 bars and contains 6543 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+RD	0	01:41:43.282	Core 2	EURUSD,H1: history begins from 2023.01.02 07:00
+RS	0	01:41:43.282	Core 2	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+NQ	0	01:41:43.282	Core 2	EURUSD,H1: testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00 started with inputs:
+QS	0	01:41:43.282	Core 2	  InpRiskPerTrade=5
+LE	0	01:41:43.282	Core 2	  InpMaxOpen=4
+OP	0	01:41:43.282	Core 2	  InpMaxOpenRisk=150
+QK	0	01:41:43.282	Core 2	  InpDailyBuffer=40.0
+QE	0	01:41:43.282	Core 2	  InpFloorBuffer=50.0
+FP	0	01:41:43.282	Core 2	  InpKillBuffer=20.0
+PK	0	01:41:43.282	Core 2	  InpKeepAliveDays=45
+EL	0	01:41:43.282	Core 2	  InpStartBalance=5000.0
+GQ	0	01:41:43.282	Core 2	  InpEnableWiringTest=true
+NJ	0	01:41:43.282	Core 2	  InpEnableTestPressure=true
+NR	0	01:41:43.282	Core 2	  InpKeepAliveSymbol=EURUSD
+QE	0	01:41:43.282	Core 2	  InpMaxQuoteAgeSec=300
+NL	0	01:41:43.282	Core 2	  InpMaxSignalLateMin=60
+HL	0	01:41:43.282	Core 2	  InpMaxPendingHours=6
+RG	0	01:41:43.282	Core 2	  InpMinRisk=10.0
+ER	0	01:41:43.282	Core 2	GBPUSD: symbol to be synchronized
+NF	0	01:41:43.282	Core 2	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+CL	0	01:41:43.282	Core 2	USDJPY: symbol to be synchronized
+LH	0	01:41:43.282	Core 2	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+GJ	0	01:41:43.282	Core 2	EURUSD : real ticks begin from 2023.01.02 00:00:00
+FS	0	01:41:43.282	Core 2	EURUSD,Daily: history cache allocated for 279 bars and contains 274 bars from 2023.01.02 00:00 to 2024.01.19 00:00
+MS	0	01:41:43.282	Core 2	EURUSD,Daily: history begins from 2023.01.02 00:00
+PI	0	01:41:43.282	Core 2	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.338
+OF	0	01:41:43.282	Core 2	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+JO	0	01:41:43.282	Core 2	GBPUSD: ticks synchronization started
+KH	0	01:41:43.282	Core 2	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:03.063
+OL	0	01:41:43.282	Core 2	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+KP	0	01:41:43.282	Core 2	GBPUSD,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+QP	0	01:41:43.282	Core 2	GBPUSD,H1: history begins from 2023.01.02 07:00
+IH	0	01:41:43.282	Core 2	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.298
+GF	0	01:41:43.282	Core 2	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+FN	0	01:41:43.282	Core 2	USDJPY: ticks synchronization started
+FI	0	01:41:43.282	Core 2	USDJPY: load 34 bytes of tick data to synchronize in 0:00:02.812
+GL	0	01:41:43.282	Core 2	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+OQ	0	01:41:43.282	Core 2	USDJPY,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+QN	0	01:41:43.282	Core 2	USDJPY,H1: 1 bar from 2024.01.22 00:00 added
+OF	0	01:41:43.282	Core 2	USDJPY,H1: history begins from 2023.01.02 07:00
+ON	0	01:41:43.282	Core 2	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+OE	0	01:41:43.282	Core 2	USDJPY : real ticks begin from 2024.01.02 00:00:00
+JF	0	01:41:56.960	Core 2	final balance 5000.00 USD
+PJ	0	01:41:56.960	Core 2	EURUSD,H1: 1232656 ticks, 120 bars generated. Environment synchronized in 0:00:00.036. Test passed in 0:00:27.320 (including ticks preprocessing 0:00:00.407).
+FD	0	01:41:56.960	Core 2	3871258 total ticks for all symbols
+CP	0	01:41:56.960	Core 2	EURUSD: generate 1232656 ticks in 0:00:00.110, passed to tester 1232656 ticks
+RD	0	01:41:56.960	Core 2	GBPUSD: generate 1114734 ticks in 0:00:00.109, passed to tester 1114734 ticks
+DJ	0	01:41:56.960	Core 2	USDJPY: generate 1523869 ticks in 0:00:00.188, passed to tester 1523868 ticks
+EM	0	01:41:56.960	Core 2	416 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+KJ	0	01:41:57.049	Tester	automatic testing finished
+RF	0	01:41:57.050	Core 2	connection closed
+DR	0	01:43:00.228	Tester	Local network farm switched off
+DH	0	01:43:00.228	Tester	Cloud servers switched off
+CP	3	01:43:00.931	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+GD	3	01:43:00.942	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+FH	3	01:43:02.794	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+DL	3	01:43:02.796	TRZ_PaperShell_TESTA13_RESUME	tester_file 'TRZ_PAPER\state.csv' is not exist
+CR	0	01:43:03.677	Tester	"TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5" X64
+IJ	3	01:43:03.677	Tester	custom group settings applied from file 'MQL5\Profiles\Tester\Groups\MetaQuotes-Demo_demo.txt'
+FG	0	01:43:04.156	Tester	EURUSD: history data begins from 2006.08.25 00:00
+QM	0	01:43:04.203	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+FL	0	01:43:04.203	Tester	EURUSD: preliminary downloading of history ticks completed
+OJ	0	01:43:04.203	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+IS	0	01:43:04.203	Tester	EURUSD: history data begins from 2006.08.25 00:00
+KQ	0	01:43:04.203	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+PH	0	01:43:04.203	Tester	EURUSD: preliminary downloading of history ticks completed
+IE	0	01:43:04.203	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+ON	0	01:43:04.210	Core 2	agent process started on 127.0.0.1:3001
+RI	0	01:43:04.210	Core 2	connecting to 127.0.0.1:3001
+GN	0	01:43:04.737	Core 2	connected
+CJ	0	01:43:04.768	Tester	EURUSD,H1 (MetaQuotes-Demo): testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00
+DL	0	01:44:43.507	Tester	Local network farm switched off
+DE	0	01:44:43.507	Tester	Cloud servers switched off
+OP	0	01:44:45.441	Tester	"TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5" X64
+LD	3	01:44:45.442	Tester	custom group settings applied from file 'MQL5\Profiles\Tester\Groups\MetaQuotes-Demo_demo.txt'
+QE	0	01:44:45.887	Tester	EURUSD: history data begins from 2006.08.25 00:00
+KR	0	01:44:45.953	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+HN	0	01:44:45.953	Tester	EURUSD: preliminary downloading of history ticks completed
+QG	0	01:44:45.953	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+OP	0	01:44:45.953	Tester	EURUSD: history data begins from 2006.08.25 00:00
+EF	0	01:44:45.953	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+RK	0	01:44:45.953	Tester	EURUSD: preliminary downloading of history ticks completed
+CS	0	01:44:45.953	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+LM	0	01:44:45.961	Core 2	agent process started on 127.0.0.1:3001
+MJ	0	01:44:45.961	Core 2	connecting to 127.0.0.1:3001
+FK	0	01:44:46.478	Core 2	connected
+ND	0	01:44:46.508	Tester	EURUSD,H1 (MetaQuotes-Demo): testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00
+DE	0	01:44:46.554	Core 2	common synchronization completed
+QR	0	01:44:46.609	Core 2	EURUSD: ticks synchronized already [43 bytes]
+NL	0	01:44:48.065	Core 2	GBPUSD: ticks synchronized already [43 bytes]
+PD	0	01:44:49.266	Core 2	USDJPY: ticks synchronized already [43 bytes]
+DL	0	01:44:55.370	Core 2	MetaTester 5 started on 127.0.0.1:3001
+CF	0	01:44:55.370	Core 2	cloud network mode is off
+FQ	0	01:44:55.370	Core 2	initialization finished
+RS	0	01:44:55.370	Core 2	1478 bytes of tester parameters loaded
+MD	0	01:44:55.370	Core 2	7876 bytes of input parameters loaded
+RR	0	01:44:55.370	Core 2	51163 bytes of symbols list loaded (13134 symbols)
+RI	0	01:44:55.370	Core 2	expert file added: Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5. 51824 bytes loaded
+HG	0	01:44:55.370	Core 2	file added: Files\TRZ_PAPER\state.csv. 58 bytes loaded
+KN	0	01:44:55.370	Core 2	file added: Files\TRZ_PAPER\acted.csv. 2 bytes loaded
+DS	0	01:44:55.370	Core 2	2364 Mb available, 28 blocks set for ticks generating
+FE	0	01:44:55.370	Core 2	initial deposit 5000.00 USD, leverage 1:100
+CL	0	01:44:55.370	Core 2	successfully initialized
+JF	0	01:44:55.370	Core 2	115 Kb of total initialization data received
+FO	0	01:44:55.370	Core 2	AMD Ryzen 5 7520U with Radeon, 14069 MB
+FJ	0	01:44:55.370	Core 2	EURUSD: symbol to be synchronized
+MO	0	01:44:55.370	Core 2	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+KK	0	01:44:55.370	Core 2	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+LG	0	01:44:55.370	Core 2	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+OQ	0	01:44:55.370	Core 2	EURUSD: ticks synchronization started
+HF	0	01:44:55.370	Core 2	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+OM	0	01:44:55.370	Core 2	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+FP	0	01:44:55.370	Core 2	EURUSD,H1: history cache allocated for 6663 bars and contains 6543 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+HN	0	01:44:55.370	Core 2	EURUSD,H1: history begins from 2023.01.02 07:00
+PJ	0	01:44:55.370	Core 2	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+DK	0	01:44:55.370	Core 2	EURUSD,H1: testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00 started with inputs:
+OI	0	01:44:55.370	Core 2	  InpRiskPerTrade=5
+FS	0	01:44:55.370	Core 2	  InpMaxOpen=4
+QJ	0	01:44:55.370	Core 2	  InpMaxOpenRisk=150
+GE	0	01:44:55.370	Core 2	  InpDailyBuffer=40.0
+GO	0	01:44:55.370	Core 2	  InpFloorBuffer=50.0
+LF	0	01:44:55.370	Core 2	  InpKillBuffer=20.0
+JQ	0	01:44:55.370	Core 2	  InpKeepAliveDays=45
+KR	0	01:44:55.370	Core 2	  InpStartBalance=5000.0
+IK	0	01:44:55.370	Core 2	  InpEnableWiringTest=true
+DL	0	01:44:55.370	Core 2	  InpEnableTestPressure=true
+LK	0	01:44:55.370	Core 2	  InpKeepAliveSymbol=EURUSD
+GO	0	01:44:55.370	Core 2	  InpMaxQuoteAgeSec=300
+LS	0	01:44:55.370	Core 2	  InpMaxSignalLateMin=60
+JF	0	01:44:55.370	Core 2	  InpMaxPendingHours=6
+PQ	0	01:44:55.370	Core 2	  InpMinRisk=10.0
+CI	0	01:44:55.370	Core 2	GBPUSD: symbol to be synchronized
+LL	0	01:44:55.370	Core 2	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+MJ	0	01:44:55.370	Core 2	USDJPY: symbol to be synchronized
+FN	0	01:44:55.370	Core 2	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+ID	0	01:44:55.370	Core 2	EURUSD : real ticks begin from 2023.01.02 00:00:00
+LI	0	01:44:55.370	Core 2	EURUSD,Daily: history cache allocated for 279 bars and contains 274 bars from 2023.01.02 00:00 to 2024.01.19 00:00
+CI	0	01:44:55.370	Core 2	EURUSD,Daily: history begins from 2023.01.02 00:00
+RO	0	01:44:55.370	Core 2	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.118
+IH	0	01:44:55.370	Core 2	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+PE	0	01:44:55.370	Core 2	GBPUSD: ticks synchronization started
+CR	0	01:44:55.370	Core 2	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.063
+IF	0	01:44:55.370	Core 2	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+MJ	0	01:44:55.370	Core 2	GBPUSD,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+OI	0	01:44:55.370	Core 2	GBPUSD,H1: history begins from 2023.01.02 07:00
+MN	0	01:44:55.370	Core 2	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.115
+II	0	01:44:55.370	Core 2	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+LD	0	01:44:55.370	Core 2	USDJPY: ticks synchronization started
+ES	0	01:44:55.370	Core 2	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.047
+IG	0	01:44:55.370	Core 2	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+QK	0	01:44:55.370	Core 2	USDJPY,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+OG	0	01:44:55.370	Core 2	USDJPY,H1: 1 bar from 2024.01.22 00:00 added
+IP	0	01:44:55.370	Core 2	USDJPY,H1: history begins from 2023.01.02 07:00
+QG	0	01:44:55.370	Core 2	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+IO	0	01:44:55.370	Core 2	USDJPY : real ticks begin from 2024.01.02 00:00:00
+NE	0	01:44:55.370	Core 2	2024.01.22 10:00:00   Alert: TRZ FROZEN: balance 4654.66 leaves $4.66 above floor+buffer (< $10.00 min risk). Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept).
+HK	0	01:45:04.114	Core 2	final balance 5000.00 USD
+GN	0	01:45:04.114	Core 2	EURUSD,H1: 1232656 ticks, 120 bars generated. Environment synchronized in 0:00:00.061. Test passed in 0:00:17.558 (including ticks preprocessing 0:00:00.312).
+HH	0	01:45:04.114	Core 2	3871258 total ticks for all symbols
+IS	0	01:45:04.114	Core 2	EURUSD: generate 1232656 ticks in 0:00:00.109, passed to tester 1232656 ticks
+IQ	0	01:45:04.114	Core 2	GBPUSD: generate 1114734 ticks in 0:00:00.078, passed to tester 1114734 ticks
+KE	0	01:45:04.114	Core 2	USDJPY: generate 1523869 ticks in 0:00:00.125, passed to tester 1523868 ticks
+OH	0	01:45:04.114	Core 2	416 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+PF	0	01:45:04.150	Tester	automatic testing finished
+JS	0	01:45:04.151	Core 2	connection closed
+QF	0	01:45:32.479	Tester	Local network farm switched off
+QK	0	01:45:32.479	Tester	Cloud servers switched off
+CN	0	01:45:34.390	Tester	"TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5" X64
+IN	3	01:45:34.390	Tester	custom group settings applied from file 'MQL5\Profiles\Tester\Groups\MetaQuotes-Demo_demo.txt'
+GK	0	01:45:34.875	Tester	EURUSD: history data begins from 2006.08.25 00:00
+MH	0	01:45:34.912	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+JP	0	01:45:34.912	Tester	EURUSD: preliminary downloading of history ticks completed
+OM	0	01:45:34.912	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+QF	0	01:45:34.912	Tester	EURUSD: history data begins from 2006.08.25 00:00
+CL	0	01:45:34.912	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+PM	0	01:45:34.912	Tester	EURUSD: preliminary downloading of history ticks completed
+EI	0	01:45:34.912	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+OS	0	01:45:34.936	Core 2	agent process started on 127.0.0.1:3001
+RD	0	01:45:34.936	Core 2	connecting to 127.0.0.1:3001
+KQ	0	01:45:35.467	Core 2	connected
+LN	0	01:45:35.497	Tester	EURUSD,H1 (MetaQuotes-Demo): testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00
+QO	0	01:45:35.529	Core 2	common synchronization completed
+QH	0	01:45:35.569	Core 2	EURUSD: ticks synchronized already [43 bytes]
+JR	0	01:45:37.017	Core 2	GBPUSD: ticks synchronized already [43 bytes]
+RJ	0	01:45:38.214	Core 2	USDJPY: ticks synchronized already [43 bytes]
+QF	0	01:45:44.318	Core 2	MetaTester 5 started on 127.0.0.1:3001
+RL	0	01:45:44.318	Core 2	cloud network mode is off
+OO	0	01:45:44.318	Core 2	initialization finished
+CE	0	01:45:44.318	Core 2	1478 bytes of tester parameters loaded
+HR	0	01:45:44.318	Core 2	7876 bytes of input parameters loaded
+CD	0	01:45:44.318	Core 2	51163 bytes of symbols list loaded (13134 symbols)
+CO	0	01:45:44.318	Core 2	expert file added: Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5. 51824 bytes loaded
+CR	0	01:45:44.318	Core 2	file added: Files\TRZ_PAPER\state.csv. 124 bytes loaded
+DD	0	01:45:44.318	Core 2	file added: Files\TRZ_PAPER\acted.csv. 2 bytes loaded
+JM	0	01:45:44.318	Core 2	2384 Mb available, 29 blocks set for ticks generating
+MO	0	01:45:44.318	Core 2	initial deposit 5000.00 USD, leverage 1:100
+DE	0	01:45:44.318	Core 2	successfully initialized
+ML	0	01:45:44.318	Core 2	115 Kb of total initialization data received
+ME	0	01:45:44.318	Core 2	AMD Ryzen 5 7520U with Radeon, 14069 MB
+EP	0	01:45:44.318	Core 2	EURUSD: symbol to be synchronized
+ND	0	01:45:44.318	Core 2	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+DQ	0	01:45:44.318	Core 2	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+KN	0	01:45:44.318	Core 2	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+DG	0	01:45:44.318	Core 2	EURUSD: ticks synchronization started
+KP	0	01:45:44.318	Core 2	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+PD	0	01:45:44.318	Core 2	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+QJ	0	01:45:44.318	Core 2	EURUSD,H1: history cache allocated for 6663 bars and contains 6543 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+KH	0	01:45:44.318	Core 2	EURUSD,H1: history begins from 2023.01.02 07:00
+CP	0	01:45:44.318	Core 2	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+OE	0	01:45:44.318	Core 2	EURUSD,H1: testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00 started with inputs:
+HO	0	01:45:44.318	Core 2	  InpRiskPerTrade=5
+EI	0	01:45:44.318	Core 2	  InpMaxOpen=4
+FD	0	01:45:44.318	Core 2	  InpMaxOpenRisk=150
+HO	0	01:45:44.318	Core 2	  InpDailyBuffer=40.0
+HI	0	01:45:44.318	Core 2	  InpFloorBuffer=50.0
+KL	0	01:45:44.318	Core 2	  InpKillBuffer=20.0
+MO	0	01:45:44.318	Core 2	  InpKeepAliveDays=45
+HH	0	01:45:44.318	Core 2	  InpStartBalance=5000.0
+RM	0	01:45:44.318	Core 2	  InpEnableWiringTest=true
+OF	0	01:45:44.318	Core 2	  InpEnableTestPressure=true
+CQ	0	01:45:44.318	Core 2	  InpKeepAliveSymbol=EURUSD
+HP	0	01:45:44.318	Core 2	  InpMaxQuoteAgeSec=300
+CI	0	01:45:44.318	Core 2	  InpMaxSignalLateMin=60
+MP	0	01:45:44.318	Core 2	  InpMaxPendingHours=6
+GK	0	01:45:44.318	Core 2	  InpMinRisk=10.0
+LG	0	01:45:44.318	Core 2	GBPUSD: symbol to be synchronized
+CR	0	01:45:44.318	Core 2	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+NS	0	01:45:44.318	Core 2	USDJPY: symbol to be synchronized
+ED	0	01:45:44.318	Core 2	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+RN	0	01:45:44.318	Core 2	EURUSD : real ticks begin from 2023.01.02 00:00:00
+GG	0	01:45:44.318	Core 2	EURUSD,Daily: history cache allocated for 279 bars and contains 274 bars from 2023.01.02 00:00 to 2024.01.19 00:00
+DP	0	01:45:44.318	Core 2	EURUSD,Daily: history begins from 2023.01.02 00:00
+LE	0	01:45:44.318	Core 2	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.120
+NR	0	01:45:44.318	Core 2	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+OL	0	01:45:44.318	Core 2	GBPUSD: ticks synchronization started
+JK	0	01:45:44.318	Core 2	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.047
+NP	0	01:45:44.318	Core 2	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+FD	0	01:45:44.318	Core 2	GBPUSD,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+HS	0	01:45:44.318	Core 2	GBPUSD,H1: history begins from 2023.01.02 07:00
+OD	0	01:45:44.318	Core 2	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.121
+RS	0	01:45:44.318	Core 2	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+GJ	0	01:45:44.318	Core 2	USDJPY: ticks synchronization started
+QM	0	01:45:44.318	Core 2	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.031
+RQ	0	01:45:44.318	Core 2	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+FE	0	01:45:44.318	Core 2	USDJPY,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+DM	0	01:45:44.318	Core 2	USDJPY,H1: 1 bar from 2024.01.22 00:00 added
+JK	0	01:45:44.318	Core 2	USDJPY,H1: history begins from 2023.01.02 07:00
+JQ	0	01:45:44.318	Core 2	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+NI	0	01:45:44.318	Core 2	USDJPY : real ticks begin from 2024.01.02 00:00:00
+MR	0	01:45:54.538	Core 2	final balance 5000.00 USD
+QI	0	01:45:54.538	Core 2	EURUSD,H1: 1232656 ticks, 120 bars generated. Environment synchronized in 0:00:00.051. Test passed in 0:00:19.006 (including ticks preprocessing 0:00:00.327).
+MQ	0	01:45:54.538	Core 2	3871258 total ticks for all symbols
+LD	0	01:45:54.538	Core 2	EURUSD: generate 1232656 ticks in 0:00:00.109, passed to tester 1232656 ticks
+EH	0	01:45:54.538	Core 2	GBPUSD: generate 1114734 ticks in 0:00:00.062, passed to tester 1114734 ticks
+FN	0	01:45:54.538	Core 2	USDJPY: generate 1523869 ticks in 0:00:00.156, passed to tester 1523868 ticks
+FQ	0	01:45:54.538	Core 2	416 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+QO	0	01:45:54.615	Tester	automatic testing finished
+HJ	0	01:45:54.615	Core 2	connection closed
+HO	0	01:46:24.207	Tester	Local network farm switched off
+HD	0	01:46:24.207	Tester	Cloud servers switched off
+QG	0	01:46:26.422	Tester	"TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5" X64
+KG	3	01:46:26.422	Tester	custom group settings applied from file 'MQL5\Profiles\Tester\Groups\MetaQuotes-Demo_demo.txt'
+MD	0	01:46:27.005	Tester	EURUSD: history data begins from 2006.08.25 00:00
+GQ	0	01:46:27.041	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+LO	0	01:46:27.041	Tester	EURUSD: preliminary downloading of history ticks completed
+EF	0	01:46:27.041	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+CO	0	01:46:27.041	Tester	EURUSD: history data begins from 2006.08.25 00:00
+QE	0	01:46:27.041	Tester	EURUSD: preliminary downloading of history ticks started, it may take quite a long time
+FD	0	01:46:27.041	Tester	EURUSD: preliminary downloading of history ticks completed
+OR	0	01:46:27.041	Tester	EURUSD: ticks data begins from 2011.12.19 00:00
+PJ	0	01:46:27.048	Core 2	agent process started on 127.0.0.1:3001
+QM	0	01:46:27.048	Core 2	connecting to 127.0.0.1:3001
+LJ	0	01:46:27.576	Core 2	connected
+QE	0	01:46:27.591	Tester	EURUSD,H1 (MetaQuotes-Demo): testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00
+HD	0	01:46:27.621	Core 2	common synchronization completed
+JS	0	01:46:27.663	Core 2	EURUSD: ticks synchronized already [43 bytes]
+PK	0	01:46:29.101	Core 2	GBPUSD: ticks synchronized already [43 bytes]
+IE	0	01:46:30.317	Core 2	USDJPY: ticks synchronized already [43 bytes]
+HO	0	01:46:36.421	Core 2	MetaTester 5 started on 127.0.0.1:3001
+GE	0	01:46:36.421	Core 2	cloud network mode is off
+JF	0	01:46:36.421	Core 2	initialization finished
+NL	0	01:46:36.421	Core 2	1478 bytes of tester parameters loaded
+QK	0	01:46:36.421	Core 2	7876 bytes of input parameters loaded
+NM	0	01:46:36.421	Core 2	51163 bytes of symbols list loaded (13134 symbols)
+NH	0	01:46:36.421	Core 2	expert file added: Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5. 51824 bytes loaded
+LF	0	01:46:36.421	Core 2	file added: Files\TRZ_PAPER\state.csv. 36 bytes loaded
+OO	0	01:46:36.421	Core 2	file added: Files\TRZ_PAPER\acted.csv. 38922 bytes loaded
+QR	0	01:46:36.421	Core 2	2345 Mb available, 28 blocks set for ticks generating
+RD	0	01:46:36.421	Core 2	initial deposit 5000.00 USD, leverage 1:100
+OL	0	01:46:36.421	Core 2	successfully initialized
+ME	0	01:46:36.421	Core 2	127 Kb of total initialization data received
+RN	0	01:46:36.421	Core 2	AMD Ryzen 5 7520U with Radeon, 14069 MB
+RK	0	01:46:36.421	Core 2	EURUSD: symbol to be synchronized
+IO	0	01:46:36.421	Core 2	EURUSD: symbol synchronized, 3720 bytes of symbol info received
+GH	0	01:46:36.421	Core 2	EURUSD: load 27 bytes of history data to synchronize in 0:00:00.002
+HG	0	01:46:36.421	Core 2	EURUSD: history synchronized from 2020.01.02 to 2026.10.30
+CQ	0	01:46:36.421	Core 2	EURUSD: ticks synchronization started
+LF	0	01:46:36.421	Core 2	EURUSD: load 34 bytes of tick data to synchronize in 0:00:00.000
+CM	0	01:46:36.421	Core 2	EURUSD: history ticks synchronized from 2023.01.02 to 2026.10.30
+RQ	0	01:46:36.421	Core 2	EURUSD,H1: history cache allocated for 6663 bars and contains 6543 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+LN	0	01:46:36.421	Core 2	EURUSD,H1: history begins from 2023.01.02 07:00
+DI	0	01:46:36.421	Core 2	EURUSD,H1 (MetaQuotes-Demo): generating based on real ticks
+PK	0	01:46:36.421	Core 2	EURUSD,H1: testing of Experts\TRZ_TEST_D13R\TRZ_PaperShell_TESTA13_RESUME.ex5 from 2024.01.22 00:00 to 2024.01.27 00:00 started with inputs:
+CI	0	01:46:36.421	Core 2	  InpRiskPerTrade=5
+RR	0	01:46:36.421	Core 2	  InpMaxOpen=4
+EJ	0	01:46:36.421	Core 2	  InpMaxOpenRisk=150
+KF	0	01:46:36.421	Core 2	  InpDailyBuffer=40.0
+KP	0	01:46:36.421	Core 2	  InpFloorBuffer=50.0
+HE	0	01:46:36.421	Core 2	  InpKillBuffer=20.0
+NF	0	01:46:36.421	Core 2	  InpKeepAliveDays=45
+GQ	0	01:46:36.421	Core 2	  InpStartBalance=5000.0
+MK	0	01:46:36.421	Core 2	  InpEnableWiringTest=true
+PM	0	01:46:36.421	Core 2	  InpEnableTestPressure=true
+HH	0	01:46:36.421	Core 2	  InpKeepAliveSymbol=EURUSD
+KO	0	01:46:36.421	Core 2	  InpMaxQuoteAgeSec=300
+HR	0	01:46:36.421	Core 2	  InpMaxSignalLateMin=60
+NF	0	01:46:36.421	Core 2	  InpMaxPendingHours=6
+DQ	0	01:46:36.421	Core 2	  InpMinRisk=10.0
+OH	0	01:46:36.421	Core 2	GBPUSD: symbol to be synchronized
+HL	0	01:46:36.421	Core 2	GBPUSD: symbol synchronized, 3720 bytes of symbol info received
+IJ	0	01:46:36.421	Core 2	USDJPY: symbol to be synchronized
+RO	0	01:46:36.421	Core 2	USDJPY: symbol synchronized, 3720 bytes of symbol info received
+MD	0	01:46:36.421	Core 2	EURUSD : real ticks begin from 2023.01.02 00:00:00
+HN	0	01:46:36.421	Core 2	EURUSD,Daily: history cache allocated for 279 bars and contains 274 bars from 2023.01.02 00:00 to 2024.01.19 00:00
+OI	0	01:46:36.421	Core 2	EURUSD,Daily: history begins from 2023.01.02 00:00
+OO	0	01:46:36.421	Core 2	GBPUSD: load 27 bytes of history data to synchronize in 0:00:00.117
+MI	0	01:46:36.421	Core 2	GBPUSD: history synchronized from 2023.01.02 to 2024.12.31
+DE	0	01:46:36.421	Core 2	GBPUSD: ticks synchronization started
+MR	0	01:46:36.421	Core 2	GBPUSD: load 34 bytes of tick data to synchronize in 0:00:01.047
+MG	0	01:46:36.421	Core 2	GBPUSD: history ticks synchronized from 2024.01.02 to 2024.12.30
+IJ	0	01:46:36.421	Core 2	GBPUSD,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+CJ	0	01:46:36.421	Core 2	GBPUSD,H1: history begins from 2023.01.02 07:00
+IO	0	01:46:36.421	Core 2	USDJPY: load 27 bytes of history data to synchronize in 0:00:00.126
+MH	0	01:46:36.421	Core 2	USDJPY: history synchronized from 2023.01.02 to 2024.12.31
+HD	0	01:46:36.421	Core 2	USDJPY: ticks synchronization started
+RS	0	01:46:36.421	Core 2	USDJPY: load 34 bytes of tick data to synchronize in 0:00:01.031
+MF	0	01:46:36.421	Core 2	USDJPY: history ticks synchronized from 2024.01.02 to 2024.12.30
+EK	0	01:46:36.421	Core 2	USDJPY,H1: history cache allocated for 6664 bars and contains 6544 bars from 2023.01.02 07:00 to 2024.01.19 23:00
+CD	0	01:46:36.421	Core 2	USDJPY,H1: 1 bar from 2024.01.22 00:00 added
+MP	0	01:46:36.421	Core 2	USDJPY,H1: history begins from 2023.01.02 07:00
+EH	0	01:46:36.421	Core 2	GBPUSD : real ticks begin from 2024.01.02 00:00:00
+MO	0	01:46:36.421	Core 2	USDJPY : real ticks begin from 2024.01.02 00:00:00
+RF	0	01:46:36.421	Core 2	2024.01.22 04:00:00   Alert: TRZ FROZEN: balance 0.00 leaves $-4650.00 above floor+buffer (< $10.00 min risk). Strategy entries stopped; keep-alive only. Owner decision needed (stop the challenge or accept).
+KK	0	01:47:06.939	Core 2	final balance 5000.00 USD
+DO	0	01:47:06.949	Core 2	EURUSD,H1: 1232656 ticks, 120 bars generated. Environment synchronized in 0:00:00.036. Test passed in 0:00:39.325 (including ticks preprocessing 0:00:00.296).
+NG	0	01:47:06.949	Core 2	3871258 total ticks for all symbols
+CS	0	01:47:06.949	Core 2	EURUSD: generate 1232656 ticks in 0:00:00.109, passed to tester 1232656 ticks
+CQ	0	01:47:06.949	Core 2	GBPUSD: generate 1114734 ticks in 0:00:00.078, passed to tester 1114734 ticks
+CE	0	01:47:06.949	Core 2	USDJPY: generate 1523869 ticks in 0:00:00.109, passed to tester 1523868 ticks
+NH	0	01:47:06.949	Core 2	417 Mb memory used including 1.88 Mb of history data, 128 Mb of tick data
+JI	0	01:47:06.990	Tester	automatic testing finished
+LS	0	01:47:06.991	Core 2	connection closed

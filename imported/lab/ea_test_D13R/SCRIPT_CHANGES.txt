@@ -1,0 +1,8 @@
+D13R script changes 2026-12-15 (kit hashes in KIT_SHA256.txt are the originals):
+- chain.ps1: -Runs split on commas; $f/$F clobber fixed (seeds had gone to the cwd, so attempts 1-2 ran UNSEEDED); cleanup removes only the per-run folder; missing seed dir aborts.
+- run_tester.ps1: kills only the terminal it launched and its child processes; logs pid/parent/cmdline of any terminal lacking /profile:TRZ_TESTER.
+- Before the chain: moved pre-existing Files\TRZ_PAPER (= A13 out\run1 seed, byte-identical) to recon\preexisting_Files_TRZ_PAPER_moved_20261215.
+- Attempt 3 R5A: guard tripped 9s in ('relaunched without the empty-profile flag'); no other terminal logged a start; orphan metatester64 (started by that launch) stopped.
+
+- Attempt 4: R5A,R5B,R5C,R5D,R5E1,R5E2 completed. R5D is INVALID for its scenario: tester delivered neither seed file (no 'file added' lines), output byte-identical to the unseeded run.
+- R2 aborted by guard 04:18 at ~90 pct (Algo Trading switched on in the terminal, not by these scripts); partial output in out\R2_PARTIAL_ABORTED.

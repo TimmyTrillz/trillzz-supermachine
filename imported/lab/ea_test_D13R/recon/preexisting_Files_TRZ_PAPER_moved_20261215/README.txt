@@ -1,0 +1,1 @@
+Moved from %APPDATA%\MetaQuotes\Terminal\D0E8209F77C8CF37AD8BF550E51FF075\MQL5\Files\TRZ_PAPER on 2026-12-15T01:41:14.7564076+00:00. Byte-identical to ea_test_A13\out\run1 state.csv (5DE70E3E..) and acted.csv (E4F3EC51..). To restore: Move-Item this folder back to that path.

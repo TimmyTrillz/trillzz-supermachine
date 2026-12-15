@@ -1,0 +1,145 @@
+TRZ paper EA v0.12 - MT5 Strategy Tester plumbing test (Search A, 2026-12-12)
+RESEARCH ONLY. Simulated fills, no orders. The TEST_pressure module is a load generator, NOT a strategy; its P&L means nothing.
+
+COMPILE       0 errors, 1 warning (version "0.12" is not in the xxx.yyy format MQL5 Market wants; cosmetic). MT5 build 6410.
+TICK MODEL    Every tick based on real ticks (Model=4), all runs. Simulated dates are all inside 2024. EA saw no 2025/26 data
+              (the tester's own pre-existing EURUSD cache extends to 2026-10; GBPUSD/USDJPY were loaded only to 2024-12-31).
+END DATES     ToDate is exclusive: run 1 ends 2024-06-28 (last trading day), run 2 ends 2024-12-30.
+HTML REPORT   Not produced by the tester at the requested path; results come from paper_log/state/acted and the logs.
+
+CHANGES IN THE TEST COPY ONLY (ea/ is hash-identical to before, see source_v012_sha256.txt)
+ 1 include paths; 2 TEST_pressure module + InpEnableTestPressure; 3 state.csv is not rewritten when its content is unchanged
+   (v0.12 rewrites it on every tick, ~15 ms each: real-tick runs would take days; first attempt was stopped, see
+   aborted_realticks_persave); 4 runs 2, 4, 5 use a _RESUME build that differs only by two tester_file lines, because the
+   tester WIPES Agent\MQL5\Files at start, so copying state there (as the brief said) cannot work.
+
+ANSWERS
+ Run 2 resumed balance?         YES  4648.12 -> 4648.12
+ Run 2 resumed trading days?    YES  6 -> ends at 10 (4 keep-alive days added); closed trades 33 -> 37, next id 34 -> 38
+ Run 1 acted id reused in run 2? NO  0 of 9,287 (but the dates do not overlap, so this alone proves little)
+ Run 2 first bar traded twice?  NO, but it was not traded at all (rollover window), so this is not evidence either way
+
+EXTRA RUNS (mine, not in the brief; $5 risk so trading continues; 2024 only), because runs 1/2 could not test duplicates
+ Run 3  Jan 1-19 from scratch. Run 4 resumes it but REPLAYS Jan 15-19: 0 repeat trades in the overlap. Suppression works.
+ Run 5  resumes run 3 plus one hand-written open position: it reloaded, was marked to market and was closed once by time exit.
+
+FINDINGS FOR SEARCH D
+ F1 DAILY-BAR STRATEGIES CAN NEVER TRADE. D1 bars close at server midnight, inside the rollover block, and a refused signal is
+    marked acted and never retried. All 7 of 7 wiring_test (D1) signals in runs 1+2 were refused this way. By code reading the same
+    holds live: midnight server (GMT+2/+3) is 21:00-22:00 UTC and the block is 20:00-01:00 UTC.
+ F2 FLOOR LOCK-UP. From early January of run 1 the floor guard refused every strategy trade to year end (balance 4648, guard needs
+    4650 + trade risk). Only keep-alive trades continued. No alert is logged that the account is effectively finished.
+    So runs 1/2 exercised entries only in the first days of January.
+ F3 STATE SAVED EVERY TICK: ~15 ms and several file operations per tick. Save on change instead.
+ F4 LOSSES EXCEED "RISK": size and the daily/floor guards ignore commission and slippage. Worst stop -41.16 on 37.50 risk (run 1),
+    -6.95 on 5.00 (run 3).
+ F5 HOLD COUNT AFTER RESTART (code reading, run 5 is consistent): LastBar is not saved, so the last closed bar is counted again after a
+    restart (exit up to one bar early), and bars missed while offline are not counted (exit late).
+NOT TESTED: disconnects, stale quotes, late signals (all bypassed in the tester), kill switch (never triggered), target exits (none set),
+ live UTC offset (tester UTC = server time, so time blocks ran 2-3 h off live), a crash part-way through a save.
+
+SAFETY  Algo Trading flag 0 before and after; common.ini unmodified since 02:31. 0 journal lines mention CVM, no chart EA loaded, no trade
+ lines. MT5 closed. Demo account still shows 3 positions, 0 orders, same at every launch.
+SIDE EFFECT  Starting the first run wiped older tester scratch files in Agent-3001\MQL5\Files (about 9 files/folders from earlier projects,
+ names beginning "TR", not recoverable from there). Agents 3000 and 3002 were then backed up to agent_files_backup. Live MT5 files untouched.
+LEFT INSTALLED  MQL5\Experts\TRZ_TEST_A, MQL5\Include\TRZ_TESTA, empty profile TRZ_TESTER. Seed folder Files\TRZ_PAPER removed.
+
+COUNTS PER RUN
+== run1: 9324 log rows, 2024.01.01 00:00:00 .. 2024.06.28 23:00:00
+      11  ('CLOSE', 'TEST_pressure', 'stop')
+      19  ('CLOSE', 'TEST_pressure', 'time exit')
+       3  ('CLOSE', 'keepalive', 'keepalive done')
+       1  ('INIT', '', '')
+      30  ('OPEN', 'TEST_pressure', '')
+       3  ('OPEN', 'keepalive', '')
+      78  ('SKIP', 'TEST_pressure', 'Friday cutoff')
+      53  ('SKIP', 'TEST_pressure', 'daily loss guard')
+    6919  ('SKIP', 'TEST_pressure', 'floor guard')
+    1929  ('SKIP', 'TEST_pressure', 'rollover window')
+      48  ('SKIP', 'TEST_pressure', 'symbol already open')
+     225  ('SKIP', 'TEST_pressure', 'week-open block')
+       5  ('SKIP', 'wiring_test', 'rollover window')
+  INIT note: ['balance=5000.00 modules=2']
+  final state header: 4648.1215225945125,4648.1215225945125,1719532800,33,0,6,1716177720,1716163200,,34 | open positions at end: 0
+  acted ids: 9287 duplicates inside file: 0
+  sum of CLOSE pnl: -351.88  min balance: 4648.12  min equity: 4648.12
+  stop losses: n=11 worst=-41.16
+  worst closed day: 2024.01.02 -143.99; days with closes: 6
+  same symbol opened twice in one hour: []
+== run2: 9371 log rows, 2024.07.01 00:00:00 .. 2024.12.30 23:00:00
+       4  ('CLOSE', 'keepalive', 'keepalive done')
+       1  ('INIT', '', '')
+       4  ('OPEN', 'keepalive', '')
+      78  ('SKIP', 'TEST_pressure', 'Friday cutoff')
+    7087  ('SKIP', 'TEST_pressure', 'floor guard')
+    1950  ('SKIP', 'TEST_pressure', 'rollover window')
+       2  ('SKIP', 'TEST_pressure', 'symbol already open')
+     243  ('SKIP', 'TEST_pressure', 'week-open block')
+       2  ('SKIP', 'wiring_test', 'rollover window')
+  INIT note: ['balance=4648.12 modules=2']
+  final state header: 4647.301522594513,4647.301522594513,1735516800,37,0,10,1731902520,1731888000,,38 | open positions at end: 0
+  acted ids: 18649 duplicates inside file: 0
+  sum of CLOSE pnl: -0.82  min balance: 4647.3  min equity: 4647.3
+  worst closed day: 2024.08.19 -0.24; days with closes: 4
+  same symbol opened twice in one hour: []
+  acted file starts with previous ids: True | new ids: 9362 | previous ids repeated in new part: 0
+  previous final header: 4648.1215225945125,4648.1215225945125,1719532800,33,0,6,1716177720,1716163200,,34
+  first rows:
+  opened in same symbol+hour as previous run: 0
+== run3: 1333 log rows, 2024.01.01 00:00:00 .. 2024.01.19 23:00:00
+     116  ('CLOSE', 'TEST_pressure', 'stop')
+     205  ('CLOSE', 'TEST_pressure', 'time exit')
+       1  ('INIT', '', '')
+     321  ('OPEN', 'TEST_pressure', '')
+       5  ('SKIP', 'TEST_pressure', 'Friday cutoff')
+     173  ('SKIP', 'TEST_pressure', 'rollover window')
+     494  ('SKIP', 'TEST_pressure', 'symbol already open')
+      18  ('SKIP', 'TEST_pressure', 'week-open block')
+  INIT note: ['balance=5000.00 modules=2']
+  final state header: 4770.383143604804,4788.969815768488,1705622400,321,0,14,1705696782,1705622400,,322 | open positions at end: 0
+  acted ids: 1011 duplicates inside file: 0
+  sum of CLOSE pnl: -229.65  min balance: 4770.38  min equity: 4770.38
+  stop losses: n=116 worst=-6.95
+  worst closed day: 2024.01.11 -50.74; days with closes: 14
+  same symbol opened twice in one hour: []
+== run4: 1264 log rows, 2024.01.15 00:00:00 .. 2024.02.09 23:00:00
+      58  ('CLOSE', 'TEST_pressure', 'stop')
+     124  ('CLOSE', 'TEST_pressure', 'time exit')
+       1  ('INIT', '', '')
+     182  ('OPEN', 'TEST_pressure', '')
+       6  ('SKIP', 'TEST_pressure', 'Friday cutoff')
+     370  ('SKIP', 'TEST_pressure', 'floor guard')
+     196  ('SKIP', 'TEST_pressure', 'rollover window')
+     299  ('SKIP', 'TEST_pressure', 'symbol already open')
+      27  ('SKIP', 'TEST_pressure', 'week-open block')
+       1  ('SKIP', 'wiring_test', 'rollover window')
+  INIT note: ['balance=4770.38 modules=2']
+  final state header: 4651.218942405406,4651.218942405406,1707436800,503,0,23,1706779092,1706745600,,504 | open positions at end: 0
+  acted ids: 2092 duplicates inside file: 0
+  sum of CLOSE pnl: -119.20  min balance: 4651.22  min equity: 4651.22
+  stop losses: n=58 worst=-4.64
+  worst closed day: 2024.01.31 -47.00; days with closes: 9
+  same symbol opened twice in one hour: []
+  acted file starts with previous ids: True | new ids: 1081 | previous ids repeated in new part: 0
+  previous final header: 4770.383143604804,4788.969815768488,1705622400,321,0,14,1705696782,1705622400,,322
+  first rows:
+  opened in same symbol+hour as previous run: 0
+== run5: 472 log rows, 2024.01.22 00:00:00 .. 2024.01.26 23:00:00
+      34  ('CLOSE', 'TEST_pressure', 'stop')
+      77  ('CLOSE', 'TEST_pressure', 'time exit')
+       1  ('INIT', '', '')
+     110  ('OPEN', 'TEST_pressure', '')
+      60  ('SKIP', 'TEST_pressure', 'rollover window')
+     181  ('SKIP', 'TEST_pressure', 'symbol already open')
+       9  ('SKIP', 'TEST_pressure', 'week-open block')
+  INIT note: ['balance=4770.38 modules=2']
+  final state header: 4736.424725544014,4762.7053248490665,1706227200,432,0,19,1706302800,1706227200,,433 | open positions at end: 0
+  acted ids: 1371 duplicates inside file: 0
+  sum of CLOSE pnl: -33.98  min balance: 4731.01  min equity: 4734.07
+  stop losses: n=34 worst=-4.64
+  worst closed day: 2024.01.26 -26.27; days with closes: 5
+  same symbol opened twice in one hour: []
+  acted file starts with previous ids: True | new ids: 360 | previous ids repeated in new part: 0
+  previous final header: 4770.383143604804,4788.969815768488,1705622400,321,0,14,1705696782,1705622400,,322
+  first rows:
+  opened in same symbol+hour as previous run: 0
