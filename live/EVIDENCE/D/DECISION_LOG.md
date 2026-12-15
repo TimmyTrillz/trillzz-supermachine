@@ -1,6 +1,6 @@
 # Search D: combined portfolio and bot engineering — decision log
 
-Filled 2026-12-15 01:45 UTC by the mirror thread from Search D's own result files and memory/search-d-portfolio.md.
+Filled 2026-12-15 01:40 UTC by the mirror thread from Search D's own result files and memory/search-d-portfolio.md.
 Search D will append new rows itself (A13 audit rows are pending from Search D under TB-EXEC-005). Paper/tester only; no live orders.
 
 Date (UTC) | Item | Decision | Reason | Evidence

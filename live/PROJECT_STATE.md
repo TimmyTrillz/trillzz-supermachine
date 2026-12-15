@@ -1,4 +1,4 @@
-# PROJECT_STATE (live) — updated 2026-12-15 01:50 UTC
+# PROJECT_STATE (live) — updated 2026-12-15 01:40 UTC
 
 This is the live research state, published under TB-EXEC-005. The starter package's PROJECT_STATE.md on `main` is the original brief and is unchanged.
 

@@ -1,4 +1,4 @@
-# Background jobs — status at 2026-12-15 01:50 UTC (from the project's scheduled-task list)
+# Background jobs — status at 2026-12-15 01:40 UTC (from the project's scheduled-task list)
 
 Job | Owner thread | Schedule | Last run | Next run | Status
 ---|---|---|---|---|---

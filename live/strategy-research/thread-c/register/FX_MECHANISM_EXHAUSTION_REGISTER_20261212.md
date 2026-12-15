@@ -45,4 +45,4 @@ unless items 1-2 become feasible; any new idea must name a mechanism absent from
 
 ## Update 16:10 UTC
 - X18 tested (C23, results/C23_RESULT_20261212.md): daily 2y yield differentials -> NO_EDGE_SHOWN.
-- X15: C24 pre-registered (PREREG_C24, sha 06cdd430) and coded; runs once >= 5 days of tick spreads exist (check 2026-12-21).
+- X15: C24 pre-registered (PREREG_C24, sha 06cdd430) and coded; runs once >= 5 days of tick spreads exist (check moved to 2026-12-22 06:00 UTC: the 0 UTC hour has only 4 non-week-open days before 21 Dec).

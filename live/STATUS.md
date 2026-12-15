@@ -1,4 +1,4 @@
-# Project status — updated 2026-12-15 01:50 UTC
+# Project status — updated 2026-12-15 01:40 UTC
 
 **2026-12-15 01:32 UTC: owner directive TB-EXEC-005** (`DIRECTIVES/TB-EXEC-005.md`) after ChatGPT's central audit. New roles: A = historical candidate recovery (B23 audit, long-term candidate only); B = short-duration FX discovery (do not repeat Codex S17A/B, S17 robustness, S18); C = structural research (report C24 status); D = A13 tester-audit recovery (top engineering priority). Allocation 50% discovery, 25% backtesting, 15% adversarial validation, 10% EA engineering. Live state: `PROJECT_STATE.md`; owners: `org/ROLES.md`; open work: `org/QUEUE.md`; scheduled jobs: `JOBS.md`; A13 package: `A13/` (pending from D). No thread was active from 12-12 16:15 to 12-15 01:32 UTC.
 
