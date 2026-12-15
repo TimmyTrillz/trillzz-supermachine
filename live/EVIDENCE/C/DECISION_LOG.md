@@ -21,3 +21,5 @@ Date (UTC) | Candidate | Decision | Reason | Evidence
 2026-12-15 | C24 status update | OPEN, not run; owner Search C (B confirmed) | no tick table yet (A's first export 2026-12-15 08:00 UTC); hour-0 row excludes Mondays, so 5 usable Tokyo mornings exist only on 2026-12-22; check moved to 2026-12-22 06:00 UTC | thread-c/register/
 2026-12-15 | C25 MOF weekly portfolio flows -> JPY (new X29) | REJECT | 0/16; Holm 1.0; signs flip D/V | thread-c/results/C25_C26_RESULT_20261215.md
 2026-12-15 | C26 SNB sight deposits -> CHF (new X30) | REJECT | 0/16; all V variants negative | thread-c/results/C25_C26_RESULT_20261215.md
+2026-12-15 | C27 Fed vs ECB balance-sheet growth -> EURUSD (new X31) | REJECT | 0/16; D +0.09 R t 1.9 but V negative (sign flips with QE regime) | thread-c/results/C27_RESULT_20261215.md
+2026-12-15 | C28 USD funding stress -> USD (new X32, old M31) | REJECT (near-miss, crisis-dependent) | best USD6_k2.5_H3_follow V +0.194 R t 2.21 Holm 0.20, 4/7 yrs; minus top-5 days -2.2 R; ~6 signal days/yr | thread-c/results/C28_RESULT_20261215.md

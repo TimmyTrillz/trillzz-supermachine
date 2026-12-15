@@ -1,4 +1,11 @@
-# Project status — updated 2026-12-15 01:40 UTC
+# Project status — updated 2026-12-15 04:15 UTC
+
+**Latest (04:15 UTC):** all four searches started TB-EXEC-006 work, then hit a usage limit around 02:00 UTC and pause until it resets (they resume automatically). Results so far today, all forex, none validated:
+- Search A: B23 audit done. Numbers reproduced and rebuilt independently (181/181 trades), but event-level t 1.90 and the top 5 news days carry 90% of 2018-24 profit, so B23 is downgraded to a shadow observation. Next: independent rebuild of C22, then the old CVM bot's history.
+- Search B: B31 quiet-day reversion (NO-GO) and B32 short USD before FOMC (+0.05..0.06 R per meeting, t 1.1-1.4, NO-GO). Earlier today B28-B30 (CB presser window, minutes, IMM expiry): NO-GO; lead B-NM8 unconfirmed.
+- Search C: C25 Japan MOF flows, C26 SNB sight deposits, C27 Fed vs ECB balance sheets: all NO-GO (0/16 each). C28 USD funding stress pre-registered. C24 check moved to 22 Dec 06:00 UTC.
+- Search D: A13 audit in progress on the laptop (originals preserved, Runs 3-4 verified, F1-F4 signal ids match terminal events; Run 2 rerun and Run 5 manual-state runs queued). The laptop session went offline at 02:47 UTC.
+- Blocker reported by A and B: the trillzz-team repo (LANES.md) is not reachable from this project; overlap is checked against the shared registers instead.
 
 **2026-12-15 01:52 UTC: owner directive TB-EXEC-006, profitability first** (`DIRECTIVES/TB-EXEC-006.md`). A = recover the strongest previously positive after-cost strategies; B = distinct short-duration FX with executed backtests; C = structural/behavioural/institutional FX mechanisms; D = A13 validation and critical safety defects only. Every cycle must produce an executed or recovered profitability result (docs and dashboards do not count). B23 long-term only (drop-top-5 dates: +18.117R to +1.793R). Do not repeat M80, M82, M83, F8, S17, S18 without a documented correction.
 

@@ -1,7 +1,7 @@
 # Forward shadow dashboard (NO ORDERS, research only)
 
-Generated 2026-12-12 16:01 UTC. Forward window starts 2026-12-14; data to n/a (no export yet).
-All 7 are shadow observations, NOT validated strategies. Cost model fx_costs v3 base tier; spreads = MetaQuotes-Demo broker proxy, not FundedNext.
+Generated 2026-12-15 04:14 UTC. Forward window starts 2026-12-14; data to n/a (no export yet).
+ALL 7 ARE WATCH-ONLY (2026-12-15, TB-EXEC-005/006 audits): no challenge or capital use. B22/B23/B24 rest on 3-5 news dates (Search B + Search A audits); C22 fails 2013-17; C12/C20/CVM date-level t < 1.2. Shadow observations, NOT validated strategies. Cost model fx_costs v3 base tier; spreads = MetaQuotes-Demo broker proxy, not FundedNext.
 Cost source: fallback (estimated: public raw-spread survey + M15 bar-minimum hour widening).
 
 ## 1. Long-run profitability (after-cost expectancy)

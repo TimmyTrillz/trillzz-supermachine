@@ -1,0 +1,5 @@
+fred_WALCL.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL	2026-12-15T01:51:52Z	23510	e6b3c1923afe1dd51c891572089415f93ea8890ccf96f6d743f45535085535a5
+ecb_ILM_total_assets.csv	https://data-api.ecb.europa.eu/service/data/ILM/W.U2.C.T000000.Z5.Z01?format=csvdata	2026-12-15T01:51:52Z	438952	2588f4a0119d7fbae64776a6c9a402bb51a58293d87b516a8f2eb3c09fe0869f
+# Columns: file, URL, download UTC, bytes, SHA256. Files are unmodified.
+# ECB series key: ILM.W.U2.C.T000000.Z5.Z01 = Eurosystem total assets/liabilities, EUR millions (UNIT_MULT 6). TIME_PERIOD is an ISO week label (e.g. 2026-W49), not a date; the weekly financial statement is as of the Friday of that week (ECB convention, not verified from this file) - map dates before use.
+# FRED WALCL: USD millions, Wednesday level.

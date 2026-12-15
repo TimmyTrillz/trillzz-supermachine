@@ -1,9 +1,24 @@
-# trading bot (project memory index)
+# trading bot
 - Goal: build a profitable trading bot that can pass a $5,000 FundedNext Stellar Lite challenge.
 - Owner rule (2026-12-12): nothing paid, free data only. Wants an intensive search (hundreds+ strategies) until several winners exist.
-- Owner wants Claude to handle everything itself. Laptop MT5 has a CVM demo bot that starts with the default profile: never launch it with Algo Trading on.
-- Searches must not report back until proven deployable winners exist (only real blockers), and must never go idle between batches. Don't discard ideas that make sense; diagnose, fix and retest near-misses.
-- Owner rule 12:48 / 13:01: NO crypto work until 1-2 bots are live; FX first.
-- 13:00 owner directive TB-EXEC-002 (see ../DIRECTIVES/TB-EXEC-002.md) sets current roles: A = simulator audit and trend/carry; B = stock gap validation; C = high-frequency untested edges; D = combined portfolio and bot engineering; ChatGPT = independent review (TB04).
-- Owner 13:41: FOREX ONLY (no stocks, indices, gold, crypto). Lanes: A = simulator V4 + real FX costs + scoring; B = FX mean reversion and central-bank events; C = multi-day FX; D = FX portfolio + paper EA. Owner sends ChatGPT directives (TB-EXEC-00x) to all lanes + mirror.
-- Files here: strategy-learnings.md (full log), fundednext-rules.md, research-data-and-costs.md, forward-shadow.md, lane-a-trend-carry.md, thread-c-avenues.md, search-d-portfolio.md, search-b-fx.md, fx-costs.md (shared FX cost model v3)
+- Two parallel searches: $25 risk, and a higher-risk branch kept inside FundedNext limits. Owner wants both to keep learning; shared log at /channel_private/strategy-learnings.md.
+- Owner wants Claude to handle everything itself; avoid manual steps for them. Laptop MT5 has a CVM demo bot that starts with the default profile: never launch it with Algo Trading on.
+- Owner: searches must not report back until proven deployable winners exist (only real blockers).
+- Main repo (proposed, not yet added to settings): TimmyTrillz/trillzz-supermachine.
+- [fundednext-rules.md](fundednext-rules.md): current Stellar Lite rules and risk-guard gaps
+- [research-data-and-costs.md](research-data-and-costs.md): where data, costs, risk limits and prior results live
+- [forward-shadow.md](forward-shadow.md): no-order shadow forward test of near-miss candidates (from 2026-12-14)
+- [lane-a-trend-carry.md](lane-a-trend-carry.md): lane A results from batch 14 on (strategy-learnings.md is full)
+- [thread-c-avenues.md](thread-c-avenues.md): thread C new-avenue results from C4 on
+- [thread-c-structural.md](thread-c-structural.md): Search C structural research from TB-EXEC-005 (C24 status, C25/C26 flows)
+- [search-d-portfolio.md](search-d-portfolio.md): Search D portfolio/sizing/EA-engineering results
+- [search-b-fx.md](search-b-fx.md): Search B results from batch 24 on (FX mean reversion, central-bank events)
+- [fx-costs.md](fx-costs.md): shared FX cost model v3 (commission, timestamp conversion, proxy source, sensitivity)
+- [chatgpt-mirror.md](chatgpt-mirror.md): hourly GitHub mirror of all work for the owner's ChatGPT project
+- Owner 2026-12-12: searches must never go idle between batches. Don't discard ideas that make sense; diagnose, fix and retest near-misses. Lanes: A = slow trend/carry; B = earnings/events, intraday, mean reversion, pairs, ML; C = mine past research, new avenue.
+- Owner rule 2026-12-12 12:48: NO crypto work at all until 1-2 bots are live; FX first (stocks/indices/gold status being confirmed).
+- 2026-12-12 12:18 owner shared ChatGPT review; lanes redirected: A = audit/fix challenge simulator + rerun near-misses; B = full validation of stock gap idea (FundedNext's 14 US + 6 EU stock CFDs); C = M80 reversal rebuild, free macro-surprise data, C2 portfolio. All results report pass/breach/inactivity odds, time to funded, return after fees.
+- Current lanes (2026-12-12 12:52): A = build MT5 EA shell + live risk engine; B = stock gap validation + FX intraday; C = high-frequency untested edges (FX focus) + rerun B's Monday-bug stock batches; D = combine strategies + allocation/sizing research. Mirror thread keeps ChatGPT branch current.
+- Owner 2026-12-12 13:41: FOREX ONLY (no stocks, indices, gold, crypto). Lanes now: A = simulator V4 + real FX costs + scoring; B = FX intraday (stock gap closed); C = multi-day FX; D = FX portfolio + paper EA. Owner sends ChatGPT directives (TB-EXEC-00x): forward to all lanes + mirror.
+- 2026-12-15 01:32 owner TB-EXEC-005 (forwarded to A-D + mirror): mirror refresh + publish state/logs/A13; A = B23 recovery (no tuning to 14-day); B = short-duration FX (S17/S18 rejected; check X15 with C); C = C24 status + structural; D = A13 EA audit steps 1-9, paper only. Allocation 50% discovery/25% backtest/15% adversarial/10% EA.
+- 2026-12-15 01:52 owner TB-EXEC-006 "profitability first" (forwarded to A-D + mirror): every cycle must produce an executed/checked profitability test or a documented blocker; docs/infra don't count. Rank candidates on 5 axes (long-term, challenge, preservation, 14-day payout, funded). Don't repeat M80/M82/M83/F8/S17/S18. B23 long-term only. Its "Bot Skills Organisation" section (cross-project recovery, trillzz-team LANES.md) belongs to the other Claude project.
