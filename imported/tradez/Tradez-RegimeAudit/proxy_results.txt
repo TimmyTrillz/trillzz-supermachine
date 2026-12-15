@@ -1,0 +1,33 @@
+rule     cost
+cash     1          0.00
+         2          0.00
+leaders  1       -343.46
+         2      -2293.84
+mix      1       -162.41
+         2      -2230.14
+passive  1        995.43
+         2      -2223.62
+scaled   1        -90.38
+         2      -2787.13
+trend    1       -619.09
+         2      -3441.88
+Name: net, dtype: float64
+            SPY      GLD      FXE
+rule                             
+cash       0.00     0.00     0.00
+leaders -993.40  -839.19  -461.25
+mix     -374.27  -853.56 -1002.31
+passive  414.33  -175.58 -2462.37
+scaled   241.77  -417.10 -2611.80
+trend   -199.01 -1222.67 -2020.20
+down [2008 2022] {'cash': 0.0, 'leaders': -302.64, 'mix': -340.22, 'passive': -1754.78, 'scaled': -1066.85, 'trend': -463.43}
+flat [2011 2015 2018] {'cash': 0.0, 'leaders': -537.14, 'mix': -661.65, 'passive': -1447.96, 'scaled': -1262.77, 'trend': -950.29}
+inflation [2021 2022] {'cash': 0.0, 'leaders': -86.31, 'mix': -290.09, 'passive': -959.16, 'scaled': -946.15, 'trend': -593.66}
+rule
+cash          0.00
+leaders     725.05
+mix         745.79
+passive    1865.10
+scaled      858.92
+trend       802.17
+Name: dd, dtype: float64

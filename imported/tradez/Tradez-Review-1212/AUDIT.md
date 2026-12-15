@@ -1,0 +1,5 @@
+Audit and decisions
+Prior audit manifest checked. Dip stressed arithmetic confirmed. Seven 23:00 Friday exits unavailable through midnight server time. No earlier fill permitted. Exact historical session and FundedNext execution unverified.
+Frozen US500 exploratory study. Source checks met minimum quote activity and coverage, which cannot establish trading permission or precise clock. Calendar uses VIX dates as proxy and weekdays for month end. Prior exposure possible. No independent holdout consumed for qualification.
+Rejected both rules and book. Auction gross -114.48. Drift gross 2.42 below 8.18 spread. 214/218 resolved, see decomposition.txt for gaps. Net results are resolved diagnostics only. Annual challenge simulations stop at gaps or unknowns, 30 days conservative cutoff. No sequential pass. No explicit commission beyond spread/slippage. Do not tune or invert losers.
+Next require documented execution terms, session dates and fresh validation universe before deployment claims. Previous archive reviewed by recorded decisions only outside dip and Friday check.

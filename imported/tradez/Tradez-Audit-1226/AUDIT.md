@@ -1,0 +1,6 @@
+Tradez decision log
+1. Prior audit. Six selected trades are exploratory. Former separate phase checks do not demonstrate sequential completion. Convergence stays rejected.
+2. Sources. 48 MetaQuotes Demo monthly files hashed, 506/516 VIX dates meet two-index timing. 23/23 March 2023. Prior project reuse possible. Activity rises at assumed 16:30 server open in both seasons, not independent clock proof. Gold omitted, no data splicing.
+3. Mechanics. Ignore first pass results.csv and results.txt. Summer exit excluded by half-open extraction. fix.py widens US500 read only, verify.py confirms source hashes, winter records and entry invariants. v2 files authoritative. Max close DD clipped at zero. No weekend fill inferred.
+4. Evidence. 7/40 unresolved dip trades all summer Fridays. 33 resolved +5.83 stress, remove best and lose 12.17. No promotion. 28/97 unresolved combined. Trend, calendar and portfolio fail stressed yearly gate. Phase 2 never reached. Thirty-day gap conservative screen. Exact contract, slippage and fees unverified.
+5. Next. Establish dated trading session and independent quotes for seven Fridays. Do not tune exit on observed P&L. Require independent holdout and broker cost verification before promotion. Never rank by best small sample.

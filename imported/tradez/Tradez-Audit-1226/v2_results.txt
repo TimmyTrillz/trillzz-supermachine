@@ -1,0 +1,31 @@
+winter and entries verified
+               before   after
+symbol summer                
+US500  False    331.5  1010.0
+       True     358.0   985.0
+USTEC  False   1565.0  3197.0
+       True    2137.0  3401.0
+      sum  size
+date           
+2023  253   257
+2024  253   259 date
+2023    23
+2024    20
+Name: ok, dtype: int64
+     rule  cost  year  signals  missing  resolved_net    low  closeDD  phases     status
+ calendar     1  2023       12        5         22.60  -3.80     2.96       0        gap
+ calendar     1  2024       10        3         -1.02 -14.52    13.23       0        gap
+ calendar     2  2023       12        5         21.14  -4.00     3.22       0        gap
+ calendar     2  2024       10        3         -2.81 -14.76    13.46       0        gap
+      dip     1  2023       26        4          6.00 -22.92    38.04       0 unresolved
+      dip     1  2024       14        3          6.90 -13.23    17.70       0        gap
+      dip     2  2023       26        4          1.30 -23.12    40.14       0 unresolved
+      dip     2  2024       14        3          4.53 -13.46    18.59       0        gap
+portfolio     1  2023       56       17        -26.56 -22.92    62.36       0 unresolved
+portfolio     1  2024       41       11          5.08 -32.33    69.13       0        gap
+portfolio     2  2023       56       17        -35.02 -23.12    68.02       0 unresolved
+portfolio     2  2024       41       11         -1.47 -32.56    70.38       0        gap
+    trend     1  2023       23       10        -47.84 -17.04    50.44       0 unresolved
+    trend     1  2024       22        8         -9.63 -32.33    69.50       0 unresolved
+    trend     2  2023       23       10        -50.80 -17.24    53.20       0 unresolved
+    trend     2  2024       22        8        -12.46 -32.56    70.51       0 unresolved

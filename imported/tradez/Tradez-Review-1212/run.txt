@@ -1,0 +1,31 @@
+              count  before   after  coverage
+date rule                                    
+2019 auction    252   247.5  1323.5  1.000000
+     drift      252   247.5  1323.5  1.000000
+2020 auction    247   615.0  2793.0  0.976285
+     drift      246   612.5  2792.5  0.972332
+2021 auction    251   442.0  1819.0  0.996032
+     drift      251   442.0  1819.0  0.996032
+2022 auction    256   639.0  1700.5  1.000000
+     drift      256   639.0  1700.5  1.000000
+   rule  cost  year  trades  unknown     net  exbest  phase  status
+auction     2  2019      23        0  -99.28 -102.88      0     gap
+auction     2  2020      50        1  -29.94  -54.56      0 unknown
+auction     2  2021      20        0  -20.60  -36.00      0     gap
+auction     2  2022      73        1  -60.34  -79.66      0 unknown
+  drift     2  2019       6        0  -24.28  -24.00      0     gap
+  drift     2  2020      17        0  -21.40  -27.68      0     gap
+  drift     2  2021      12        2   -3.94  -11.24      0     gap
+  drift     2  2022      17        0   23.68    8.88      0     gap
+  joint     2  2019      29        0 -123.56 -127.16      0     gap
+  joint     2  2020      67        1  -51.34  -75.96      0 unknown
+  joint     2  2021      32        2  -24.54  -39.94      0     gap
+  joint     2  2022      90        1  -36.66  -55.98      0 unknown
+rule     cost
+auction  1      -162.32
+         2      -210.16
+drift    1       -11.76
+         2       -25.94
+joint    1      -174.08
+         2      -236.10
+Name: net, dtype: float64

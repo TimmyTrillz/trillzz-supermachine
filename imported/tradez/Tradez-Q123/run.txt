@@ -1,0 +1,42 @@
+nsxusd 1 6835793 2023-01-02 18:00:00.374000 2023-01-31 23:59:58.772000
+spxusd 1 1109577 2023-01-02 18:00:00.179000 2023-01-31 23:59:58.278000
+xauusd 1 3609301 2023-01-02 18:00:04.270000 2023-01-31 23:59:57.967000
+nsxusd 2 5930024 2023-02-01 00:00:00.113000 2023-02-28 23:59:59.902000
+spxusd 2 944641 2023-02-01 00:00:00.229000 2023-02-28 23:59:59.492000
+xauusd 2 2907855 2023-02-01 00:00:00.132000 2023-02-28 23:59:59.807000
+nsxusd 3 5188046 2023-03-01 00:00:00.035000 2023-03-31 16:14:59.721000
+spxusd 3 918497 2023-03-01 00:00:00.035000 2023-03-31 16:14:58.538000
+xauusd 3 2956910 2023-03-01 00:00:01.213000 2023-03-31 16:59:54.205000
+64 33
+           rule  cost  window  phase  signals  unknown  resolved_net  worst  close_dd     status
+      all_three     1       1      1       20        0        -40.43 -22.18     68.71 unfinished
+      all_three     2       1      1       20        0        -53.52 -22.95     79.68 unfinished
+    convergence     1       1      1       16        0        -54.39 -22.18     69.58 unfinished
+    convergence     2       1      1       16        0        -66.46 -22.95     80.04 unfinished
+            dip     1       1      1        6        0         12.65  -9.45     14.79 unfinished
+            dip     2       1      1        6        0         10.72  -9.78     15.45 unfinished
+gold_divergence     1       1      1        3        0         -1.28  -7.78      5.87 unfinished
+gold_divergence     2       1      1        3        0         -2.97  -8.34      6.43 unfinished
+      pair_gold     1       1      1       18        0        -55.67 -22.18     73.46 unfinished
+      pair_gold     2       1      1       18        0        -69.43 -22.95     85.08 unfinished
+phase  status    
+1      unfinished    10
+2      unfinished    10
+dtype: int64
+Empty DataFrame
+Columns: [date, rule, cost, n, s, x, net, worst, window, vixratio]
+Index: []
+rule             all_three  convergence   dip  gold_divergence  pair_gold
+rule                                                                     
+all_three             1.00         0.84  0.62             0.21       0.86
+convergence           0.84         1.00  0.13             0.05       0.98
+dip                   0.62         0.13  1.00             0.00       0.13
+gold_divergence       0.21         0.05  0.00             1.00       0.26
+pair_gold             0.86         0.98  0.13             0.26       1.00
+                          count    sum
+rule            vixratio              
+all_three       False        20 -53.52
+convergence     False        16 -66.46
+dip             False         6  10.72
+gold_divergence False         3  -2.97
+pair_gold       False        18 -69.43
