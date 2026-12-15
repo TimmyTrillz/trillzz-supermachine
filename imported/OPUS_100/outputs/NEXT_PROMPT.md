@@ -1,15 +1,13 @@
-# OPERATIONS PROMPT: run the v6 engine test (about 1 minute, read-only; it doesn't trade)
+# OPERATIONS PROMPT: send around 28-30 December
 
-**Steps:**
-1. In your main MT5, open a spare chart: **File → New Chart → GBPUSD**. Not the bot's EURUSD chart.
-2. Press **Ctrl+N** → **Scripts → TRILLZZ_OPUS**. If you can't see it, right-click Scripts → Refresh.
-3. Drag **TRILLZZ_V6_Tests** onto that spare chart → **OK**.
-4. The Experts tab shows "TRILLZZ_V6_Tests: risk v6 … pass". Don't touch bot 1's chart or Algo Trading.
-
-**What this prompt is for:** it confirms the new v6 safety engine in MT5 makes exactly the same decisions as the Python version, across all 1,200 test cases, before any strategy goes on it.
+**What this prompt is for:** I refresh the interest rates and check bot 1 is still on before its January update.
 
 ```
-TRILLZZ OPUS_100 — CONFIRM v6 ENGINE TEST
+TRILLZZ OPUS_100 - CVM DEMO: PRE-JANUARY CHECK
 
-I ran TRILLZZ_V6_Tests on a spare chart (not the CVM chart). Read MQL5\Files\TRILLZZ_OPUS\TRILLZZ_V6_Tests_result.txt (read-only) and report pass/fail. If not 1200/1200, find and fix the cause in TRILLZZ_RiskV6.mqh as a disclosed amendment and rebuild. Update FRAME_BUILD.md, CURRENT_STATUS.md and the ledger. Plain English.
+Already approved on 15 December: download the 6 FRED rate files (US, AU, NZ, JP, CH, CA) and the Bank of England SONIA page, for live inputs only.
+
+1. Do not touch the MT5 program. Confirm from the logs that bot 1 has stayed loaded since 15 December, with no unexpected orders.
+2. Refresh the rates in the 2026-12 row only. Back up the old file, show me old and new values, and confirm every earlier row is unchanged.
+3. Update INPUTS_STATUS.md, CURRENT_STATUS.md and the ledger. Plain English.
 ```

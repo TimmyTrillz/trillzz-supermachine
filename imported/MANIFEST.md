@@ -1312,3 +1312,7 @@ Rules: no file > 5 MB; no raw market data; no secrets (values never copied); no 
 | `OPUS_100/snapshots/pre_v2_20261119/outputs/trades/S029_trades_base.csv` | 55813 | `b38fd1100565007e28538b27c13893481f9c975d439f988fff4cc4ea5549e875` |
 | `OPUS_100/snapshots/pre_v2_20261119/outputs/trades/S030_trades_base.csv` | 4897 | `679d3d07ada83bf770a63fe0ea52dae611ee5256df227503eec9562aa2b4f2c1` |
 | `OPUS_100/snapshots/shared_registry_backup_20261126/DO_NOT_RETEST.csv` | 5276 | `5988eea37e7d6b938c275a74adeae18d95decf066cc5fd968cf0afcdb0f9fed5` |
+
+## Update 2026-12-15
+
+Refreshed `imported/OPUS_100` from the owner PC (read-only copy). Raw market data, MT5 .ini files, new .ex5 binaries and tester account reports are left out.

@@ -108,3 +108,16 @@
 - **Strategy Tester 2024: skipped again.** terminal64 is still running (open since 2026-11-26 22:40).
   - This terminal also holds another project's `TRILLZZ_Continuous_Tick_Collector` EA, which may be why it stays open.
   - **Alternative:** the owner runs the tester by hand inside the open terminal, and Claude imports and checks the logs.
+
+## Update 2026-12-15: December row (for the January 2027 rebalance), preview only
+- **Built** in `preview_2026_12/cvm_inputs_preview.csv` from files already on disk. **Not installed in MT5**; the live file is unchanged.
+- **Inflation:** every value the sealed lag rule needs for December is already on disk (October for monthly series). Known gaps are unchanged: JPY and CHF CPI missing, NZD CPI stale.
+- **Rates:** latest on disk is October (Japan: September), carried forward under FA1 (limit 3 months). EUR stays missing. Japan is at the 3-month limit.
+- **Optional refresh, about 28-31 December, needs owner approval:** six FRED rate files (US, AU, NZ, JP, CH, CA; under 1 KB each last time) and the Bank of England SONIA page (57 KB last time).
+
+## Update 2026-12-15 (later): December row INSTALLED
+- **Owner:** "Yes, add it" (chat, 2026-12-15). One row (2026-12) appended to the EA's `cvm_inputs.csv`; every earlier line is byte-identical.
+- **New sha256:** `c0f4868b2598305d3ab184d3b75b4588db715e1c6339b5e7f2b163722152da73`. **Old file kept:** `cvm_inputs_backup_20261215.csv` (`d542ff1e...`).
+- **Rates** are the October values (Japan: September) carried forward under FA1. A refresh before the January rebalance is optional and not approved yet.
+
+- **Rate refresh approved by the owner 2026-12-15** ("Yes, approve"): 6 FRED rate files + Bank of England SONIA page, about 28-30 December, 2026-12 row only. Not downloaded yet.

@@ -1,4 +1,17 @@
-# CURRENT STATUS (read this first) — 2026-11-27 (latest)
+# CURRENT STATUS (read this first) — 2026-12-15 (latest)
+
+- **BOT 1 (CVM) IS BACK ON** since 15 Dec 04:24:44 UK. 3 positions, no unexpected orders, replay 0 mismatches. Background on the outage: `forward/CVM/DEVIATION_D2_OFFLINE_AND_LATE_REBALANCE.md`.
+  - **What happened:** MT5 was closed 30 Nov – 11 Dec, so the 1 Dec rebalance was missed. It ran on 11 Dec (server time) and kept the same 3 positions. The EA was then off until 15 Dec. Algo Trading confirmed on at 04:24:59 UK.
+  - **Cause of the 04:21 closure (from True Opus, LANES.md):** another chat's tester guard closed MT5. The owner has since reserved the main MT5 for CVM only.
+  - **Pass odds:** `dev/PASS_SPEED_VS_CERTAINTY.md` - at today's size a pass takes years; no setting guarantees one.
+  - **Rate refresh: APPROVED 15 Dec** (6 FRED files + Bank of England SONIA page), to be done about 28-30 Dec. Nothing downloaded yet.
+  - **Owner decision (15 Dec): keep going.** The 6 months and 6 rebalances count from the January 2027 rebalance (judging about 2027-07-01).
+  - **January inputs:** December row INSTALLED 15 Dec with the owner's OK (`c0f4868b`).
+- **M84 (True Opus, FOMC-day GBPUSD):** research only; not used in the portfolio layer.
+
+---
+
+# Earlier status — 2026-11-27
 
 - **BOT #2 BUILT (2026-11-27, owner override, NOT validated):** `TRILLZZ_FWD_GOLDTREND`.
   - **Strategy:** gold 12-month trend, monthly, with a 2σ stop. Magic 61002, v6 risk, demo-only, compiled 0 errors / 0 warnings. Plan sealed `c2a96d5a` (`forward/GOLDTREND/FORWARD_PLAN_BOT2.md`).
