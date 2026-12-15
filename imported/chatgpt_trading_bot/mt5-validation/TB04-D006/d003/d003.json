@@ -1,0 +1,25 @@
+{
+  "fixture": "D003-EURUSD-supported-economic-slice",
+  "symbol": "EURUSD",
+  "units": 1000,
+  "point_scale": 100000,
+  "entry_fee_cents": 5,
+  "exit_fee_cents": 5,
+  "exit_slip_points": 2,
+  "cash_cents": 500000,
+  "key": "long",
+  "side": 1,
+  "open_ms": 1743249600000,
+  "filled_entry": 110006,
+  "stop": 109975,
+  "quotes": [
+    {
+      "ms": 1743249605000,
+      "bid": 109910,
+      "ask": 109930,
+      "fresh": true,
+      "online": true,
+      "executable": true
+    }
+  ]
+}

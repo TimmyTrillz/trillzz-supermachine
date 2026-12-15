@@ -1,0 +1,95 @@
+{
+  "config": {
+    "cash_cents": 500000,
+    "entry_fee_cents": 5,
+    "exit_fee_cents": 5,
+    "exit_slip_points": 2,
+    "fixture": "D003-EURUSD-supported-economic-slice",
+    "point_scale": 100000,
+    "symbol": "EURUSD",
+    "units": 1000
+  },
+  "events": [
+    {
+      "input": {
+        "action": "open",
+        "filled_entry": 110006,
+        "key": "long",
+        "ms": 1743249600000,
+        "side": 1,
+        "stop": 109975
+      },
+      "result": {
+        "fee": 5,
+        "kind": "open",
+        "price": 110006
+      },
+      "state": {
+        "cash": 499995,
+        "closed": [],
+        "last": 1743249600000,
+        "position": {
+          "entry": 110006,
+          "key": "long",
+          "ms": 1743249600000,
+          "pending": false,
+          "side": 1,
+          "stop": 109975
+        },
+        "quick": {
+          "inclusive": 0,
+          "positive": 0,
+          "review": false,
+          "strict": 0,
+          "threshold": false,
+          "warning": false
+        },
+        "used": [
+          "long"
+        ]
+      }
+    },
+    {
+      "input": {
+        "action": "tick",
+        "ask": 109930,
+        "bid": 109910,
+        "executable": true,
+        "fresh": true,
+        "key": "long",
+        "ms": 1743249605000,
+        "online": true
+      },
+      "result": {
+        "fee": 5,
+        "gross": -98,
+        "kind": "close",
+        "net": -108,
+        "price": 109908
+      },
+      "state": {
+        "cash": 499892,
+        "closed": [
+          [
+            5000,
+            -108
+          ]
+        ],
+        "last": 1743249605000,
+        "position": null,
+        "quick": {
+          "inclusive": 0,
+          "positive": 0,
+          "review": false,
+          "strict": 0,
+          "threshold": false,
+          "warning": false
+        },
+        "used": [
+          "long"
+        ]
+      }
+    }
+  ],
+  "fixture_sha256": "7495a72137acec785da0c7c71447b5374dd98f82bf025ead5aba47cfe7ccdc7b"
+}

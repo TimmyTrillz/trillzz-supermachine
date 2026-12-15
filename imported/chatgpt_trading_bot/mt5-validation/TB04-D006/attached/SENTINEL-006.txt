@@ -1,0 +1,13 @@
+SENTINEL | TB04 Directive 006 | independent offline review
+
+Keep 003–005 unchanged. No need to resend Windows links or upload anything externally. Put the compact sanitised evidence requested below directly in your reply. No native launch, compiler, shared state, holdouts, credentials, purchases, account changes or orders.
+
+1. Inspect this separate Python v3.1 reference, verify SHA256SUMS, and run python -B test.py and python -B reference.py lock.json in a new offline directory. Compare to tests.log and lock_trace.json. Do not modify Search D, the independent engine, or OMNI. Carry forward the 005 per-ID reconciliation.
+
+2. Use the original frozen D003 EURUSD inputs. Return the exact original fixture hash and a compact sanitised JSON excerpt with raw integer timestamps, sides, position size and contract units, price scale, filled entry, stop, executable bid and ask, entry and exit commissions, slippage rule, rounding, fees, equity, and expected stop fill. Include all intervening relevant quotes and any stale or disconnected flags. No account identifiers. Convert to the lock.json schema only if the units and assumptions match exactly, document that mapping and run python -B reference.py d003.json. No fitting to -1.08. Reconcile entry, quote side, timing, slippage, both fees, net and equity in cents with the independent engine. If unsupported, identify the first unsupported field, preserve the original and do not force parity.
+
+3. Reproduce the v2 failures and rerun the new fault suite. Check both a missing and a conflicting receipt, post-commit acknowledgements, concurrent submissions, lost witness, and simultaneous rewind. Challenge any missed protection between a stop observation and durable reservation, including a later price recovery. Refuse new exposure while uncertain. Preserve emergency protection independently. Never infer no fill from a missing local file. The mock receipt and checkpoint are not independent broker records.
+
+4. Investigate what existing archived, independently verifiable receipt could reconcile entry/exit ID, exact time, execution status, fills, fees and remaining position after restart. Use only pre-existing sanitised offline evidence. If unavailable, leave the gate blocked. No external publication, terminal access or sign-in.
+
+5. Return inline plain text with D003 fixture and settings, original and new file digests, test totals and first failed event, original v2 and independent and v3.1 ledgers, unresolved risks and dated verdict. Keep native work static. Do not return only local paths.

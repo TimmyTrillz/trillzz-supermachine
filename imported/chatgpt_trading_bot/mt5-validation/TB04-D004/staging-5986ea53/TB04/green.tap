@@ -1,0 +1,88 @@
+TAP version 13
+# Subtest: EURUSD protective stop precedes a 60s discretionary hold and charges both sides
+ok 1 - EURUSD protective stop precedes a 60s discretionary hold and charges both sides
+  ---
+  duration_ms: 10.9163
+  type: 'test'
+  ...
+# Subtest: USDJPY protective stop precedes a 60s discretionary hold and charges both sides
+ok 2 - USDJPY protective stop precedes a 60s discretionary hold and charges both sides
+  ---
+  duration_ms: 1.2087
+  type: 'test'
+  ...
+# Subtest: disconnect and invalid zero quote do not fill; recovery uses first executable price
+ok 3 - disconnect and invalid zero quote do not fill; recovery uses first executable price
+  ---
+  duration_ms: 1.0697
+  type: 'test'
+  ...
+# Subtest: reservation write, rename and read failures fence both entry routes
+ok 4 - reservation write, rename and read failures fence both entry routes
+  ---
+  duration_ms: 171.2415
+  type: 'test'
+  ...
+# Subtest: restart before submission and after simulated fill reconciles identity and tombstones
+ok 5 - restart before submission and after simulated fill reconciles identity and tombstones
+  ---
+  duration_ms: 102.8074
+  type: 'test'
+  ...
+# Subtest: reconciliation checks actual side, lots, stops, pending expiries and unknown active IDs
+ok 6 - reconciliation checks actual side, lots, stops, pending expiries and unknown active IDs
+  ---
+  duration_ms: 76.1207
+  type: 'test'
+  ...
+# Subtest: wrong schema, corrupt checksum and non-finite risk cannot be silently reset
+ok 7 - wrong schema, corrupt checksum and non-finite risk cannot be silently reset
+  ---
+  duration_ms: 34.5947
+  type: 'test'
+  ...
+# Subtest: all admission routes reject forced liquidation, stale or future ticks, future bars and invalid valuation
+ok 8 - all admission routes reject forced liquidation, stale or future ticks, future bars and invalid valuation
+  ---
+  duration_ms: 1.1414
+  type: 'test'
+  ...
+# Subtest: Quick Strike is profit-weighted, ignores losses, treats 20/30% exactly and fences exact 30s
+ok 9 - Quick Strike is profit-weighted, ignores losses, treats 20/30% exactly and fences exact 30s
+  ---
+  duration_ms: 1.3026
+  type: 'test'
+  ...
+# Subtest: Quick Strike restart recreates the same cycle and reset excludes earlier profit
+ok 10 - Quick Strike restart recreates the same cycle and reset excludes earlier profit
+  ---
+  duration_ms: 5.5092
+  type: 'test'
+  ...
+# Subtest: cohort rules and explicit broker wall mappings survive midnight and both DST changes
+ok 11 - cohort rules and explicit broker wall mappings survive midnight and both DST changes
+  ---
+  duration_ms: 2.4081
+  type: 'test'
+  ...
+# Subtest: tester TimeGMT is never UTC without an explicit wall-clock mapping
+ok 12 - tester TimeGMT is never UTC without an explicit wall-clock mapping
+  ---
+  duration_ms: 1.3517
+  type: 'test'
+  ...
+# Subtest: matched paper comparison fails on a single fill price or changed ordered tape hash
+ok 13 - matched paper comparison fails on a single fill price or changed ordered tape hash
+  ---
+  duration_ms: 1.5461
+  type: 'test'
+  ...
+1..13
+# tests 13
+# suites 0
+# pass 13
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 864.0021

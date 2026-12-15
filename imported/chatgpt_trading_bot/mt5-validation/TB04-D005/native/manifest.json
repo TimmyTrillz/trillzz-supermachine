@@ -1,0 +1,65 @@
+{
+  "status": "PREPARED",
+  "engine": "single strategy-free paper scenario mirrored",
+  "nativeExecuted": false,
+  "events": [
+    {
+      "side": "buy",
+      "tapeSha256": "a3b7255de2af88ae623a0f8a16d2c86a536daf9edda5d27a2775e9b2833410bb",
+      "expectedLedgerSha256": "be42f2f6126df3959fdb20cbbbf8740ec687ee58159ec8b3218b5c5fc3a644b5",
+      "rows": [
+        [
+          1894096800000,
+          "open",
+          110000,
+          -70,
+          0,
+          499930,
+          499800
+        ],
+        [
+          1894096805000,
+          "stop",
+          109887,
+          -70,
+          -1130,
+          498730,
+          498730
+        ]
+      ]
+    },
+    {
+      "side": "sell",
+      "tapeSha256": "abb2508f515cbe1a42107735b037c76f44b16021c5ff97ffefd717642306be47",
+      "expectedLedgerSha256": "f8decb422adfaa62e72c20e1b6346fe52808aed87e7e7dfdac1ca67fe4ace895",
+      "rows": [
+        [
+          1894096800000,
+          "open",
+          110000,
+          -70,
+          0,
+          499930,
+          499800
+        ],
+        [
+          1894096805000,
+          "stop",
+          110113,
+          -70,
+          -1130,
+          498730,
+          498730
+        ]
+      ]
+    }
+  ],
+  "requiredFaultResults": {
+    "reservationFailure": "No open emitted",
+    "failedOpenCommit": "No committed open emitted; existing journal fences restart",
+    "failedCloseCommit": "No committed close emitted; existing journal fences restart",
+    "recoveredUncertainClose": "No automatic replay of close",
+    "staleBackup": "Never consulted",
+    "missingExecutableQuote": "No fill; queued protection until executable quote"
+  }
+}

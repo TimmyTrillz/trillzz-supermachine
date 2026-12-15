@@ -1,0 +1,245 @@
+{
+  "fixtureSha256": "3b849f290999678069cdb0f7dda6b1f73a5208ca11687ec96d42720a85301a06",
+  "config": {
+    "initialBalanceCents": 500000,
+    "feesPerSideCents": 5,
+    "slippagePoints": 2,
+    "latencyMs": 0,
+    "minHoldMs": 60000,
+    "lotSize": 0.01
+  },
+  "instruments": {
+    "EURUSD": {
+      "digits": 5,
+      "pipPoints": 10,
+      "unitsPerLot": 100000,
+      "pointValueNumerator": 1,
+      "pointValueDenominator": 1
+    },
+    "USDJPY": {
+      "digits": 3,
+      "pipPoints": 10,
+      "unitsPerLot": 100000,
+      "pointValueNumerator": 67,
+      "pointValueDenominator": 100
+    }
+  },
+  "gapCases": [
+    {
+      "symbol": "EURUSD",
+      "side": "buy",
+      "stop": 109975,
+      "expected": [
+        110006,
+        109908
+      ],
+      "grossCents": -98,
+      "ticks": [
+        {
+          "timeMs": 1743249600000,
+          "bid": 110000,
+          "ask": 110004,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1743249605000,
+          "bid": 109910,
+          "ask": 109930,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1743249620000,
+          "bid": 110020,
+          "ask": 110024,
+          "origin": "generated"
+        }
+      ],
+      "commands": [
+        {
+          "timeMs": 1743249600000,
+          "type": "open",
+          "id": "long",
+          "side": "buy",
+          "units": 1,
+          "stop": 109975
+        },
+        {
+          "timeMs": 1743249602000,
+          "type": "close",
+          "id": "long"
+        },
+        {
+          "timeMs": 1743249620000,
+          "type": "close",
+          "id": "long"
+        }
+      ]
+    },
+    {
+      "symbol": "USDJPY",
+      "side": "sell",
+      "stop": 150025,
+      "expected": [
+        149998,
+        150092
+      ],
+      "grossCents": -63,
+      "ticks": [
+        {
+          "timeMs": 1743249600000,
+          "bid": 150000,
+          "ask": 150004,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1743249605000,
+          "bid": 150080,
+          "ask": 150090,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1743249620000,
+          "bid": 149980,
+          "ask": 149984,
+          "origin": "generated"
+        }
+      ],
+      "commands": [
+        {
+          "timeMs": 1743249600000,
+          "type": "open",
+          "id": "short",
+          "side": "sell",
+          "units": 1,
+          "stop": 150025
+        },
+        {
+          "timeMs": 1743249602000,
+          "type": "close",
+          "id": "short"
+        },
+        {
+          "timeMs": 1743249620000,
+          "type": "close",
+          "id": "short"
+        }
+      ]
+    }
+  ],
+  "disconnect": {
+    "symbol": "EURUSD",
+    "side": "buy",
+    "stop": 109975,
+    "expected": [
+      110006,
+      109908
+    ],
+    "grossCents": -98,
+    "ticks": [
+      {
+        "timeMs": 1743249600000,
+        "bid": 110000,
+        "ask": 110004,
+        "origin": "generated"
+      },
+      {
+        "timeMs": 1743249605000,
+        "bid": 109910,
+        "ask": 109930,
+        "origin": "generated"
+      },
+      {
+        "timeMs": 1743249605500,
+        "bid": 0,
+        "ask": 0,
+        "origin": "generated"
+      },
+      {
+        "timeMs": 1743249606000,
+        "bid": 109905,
+        "ask": 109920,
+        "origin": "generated"
+      },
+      {
+        "timeMs": 1743249606500,
+        "bid": 110020,
+        "ask": 110024,
+        "origin": "generated"
+      }
+    ],
+    "commands": [
+      {
+        "timeMs": 1743249600000,
+        "type": "open",
+        "id": "long",
+        "side": "buy",
+        "units": 1,
+        "stop": 109975
+      },
+      {
+        "timeMs": 1743249601000,
+        "type": "disconnect"
+      },
+      {
+        "timeMs": 1743249605200,
+        "type": "connect"
+      }
+    ]
+  },
+  "cycle": [
+    {
+      "id": "quick",
+      "openedMs": 1743249600000,
+      "closedMs": 1743249610000,
+      "profitCents": 4000
+    },
+    {
+      "id": "slow-1",
+      "openedMs": 1743249601000,
+      "closedMs": 1743249691000,
+      "profitCents": 1500
+    },
+    {
+      "id": "slow-2",
+      "openedMs": 1743249602000,
+      "closedMs": 1743249692000,
+      "profitCents": 1500
+    },
+    {
+      "id": "slow-3",
+      "openedMs": 1743249603000,
+      "closedMs": 1743249693000,
+      "profitCents": 1500
+    },
+    {
+      "id": "slow-4",
+      "openedMs": 1743249604000,
+      "closedMs": 1743249694000,
+      "profitCents": 1500
+    }
+  ],
+  "quickLoss": {
+    "id": "quick-loss",
+    "openedMs": 1743249600000,
+    "closedMs": 1743249605000,
+    "profitCents": -10000
+  },
+  "rawBoundary": [
+    {
+      "openedMs": 1743249600000,
+      "closedMs": 1743249629999,
+      "elapsedMs": 29999
+    },
+    {
+      "openedMs": 1743249600000,
+      "closedMs": 1743249630000,
+      "elapsedMs": 30000
+    },
+    {
+      "openedMs": 1743249600000,
+      "closedMs": 1743249630001,
+      "elapsedMs": 30001
+    }
+  ],
+  "time": 1743249600000
+}

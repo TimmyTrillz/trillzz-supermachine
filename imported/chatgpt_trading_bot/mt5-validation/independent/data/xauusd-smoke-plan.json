@@ -1,0 +1,30 @@
+{
+  "intentType": "fixed engineering fixture; no strategy or candidate",
+  "data": {
+    "symbol": "XAUUSD",
+    "priceScale": 1000,
+    "source": "https://www.dukascopy.com/datafeed/XAUUSD/2017/11/07_ticks.bi5",
+    "rawSha256": "35bbba195962d9283f87c7e75221957f1e0fc69f78847562a6563872c0157208",
+    "decodedSha256": "c9ea21e24d4de84b7ef1f6c70636829a3bf17252883600b5397ea6e80018785e"
+  },
+  "replay": {
+    "clock": { "fromMs": 1512518400000, "untilMs": 1512864000000, "offsets": [{ "fromMs": 1512518400000, "minutes": 120 }] },
+    "initialBalanceCents": 500000,
+    "pointValueNumerator": 1,
+    "pointValueDenominator": 10,
+    "commissionPerUnitCents": 15,
+    "slippagePoints": 20,
+    "maxSpreadPoints": 500,
+    "maxQuoteAgeMs": 30000,
+    "qualityGapMs": 10000,
+    "dailyLossCents": 20000,
+    "maximumLossCents": 40000,
+    "swapPerUnitCents": { "buy": 0, "sell": 0 }
+  },
+  "commands": [
+    { "timeMs": 1512651900000, "type": "open", "id": "quote-side-long", "side": "buy", "units": 1, "stop": 1240000 },
+    { "timeMs": 1512652320000, "type": "close", "id": "quote-side-long" },
+    { "timeMs": 1512653400000, "type": "open", "id": "quote-side-short", "side": "sell", "units": 1, "stop": 1270000 },
+    { "timeMs": 1512654120000, "type": "close", "id": "quote-side-short" }
+  ]
+}

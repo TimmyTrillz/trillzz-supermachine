@@ -1,0 +1,26 @@
+PASS LOCK long/short, alternate independent costs and sub-cent refusal
+PASS synthetic strict/inclusive and definite threshold with unresolved boundary
+PASS stale/offline/invalid quotes, pending protection on restart, first executable fill, duplicate denial
+PASS open before_reservation no effect, clean replay
+PASS open after_reservation HOLD unknown receipt
+PASS open before_receipt HOLD unknown receipt
+PASS open after_receipt matched receipt, no reissue
+PASS open before_confirmation matched receipt, no reissue
+PASS open after_confirmation durable despite lost acknowledgement
+PASS open failed second local save returned no fill and required reconciliation
+PASS close before_reservation no effect, clean replay
+PASS close after_reservation HOLD unknown receipt
+PASS close before_receipt HOLD unknown receipt
+PASS close after_receipt matched receipt, no reissue
+PASS close before_confirmation matched receipt, no reissue
+PASS close after_confirmation durable despite lost acknowledgement
+PASS close failed second local save returned no fill and required reconciliation
+PASS failed reservation and missing mock receipt
+PASS stale local backup refused, two total receipts
+PASS configuration drift, missing stores, damaged local state and conflicting receipt
+PASS four competing processes per operation, one open and one close
+PASS open interruption after witness before receipt halted
+PASS close interruption after witness before receipt halted
+PASS missing witness refused
+PASS simultaneous rewind of local and receipt files refused with witness
+LIMIT coordinated rollback of ALL THREE mock stores permits a second close without genuine independent evidence

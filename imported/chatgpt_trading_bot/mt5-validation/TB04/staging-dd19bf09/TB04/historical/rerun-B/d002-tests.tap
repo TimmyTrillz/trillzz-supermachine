@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: broker day includes DST spring transition and configurable reset offset
+ok 1 - broker day includes DST spring transition and configurable reset offset
+  ---
+  duration_ms: 5.7846
+  type: 'test'
+  ...
+# Subtest: broker day is 25 hours on autumn transition and wall-time ambiguity is rejected
+ok 2 - broker day is 25 hours on autumn transition and wall-time ambiguity is rejected
+  ---
+  duration_ms: 1.9305
+  type: 'test'
+  ...
+# Subtest: history reconstructs opening balance, fees, cash and floating equity at midnight
+ok 3 - history reconstructs opening balance, fees, cash and floating equity at midnight
+  ---
+  duration_ms: 1.5891
+  type: 'test'
+  ...
+# Subtest: duplicate deals deduplicate and conflicting snapshots fail closed
+ok 4 - duplicate deals deduplicate and conflicting snapshots fail closed
+  ---
+  duration_ms: 6.2037
+  type: 'test'
+  ...
+# Subtest: restart fences admission and blocks duplicates even after final release
+ok 5 - restart fences admission and blocks duplicates even after final release
+  ---
+  duration_ms: 108.4884
+  type: 'test'
+  ...
+# Subtest: a separate process leaves a durable uncertain reservation for restart recovery
+ok 6 - a separate process leaves a durable uncertain reservation for restart recovery
+  ---
+  duration_ms: 1387.6753
+  type: 'test'
+  ...
+# Subtest: correlated and total caps, unknown exposure and stale snapshots fail closed
+ok 7 - correlated and total caps, unknown exposure and stale snapshots fail closed
+  ---
+  duration_ms: 99.0294
+  type: 'test'
+  ...
+# Subtest: corruption, stale lock, wrong account, and competing revisions fail closed
+ok 8 - corruption, stale lock, wrong account, and competing revisions fail closed
+  ---
+  duration_ms: 84.3807
+  type: 'test'
+  ...
+# Subtest: only a positively absent unsent reservation may be released without a broker final record
+ok 9 - only a positively absent unsent reservation may be released without a broker final record
+  ---
+  duration_ms: 52.4944
+  type: 'test'
+  ...
+# Subtest: long and short use opposite liquidation sides and pay spread, slippage and both commissions
+ok 10 - long and short use opposite liquidation sides and pay spread, slippage and both commissions
+  ---
+  duration_ms: 3.7372
+  type: 'test'
+  ...
+# Subtest: a stop gaps through its price and fills on the first executable quote
+ok 11 - a stop gaps through its price and fills on the first executable quote
+  ---
+  duration_ms: 1.2579
+  type: 'test'
+  ...
+# Subtest: stale orders are rejected without using the next quote
+ok 12 - stale orders are rejected without using the next quote
+  ---
+  duration_ms: 1.03
+  type: 'test'
+  ...
+# Subtest: disconnect fences fills and marks until a fresh quote arrives after reconnect
+ok 13 - disconnect fences fills and marks until a fresh quote arrives after reconnect
+  ---
+  duration_ms: 1.3408
+  type: 'test'
+  ...
+# Subtest: rollover carries floating losses across midnight and accrues triple swap
+ok 14 - rollover carries floating losses across midnight and accrues triple swap
+  ---
+  duration_ms: 0.9328
+  type: 'test'
+  ...
+# Subtest: accrued swap is booked on exit and posted swap is not charged twice
+ok 15 - accrued swap is booked on exit and posted swap is not charged twice
+  ---
+  duration_ms: 0.7064
+  type: 'test'
+  ...
+# Subtest: large gap breaches the daily loss and prevents another entry
+ok 16 - large gap breaches the daily loss and prevents another entry
+  ---
+  duration_ms: 0.5657
+  type: 'test'
+  ...
+# Subtest: raw quote audit detects origin, duplicate timestamps, spread, gaps and crossed quotes
+ok 17 - raw quote audit detects origin, duplicate timestamps, spread, gaps and crossed quotes
+  ---
+  duration_ms: 0.8986
+  type: 'test'
+  ...
+# Subtest: MT5 real-tick audit needs actual native evidence and flags generated fallback
+ok 18 - MT5 real-tick audit needs actual native evidence and flags generated fallback
+  ---
+  duration_ms: 2.5724
+  type: 'test'
+  ...
+# Subtest: Stellar Lite adapter distinguishes cohorts, entitlements, profiles and payout options
+ok 19 - Stellar Lite adapter distinguishes cohorts, entitlements, profiles and payout options
+  ---
+  duration_ms: 2.1932
+  type: 'test'
+  ...
+# Subtest: Stellar Lite uses realized plus floating, at-limit safety and cash-flow review
+ok 20 - Stellar Lite uses realized plus floating, at-limit safety and cash-flow review
+  ---
+  duration_ms: 1.1912
+  type: 'test'
+  ...
+# Subtest: Stellar Lite evaluates the phase gates and funded reward options separately
+ok 21 - Stellar Lite evaluates the phase gates and funded reward options separately
+  ---
+  duration_ms: 1.9696
+  type: 'test'
+  ...
+# Subtest: parity importer normalizes native-shaped HTML and exposes price and cost mismatches
+ok 22 - parity importer normalizes native-shaped HTML and exposes price and cost mismatches
+  ---
+  duration_ms: 6.355
+  type: 'test'
+  ...
+# Subtest: empty, malformed, ambiguous and unsupported native deal evidence fails
+ok 23 - empty, malformed, ambiguous and unsupported native deal evidence fails
+  ---
+  duration_ms: 2.2874
+  type: 'test'
+  ...
+# Subtest: parity CLI accepts a matching UTF-16 MT5-shaped fixture and writes hashed evidence
+ok 24 - parity CLI accepts a matching UTF-16 MT5-shaped fixture and writes hashed evidence
+  ---
+  duration_ms: 321.2181
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3526.4449

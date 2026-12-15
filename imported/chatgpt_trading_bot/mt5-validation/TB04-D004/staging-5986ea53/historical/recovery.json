@@ -1,0 +1,242 @@
+{
+  "firstMismatch": null,
+  "artifacts": [
+    {
+      "name": "archive BI5",
+      "sha256": "35bbba195962d9283f87c7e75221957f1e0fc69f78847562a6563872c0157208",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "decoded quote tape",
+      "sha256": "c9ea21e24d4de84b7ef1f6c70636829a3bf17252883600b5397ea6e80018785e",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "scripted replay plan",
+      "sha256": "2c95226cf9256de98951b9553561d48a26827914edd08a9acb9a7709693eebc9",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "scripted fill ledger",
+      "sha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "README.md",
+      "sha256": "efad614e1326307c8ddd5192ccb700e907abd6d2c1c0f1256b8678e3f9f1394f",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "fundednext-stellar-lite-2026-12-12.json",
+      "sha256": "ba1f161cab7b5422659218a71e4443939d11b9deeb8b1ea03fad0778e6b5dda3",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "account.mjs",
+      "sha256": "c8a683d143589ff3f84e8041a2e4165d3c2a0bf2449437dc94ddb5669fc21718",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "reservations.mjs",
+      "sha256": "12bf8f11c491c7d29bcbaa067b94ed157d90979f47b3183f5d9fb49be7f5ed02",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "replay.mjs",
+      "sha256": "deecc0412a71543c5d36978a307ec5f331f320548d729820b7b9d5e736c4d2f9",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "quality.mjs",
+      "sha256": "e637c3d778d84d1578f8e8d32acf1e98c3153e7f559363ee1106f2c9c73061c3",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "parity.mjs",
+      "sha256": "446c5911ed556819bbcc7f43964a8fd17b082f556026f86a50e416d932b0a0f1",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "run.mjs",
+      "sha256": "47f482bcdb3673361a54b242aea248fb84e066f45dc92fccdf96d7e9d7e64a43",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "fundednext.mjs",
+      "sha256": "8836ad4c7928c12cee34e405b2b91f110c968369aa8c250de71c8f1637623e8a",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "decode_bi5.py",
+      "sha256": "21259be2aedc1567fa71a98d3b65eb98eeaf056199b942407de8b4a9841a307e",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "validation.test.mjs",
+      "sha256": "290913426b520769866abb5525fe5d2db1f5283131b7f155388962c44d5697e3",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "Invoke-IsolatedTester.ps1",
+      "sha256": "1b5c743f4cf2adaa0d5e22d5a62c6a07e990205e44ae66a6ca1b5e3433d69670",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "Stage-DemoProfile.ps1",
+      "sha256": "441273de3a6d9cc982b0a2bcc1ccf01c32c6addd9f12a94812723ce5cf63faad",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "mt5-smoke-plan.json",
+      "sha256": "bd20518e110f6ebffe2161b4a1155f1718637068f7fc8f56932144bad9a5867d",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "evidence/offline-tests-20261212T140108Z.tap",
+      "sha256": "444b76e2266ca5e8a7e2c8bf6aca9991d78ad10705da54c7c3a8eabd618dac89",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "evidence/archived-mt5-import-check-2026-12-12.json",
+      "sha256": "2fbcc970335bd2a0f72b8d8a161823f26c4e567b99e02ccea157db2364ac4f6f",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "compile-20261212T132941610Z-9c2ebdfa/TjRiskGateHarness.mq5",
+      "sha256": "8f122d49237f1b89dc8c8ce029ec5772bb4c61a365f875c70fef3f84c7694f6b",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T132941610Z-9c2ebdfa/RiskGate.mqh",
+      "sha256": "21b17c6c27d18be3dfe8a8a3653805fa243d4d7c1fbf5d10924d2bf6d58bdb3a",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T132941610Z-9c2ebdfa/compile.log",
+      "sha256": "6c3ed9ec6efcefec3ff35331d511c1d72bf1f55c7577b60148c47bf83c4a8f17",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T132941610Z-9c2ebdfa/TjRiskGateHarness.ex5",
+      "sha256": "9153ca47049292072aad74a6e652c1ce7eff17a45098c5d469be0fe2028c0339",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133320329Z-8f6cf007/TjRiskGateHarness.mq5",
+      "sha256": "335ece98cb4c86d24d10d32ca045cb32a43d52ab81cef7c84ff066bf134ac8ee",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133320329Z-8f6cf007/RiskGate.mqh",
+      "sha256": "21b17c6c27d18be3dfe8a8a3653805fa243d4d7c1fbf5d10924d2bf6d58bdb3a",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133320329Z-8f6cf007/compile.log",
+      "sha256": "e5b160834ebad6eab99f541893aae81078670fbfe65eb0286b0ccb345fa633a4",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133320329Z-8f6cf007/TjRiskGateHarness.ex5",
+      "sha256": "c2dbd2d8ace2285753c9707a7c156c96b18ed75985cd882a6c3df23bf9a2476b",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133441368Z-03b789c1/TjRiskGateHarness.mq5",
+      "sha256": "4ac9a52d8017d3d734346f6146241c35b12fa279d420792eca43bf5620b0c26c",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133441368Z-03b789c1/RiskGate.mqh",
+      "sha256": "21b17c6c27d18be3dfe8a8a3653805fa243d4d7c1fbf5d10924d2bf6d58bdb3a",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133441368Z-03b789c1/ExecutionRisk.mqh",
+      "sha256": "ed0287053bd144dbeb991e8cbcb33ac8a7bf6841acd11eff86c732724bf641a8",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133441368Z-03b789c1/compile.log",
+      "sha256": "9af3506a3b3feb00b6fb0113d85f09e45d2fbe4029227c495730b854aeac839c",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "compile-20261212T133441368Z-03b789c1/TjRiskGateHarness.ex5",
+      "sha256": "cf80a5fb35b3de76baa7328cb45b6ae9ed8c1aeb2d671cb2282dc576d4b58cc9",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "src/TjRiskGateHarness.mq5",
+      "sha256": "4ac9a52d8017d3d734346f6146241c35b12fa279d420792eca43bf5620b0c26c",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "src/RiskGate.mqh",
+      "sha256": "21b17c6c27d18be3dfe8a8a3653805fa243d4d7c1fbf5d10924d2bf6d58bdb3a",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "src/ExecutionRisk.mqh",
+      "sha256": "ed0287053bd144dbeb991e8cbcb33ac8a7bf6841acd11eff86c732724bf641a8",
+      "verification": "prior pin matched"
+    },
+    {
+      "name": "historic native manifest",
+      "sha256": "8959f34085711df44ba1ef4edb7adcc1a7a9086fa25347dbd5282f67709a7369",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "historic native report",
+      "sha256": "5b8ac5ac96615ae1716c2d831f98b6744be43d2153269ec5fd5802da6e125eb2",
+      "verification": "observed digest; no prior independent pin"
+    },
+    {
+      "name": "historic native journal",
+      "sha256": "4d87c4c93416e7efe7ec929a5a203ad7e947e64ae95e2e512c1a0da88750f35f",
+      "verification": "observed digest; no prior independent pin"
+    }
+  ],
+  "runs": [
+    {
+      "name": "rerun-A",
+      "suitePass": 24,
+      "ledgerSha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+      "perEventOracleSha256": "25f177477fbf71f0d1630421e930f5f7ac7f62a00ba86574075a7b6550f08af3"
+    },
+    {
+      "name": "rerun-B",
+      "suitePass": 24,
+      "ledgerSha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+      "perEventOracleSha256": "25f177477fbf71f0d1630421e930f5f7ac7f62a00ba86574075a7b6550f08af3"
+    }
+  ],
+  "reports": [
+    {
+      "name": "archived report 1",
+      "sha256": "0a302396fa69f563b9b3637de7f20c7299b7e74002cd0811e17c8fc3aa9e510a",
+      "verification": "prior pin matched",
+      "deals": 110,
+      "cashRows": 1,
+      "feeColumnPresent": false,
+      "scope": "Import/schema check only; time offset and fill parity not established"
+    },
+    {
+      "name": "archived report 2",
+      "sha256": "6a138edd4b8e315ffe1935f399ade4eada78cef7f0a3217d7dbfd214ded2d0e6",
+      "verification": "prior pin matched",
+      "deals": 110,
+      "cashRows": 1,
+      "feeColumnPresent": false,
+      "scope": "Import/schema check only; time offset and fill parity not established"
+    }
+  ],
+  "historicalNative": {
+    "checks": 21,
+    "failures": 0,
+    "build": "5.0.0.6410",
+    "ex5Sha256": "CF80A5FB35B3DE76BAA7328CB45B6AE9ED8C1AEB2D671CB2282DC576D4B58CC9",
+    "mode": 3,
+    "scope": "Historical artifact only; no native run in TB04"
+  }
+}

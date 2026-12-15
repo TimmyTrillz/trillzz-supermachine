@@ -1,0 +1,87 @@
+{
+  "suitePass": 24,
+  "ledgerSha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+  "perEventOracleSha256": "25f177477fbf71f0d1630421e930f5f7ac7f62a00ba86574075a7b6550f08af3",
+  "firstMismatch": null,
+  "tickCount": 14502,
+  "firstUtc": "2017-12-07T13:00:00.060Z",
+  "lastUtc": "2017-12-07T13:59:59.970Z",
+  "duplicates": 0,
+  "repeatedQuotes": 1,
+  "spreadPoints": {
+    "min": 100,
+    "mean": 218.68893945662668,
+    "max": 358
+  },
+  "observedQuotes": 14502,
+  "scriptedActions": 4,
+  "scriptedFills": [
+    {
+      "timeMs": 1512651900000,
+      "id": "quote-side-long",
+      "side": "buy",
+      "effect": "in",
+      "units": 1,
+      "pricePoints": 1255991,
+      "commissionCents": -15,
+      "profitCents": 0,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499985,
+      "reason": "scheduled"
+    },
+    {
+      "timeMs": 1512652320000,
+      "id": "quote-side-long",
+      "side": "sell",
+      "effect": "out",
+      "units": 1,
+      "pricePoints": 1255381,
+      "commissionCents": -15,
+      "profitCents": -61,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499909,
+      "reason": "scheduled"
+    },
+    {
+      "timeMs": 1512653400000,
+      "id": "quote-side-short",
+      "side": "sell",
+      "effect": "in",
+      "units": 1,
+      "pricePoints": 1254731,
+      "commissionCents": -15,
+      "profitCents": 0,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499894,
+      "reason": "scheduled"
+    },
+    {
+      "timeMs": 1512654120000,
+      "id": "quote-side-short",
+      "side": "buy",
+      "effect": "out",
+      "units": 1,
+      "pricePoints": 1254709,
+      "commissionCents": -15,
+      "profitCents": 2,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499881,
+      "reason": "scheduled"
+    }
+  ],
+  "totalCommissionCents": -60,
+  "maximumDrawdownCents": 156,
+  "final": {
+    "timeMs": 1512655199970,
+    "balanceCents": 499881,
+    "floatingCents": 0,
+    "equityCents": 499881,
+    "dailyNetCents": -119
+  },
+  "oracleMarks": 14506,
+  "fullOriginalMarkTapeAvailable": false
+}

@@ -1,0 +1,59 @@
+{
+  "symbol": "EURUSD",
+  "plan": "ec851003406ef5c23a9e10e9ed77a38560ecdee606d0b1eeffdff663dedf603a",
+  "quoteSha": "2c5056d846f9a962fab5d4ddd358d1d448f3f8c92216eb1f43f36c3eae0ec043",
+  "config": [
+    "EURUSD",
+    5,
+    10,
+    100000,
+    1,
+    1,
+    500000,
+    5,
+    2,
+    0,
+    60000,
+    1000,
+    25
+  ],
+  "orderedEvents": 6,
+  "initialBalanceCents": 500000,
+  "fills": [
+    {
+      "timeMs": 1743249600000,
+      "id": "long",
+      "side": "buy",
+      "effect": "in",
+      "units": 1,
+      "pricePoints": 110006,
+      "commissionCents": -5,
+      "profitCents": 0,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499995,
+      "reason": "scheduled"
+    },
+    {
+      "timeMs": 1743249605000,
+      "id": "long",
+      "side": "sell",
+      "effect": "out",
+      "units": 1,
+      "pricePoints": 109908,
+      "commissionCents": -5,
+      "profitCents": -98,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499892,
+      "reason": "stop"
+    }
+  ],
+  "final": {
+    "timeMs": 1743249620000,
+    "balanceCents": 499892,
+    "floatingCents": 0,
+    "equityCents": 499892,
+    "dailyNetCents": -108
+  }
+}

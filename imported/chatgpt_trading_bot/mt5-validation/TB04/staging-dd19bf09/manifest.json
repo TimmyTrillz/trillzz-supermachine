@@ -1,0 +1,284 @@
+{
+  "id": "TB04-MT5-003",
+  "date": "2026-12-12",
+  "scope": "independent offline execution and risk validation",
+  "runtimes": {
+    "node": "24.19.0",
+    "python": "3.11.9",
+    "powershell": "7.7.0",
+    "archived_mt5": "5.0.0.6410",
+    "new_native_runs": 0
+  },
+  "freeze": {
+    "tests": "564e1765a4b5e8d81d080382fcaf3ba2d6e939d55b8082ccbd74f59b292dc9ff",
+    "fixture": "3b849f290999678069cdb0f7dda6b1f73a5208ca11687ec96d42720a85301a06"
+  },
+  "result": {
+    "baseline_red": {
+      "pass": 3,
+      "fail": 10
+    },
+    "corrected_green": {
+      "pass": 13,
+      "fail": 0
+    },
+    "abrupt_process_exit_drills": 2,
+    "d002_offline_runs": 2,
+    "d002_tests_per_run": 24,
+    "native_historical_checks": 21,
+    "archived_deals_imported": 220,
+    "native_comparison": "PREPARED",
+    "search_d_v014": "BLOCKED",
+    "parity_claimed": false
+  },
+  "exclusions": [
+    "raw reports",
+    "account data or credentials",
+    "existing tester folders",
+    "private local paths",
+    "archived quote file bytes; pinned hashes supplied"
+  ],
+  "manifest_hash_scope": "SHA-256 over all other zip entries; manifest itself excluded",
+  "entries": [
+    {
+      "entry": "independent/account.mjs",
+      "sha256": "c8a683d143589ff3f84e8041a2e4165d3c2a0bf2449437dc94ddb5669fc21718",
+      "bytes": 5716
+    },
+    {
+      "entry": "independent/decode_bi5.py",
+      "sha256": "21259be2aedc1567fa71a98d3b65eb98eeaf056199b942407de8b4a9841a307e",
+      "bytes": 2573
+    },
+    {
+      "entry": "independent/fundednext-stellar-lite-2026-12-12.json",
+      "sha256": "ba1f161cab7b5422659218a71e4443939d11b9deeb8b1ea03fad0778e6b5dda3",
+      "bytes": 1516
+    },
+    {
+      "entry": "independent/fundednext.mjs",
+      "sha256": "8836ad4c7928c12cee34e405b2b91f110c968369aa8c250de71c8f1637623e8a",
+      "bytes": 5866
+    },
+    {
+      "entry": "independent/parity.mjs",
+      "sha256": "446c5911ed556819bbcc7f43964a8fd17b082f556026f86a50e416d932b0a0f1",
+      "bytes": 6306
+    },
+    {
+      "entry": "independent/quality.mjs",
+      "sha256": "e637c3d778d84d1578f8e8d32acf1e98c3153e7f559363ee1106f2c9c73061c3",
+      "bytes": 3575
+    },
+    {
+      "entry": "independent/replay.mjs",
+      "sha256": "deecc0412a71543c5d36978a307ec5f331f320548d729820b7b9d5e736c4d2f9",
+      "bytes": 8049
+    },
+    {
+      "entry": "independent/reservations.mjs",
+      "sha256": "12bf8f11c491c7d29bcbaa067b94ed157d90979f47b3183f5d9fb49be7f5ed02",
+      "bytes": 7572
+    },
+    {
+      "entry": "independent/run.mjs",
+      "sha256": "47f482bcdb3673361a54b242aea248fb84e066f45dc92fccdf96d7e9d7e64a43",
+      "bytes": 3614
+    },
+    {
+      "entry": "independent/validation.test.mjs",
+      "sha256": "290913426b520769866abb5525fe5d2db1f5283131b7f155388962c44d5697e3",
+      "bytes": 21709
+    },
+    {
+      "entry": "original-mql5/ExecutionRisk.mqh",
+      "sha256": "ed0287053bd144dbeb991e8cbcb33ac8a7bf6841acd11eff86c732724bf641a8",
+      "bytes": 2619
+    },
+    {
+      "entry": "original-mql5/RiskGate.mqh",
+      "sha256": "21b17c6c27d18be3dfe8a8a3653805fa243d4d7c1fbf5d10924d2bf6d58bdb3a",
+      "bytes": 4078
+    },
+    {
+      "entry": "original-mql5/TjRiskGateHarness.mq5",
+      "sha256": "4ac9a52d8017d3d734346f6146241c35b12fa279d420792eca43bf5620b0c26c",
+      "bytes": 4473
+    },
+    {
+      "entry": "TB04/acceptance.sha256",
+      "sha256": "0de807ef512897aa22e16dad19fd6e7f330fcf5ac43a2127c2c83300196fe74f",
+      "bytes": 166
+    },
+    {
+      "entry": "TB04/acceptance.test.mjs",
+      "sha256": "564e1765a4b5e8d81d080382fcaf3ba2d6e939d55b8082ccbd74f59b292dc9ff",
+      "bytes": 10283
+    },
+    {
+      "entry": "TB04/COMMANDS.md",
+      "sha256": "1f75986eb69174ba16aaac840447b8c9ae1131499d94065752bda1f5227fe9c2",
+      "bytes": 2000
+    },
+    {
+      "entry": "TB04/comparator-controls/changed.json",
+      "sha256": "010593cf221af31f64076e3ed7a0a50b3ee4f2c0eec7d8d9a83bc1a77e80fdea",
+      "bytes": 309
+    },
+    {
+      "entry": "TB04/comparator-controls/matched.json",
+      "sha256": "8b72ac135cf790baf3437baf65787f5882e4468d6e10846118949bae106ee9f5",
+      "bytes": 299
+    },
+    {
+      "entry": "TB04/corrections.mjs",
+      "sha256": "5fd2a8da05bda48c61fa6b818462970b0a8240f5c391ce69f454fbfaea5c1e91",
+      "bytes": 3796
+    },
+    {
+      "entry": "TB04/crash-drill.json",
+      "sha256": "48aa9a73dc851168fc7de2659db48f6010d3a3f9cc7051dbadc00e0f2e3660c2",
+      "bytes": 552
+    },
+    {
+      "entry": "TB04/crash-drill.mjs",
+      "sha256": "40740c654d9e1d3ce32c81175ae39fa3b076e4cd63b68c981a9d12124e622cad",
+      "bytes": 3042
+    },
+    {
+      "entry": "TB04/DECISIONS.md",
+      "sha256": "3d7849b69f1bec7055d4645914e29cb4d36657a0970aff103e0eb15a0c7b05d3",
+      "bytes": 1693
+    },
+    {
+      "entry": "TB04/fixture.mjs",
+      "sha256": "3b849f290999678069cdb0f7dda6b1f73a5208ca11687ec96d42720a85301a06",
+      "bytes": 2144
+    },
+    {
+      "entry": "TB04/green.tap",
+      "sha256": "f19d078fb1f275a39a8ca27bdf53ab710867dc6bb4ac25f579b56e5ff96b4f2e",
+      "bytes": 3238
+    },
+    {
+      "entry": "TB04/historical/first-audit-failure.json",
+      "sha256": "24a316a148f401de855f159feb343415936c3007af7b1c75ddbe2207d62d5dd8",
+      "bytes": 173
+    },
+    {
+      "entry": "TB04/historical/original-24-tests.tap",
+      "sha256": "444b76e2266ca5e8a7e2c8bf6aca9991d78ad10705da54c7c3a8eabd618dac89",
+      "bytes": 5566
+    },
+    {
+      "entry": "TB04/historical/original-ledger.json",
+      "sha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+      "bytes": 2725
+    },
+    {
+      "entry": "TB04/historical/original-scripted-plan.json",
+      "sha256": "2c95226cf9256de98951b9553561d48a26827914edd08a9acb9a7709693eebc9",
+      "bytes": 1295
+    },
+    {
+      "entry": "TB04/historical/recovery.json",
+      "sha256": "620a1d1e127a34db485b7a8b1bef27b3d45b54a31753363e8dd7ecfa19e80653",
+      "bytes": 9297
+    },
+    {
+      "entry": "TB04/historical/rerun-A/comparison.json",
+      "sha256": "8d8944c48b6eb11d3d0037f2e51805ed34eada6b12eb05bd6e964ce051909c86",
+      "bytes": 2110
+    },
+    {
+      "entry": "TB04/historical/rerun-A/d002-tests.tap",
+      "sha256": "82cb31a76ce23693b7fd77f1d524d4d5c297619f0d9aad645359cf1e48a63d0b",
+      "bytes": 5416
+    },
+    {
+      "entry": "TB04/historical/rerun-A/ledger.json",
+      "sha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+      "bytes": 2725
+    },
+    {
+      "entry": "TB04/historical/rerun-B/comparison.json",
+      "sha256": "8d8944c48b6eb11d3d0037f2e51805ed34eada6b12eb05bd6e964ce051909c86",
+      "bytes": 2110
+    },
+    {
+      "entry": "TB04/historical/rerun-B/d002-tests.tap",
+      "sha256": "fe1fc1cbec8c26ffabf75d527a2fa699345808a897dcc26ca2a6f04f60353fd3",
+      "bytes": 5413
+    },
+    {
+      "entry": "TB04/historical/rerun-B/ledger.json",
+      "sha256": "71d0821757091844d1539c627d6dd867a85d1c8deb213bde5892872dfeae81a3",
+      "bytes": 2725
+    },
+    {
+      "entry": "TB04/native-paper.mjs",
+      "sha256": "6c5805fc4e1e952d67facd71e4d5a6396d3b714e2040fb91a4746a55b8425971",
+      "bytes": 3673
+    },
+    {
+      "entry": "TB04/native-prepared/controls.json",
+      "sha256": "4ad0f44acce93488214e1f3c8178bdb3789432ca8c88713d274dd7bd942d059f",
+      "bytes": 561
+    },
+    {
+      "entry": "TB04/native-prepared/tb04-paper-EURUSD-expected.json",
+      "sha256": "66e95719b7e9f6dd4f0ecb6e7113b3efe0895ab78e729d92ff5ee9b000c9c79e",
+      "bytes": 1159
+    },
+    {
+      "entry": "TB04/native-prepared/tb04-paper-EURUSD.csv",
+      "sha256": "ec851003406ef5c23a9e10e9ed77a38560ecdee606d0b1eeffdff663dedf603a",
+      "bytes": 284
+    },
+    {
+      "entry": "TB04/native-prepared/tb04-paper-USDJPY-expected.json",
+      "sha256": "e16234aaf0295426f4ac7eeb06f99f0e0861463c76e5e784707205a5d9cca311",
+      "bytes": 1163
+    },
+    {
+      "entry": "TB04/native-prepared/tb04-paper-USDJPY.csv",
+      "sha256": "95eb9516a3c0344c9222c640d0a5907f3f62029e5fa3d8e0637fbc63b0e1c5eb",
+      "bytes": 291
+    },
+    {
+      "entry": "TB04/python-verification.json",
+      "sha256": "14480fa090648ae0fab5d623f8c468bc11cc134c8d679584c1e8b60a2ece961c",
+      "bytes": 894
+    },
+    {
+      "entry": "TB04/recover.mjs",
+      "sha256": "453cf34705140c01ad92aa8d14285f35f4b9b61fcb14fd213961eddbf9e221ef",
+      "bytes": 10879
+    },
+    {
+      "entry": "TB04/recovery.mjs",
+      "sha256": "473ec789273f8db72d918bf3d32fb460a1c940fb77222ea3835c8ae7804f5696",
+      "bytes": 5701
+    },
+    {
+      "entry": "TB04/red.tap",
+      "sha256": "748ce6622768d8314a743dbdc2b6a7de0863e040250ad7031063a1704ac0034b",
+      "bytes": 10589
+    },
+    {
+      "entry": "TB04/replay-core.mjs",
+      "sha256": "1fd635c1d7cda8acb7d12eb9a4dc4b29ed1de9f8d968af525805f327191635b9",
+      "bytes": 8783
+    },
+    {
+      "entry": "TB04/REPORT.md",
+      "sha256": "920aafebe0ee5d1abef797a23106fb13bbe6610a605901ec7be951a09379666f",
+      "bytes": 6945
+    },
+    {
+      "entry": "TB04/TB04Paper.mq5",
+      "sha256": "bb92119fcba6b0b1cbe166c0e9d74465063d4baacf4eeb4346563c9932a1449c",
+      "bytes": 4899
+    }
+  ]
+}

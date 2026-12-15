@@ -1,0 +1,25 @@
+{
+  "test": "supplemental actual process exits",
+  "runs": [
+    {
+      "processExit": 71,
+      "checkpoint": "crash before simulated fill",
+      "reconciledPhase": "released",
+      "entryPathsFenced": [
+        "signal",
+        "keepalive"
+      ],
+      "duplicateRejected": true
+    },
+    {
+      "processExit": 71,
+      "checkpoint": "crash after simulated fill",
+      "reconciledPhase": "open",
+      "entryPathsFenced": [
+        "signal",
+        "keepalive"
+      ],
+      "duplicateRejected": true
+    }
+  ]
+}

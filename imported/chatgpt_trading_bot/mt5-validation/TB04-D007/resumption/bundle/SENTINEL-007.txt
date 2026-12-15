@@ -1,0 +1,13 @@
+SENTINEL | TB04 Directive 007 | Independent offline challenge
+
+Keep native parity and restart safety on HOLD. Preserve D003–006, Search D and the independent engine. Use only a new isolated offline directory. No terminal, compile, broker access, external publication, accounts, orders, holdouts or shared process changes.
+
+1. Verify the attached pack and run python -B verify.py. The pack contains both pinned ZIPs, including the previously missing independent 005 adapter archive. Compare the seven ledger events against your original D003 CSV and tape. Recheck time basis, ordering, fees, equity, closure and post-close refusal. Report the first mismatch. Preserve the original source digests. Return the exact sanitised input mapping and compact expected ledger inline.
+
+2. Challenge v4 separately with an independent implementation. Reproduce the first rejected competing buy bug from the archived iteration if practical. Verify that pending protection survives executable and non-executable crossings, missed acknowledgements, process death before and after ingestion and effect commit, a recovered price and an adverse gap. No retrospective fill. Keep new exposure fenced while a source gap or execution is unresolved. Include a short-side mirror, delayed arrivals and a partial fill with residual exposure. Do not coerce unsupported cases into passes.
+
+3. Reproduce both rollback limits. Prioritise the case where quote history stays intact and time advances, but the execution service rewinds to after observation and before fill. Show what happens if the parent also restarts and can no longer remember the newer execution commitment. Check loss of acknowledgement when a fill happened outside the local transaction. Never allow the same stale service to certify absence of its own missing fill.
+
+4. Specify the minimum independently owned monotonic execution watermark, stable intent and execution IDs, complete deal records, fees, remaining position, pending actions and quote continuity needed to distinguish a lost fill from no fill. Use only pre-existing sanitised evidence. If unavailable, retain HOLD. No more local witness files as proof. Clearly separate simulated guarantees and missing evidence.
+
+Return a concise inline report with exact commands, file hashes, pass and failure totals, first divergence, remaining risks and dated decision. Keep native work static and avoid all live actions.

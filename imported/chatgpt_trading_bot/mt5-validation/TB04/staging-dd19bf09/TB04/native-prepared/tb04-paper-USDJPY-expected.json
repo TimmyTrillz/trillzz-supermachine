@@ -1,0 +1,59 @@
+{
+  "symbol": "USDJPY",
+  "plan": "95eb9516a3c0344c9222c640d0a5907f3f62029e5fa3d8e0637fbc63b0e1c5eb",
+  "quoteSha": "e4f5fdde6fbf1f9dcc364df52f460123d5daa5e513b203d99e21396b6339f604",
+  "config": [
+    "USDJPY",
+    3,
+    10,
+    100000,
+    67,
+    100,
+    500000,
+    5,
+    2,
+    0,
+    60000,
+    1000,
+    25
+  ],
+  "orderedEvents": 6,
+  "initialBalanceCents": 500000,
+  "fills": [
+    {
+      "timeMs": 1743249600000,
+      "id": "short",
+      "side": "sell",
+      "effect": "in",
+      "units": 1,
+      "pricePoints": 149998,
+      "commissionCents": -5,
+      "profitCents": 0,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499995,
+      "reason": "scheduled"
+    },
+    {
+      "timeMs": 1743249605000,
+      "id": "short",
+      "side": "buy",
+      "effect": "out",
+      "units": 1,
+      "pricePoints": 150092,
+      "commissionCents": -5,
+      "profitCents": -63,
+      "swapCents": 0,
+      "feeCents": 0,
+      "balanceCents": 499927,
+      "reason": "stop"
+    }
+  ],
+  "final": {
+    "timeMs": 1743249620000,
+    "balanceCents": 499927,
+    "floatingCents": 0,
+    "equityCents": 499927,
+    "dailyNetCents": -73
+  }
+}

@@ -1,0 +1,8 @@
+PASS package hashes
+MATCH red.log line endings normalised
+MATCH old.log line endings normalised
+MATCH lock_trace.json line endings normalised
+MATCH legacy.log line endings normalised
+MATCH trace.json line endings normalised
+MATCH v4.log line endings normalised
+HOLD. Reproduced failure controls are intentional. Inspect legacy.log and v4.log.

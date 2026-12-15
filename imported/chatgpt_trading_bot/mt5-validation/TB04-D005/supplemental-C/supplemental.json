@@ -1,0 +1,311 @@
+{
+  "runtime": "3.11.9",
+  "generated_pins": [
+    {
+      "version": "original",
+      "file": "exposure.py",
+      "attached": "8a4bca16274b1f168bd11eb22a7dcd12fb6b2f692b0c22e248dc5554ebe76085",
+      "actual": "8a4bca16274b1f168bd11eb22a7dcd12fb6b2f692b0c22e248dc5554ebe76085",
+      "lf": "8a4bca16274b1f168bd11eb22a7dcd12fb6b2f692b0c22e248dc5554ebe76085",
+      "relation": "byte-match"
+    },
+    {
+      "version": "original",
+      "file": "risk_engine.py",
+      "attached": "af3dda982e7e919d558f379c986061ef8f6084f408cdca3dd62bf401c8d1c3f9",
+      "actual": "af3dda982e7e919d558f379c986061ef8f6084f408cdca3dd62bf401c8d1c3f9",
+      "lf": "af3dda982e7e919d558f379c986061ef8f6084f408cdca3dd62bf401c8d1c3f9",
+      "relation": "byte-match"
+    },
+    {
+      "version": "original",
+      "file": "state_store.py",
+      "attached": "c1a0f919f8142428dd445feb4d77f721f33877ed365936cc68c675623d75f2cd",
+      "actual": "c1a0f919f8142428dd445feb4d77f721f33877ed365936cc68c675623d75f2cd",
+      "lf": "c1a0f919f8142428dd445feb4d77f721f33877ed365936cc68c675623d75f2cd",
+      "relation": "byte-match"
+    },
+    {
+      "version": "original",
+      "file": "test_exposure.py",
+      "attached": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "actual": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "lf": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "relation": "byte-match"
+    },
+    {
+      "version": "original",
+      "file": "test_risk_engine.py",
+      "attached": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "actual": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "lf": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "relation": "byte-match"
+    },
+    {
+      "version": "original",
+      "file": "test_state_store.py",
+      "attached": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "actual": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "lf": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "relation": "byte-match"
+    },
+    {
+      "version": "v1",
+      "file": "exposure.py",
+      "attached": "48932a205a2c34245d9b7cff9ad1ef930fa9ed641d59c43d6314ce1e76b0889c",
+      "actual": "dbeee0e0e399b40136d078938654c984a3baa1e6cbd638c640562db1efb3de1d",
+      "lf": "48932a205a2c34245d9b7cff9ad1ef930fa9ed641d59c43d6314ce1e76b0889c",
+      "relation": "CRLF-only"
+    },
+    {
+      "version": "v1",
+      "file": "risk_engine.py",
+      "attached": "9bcb3740a14a14e5682538dea2f2f314d36843d87f13c1b667bd487a04df2a5f",
+      "actual": "9a8637b7f13c0cd21eed7f5902ad6e14c7de07dcbb9a6dc51eafe9e1851f2b3a",
+      "lf": "9bcb3740a14a14e5682538dea2f2f314d36843d87f13c1b667bd487a04df2a5f",
+      "relation": "CRLF-only"
+    },
+    {
+      "version": "v1",
+      "file": "state_store.py",
+      "attached": "e26a9fc861be2fcd8f16dcba3a1e0cd2758b1b9a1e950fff864118d4d118a250",
+      "actual": "6175e087bb0e04905ac469d6754d10a2700a193982681f23735cf1cfaab6d7b0",
+      "lf": "e26a9fc861be2fcd8f16dcba3a1e0cd2758b1b9a1e950fff864118d4d118a250",
+      "relation": "CRLF-only"
+    },
+    {
+      "version": "v1",
+      "file": "test_exposure.py",
+      "attached": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "actual": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "lf": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "relation": "byte-match"
+    },
+    {
+      "version": "v1",
+      "file": "test_risk_engine.py",
+      "attached": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "actual": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "lf": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "relation": "byte-match"
+    },
+    {
+      "version": "v1",
+      "file": "test_state_store.py",
+      "attached": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "actual": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "lf": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "relation": "byte-match"
+    },
+    {
+      "version": "v2",
+      "file": "exposure.py",
+      "attached": "48932a205a2c34245d9b7cff9ad1ef930fa9ed641d59c43d6314ce1e76b0889c",
+      "actual": "dbeee0e0e399b40136d078938654c984a3baa1e6cbd638c640562db1efb3de1d",
+      "lf": "48932a205a2c34245d9b7cff9ad1ef930fa9ed641d59c43d6314ce1e76b0889c",
+      "relation": "CRLF-only"
+    },
+    {
+      "version": "v2",
+      "file": "risk_engine.py",
+      "attached": "e55785718a12983d5ca2c2e19cd12bf634aa7672eda1682685a121504e879b9a",
+      "actual": "028d76b78e6f7aa37585eafba9b831c2e5d06e9dd763afe2c0328d9e448664f3",
+      "lf": "e55785718a12983d5ca2c2e19cd12bf634aa7672eda1682685a121504e879b9a",
+      "relation": "CRLF-only"
+    },
+    {
+      "version": "v2",
+      "file": "state_store.py",
+      "attached": "d3b029ab14121ff778397aa7b83bf09d2bec6c9ce091df099256bd9bb30c0c0c",
+      "actual": "50fdc53ee7e21ac91de0deebd633318cc64f882c2d01add650ab29c1ded2d62b",
+      "lf": "d3b029ab14121ff778397aa7b83bf09d2bec6c9ce091df099256bd9bb30c0c0c",
+      "relation": "CRLF-only"
+    },
+    {
+      "version": "v2",
+      "file": "test_exposure.py",
+      "attached": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "actual": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "lf": "b37e145ff00468529f2858bf366805b1b514410dc8bb7764304d59bd5871ace9",
+      "relation": "byte-match"
+    },
+    {
+      "version": "v2",
+      "file": "test_risk_engine.py",
+      "attached": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "actual": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "lf": "a90506d4766feec60c0f593f094781b8e41d4918fc91cd7adc8a01568a5cc3fa",
+      "relation": "byte-match"
+    },
+    {
+      "version": "v2",
+      "file": "test_state_store.py",
+      "attached": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "actual": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "lf": "3cdb294aaa007c17cc40c3d0b1d9b95241cd1d3d7acac464c79855a2db4d9b3e",
+      "relation": "byte-match"
+    }
+  ],
+  "fixtures": [
+    {
+      "side": 1,
+      "inputs": "LOCK",
+      "entry": {
+        "entry": 1.1,
+        "elapsed_ms": 0,
+        "bid": 1.09987,
+        "ask": 1.09997,
+        "balance": 4999.3,
+        "equity": 4998.0,
+        "entry_fee": 0.7
+      },
+      "gate": false,
+      "close": {
+        "elapsed_ms": 5000,
+        "bid": 1.0989,
+        "ask": 1.099,
+        "price": 1.09887,
+        "exit_fee": 0.7,
+        "net": -12.7,
+        "balance": 4987.3,
+        "equity": 4987.3
+      },
+      "note": "Paper.tick fixes exit fee at 0.70 and slippage at three points."
+    },
+    {
+      "side": -1,
+      "inputs": "LOCK",
+      "entry": {
+        "entry": 1.1,
+        "elapsed_ms": 0,
+        "bid": 1.10003,
+        "ask": 1.10013,
+        "balance": 4999.3,
+        "equity": 4998.0,
+        "entry_fee": 0.7
+      },
+      "gate": false,
+      "close": {
+        "elapsed_ms": 5000,
+        "bid": 1.101,
+        "ask": 1.1011,
+        "price": 1.10113,
+        "exit_fee": 0.7,
+        "net": -12.7,
+        "balance": 4987.3,
+        "equity": 4987.3
+      },
+      "note": "Paper.tick fixes exit fee at 0.70 and slippage at three points."
+    },
+    {
+      "side": 1,
+      "inputs": "D003 EURUSD",
+      "entry": {
+        "entry": 1.10006,
+        "elapsed_ms": 0,
+        "bid": 1.1,
+        "ask": 1.10004,
+        "balance": 4999.95,
+        "equity": 4999.89,
+        "entry_fee": 0.05
+      },
+      "gate": false,
+      "close": {
+        "elapsed_ms": 5000,
+        "bid": 1.0991,
+        "ask": 1.0993,
+        "price": 1.09907,
+        "exit_fee": 0.7,
+        "net": -1.74,
+        "balance": 4998.26,
+        "equity": 4998.26
+      },
+      "note": "Paper.tick fixes exit fee at 0.70 and slippage at three points."
+    }
+  ],
+  "faults": {
+    "second_save": {
+      "returned": false,
+      "in_memory": {
+        "balance": 4999.3,
+        "positions": [
+          "second"
+        ],
+        "halted": true
+      },
+      "restarted": {
+        "balance": 5000.0,
+        "positions": [],
+        "halted": false
+      },
+      "acted_persisted": true,
+      "same_id_refused": true,
+      "unrelated_id_admitted_without_reconciliation": true
+    },
+    "first_save": {
+      "returned": false,
+      "state": {
+        "balance": 5000.0,
+        "positions": [],
+        "halted": true
+      }
+    },
+    "crash_after_close": {
+      "child_exit": 71,
+      "external_simulated_receipt": {
+        "receipt": "c:close",
+        "price": 1.09887,
+        "time_ms": 1894096805000
+      },
+      "second_close_after_restart": [
+        1.09887,
+        -12.7
+      ],
+      "unresolved_wall_clock": "requires authoritative close receipt reconciliation"
+    },
+    "stale_backup": {
+      "first_close": [
+        1.09887,
+        -12.7
+      ],
+      "before_duplicate": {
+        "balance": 4999.3,
+        "positions": [
+          "z"
+        ],
+        "halted": true
+      },
+      "restored_from": "backup",
+      "blocks_entry": true,
+      "second_close": [
+        1.09887,
+        -12.7
+      ]
+    },
+    "close_write": {
+      "reported_fill_despite_failed_commit": [
+        1.09887,
+        -12.7
+      ],
+      "failed": true,
+      "disk_state": {
+        "balance": 4999.3,
+        "positions": [
+          "w"
+        ],
+        "halted": false
+      }
+    },
+    "quotes": {
+      "offline": null,
+      "stale": null,
+      "zero": null,
+      "nan": null,
+      "trigger_survived_restart": true,
+      "first_executable_after_recovery": [
+        1.10017,
+        0.3
+      ]
+    }
+  }
+}

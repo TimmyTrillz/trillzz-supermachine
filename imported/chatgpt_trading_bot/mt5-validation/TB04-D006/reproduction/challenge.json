@@ -1,0 +1,248 @@
+{
+  "python": "3.11.9",
+  "findings": [
+    {
+      "id": "C01-gap",
+      "verdict": "FAIL stop observation lost before durable reservation",
+      "crash": {
+        "exit": 71,
+        "result": null
+      },
+      "firstPostRestartQuote": {
+        "action": "tick",
+        "key": "A",
+        "ms": 6000,
+        "bid": 110020,
+        "ask": 110030,
+        "fresh": true,
+        "online": true,
+        "executable": true
+      },
+      "result": {
+        "kind": "mark",
+        "price": 110020,
+        "fee": 0
+      },
+      "position": {
+        "entry": 110000,
+        "key": "A",
+        "ms": 0,
+        "pending": false,
+        "side": 1,
+        "stop": 109900
+      },
+      "unrelatedEntryBlock": {
+        "error": "Hold",
+        "reason": "duplicate or occupied"
+      },
+      "risk": "Position remains open although the process had computed the stop event."
+    },
+    {
+      "id": "C01-latch",
+      "verdict": "FAIL stop observation lost before durable reservation",
+      "crash": {
+        "exit": 71,
+        "result": null
+      },
+      "firstPostRestartQuote": {
+        "action": "tick",
+        "key": "A",
+        "ms": 6000,
+        "bid": 110020,
+        "ask": 110030,
+        "fresh": true,
+        "online": true,
+        "executable": true
+      },
+      "result": {
+        "kind": "mark",
+        "price": 110020,
+        "fee": 0
+      },
+      "position": {
+        "entry": 110000,
+        "key": "A",
+        "ms": 0,
+        "pending": false,
+        "side": 1,
+        "stop": 109900
+      },
+      "unrelatedEntryBlock": {
+        "error": "Hold",
+        "reason": "duplicate or occupied"
+      },
+      "risk": "Position remains open although the process had computed the stop event."
+    },
+    {
+      "id": "C02",
+      "verdict": "PASS missing receipt fails closed",
+      "reconcile": {
+        "error": "Hold",
+        "reason": "no exact receipt for pending intent"
+      },
+      "repeat": {
+        "error": "Hold",
+        "reason": "pending: reconciliation required"
+      },
+      "entry": {
+        "error": "Hold",
+        "reason": "pending: reconciliation required"
+      }
+    },
+    {
+      "id": "C03",
+      "verdict": "PASS even coherently resealed conflicting receipt fails closed",
+      "actual": {
+        "error": "Hold",
+        "reason": "conflicting receipt"
+      }
+    },
+    {
+      "id": "C04-open",
+      "verdict": "PASS confirmed effect survives lost acknowledgement",
+      "cash": 499930,
+      "repeat": {
+        "error": "Hold",
+        "reason": "key or non-increasing time"
+      },
+      "reconcile": {
+        "error": "Hold",
+        "reason": "no exact receipt for pending intent"
+      }
+    },
+    {
+      "id": "C04-gap",
+      "verdict": "PASS confirmed effect survives lost acknowledgement",
+      "cash": 498730,
+      "repeat": {
+        "error": "Hold",
+        "reason": "key or non-increasing time"
+      },
+      "reconcile": {
+        "error": "Hold",
+        "reason": "no exact receipt for pending intent"
+      }
+    },
+    {
+      "id": "C05",
+      "verdict": "PASS different competing open IDs and different stop inputs yield one effect per operation",
+      "entryWinner": "A",
+      "entry": [
+        {
+          "exit": 0,
+          "result": {
+            "kind": "open",
+            "price": 110000,
+            "fee": 70
+          }
+        },
+        {
+          "exit": 13,
+          "result": null
+        }
+      ],
+      "exit": [
+        {
+          "exit": 0,
+          "result": {
+            "kind": "close",
+            "price": 109887,
+            "fee": 70,
+            "gross": -1130,
+            "net": -1270
+          }
+        },
+        {
+          "exit": 13,
+          "result": null
+        }
+      ]
+    },
+    {
+      "id": "C06-open",
+      "verdict": "PASS interruption after witness before receipt blocks",
+      "actual": {
+        "error": "Hold",
+        "reason": "external checkpoint mismatch"
+      }
+    },
+    {
+      "id": "C06-gap",
+      "verdict": "PASS interruption after witness before receipt blocks",
+      "actual": {
+        "error": "Hold",
+        "reason": "external checkpoint mismatch"
+      }
+    },
+    {
+      "id": "C07",
+      "verdict": "PASS lost witness never means no fill",
+      "actual": {
+        "error": "OperationalError",
+        "reason": "unable to open database file"
+      }
+    },
+    {
+      "id": "C08",
+      "verdict": "PASS two-store rollback blocked; FAIL coordinated three-store rewind duplicates close",
+      "twoStore": {
+        "error": "Hold",
+        "reason": "external checkpoint mismatch"
+      },
+      "first": {
+        "kind": "close",
+        "price": 109887,
+        "fee": 70,
+        "gross": -1130,
+        "net": -1270
+      },
+      "duplicate": {
+        "kind": "close",
+        "price": 109887,
+        "fee": 70,
+        "gross": -1130,
+        "net": -1270
+      }
+    },
+    {
+      "id": "C09--1000000",
+      "verdict": "LIMIT quote age/clock depends on trusted caller flags",
+      "assertedSourceQuoteMs": -1000000,
+      "receipt": {
+        "kind": "close",
+        "price": 109887,
+        "fee": 70,
+        "gross": -1130,
+        "net": -1270
+      }
+    },
+    {
+      "id": "C09-99999999",
+      "verdict": "LIMIT quote age/clock depends on trusted caller flags",
+      "assertedSourceQuoteMs": 99999999,
+      "receipt": {
+        "kind": "close",
+        "price": 109887,
+        "fee": 70,
+        "gross": -1130,
+        "net": -1270
+      }
+    },
+    {
+      "id": "C10",
+      "verdict": "Full D003 event shape unsupported; exact economic subset verified",
+      "preOpenQuote": {
+        "error": "Hold",
+        "reason": "unknown or already closed"
+      },
+      "sameTimeOpeningQuote": {
+        "error": "Hold",
+        "reason": "key or non-increasing time"
+      },
+      "afterCloseQuote": {
+        "error": "Hold",
+        "reason": "unknown or already closed"
+      }
+    }
+  ]
+}

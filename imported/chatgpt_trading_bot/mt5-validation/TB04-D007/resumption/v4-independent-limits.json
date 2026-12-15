@@ -1,0 +1,90 @@
+{
+  "full": {
+    "retained_fence": "incomplete stream or competing revision",
+    "first": {
+      "clock": "UTC epoch ms",
+      "execution": "mock/D003/sell",
+      "fills": [
+        {
+          "fee_cents": 5,
+          "price": 109908,
+          "units": 1000
+        }
+      ],
+      "gross": -98,
+      "intent": "D003/sell",
+      "remaining": 0,
+      "side": "sell",
+      "status": "filled",
+      "stream_seq": 4,
+      "symbol": "EURUSD",
+      "time_ms": 1743249605000,
+      "units": 1000
+    },
+    "repeated": {
+      "clock": "UTC epoch ms",
+      "execution": "mock/D003/sell",
+      "fills": [
+        {
+          "fee_cents": 5,
+          "price": 109908,
+          "units": 1000
+        }
+      ],
+      "gross": -98,
+      "intent": "D003/sell",
+      "remaining": 0,
+      "side": "sell",
+      "status": "filled",
+      "stream_seq": 4,
+      "symbol": "EURUSD",
+      "time_ms": 1743249605000,
+      "units": 1000
+    }
+  },
+  "selective": {
+    "retained_fence": "unconfirmed, stale or conflicting checkpoint",
+    "feed": "ed9574c88fcbb96d8f9a3d458e2111389e349b08bda050559f313d1495d7757b",
+    "same_watermark": 1743249605000,
+    "first": {
+      "clock": "UTC epoch ms",
+      "execution": "mock/D003/sell",
+      "fills": [
+        {
+          "fee_cents": 5,
+          "price": 109908,
+          "units": 1000
+        }
+      ],
+      "gross": -98,
+      "intent": "D003/sell",
+      "remaining": 0,
+      "side": "sell",
+      "status": "filled",
+      "stream_seq": 4,
+      "symbol": "EURUSD",
+      "time_ms": 1743249605000,
+      "units": 1000
+    },
+    "repeated": {
+      "clock": "UTC epoch ms",
+      "execution": "mock/D003/sell",
+      "fills": [
+        {
+          "fee_cents": 5,
+          "price": 110018,
+          "units": 1000
+        }
+      ],
+      "gross": 12,
+      "intent": "D003/sell",
+      "remaining": 0,
+      "side": "sell",
+      "status": "filled",
+      "stream_seq": 5,
+      "symbol": "EURUSD",
+      "time_ms": 1743249606000,
+      "units": 1000
+    }
+  }
+}

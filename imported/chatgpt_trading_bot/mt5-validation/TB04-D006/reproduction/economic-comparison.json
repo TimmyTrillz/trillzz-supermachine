@@ -1,0 +1,51 @@
+{
+  "result": "exact on supported economic slice only",
+  "inputCanonicalSha256": "7495a72137acec785da0c7c71447b5374dd98f82bf025ead5aba47cfe7ccdc7b",
+  "cashByV31": [
+    499995,
+    499892
+  ],
+  "net": -108,
+  "frozenJournal": [
+    {
+      "timeMs": 1743249602000,
+      "id": "long",
+      "event": "rejected",
+      "reason": "quote-unavailable"
+    },
+    {
+      "timeMs": 1743249620000,
+      "id": "long",
+      "event": "rejected",
+      "reason": "missing-position"
+    }
+  ],
+  "v31TerminalPosition": null,
+  "originalV2": {
+    "side": 1,
+    "inputs": "D003 EURUSD",
+    "entry": {
+      "entry": 1.10006,
+      "utc": "2025-03-29T12:00:00Z",
+      "elapsed_ms": 0,
+      "bid": 1.1,
+      "ask": 1.10004,
+      "balance": 4999.95,
+      "equity": 4999.89,
+      "entry_fee": 0.05
+    },
+    "gate": false,
+    "close": {
+      "utc": "2025-03-29T12:00:05Z",
+      "elapsed_ms": 5000,
+      "bid": 1.0991,
+      "ask": 1.0993,
+      "price": 1.09907,
+      "exit_fee": 0.7,
+      "net": -1.74,
+      "balance": 4998.26,
+      "equity": 4998.26
+    },
+    "note": "Paper.tick fixes exit fee at 0.70 and slippage at three points."
+  }
+}

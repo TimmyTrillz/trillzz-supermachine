@@ -1,0 +1,29 @@
+{
+  "version": "fundednext-stellar-lite-2026-12-12",
+  "verifiedOn": "2026-12-12",
+  "cohortCutoff": "2026-10-12",
+  "denominator": 10000,
+  "phaseTargetBps": { "phase1": 800, "phase2": 400, "funded": 0 },
+  "dailyLossBps": 400,
+  "maximumLossBps": 800,
+  "maximumLossAddOnBps": 1000,
+  "fundedRiskBps": 300,
+  "quickStrike": { "seconds": 30, "shareBps": 3000 },
+  "serverClock": { "resetMinute": 0, "standardOffsetMinutes": 120, "dstOffsetMinutes": 180 },
+  "cohorts": {
+    "legacy": { "tradingDays": 5, "firstCycle": 21, "laterCycle": 14, "cycleUnit": "calendar-days" },
+    "current": { "tradingDays": 2, "firstCycle": 10, "laterCycle": 10, "cycleUnit": "business-days" }
+  },
+  "reward": {
+    "profitableDays": { "days": 3, "minimumDayBps": 100 },
+    "onDemand": { "growthBps": 200, "maximumBestDayShareBps": 4000 }
+  },
+  "sources": {
+    "dailyCalculation": "https://help.fundednext.com/en/articles/8019811-how-can-i-calculate-the-daily-loss-limit",
+    "clock": "https://help.fundednext.com/en/articles/8394309-when-does-the-daily-loss-limit-reset-with-fundednext-cfd",
+    "product": "https://help.fundednext.com/en/articles/17253939-stellar-lite-account",
+    "tradingDays": "https://help.fundednext.com/en/articles/8019803-what-are-the-minimum-trading-days-in-fundednext-challenges",
+    "rewards": "https://help.fundednext.com/en/articles/10701585-how-often-will-i-receive-my-performance-reward",
+    "eaEligibility": "https://help.fundednext.com/en/articles/8020763-is-ea-allowed-in-fundednext"
+  }
+}

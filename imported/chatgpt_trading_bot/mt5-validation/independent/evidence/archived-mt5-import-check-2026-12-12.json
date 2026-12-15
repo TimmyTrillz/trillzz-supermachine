@@ -1,0 +1,21 @@
+{
+  "evidenceType": "archived-native-report-schema-check",
+  "date": "2026-12-12",
+  "scope": "Read-only conversion of the Deals tables. Wall times were read as UTC solely to exercise the importer. No claim about broker offset, strategy results or parity.",
+  "reports": [
+    {
+      "file": "stellar-v1-native-phase1.htm",
+      "sha256": "0a302396fa69f563b9b3637de7f20c7299b7e74002cd0811e17c8fc3aa9e510a",
+      "tradeDeals": 110,
+      "nonTradeRows": 1,
+      "feeColumnPresent": false
+    },
+    {
+      "file": "stellar-v1-native-phase2.htm",
+      "sha256": "6a138edd4b8e315ffe1935f399ade4eada78cef7f0a3217d7dbfd214ded2d0e6",
+      "tradeDeals": 110,
+      "nonTradeRows": 1,
+      "feeColumnPresent": false
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "runtime": "v24.19.0",
+  "fixtureSha": "ec851003406ef5c23a9e10e9ed77a38560ecdee606d0b1eeffdff663dedf603a",
+  "tapeSha": "2c5056d846f9a962fab5d4ddd358d1d448f3f8c92216eb1f43f36c3eae0ec043",
+  "comparison": "independent engine and arithmetic reconstruction",
+  "v4Compared": false,
+  "inputs": 6,
+  "events": 7,
+  "rows": [
+    {
+      "timeMs": 1743249600000,
+      "event": "quote",
+      "balance": 500000,
+      "floating": 0,
+      "equity": 500000,
+      "openFixtureUnits": 0,
+      "bid": 110000,
+      "ask": 110004
+    },
+    {
+      "timeMs": 1743249600000,
+      "event": "buy",
+      "balance": 499995,
+      "floating": -6,
+      "equity": 499989,
+      "openFixtureUnits": 1,
+      "price": 110006,
+      "fee": 5
+    },
+    {
+      "timeMs": 1743249602000,
+      "event": "discretionary close refused",
+      "balance": 499995,
+      "floating": -6,
+      "equity": 499989,
+      "openFixtureUnits": 1,
+      "reason": "quote-unavailable",
+      "quoteAgeMs": 2000,
+      "floatingBasis": "last observation; live valuation unavailable"
+    },
+    {
+      "timeMs": 1743249605000,
+      "event": "quote",
+      "balance": 499995,
+      "floating": -96,
+      "equity": 499899,
+      "openFixtureUnits": 1,
+      "bid": 109910,
+      "ask": 109930
+    },
+    {
+      "timeMs": 1743249605000,
+      "event": "protective sell",
+      "balance": 499892,
+      "floating": 0,
+      "equity": 499892,
+      "openFixtureUnits": 0,
+      "price": 109908,
+      "fee": 5,
+      "gross": -98
+    },
+    {
+      "timeMs": 1743249620000,
+      "event": "quote",
+      "balance": 499892,
+      "floating": 0,
+      "equity": 499892,
+      "openFixtureUnits": 0,
+      "bid": 110020,
+      "ask": 110024
+    },
+    {
+      "timeMs": 1743249620000,
+      "event": "discretionary close refused",
+      "balance": 499892,
+      "floating": 0,
+      "equity": 499892,
+      "openFixtureUnits": 0,
+      "reason": "missing-position",
+      "quoteAgeMs": 0,
+      "floatingBasis": "flat"
+    }
+  ],
+  "settings": {
+    "symbol": "EURUSD",
+    "digits": 5,
+    "pointScale": 100000,
+    "pip": 10,
+    "contract": 100000,
+    "baseUnits": 1000,
+    "fee": 5,
+    "slip": 2,
+    "latency": 0,
+    "hold": 60000,
+    "age": 1000,
+    "spread": 25,
+    "initial": 500000
+  },
+  "netCents": -108
+}

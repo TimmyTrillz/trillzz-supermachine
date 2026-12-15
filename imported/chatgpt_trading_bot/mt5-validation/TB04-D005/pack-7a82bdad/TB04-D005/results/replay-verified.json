@@ -1,0 +1,57 @@
+{
+  "providedPython": "3.12.16 (reported)",
+  "localPython": "3.11.9",
+  "lines": 213,
+  "exactLineDifferences": 6,
+  "allBehaviorLinesIdentical": true,
+  "differences": [
+    {
+      "line": 68,
+      "version": "v1",
+      "file": "exposure.py",
+      "attached_sha256": "48932a205a2c34245d9b7cff9ad1ef930fa9ed641d59c43d6314ce1e76b0889c",
+      "local_sha256": "dbeee0e0e399b40136d078938654c984a3baa1e6cbd638c640562db1efb3de1d",
+      "lf_normalized_matches": true
+    },
+    {
+      "line": 69,
+      "version": "v1",
+      "file": "risk_engine.py",
+      "attached_sha256": "9bcb3740a14a14e5682538dea2f2f314d36843d87f13c1b667bd487a04df2a5f",
+      "local_sha256": "9a8637b7f13c0cd21eed7f5902ad6e14c7de07dcbb9a6dc51eafe9e1851f2b3a",
+      "lf_normalized_matches": true
+    },
+    {
+      "line": 70,
+      "version": "v1",
+      "file": "state_store.py",
+      "attached_sha256": "e26a9fc861be2fcd8f16dcba3a1e0cd2758b1b9a1e950fff864118d4d118a250",
+      "local_sha256": "6175e087bb0e04905ac469d6754d10a2700a193982681f23735cf1cfaab6d7b0",
+      "lf_normalized_matches": true
+    },
+    {
+      "line": 141,
+      "version": "v2",
+      "file": "exposure.py",
+      "attached_sha256": "48932a205a2c34245d9b7cff9ad1ef930fa9ed641d59c43d6314ce1e76b0889c",
+      "local_sha256": "dbeee0e0e399b40136d078938654c984a3baa1e6cbd638c640562db1efb3de1d",
+      "lf_normalized_matches": true
+    },
+    {
+      "line": 142,
+      "version": "v2",
+      "file": "risk_engine.py",
+      "attached_sha256": "e55785718a12983d5ca2c2e19cd12bf634aa7672eda1682685a121504e879b9a",
+      "local_sha256": "028d76b78e6f7aa37585eafba9b831c2e5d06e9dd763afe2c0328d9e448664f3",
+      "lf_normalized_matches": true
+    },
+    {
+      "line": 143,
+      "version": "v2",
+      "file": "state_store.py",
+      "attached_sha256": "d3b029ab14121ff778397aa7b83bf09d2bec6c9ce091df099256bd9bb30c0c0c",
+      "local_sha256": "50fdc53ee7e21ac91de0deebd633318cc64f882c2d01add650ab29c1ded2d62b",
+      "lf_normalized_matches": true
+    }
+  ]
+}

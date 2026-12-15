@@ -1,0 +1,20 @@
+[
+  {
+    "control": "matched",
+    "provenance": "Node-authored synthetic control",
+    "exit": 0,
+    "result": {
+      "matched": true,
+      "firstMismatch": null
+    }
+  },
+  {
+    "control": "changed",
+    "provenance": "Node-authored synthetic control",
+    "exit": 1,
+    "result": {
+      "matched": false,
+      "firstMismatch": "fill-1"
+    }
+  }
+]

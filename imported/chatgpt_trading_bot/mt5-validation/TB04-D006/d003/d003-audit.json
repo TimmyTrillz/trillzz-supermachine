@@ -1,0 +1,191 @@
+{
+  "frozenCsvSha256": "ec851003406ef5c23a9e10e9ed77a38560ecdee606d0b1eeffdff663dedf603a",
+  "frozenEventSha256": "2c5056d846f9a962fab5d4ddd358d1d448f3f8c92216eb1f43f36c3eae0ec043",
+  "config": {
+    "symbol": "EURUSD",
+    "digits": 5,
+    "pointScale": 100000,
+    "pipPoints": 10,
+    "contractUnitsPerLot": 100000,
+    "fixtureUnits": 1,
+    "baseUnits": 1000,
+    "lots": 0.01,
+    "pointValueCentsPerFixtureUnit": 1,
+    "latencyMs": 0,
+    "holdMs": 60000,
+    "quoteAgeLimitMs": 1000,
+    "spreadLimitPoints": 25,
+    "initialCashCents": 500000,
+    "feePerSideCents": 5,
+    "adversePointsPerSide": 2,
+    "rounding": "Independent nearest cent, ties away from zero; all D003 values exact. v3.1 rejects sub-cent gross."
+  },
+  "events": [
+    {
+      "timeMs": 1743249600000,
+      "kind": "tick",
+      "bid": 110000,
+      "ask": 110004,
+      "online": true,
+      "fresh": true,
+      "executable": true
+    },
+    {
+      "timeMs": 1743249600000,
+      "type": "open",
+      "id": "long",
+      "side": "buy",
+      "units": 1,
+      "stop": 109975
+    },
+    {
+      "timeMs": 1743249602000,
+      "type": "close",
+      "id": "long"
+    },
+    {
+      "timeMs": 1743249605000,
+      "kind": "tick",
+      "bid": 109910,
+      "ask": 109930,
+      "online": true,
+      "fresh": true,
+      "executable": true
+    },
+    {
+      "timeMs": 1743249620000,
+      "kind": "tick",
+      "bid": 110020,
+      "ask": 110024,
+      "online": true,
+      "fresh": true,
+      "executable": true
+    },
+    {
+      "timeMs": 1743249620000,
+      "type": "close",
+      "id": "long"
+    }
+  ],
+  "filledEntry": 110006,
+  "openMark": 110000,
+  "entryFloating": -6,
+  "entryEquity": 499989,
+  "firstUnsupported": "Opening BBO and filled entry share a timestamp. v3.1 open consumes a prefilled price, cannot take an opening BBO mark, and enforces strictly increasing event timestamps.",
+  "otherUnsupported": [
+    "discretionary close events",
+    "quote observation after the position has closed",
+    "v3.1 does not generate or report floating equity for open fills"
+  ],
+  "exactSupportedMapping": {
+    "fixture": "D003-EURUSD-supported-economic-slice",
+    "symbol": "EURUSD",
+    "units": 1000,
+    "point_scale": 100000,
+    "entry_fee_cents": 5,
+    "exit_fee_cents": 5,
+    "exit_slip_points": 2,
+    "cash_cents": 500000,
+    "key": "long",
+    "side": 1,
+    "open_ms": 1743249600000,
+    "filled_entry": 110006,
+    "stop": 109975,
+    "quotes": [
+      {
+        "ms": 1743249605000,
+        "bid": 109910,
+        "ask": 109930,
+        "fresh": true,
+        "online": true,
+        "executable": true
+      }
+    ]
+  },
+  "independent": {
+    "quality": {
+      "kind": "generated",
+      "counts": {
+        "observed": 0,
+        "generated": 3,
+        "unknown": 0
+      },
+      "gapThresholdMs": 60000,
+      "gaps": 0,
+      "maxActualGapMs": 15000,
+      "equalTimestamps": 0,
+      "unchangedQuotes": 0,
+      "spreadPoints": {
+        "min": 4,
+        "mean": 9.333333333333334,
+        "max": 20
+      }
+    },
+    "fills": [
+      {
+        "timeMs": 1743249600000,
+        "id": "long",
+        "side": "buy",
+        "effect": "in",
+        "units": 1,
+        "pricePoints": 110006,
+        "commissionCents": -5,
+        "profitCents": 0,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499995,
+        "reason": "scheduled"
+      },
+      {
+        "timeMs": 1743249605000,
+        "id": "long",
+        "side": "sell",
+        "effect": "out",
+        "units": 1,
+        "pricePoints": 109908,
+        "commissionCents": -5,
+        "profitCents": -98,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499892,
+        "reason": "stop"
+      }
+    ],
+    "journal": [
+      {
+        "timeMs": 1743249602000,
+        "id": "long",
+        "event": "rejected",
+        "reason": "quote-unavailable"
+      },
+      {
+        "timeMs": 1743249620000,
+        "id": "long",
+        "event": "rejected",
+        "reason": "missing-position"
+      }
+    ],
+    "days": [
+      {
+        "key": "2025-03-29",
+        "fromMs": 1743206400000,
+        "untilMs": 1743292800000,
+        "openingCents": 500000,
+        "minimumNetCents": -108
+      }
+    ],
+    "initialBalanceCents": 500000,
+    "final": {
+      "timeMs": 1743249620000,
+      "balanceCents": 499892,
+      "floatingCents": 0,
+      "equityCents": 499892,
+      "dailyNetCents": -108
+    },
+    "peakEquityCents": 500000,
+    "maxDrawdownCents": 108,
+    "breached": false,
+    "unpricedEvents": 1,
+    "openPositions": 0
+  }
+}

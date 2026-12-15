@@ -1,0 +1,217 @@
+diff --git a/./mt5-validation/TB04-D004/native-prepared/TB04D004Paper.mq5 b/./mt5-validation/TB04-D005/native/TB04005Paper.mq5
+index c34e0b6..eed2b44 100644
+--- a/./mt5-validation/TB04-D004/native-prepared/TB04D004Paper.mq5
++++ b/./mt5-validation/TB04-D005/native/TB04005Paper.mq5
+@@ -1,108 +1,133 @@
+ #property strict
+ #property version "1.00"
+-#property tester_file "tb04-paper-EURUSD.csv"
++#property tester_file "tb04-005-lock-buy.csv"
++#property tester_file "tb04-005-lock-sell.csv"
++#include "Journal005.mqh"
+ 
+-// Research-only Strategy Tester Math calculations fixture. It reads the exact
+-// frozen artificial event stream and makes only paper fills in its own memory.
+-long balance,open_ms,entry,stop,volume;
+-string position_id,position_side;
+-long numerator,denominator,commission,slippage,hold_ms,age_cap,spread_cap;
+-long bid,ask,quote_ms,last_event;
+-int fills;
++// Isolated paper fixture only. No broker order API or shared state.
++input string RunId="replace-with-a-fresh-run-id";
++const long INITIAL=500000, COMMISSION=70, SLIP=3, HOLD=60000, AGE=1000, CENTS_PER_POINT=10;
+ 
+-long ReadInt(const int h) { return StringToInteger(FileReadString(h)); }
+-
+-long Pnl(const long points)
+-  {
+-   const long cash=points*volume*numerator;
+-   if(cash<0)
+-      return -((-cash+denominator/2)/denominator);
+-   return (cash+denominator/2)/denominator;
+-  }
+-
+-void Fill(const int out,const long when,const bool entering,const string reason)
++int QuickFlags(const long strict_cents,const long exact_cents,const long positive_cents)
+   {
+-   const bool buy=(entering && position_side=="buy") || (!entering && position_side=="sell");
+-   const string side=buy?"buy":"sell";
+-   const long price=buy ? ask+slippage : bid-slippage;
+-   const long net=entering ? 0 : Pnl(position_side=="buy" ? price-entry : entry-price);
+-   const long fee=-commission*volume;
+-   balance+=net+fee;
+-   FileWrite(out,when,position_id,side,entering?"in":"out",volume,price,fee,net,0,0,balance,reason);
+-   fills++;
+-   if(entering)
+-      entry=price;
+-   else
+-      position_id="";
++   if(strict_cents<0 || exact_cents<0 || positive_cents<0 || positive_cents>1000000000000 ||
++      strict_cents>positive_cents || exact_cents>positive_cents-strict_cents)
++      return -1;
++   if(positive_cents==0)
++      return 0;
++   int flags=(exact_cents>0 ? 4 : 0);
++   if(strict_cents*5>=positive_cents) flags|=1;
++   if(strict_cents*10>=positive_cents*3) flags|=2;
++   return flags;
+   }
+ 
+-bool RunCase(const string expected_symbol)
++bool RunFixture(const string name)
+   {
+-   const string prefix="tb04-paper-"+expected_symbol;
+-   const int input=FileOpen(prefix+".csv",FILE_READ|FILE_CSV|FILE_ANSI,',');
++   TjPaperJournal journal;
++   const string prefix="tb04-005-"+RunId+"-"+name;
++   if(FileIsExist(prefix+"-fills.csv") || !journal.Begin(prefix))
++     {
++      Print("TB04-005 reconciliation required; no paper fills authorised");
++      return false;
++     }
++   const int input=FileOpen("tb04-005-lock-"+name+".csv",FILE_READ|FILE_CSV|FILE_ANSI,',');
+    if(input==INVALID_HANDLE)
+       return false;
+-   const int cfg=FileOpen(prefix+"-config.csv",FILE_WRITE|FILE_CSV|FILE_ANSI,',');
+-   const int echo=FileOpen(prefix+"-echo.csv",FILE_WRITE|FILE_CSV|FILE_ANSI,',');
+    const int out=FileOpen(prefix+"-fills.csv",FILE_WRITE|FILE_CSV|FILE_ANSI,',');
+-   if(cfg==INVALID_HANDLE || echo==INVALID_HANDLE || out==INVALID_HANDLE)
++   if(out==INVALID_HANDLE)
+      {
+       FileClose(input);
+-      if(cfg!=INVALID_HANDLE) FileClose(cfg);
+-      if(echo!=INVALID_HANDLE) FileClose(echo);
+-      if(out!=INVALID_HANDLE) FileClose(out);
+       return false;
+      }
+-   const string symbol=FileReadString(input);
+-   const long digits=ReadInt(input),pip_points=ReadInt(input),units_per_lot=ReadInt(input);
+-   numerator=ReadInt(input); denominator=ReadInt(input); balance=ReadInt(input);
+-   commission=ReadInt(input); slippage=ReadInt(input);
+-   const long latency=ReadInt(input);
+-   hold_ms=ReadInt(input); age_cap=ReadInt(input); spread_cap=ReadInt(input);
+-   FileWrite(cfg,symbol,digits,pip_points,units_per_lot,numerator,denominator,balance,commission,slippage,latency,hold_ms,age_cap,spread_cap);
+-   FileWrite(out,"timeMs","id","side","effect","units","pricePoints","commissionCents","profitCents","swapCents","feeCents","balanceCents","reason");
+-   position_id=""; last_event=0; bid=0; ask=0; quote_ms=0; fills=0;
+-   bool valid=symbol==expected_symbol && latency==0 && numerator>0 && denominator>0 && pip_points>0 && units_per_lot>0;
++   FileWrite(out,"time_ms","event","price_points","fee_cents","pnl_cents","balance_cents","equity_cents");
++   const bool buy=(name=="buy");
++   long cash=INITIAL, bid=0, ask=0, quote_ms=0, last_ms=0, opened=0, entry=0, stop=0;
++   bool open=false, seen=false, pending=false, complete=false, valid=true, quote_executable=false;
+    while(valid && !FileIsEnding(input))
+      {
+-      const long timestamp=ReadInt(input);
+-      const string kind=FileReadString(input);
+-      const long event_bid=ReadInt(input),event_ask=ReadInt(input),units=ReadInt(input),level=ReadInt(input);
+-      const string id=FileReadString(input), side=FileReadString(input);
+-      if(timestamp<last_event || timestamp==0 || (kind!="tick" && kind!="open" && kind!="close"))
+-        { valid=false; break; }
+-      last_event=timestamp;
+-      FileWrite(echo,timestamp,kind,event_bid,event_ask,units,level,id,side);
+-      if(kind=="tick")
++      const long when=StringToInteger(FileReadString(input));
++      const string event=FileReadString(input);
++      const long qb=StringToInteger(FileReadString(input)), qa=StringToInteger(FileReadString(input));
++      const bool online=StringToInteger(FileReadString(input))==1;
++      const bool fresh=StringToInteger(FileReadString(input))==1;
++      const bool executable=StringToInteger(FileReadString(input))==1;
++      const long level=StringToInteger(FileReadString(input));
++      if(when<=0 || when<last_ms)
++        { valid=false;break; }
++      last_ms=when;
++      if(event=="quote")
++        {
++         bid=online && fresh && qb>0 && qa>=qb ? qb : 0;
++         ask=bid>0 ? qa : 0;
++         quote_ms=when;
++         quote_executable=bid>0 && executable;
++         if(open && bid>0 && (buy ? bid<=stop : ask>=stop))
++           {
++            pending=true;
++            if(!journal.Record("intent","STOP_PENDING",when,0,cash))
++              {valid=false;break;}
++           }
++         if(open && pending && bid>0 && executable)
++           {
++            const long exit_price=buy ? bid-SLIP : ask+SLIP;
++            if(exit_price<=0 || !journal.Record("intent","CLOSE_UNCERTAIN",when,exit_price,cash))
++              {valid=false;break;}
++            const long gross=(buy ? exit_price-entry : entry-exit_price)*CENTS_PER_POINT;
++            const long next_cash=cash+gross-COMMISSION;
++            if(!journal.Record("intent","CLOSED",when,exit_price,next_cash))
++              {valid=false;break;}
++            cash=next_cash;open=false;pending=false;complete=true;
++            if(FileWrite(out,when,"stop",exit_price,-COMMISSION,gross,cash,cash)==0)
++              {valid=false;break;}
++           }
++        }
++      else if(event=="open" && !open && !seen && !pending && quote_executable && when-quote_ms<=AGE)
+         {
+-         if(event_bid<=0 || event_ask<event_bid)
+-           { bid=0; ask=0; continue; }
+-         bid=event_bid; ask=event_ask; quote_ms=timestamp;
+-         if(position_id!="" && ((position_side=="buy" && bid<=stop) || (position_side=="sell" && ask>=stop)))
+-            Fill(out,timestamp,false,"stop");
+-         continue;
++         const long proposed=buy ? ask+SLIP : bid-SLIP;
++         if(level<=0 || (buy ? level>=bid : level<=ask) || proposed<=0 ||
++            !journal.Record("intent","RESERVED",when,proposed,cash))
++           {valid=false;break;}
++         const long next_cash=cash-COMMISSION;
++         if(!journal.Record("intent","OPEN",when,proposed,next_cash))
++           {valid=false;break;}
++         seen=true;open=true;opened=when;entry=proposed;stop=level;cash=next_cash;
++         const long floating=(buy ? bid-entry : entry-ask)*CENTS_PER_POINT;
++         if(FileWrite(out,when,"open",entry,-COMMISSION,0,cash,cash+floating)==0)
++           {valid=false;break;}
+         }
+-      if(bid<=0 || timestamp-quote_ms>age_cap)
+-         continue;
+-      if(kind=="open" && position_id=="" && ask-bid<=spread_cap && units>0 &&
+-         ((side=="buy" && level<bid) || (side=="sell" && level>ask)))
++      else if(event=="discretionary" && open && when-opened<HOLD)
++         Print("TB04-005 discretionary request denied before minimum hold");
++      else if(event=="flatten" && open)
+         {
+-         position_id=id; position_side=side; stop=level; volume=units; open_ms=timestamp;
+-         Fill(out,timestamp,true,"scheduled");
++         pending=true;
++         if(!journal.Record("intent","STOP_PENDING",when,0,cash))
++           {valid=false;break;}
+         }
+-      else if(kind=="close" && position_id==id && timestamp-open_ms>=hold_ms)
+-         Fill(out,timestamp,false,"scheduled");
++      else if(event!="open" && event!="discretionary")
++        {valid=false;break;}
+      }
+-   FileClose(input); FileClose(cfg); FileClose(echo); FileClose(out);
+-   PrintFormat("TB04_PAPER symbol=%s fills=%d balance=%I64d valid=%d",symbol,fills,balance,valid);
+-   return valid && fills==2 && position_id=="";
++   FileClose(out);FileClose(input);
++   if(!valid || !complete)
++      Print("TB04-005 incomplete paper ledger; reconciliation required");
++   return valid && complete;
+   }
+ 
+ int OnInit()
+   {
+-   if(!MQLInfoInteger(MQL_TESTER) || MQLInfoInteger(MQL_OPTIMIZATION))
++   if(!MQLInfoInteger(MQL_TESTER) || MQLInfoInteger(MQL_OPTIMIZATION) ||
++      RunId=="replace-with-a-fresh-run-id" || StringLen(RunId)<8 || StringLen(RunId)>48)
++      return INIT_FAILED;
++   for(int i=0;i<StringLen(RunId);i++)
++     {
++      ushort c=StringGetCharacter(RunId,i);
++      if(!((c>='0' && c<='9') || (c>='a' && c<='z') || c=='-'))
++         return INIT_FAILED;
++     }
++   // Strict 40%, inclusive 50%: review cannot erase definite warning/threshold.
++   if(QuickFlags(4000,1000,10000)!=7)
+       return INIT_FAILED;
+-   const bool eur=RunCase("EURUSD");
+-   return eur ? INIT_SUCCEEDED : INIT_FAILED;
++   const bool long_ok=RunFixture("buy");
++   const bool short_ok=RunFixture("sell");
++   return long_ok && short_ok ? INIT_SUCCEEDED : INIT_FAILED;
+   }
+ double OnTester() { return 1.0; }

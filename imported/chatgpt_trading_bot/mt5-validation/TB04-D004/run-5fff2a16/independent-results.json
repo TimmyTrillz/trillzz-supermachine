@@ -1,0 +1,197 @@
+{
+  "source": "Node directly executed the TB04 independent overlay",
+  "expected": [
+    {
+      "symbol": "EURUSD",
+      "side": "buy",
+      "entry": {
+        "timeMs": 1743249600000,
+        "id": "long",
+        "side": "buy",
+        "effect": "in",
+        "units": 1,
+        "pricePoints": 110006,
+        "commissionCents": -5,
+        "profitCents": 0,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499995,
+        "reason": "scheduled",
+        "equityCents": 499989
+      },
+      "protective": {
+        "timeMs": 1743249605000,
+        "id": "long",
+        "side": "sell",
+        "effect": "out",
+        "units": 1,
+        "pricePoints": 109908,
+        "commissionCents": -5,
+        "profitCents": -98,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499892,
+        "reason": "stop"
+      },
+      "final": {
+        "timeMs": 1743249620000,
+        "balanceCents": 499892,
+        "floatingCents": 0,
+        "equityCents": 499892,
+        "dailyNetCents": -108
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "side": "sell",
+      "entry": {
+        "timeMs": 1743249600000,
+        "id": "short",
+        "side": "sell",
+        "effect": "in",
+        "units": 1,
+        "pricePoints": 149998,
+        "commissionCents": -5,
+        "profitCents": 0,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499995,
+        "reason": "scheduled",
+        "equityCents": 499991
+      },
+      "protective": {
+        "timeMs": 1743249605000,
+        "id": "short",
+        "side": "buy",
+        "effect": "out",
+        "units": 1,
+        "pricePoints": 150092,
+        "commissionCents": -5,
+        "profitCents": -63,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499927,
+        "reason": "stop"
+      },
+      "final": {
+        "timeMs": 1743249620000,
+        "balanceCents": 499927,
+        "floatingCents": 0,
+        "equityCents": 499927,
+        "dailyNetCents": -73
+      }
+    }
+  ],
+  "disconnect": {
+    "fills": [
+      {
+        "timeMs": 1743249600000,
+        "id": "long",
+        "side": "buy",
+        "effect": "in",
+        "units": 1,
+        "pricePoints": 110006,
+        "commissionCents": -5,
+        "profitCents": 0,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499995,
+        "reason": "scheduled"
+      },
+      {
+        "timeMs": 1743249606000,
+        "id": "long",
+        "side": "sell",
+        "effect": "out",
+        "units": 1,
+        "pricePoints": 109903,
+        "commissionCents": -5,
+        "profitCents": -103,
+        "swapCents": 0,
+        "feeCents": 0,
+        "balanceCents": 499887,
+        "reason": "stop"
+      }
+    ],
+    "invalidQuote": {
+      "timeMs": 1743249605500,
+      "event": "invalid-quote"
+    }
+  },
+  "admissions": [
+    {
+      "path": "signal",
+      "offline": false,
+      "stale": false,
+      "future": false
+    },
+    {
+      "path": "keepalive",
+      "offline": false,
+      "stale": false,
+      "future": false
+    }
+  ],
+  "quickStrike": {
+    "status": "threshold",
+    "percent": 40,
+    "positiveRecordedCents": 10000,
+    "quickPositiveCents": 4000
+  },
+  "withQuickLoss": {
+    "status": "threshold",
+    "percent": 40,
+    "positiveRecordedCents": 10000,
+    "quickPositiveCents": 4000
+  },
+  "timestamps": [
+    {
+      "openedMs": 1743249600000,
+      "closedMs": 1743249629999,
+      "openedUtc": "2025-03-29T12:00:00.000Z",
+      "closedUtc": "2025-03-29T12:00:29.999Z",
+      "elapsedMs": 29999,
+      "strictProfitPercent": 40,
+      "inclusiveProfitPercent": 40,
+      "independent": {
+        "status": "threshold",
+        "percent": 40,
+        "positiveRecordedCents": 10000,
+        "quickPositiveCents": 4000
+      }
+    },
+    {
+      "openedMs": 1743249600000,
+      "closedMs": 1743249630000,
+      "openedUtc": "2025-03-29T12:00:00.000Z",
+      "closedUtc": "2025-03-29T12:00:30.000Z",
+      "elapsedMs": 30000,
+      "strictProfitPercent": 0,
+      "inclusiveProfitPercent": 40,
+      "independent": {
+        "status": "unresolved",
+        "percent": null,
+        "percentRange": [
+          0,
+          40
+        ]
+      }
+    },
+    {
+      "openedMs": 1743249600000,
+      "closedMs": 1743249630001,
+      "openedUtc": "2025-03-29T12:00:00.000Z",
+      "closedUtc": "2025-03-29T12:00:30.001Z",
+      "elapsedMs": 30001,
+      "strictProfitPercent": 0,
+      "inclusiveProfitPercent": 0,
+      "independent": {
+        "status": "below-warning",
+        "percent": 0,
+        "positiveRecordedCents": 10000,
+        "quickPositiveCents": 0
+      }
+    }
+  ],
+  "initialBalanceCents": 500000
+}

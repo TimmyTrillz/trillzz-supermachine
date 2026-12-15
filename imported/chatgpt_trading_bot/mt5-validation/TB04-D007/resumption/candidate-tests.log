@@ -1,0 +1,12 @@
+test_abrupt_worker_exit_and_competing_restart_read_authority (__main__.RecoveryTests.test_abrupt_worker_exit_and_competing_restart_read_authority) ... ok
+test_missing_receipt_even_on_complete_watermark_fences (__main__.RecoveryTests.test_missing_receipt_even_on_complete_watermark_fences) ... ok
+test_partial_and_delayed_ack_do_not_reissue (__main__.RecoveryTests.test_partial_and_delayed_ack_do_not_reissue) ... ok
+test_receipt_and_residual_dont_match (__main__.RecoveryTests.test_receipt_and_residual_dont_match) ... ok
+test_short_residual_and_wrong_direction (__main__.RecoveryTests.test_short_residual_and_wrong_direction) ... ok
+test_stable_key_exact_retry_and_conflicting_request (__main__.RecoveryTests.test_stable_key_exact_retry_and_conflicting_request) ... ok
+test_stale_or_forged_head_cannot_unfence (__main__.RecoveryTests.test_stale_or_forged_head_cannot_unfence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.174s
+
+OK

@@ -1,0 +1,78 @@
+[
+  {
+    "symbol": "EURUSD",
+    "firstDivergentEvent": {
+      "timeMs": 1743249600000,
+      "event": "entry bookkeeping",
+      "sameInjectedPricePoints": 110006,
+      "tb04": {
+        "commissionCents": -5,
+        "balanceCents": 499995,
+        "equityCents": 499989
+      },
+      "searchDPython": {
+        "commissionCents": 0,
+        "balanceCents": 500000,
+        "equityCents": 499994
+      },
+      "cause": "Independent model books the entry fee immediately; original Account.on_open has no fee field."
+    },
+    "protectiveEvent": {
+      "timeMs": 1743249605000,
+      "quote": {
+        "bid": 109910,
+        "ask": 109930
+      },
+      "tb04": {
+        "pricePoints": 109908,
+        "commissionCents": -5,
+        "equityCents": 499892
+      },
+      "searchDPython": {
+        "canClose": false,
+        "exitPricePoints": null,
+        "exitCommissionCents": null,
+        "equityCentsWhileOpen": 499904
+      },
+      "cause": "Original can_close gates elapsed seconds regardless of triggering reason; pinned MQL PaperBroker routes stops through CanClose."
+    }
+  },
+  {
+    "symbol": "USDJPY",
+    "firstDivergentEvent": {
+      "timeMs": 1743249600000,
+      "event": "entry bookkeeping",
+      "sameInjectedPricePoints": 149998,
+      "tb04": {
+        "commissionCents": -5,
+        "balanceCents": 499995,
+        "equityCents": 499991
+      },
+      "searchDPython": {
+        "commissionCents": 0,
+        "balanceCents": 500000,
+        "equityCents": 499996
+      },
+      "cause": "Independent model books the entry fee immediately; original Account.on_open has no fee field."
+    },
+    "protectiveEvent": {
+      "timeMs": 1743249605000,
+      "quote": {
+        "bid": 150080,
+        "ask": 150090
+      },
+      "tb04": {
+        "pricePoints": 150092,
+        "commissionCents": -5,
+        "equityCents": 499927
+      },
+      "searchDPython": {
+        "canClose": false,
+        "exitPricePoints": null,
+        "exitCommissionCents": null,
+        "equityCentsWhileOpen": 499938
+      },
+      "cause": "Original can_close gates elapsed seconds regardless of triggering reason; pinned MQL PaperBroker routes stops through CanClose."
+    }
+  }
+]

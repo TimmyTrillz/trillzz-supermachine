@@ -1,0 +1,63 @@
+{
+  "comparison": "v4 verifier-matched trace vs existing D007 D003 result; no new independent fixture replay",
+  "mismatch": null,
+  "netCents": -108,
+  "rows": [
+    {
+      "row": 1,
+      "kind": "quote",
+      "ms": 1743249600000,
+      "cash": 500000,
+      "equity": 500000,
+      "remaining_units": 0
+    },
+    {
+      "row": 2,
+      "kind": "buy",
+      "ms": 1743249600000,
+      "cash": 499995,
+      "equity": 499989,
+      "remaining_units": 1000
+    },
+    {
+      "row": 3,
+      "kind": "stale_refusal",
+      "ms": 1743249602000,
+      "cash": 499995,
+      "equity": 499989,
+      "remaining_units": 1000
+    },
+    {
+      "row": 4,
+      "kind": "quote",
+      "ms": 1743249605000,
+      "cash": 499995,
+      "equity": 499899,
+      "remaining_units": 1000
+    },
+    {
+      "row": 5,
+      "kind": "protective_sell",
+      "ms": 1743249605000,
+      "cash": 499892,
+      "equity": 499892,
+      "remaining_units": 0
+    },
+    {
+      "row": 6,
+      "kind": "quote",
+      "ms": 1743249620000,
+      "cash": 499892,
+      "equity": 499892,
+      "remaining_units": 0
+    },
+    {
+      "row": 7,
+      "kind": "flat_refusal",
+      "ms": 1743249620000,
+      "cash": 499892,
+      "equity": 499892,
+      "remaining_units": 0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": "Node paper-ledger controls; no native execution",
+  "comparisons": [
+    {
+      "symbol": "EURUSD",
+      "positiveFixture": {
+        "matched": true,
+        "firstMismatch": null
+      },
+      "deliberatelyWrongExitPoint": {
+        "matched": false,
+        "firstMismatch": "fill-1"
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "positiveFixture": {
+        "matched": true,
+        "firstMismatch": null
+      },
+      "deliberatelyWrongExitPoint": {
+        "matched": false,
+        "firstMismatch": "fill-1"
+      }
+    }
+  ]
+}

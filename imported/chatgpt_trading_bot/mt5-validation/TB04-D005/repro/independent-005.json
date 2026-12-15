@@ -1,0 +1,425 @@
+{
+  "runtime": "v24.19.0",
+  "results": [
+    {
+      "case": "LOCK",
+      "side": "buy",
+      "ticks": [
+        {
+          "timeMs": 1894096800000,
+          "bid": 109987,
+          "ask": 109997,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1894096805000,
+          "bid": 109890,
+          "ask": 109900,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1894096820000,
+          "bid": 110020,
+          "ask": 110030,
+          "origin": "generated"
+        }
+      ],
+      "commands": [
+        {
+          "timeMs": 1894096800000,
+          "type": "open",
+          "id": "lock-long",
+          "side": "buy",
+          "units": 1,
+          "stop": 109900
+        },
+        {
+          "timeMs": 1894096802000,
+          "type": "close",
+          "id": "lock-long"
+        }
+      ],
+      "config": {
+        "clock": {
+          "fromMs": 1893924000000,
+          "untilMs": 1894356000000,
+          "offsets": [
+            {
+              "fromMs": 1893924000000,
+              "minutes": 0
+            }
+          ]
+        },
+        "initialBalanceCents": 500000,
+        "commissionPerUnitCents": 70,
+        "slippagePoints": 3,
+        "maxSpreadPoints": 25,
+        "maxQuoteAgeMs": 1000,
+        "dailyLossCents": 20000,
+        "maximumLossCents": 40000,
+        "swapPerUnitCents": {
+          "buy": 0,
+          "sell": 0
+        },
+        "pointValueNumerator": 10,
+        "pointValueDenominator": 1,
+        "minHoldMs": 60000
+      },
+      "ledger": {
+        "quality": {
+          "kind": "generated",
+          "counts": {
+            "observed": 0,
+            "generated": 3,
+            "unknown": 0
+          },
+          "gapThresholdMs": 60000,
+          "gaps": 0,
+          "maxActualGapMs": 15000,
+          "equalTimestamps": 0,
+          "unchangedQuotes": 0,
+          "spreadPoints": {
+            "min": 10,
+            "mean": 10,
+            "max": 10
+          }
+        },
+        "fills": [
+          {
+            "timeMs": 1894096800000,
+            "id": "lock-long",
+            "side": "buy",
+            "effect": "in",
+            "units": 1,
+            "pricePoints": 110000,
+            "commissionCents": -70,
+            "profitCents": 0,
+            "swapCents": 0,
+            "feeCents": 0,
+            "balanceCents": 499930,
+            "reason": "scheduled"
+          },
+          {
+            "timeMs": 1894096805000,
+            "id": "lock-long",
+            "side": "sell",
+            "effect": "out",
+            "units": 1,
+            "pricePoints": 109887,
+            "commissionCents": -70,
+            "profitCents": -1130,
+            "swapCents": 0,
+            "feeCents": 0,
+            "balanceCents": 498730,
+            "reason": "stop"
+          }
+        ],
+        "journal": [
+          {
+            "timeMs": 1894096802000,
+            "id": "lock-long",
+            "event": "rejected",
+            "reason": "quote-unavailable"
+          }
+        ],
+        "days": [
+          {
+            "key": "2030-01-08",
+            "fromMs": 1894060800000,
+            "untilMs": 1894147200000,
+            "openingCents": 500000,
+            "minimumNetCents": -1270
+          }
+        ],
+        "initialBalanceCents": 500000,
+        "final": {
+          "timeMs": 1894096820000,
+          "balanceCents": 498730,
+          "floatingCents": 0,
+          "equityCents": 498730,
+          "dailyNetCents": -1270
+        },
+        "peakEquityCents": 500000,
+        "maxDrawdownCents": 1270,
+        "breached": false,
+        "unpricedEvents": 1,
+        "openPositions": 0
+      },
+      "entryEquityCents": 499800,
+      "entryBbo": "Synthetic augmentation: LOCK specifies filled entry and not the opening BBO"
+    },
+    {
+      "case": "LOCK",
+      "side": "sell",
+      "ticks": [
+        {
+          "timeMs": 1894096800000,
+          "bid": 110003,
+          "ask": 110013,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1894096805000,
+          "bid": 110100,
+          "ask": 110110,
+          "origin": "generated"
+        },
+        {
+          "timeMs": 1894096820000,
+          "bid": 109980,
+          "ask": 109990,
+          "origin": "generated"
+        }
+      ],
+      "commands": [
+        {
+          "timeMs": 1894096800000,
+          "type": "open",
+          "id": "lock-short",
+          "side": "sell",
+          "units": 1,
+          "stop": 110100
+        },
+        {
+          "timeMs": 1894096802000,
+          "type": "close",
+          "id": "lock-short"
+        }
+      ],
+      "config": {
+        "clock": {
+          "fromMs": 1893924000000,
+          "untilMs": 1894356000000,
+          "offsets": [
+            {
+              "fromMs": 1893924000000,
+              "minutes": 0
+            }
+          ]
+        },
+        "initialBalanceCents": 500000,
+        "commissionPerUnitCents": 70,
+        "slippagePoints": 3,
+        "maxSpreadPoints": 25,
+        "maxQuoteAgeMs": 1000,
+        "dailyLossCents": 20000,
+        "maximumLossCents": 40000,
+        "swapPerUnitCents": {
+          "buy": 0,
+          "sell": 0
+        },
+        "pointValueNumerator": 10,
+        "pointValueDenominator": 1,
+        "minHoldMs": 60000
+      },
+      "ledger": {
+        "quality": {
+          "kind": "generated",
+          "counts": {
+            "observed": 0,
+            "generated": 3,
+            "unknown": 0
+          },
+          "gapThresholdMs": 60000,
+          "gaps": 0,
+          "maxActualGapMs": 15000,
+          "equalTimestamps": 0,
+          "unchangedQuotes": 0,
+          "spreadPoints": {
+            "min": 10,
+            "mean": 10,
+            "max": 10
+          }
+        },
+        "fills": [
+          {
+            "timeMs": 1894096800000,
+            "id": "lock-short",
+            "side": "sell",
+            "effect": "in",
+            "units": 1,
+            "pricePoints": 110000,
+            "commissionCents": -70,
+            "profitCents": 0,
+            "swapCents": 0,
+            "feeCents": 0,
+            "balanceCents": 499930,
+            "reason": "scheduled"
+          },
+          {
+            "timeMs": 1894096805000,
+            "id": "lock-short",
+            "side": "buy",
+            "effect": "out",
+            "units": 1,
+            "pricePoints": 110113,
+            "commissionCents": -70,
+            "profitCents": -1130,
+            "swapCents": 0,
+            "feeCents": 0,
+            "balanceCents": 498730,
+            "reason": "stop"
+          }
+        ],
+        "journal": [
+          {
+            "timeMs": 1894096802000,
+            "id": "lock-short",
+            "event": "rejected",
+            "reason": "quote-unavailable"
+          }
+        ],
+        "days": [
+          {
+            "key": "2030-01-08",
+            "fromMs": 1894060800000,
+            "untilMs": 1894147200000,
+            "openingCents": 500000,
+            "minimumNetCents": -1270
+          }
+        ],
+        "initialBalanceCents": 500000,
+        "final": {
+          "timeMs": 1894096820000,
+          "balanceCents": 498730,
+          "floatingCents": 0,
+          "equityCents": 498730,
+          "dailyNetCents": -1270
+        },
+        "peakEquityCents": 500000,
+        "maxDrawdownCents": 1270,
+        "breached": false,
+        "unpricedEvents": 1,
+        "openPositions": 0
+      },
+      "entryEquityCents": 499800,
+      "entryBbo": "Synthetic augmentation: LOCK specifies filled entry and not the opening BBO"
+    },
+    {
+      "case": "D003 EURUSD",
+      "ledger": {
+        "quality": {
+          "kind": "generated",
+          "counts": {
+            "observed": 0,
+            "generated": 3,
+            "unknown": 0
+          },
+          "gapThresholdMs": 60000,
+          "gaps": 0,
+          "maxActualGapMs": 15000,
+          "equalTimestamps": 0,
+          "unchangedQuotes": 0,
+          "spreadPoints": {
+            "min": 4,
+            "mean": 9.333333333333334,
+            "max": 20
+          }
+        },
+        "fills": [
+          {
+            "timeMs": 1743249600000,
+            "id": "long",
+            "side": "buy",
+            "effect": "in",
+            "units": 1,
+            "pricePoints": 110006,
+            "commissionCents": -5,
+            "profitCents": 0,
+            "swapCents": 0,
+            "feeCents": 0,
+            "balanceCents": 499995,
+            "reason": "scheduled"
+          },
+          {
+            "timeMs": 1743249605000,
+            "id": "long",
+            "side": "sell",
+            "effect": "out",
+            "units": 1,
+            "pricePoints": 109908,
+            "commissionCents": -5,
+            "profitCents": -98,
+            "swapCents": 0,
+            "feeCents": 0,
+            "balanceCents": 499892,
+            "reason": "stop"
+          }
+        ],
+        "journal": [
+          {
+            "timeMs": 1743249602000,
+            "id": "long",
+            "event": "rejected",
+            "reason": "quote-unavailable"
+          },
+          {
+            "timeMs": 1743249620000,
+            "id": "long",
+            "event": "rejected",
+            "reason": "missing-position"
+          }
+        ],
+        "days": [
+          {
+            "key": "2025-03-29",
+            "fromMs": 1743206400000,
+            "untilMs": 1743292800000,
+            "openingCents": 500000,
+            "minimumNetCents": -108
+          }
+        ],
+        "initialBalanceCents": 500000,
+        "final": {
+          "timeMs": 1743249620000,
+          "balanceCents": 499892,
+          "floatingCents": 0,
+          "equityCents": 499892,
+          "dailyNetCents": -108
+        },
+        "peakEquityCents": 500000,
+        "maxDrawdownCents": 108,
+        "breached": false,
+        "unpricedEvents": 1,
+        "openPositions": 0
+      },
+      "entryEquityCents": 499989,
+      "unchangedFrozenFixture": true
+    }
+  ],
+  "quickStrike": {
+    "raw": [
+      {
+        "id": "fast",
+        "openedMs": 1894096800000,
+        "closedMs": 1894096810000,
+        "profitCents": 4000
+      },
+      {
+        "id": "exact",
+        "openedMs": 1894096860000,
+        "closedMs": 1894096890000,
+        "profitCents": 1000
+      },
+      {
+        "id": "slow",
+        "openedMs": 1894096920000,
+        "closedMs": 1894097010000,
+        "profitCents": 5000
+      }
+    ],
+    "strict": 40,
+    "inclusive": 50,
+    "inherited": {
+      "status": "unresolved",
+      "percent": null,
+      "percentRange": [
+        40,
+        50
+      ]
+    },
+    "definiteWarning": true,
+    "definiteThreshold": true,
+    "knownLimit": "Inherited API returns unresolved status alone; callers must preserve definite flags derived from its lower bound."
+  }
+}

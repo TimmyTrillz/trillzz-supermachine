@@ -1,0 +1,26 @@
+PASS D003 seven event ledger, two fills, opening equity, both refusals, post-close quote
+PASS before_ingest True HOLD known source gap, no backfill
+PASS before_ingest False HOLD known source gap, no backfill
+PASS after_ingest True one sell at 6000 ms price 110018
+PASS after_ingest False one sell at 6000 ms price 110018
+PASS before_reservation True one sell at 6000 ms price 110018
+PASS before_reservation False one sell at 6000 ms price 110018
+PASS before_effect_commit True one sell at 6000 ms price 110018
+PASS before_effect_commit False one sell at 6000 ms price 110018
+PASS after_effect_commit True one sell at 5000 ms price 109908
+PASS after_effect_commit False one sell at 6000 ms price 110018
+PASS entry after_ingest unresolved HOLD
+PASS entry before_effect_commit unresolved HOLD
+PASS entry after_effect_commit reconciled once
+PASS missing, partial, stale, wrong-clock, conflicting checkpoints and source mismatch
+PASS partial, residual, wrong ID, timestamp, side, size or fee and lost receipt with retained head
+PASS no fresh completeness statement after lost receipt or missing certification
+PASS missing store refused without automatic creation
+PASS stale, future, offline, crossed, zero spread, duplicate, sequence gap, time reversal and delayed attempt
+PASS inclusive maximum quote age 1000 ms
+PASS persistent protection across two unexecutable rebounds and adverse gap at +6s, net -168 cents
+PASS four simultaneous workers on a common head, one simulated close
+PASS stale worker retry denied, trusted snapshot shows flat
+PASS rewound mock database refused with surviving parent commitment
+LIMIT rollback of mock authority, stream, clock and parent commitment permits second simulated close
+LIMIT identical quote history and forward time still permit a second simulated sell if a rewound service can certify itself

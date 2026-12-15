@@ -1,0 +1,362 @@
+{
+  "runtime": "3.11.9",
+  "originalSuite": [
+    {
+      "check": "test_daily_guard_blocks_before_firm_limit",
+      "status": "pass"
+    },
+    {
+      "check": "test_floor_room_shrinks_trade",
+      "status": "pass"
+    },
+    {
+      "check": "test_frozen_when_no_room",
+      "status": "pass"
+    },
+    {
+      "check": "test_min_hold_and_keepalive",
+      "status": "pass"
+    },
+    {
+      "check": "test_min_lot_too_big",
+      "status": "pass"
+    },
+    {
+      "check": "test_net_daily_and_kill_switch",
+      "status": "pass"
+    },
+    {
+      "check": "test_rollover_and_weekend_blocks",
+      "status": "pass"
+    },
+    {
+      "check": "test_server_day_rollover",
+      "status": "pass"
+    },
+    {
+      "check": "test_sizing_fx",
+      "status": "pass"
+    },
+    {
+      "check": "test_trading_days_count_nonzero_only",
+      "status": "pass"
+    },
+    {
+      "check": "test_worst_stop_loss_within_risk",
+      "status": "pass"
+    },
+    {
+      "check": "test_atomic_save_leaves_no_tmp",
+      "status": "pass"
+    },
+    {
+      "check": "test_both_unreadable_blocks",
+      "status": "pass"
+    },
+    {
+      "check": "test_corrupt_main_uses_backup_and_blocks",
+      "status": "pass"
+    },
+    {
+      "check": "test_disconnect_blocks_entry",
+      "status": "pass"
+    },
+    {
+      "check": "test_duplicate_signal_after_restart_refused",
+      "status": "pass"
+    },
+    {
+      "check": "test_late_signal_after_restart_dropped_and_marked",
+      "status": "pass"
+    },
+    {
+      "check": "test_on_time_signal_ok",
+      "status": "pass"
+    },
+    {
+      "check": "test_orphan_at_broker_blocks",
+      "status": "pass"
+    },
+    {
+      "check": "test_reconcile_mismatch_blocks_entries",
+      "status": "pass"
+    },
+    {
+      "check": "test_restart_keeps_day_and_positions",
+      "status": "pass"
+    },
+    {
+      "check": "test_same_symbol_second_module_refused",
+      "status": "pass"
+    },
+    {
+      "check": "test_stale_quote_blocks_and_not_marked",
+      "status": "pass"
+    },
+    {
+      "check": "test_cross_counts_both_legs",
+      "status": "pass"
+    },
+    {
+      "check": "test_fail_closed_inputs",
+      "status": "pass"
+    },
+    {
+      "check": "test_non_fx_fails_closed",
+      "status": "pass"
+    },
+    {
+      "check": "test_notional_cap",
+      "status": "pass"
+    },
+    {
+      "check": "test_offsetting_ok",
+      "status": "pass"
+    },
+    {
+      "check": "test_two_usd_shorts_hit_cap",
+      "status": "pass"
+    }
+  ],
+  "checks": [
+    {
+      "check": "EURUSD 2s discretionary gate",
+      "status": "observed pass",
+      "actual": false
+    },
+    {
+      "check": "EURUSD 5s close eligibility after stop crossing",
+      "status": "observed fail",
+      "actual": {
+        "stopCrossed": true,
+        "canClose": false
+      }
+    },
+    {
+      "check": "USDJPY 2s discretionary gate",
+      "status": "observed pass",
+      "actual": false
+    },
+    {
+      "check": "USDJPY 5s close eligibility after stop crossing",
+      "status": "observed fail",
+      "actual": {
+        "stopCrossed": true,
+        "canClose": false
+      }
+    },
+    {
+      "check": "disconnect signal quote",
+      "status": "observed pass",
+      "actual": {
+        "allowed": false,
+        "reason": "disconnected",
+        "marked": false
+      }
+    },
+    {
+      "check": "stale signal quote",
+      "status": "observed pass",
+      "actual": {
+        "allowed": false,
+        "reason": "stale quote",
+        "marked": false
+      }
+    },
+    {
+      "check": "missing signal quote",
+      "status": "observed pass",
+      "actual": {
+        "allowed": false,
+        "reason": "stale quote",
+        "marked": false
+      }
+    },
+    {
+      "check": "future signal quote",
+      "status": "observed fail",
+      "actual": {
+        "allowed": true,
+        "reason": "ok",
+        "marked": false
+      }
+    },
+    {
+      "check": "future closed bar",
+      "status": "observed fail",
+      "actual": true
+    },
+    {
+      "check": "zero quote admission",
+      "status": "observed pass",
+      "actual": "fail closed: no quote"
+    },
+    {
+      "check": "NaN conversion",
+      "status": "observed fail",
+      "actual": null
+    },
+    {
+      "check": "invalid pip returns a refusal",
+      "status": "observed fail",
+      "actual": {
+        "errorType": "ZeroDivisionError"
+      }
+    },
+    {
+      "check": "failed persistence fences duplicate on restart",
+      "status": "observed fail",
+      "actual": {
+        "snapshot": "main",
+        "reopenedLots": 0.47000000000000003
+      }
+    },
+    {
+      "check": "committed duplicate suppression",
+      "status": "observed pass",
+      "actual": {
+        "reopenedLots": 0.0
+      }
+    },
+    {
+      "check": "rename error fences subsequent admission",
+      "status": "observed fail",
+      "actual": {
+        "snapshot": "main",
+        "halted": false
+      }
+    },
+    {
+      "check": "corrupt primary blocks via backup",
+      "status": "observed pass",
+      "actual": {
+        "snapshot": "backup",
+        "halted": true
+      }
+    },
+    {
+      "check": "unreadable primary and backup block",
+      "status": "observed pass",
+      "actual": {
+        "snapshot": "backup unreadable",
+        "halted": true
+      }
+    },
+    {
+      "check": "wrong schema fences",
+      "status": "observed fail",
+      "actual": {
+        "loadedVersion": 999,
+        "halted": false
+      }
+    },
+    {
+      "check": "lots-only reconciliation detects identity/side/stop disagreement",
+      "status": "observed fail",
+      "actual": {
+        "observableFields": [
+          "id",
+          "lots"
+        ],
+        "sideStopAndExpiryUnsupported": true
+      }
+    },
+    {
+      "check": "profit-weighted Quick Strike 40%",
+      "status": "observed fail",
+      "actual": {
+        "quickCloses": 1,
+        "totalCloses": 5,
+        "countPercent": 20.0,
+        "warns": false
+      }
+    },
+    {
+      "check": "quick losses excluded",
+      "status": "observed fail",
+      "actual": {
+        "quickCloses": 2,
+        "totalCloses": 6,
+        "countPercent": 33.333333333333336,
+        "warns": true
+      }
+    }
+  ],
+  "gapInterface": [
+    {
+      "symbol": "EURUSD",
+      "entryTimeMs": 1743249600000,
+      "entryPoints": 110006,
+      "entryFeeBookedCents": 0,
+      "entryBalanceCents": 500000,
+      "entryEquityCents": 499994,
+      "gapTimeMs": 1743249605000,
+      "gapBid": 109910,
+      "gapAsk": 109930,
+      "stop": 109975,
+      "allowedAtGap": false,
+      "exitPriceFromOriginalAccountInterface": null,
+      "gapEquityCentsBeforeAnyExit": 499904,
+      "laterRecoveredPrice": 110020,
+      "allowedAfterRecoveryAt20Seconds": false
+    },
+    {
+      "symbol": "USDJPY",
+      "entryTimeMs": 1743249600000,
+      "entryPoints": 149998,
+      "entryFeeBookedCents": 0,
+      "entryBalanceCents": 500000,
+      "entryEquityCents": 499996,
+      "gapTimeMs": 1743249605000,
+      "gapBid": 150080,
+      "gapAsk": 150090,
+      "stop": 150025,
+      "allowedAtGap": false,
+      "exitPriceFromOriginalAccountInterface": null,
+      "gapEquityCentsBeforeAnyExit": 499938,
+      "laterRecoveredPrice": 149984,
+      "allowedAfterRecoveryAt20Seconds": false
+    }
+  ],
+  "quickStrikeBoundary": [
+    {
+      "raw": {
+        "openedMs": 1743249600000,
+        "closedMs": 1743249629999,
+        "elapsedMs": 29999
+      },
+      "original": {
+        "quickCloses": 1,
+        "totalCloses": 5,
+        "countPercent": 20.0,
+        "warns": false
+      }
+    },
+    {
+      "raw": {
+        "openedMs": 1743249600000,
+        "closedMs": 1743249630000,
+        "elapsedMs": 30000
+      },
+      "original": {
+        "quickCloses": 0,
+        "totalCloses": 5,
+        "countPercent": 0.0,
+        "warns": false
+      }
+    },
+    {
+      "raw": {
+        "openedMs": 1743249600000,
+        "closedMs": 1743249630001,
+        "elapsedMs": 30001
+      },
+      "original": {
+        "quickCloses": 0,
+        "totalCloses": 5,
+        "countPercent": 0.0,
+        "warns": false
+      }
+    }
+  ]
+}

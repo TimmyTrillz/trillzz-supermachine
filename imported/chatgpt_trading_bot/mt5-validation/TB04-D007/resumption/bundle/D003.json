@@ -1,0 +1,19 @@
+{
+  "symbol": "EURUSD", "side": "long", "fixtureUnits": 1, "baseUnits": 1000,
+  "lots": 0.01, "contractUnitsPerLot": 100000, "priceScale": 100000,
+  "pipPoints": 10, "pointValueCents": 1, "initialCashCents": 500000,
+  "filledEntry": 110006, "stop": 109975, "entryCommissionCents": 5,
+  "exitCommissionCents": 5, "otherFeesCents": 0, "swapCents": 0,
+  "slippagePoints": {"entryAskPlus": 2, "stopBidMinus": 2},
+  "latencyMs": 0, "discretionaryHoldMs": 60000, "maxQuoteAgeMs": 1000,
+  "maxEntrySpreadPoints": 25,
+  "events": [
+    [1743249600000, "quote", 110000, 110004],
+    [1743249600000, "buy", 110006],
+    [1743249602000, "discretionary close refused", "quote age 2000 ms"],
+    [1743249605000, "quote", 109910, 109930],
+    [1743249605000, "protective sell", 109908],
+    [1743249620000, "quote", 110020, 110024],
+    [1743249620000, "discretionary close refused", "position already closed"]
+  ]
+}
