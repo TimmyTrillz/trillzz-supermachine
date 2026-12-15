@@ -1,0 +1,101 @@
+candidate_id,family,idea,status_at_registration,sources
+S001,trend,"Time-series momentum: sign of trailing N-day return, hold 1 day",IMPLEMENT_BATCH1,R02;R05
+S002,mean-reversion,Intraday z-score fade in low-activity hours,IMPLEMENT_BATCH1,R11;R01
+S003,fixing,Post-London-fix reversal of cross-pair USD move,IMPLEMENT_BATCH1,R03
+S004,vol-compression,Range-compression (percentile) then breakout,IMPLEMENT_BATCH1,R08
+S005,session,Asian-range breakout at London open,IMPLEMENT_BATCH1,R01;R09
+S006,cross-pair,AUD/NZD lead-lag catch-up,IMPLEMENT_BATCH1,(hypothesis; no peer-reviewed source checked)
+S007,vol-shock,Wide-range shock-bar continuation,IMPLEMENT_BATCH1,R08;R09
+S008,seasonality,Same-time-of-day persistence (trailing 20-day slot return),IMPLEMENT_BATCH1,R11;R01
+S009,range-exhaustion,Late-day fade after move exceeds multiple of average daily range,IMPLEMENT_BATCH1,(hypothesis)
+S010,gap,Monday-open weekend gap fade,IMPLEMENT_BATCH1,(hypothesis)
+S011,trend,Donchian 5-day channel breakout,PLANNED,TBD
+S012,trend,Efficiency-ratio-gated continuation,PLANNED,TBD
+S013,trend,USD-factor momentum (mean of 4 pairs),PLANNED,TBD
+S014,cross-sectional,Cross-sectional currency momentum rank (R06),PLANNED,TBD
+S015,trend,H4 EMA slope trend (completed H4 only),PLANNED,TBD
+S016,seasonality,Monday-open weekly drift,PLANNED,TBD
+S017,trend,Consecutive-hour run continuation,PLANNED,TBD
+S018,trend,H4 trend pullback to mean,PLANNED,TBD
+S019,breakout,Prior-day high/low breakout with vol-ratio gate,PLANNED,TBD
+S020,breakout,Weekly high/low breakout,PLANNED,TBD
+S021,regime,Variance-ratio>1 gated trend (R07),PLANNED,TBD
+S022,regime,Rolling autocorrelation-sign adaptive,PLANNED,TBD
+S023,trend,Trailing-Sharpe-scaled drift,PLANNED,TBD
+S024,trend,Momentum acceleration (5d vs 10d),PLANNED,TBD
+S025,mean-reversion,Overnight reversal at day open,PLANNED,TBD
+S026,mean-reversion,Tick-volume-weighted deviation fade,PLANNED,TBD
+S027,mean-reversion,Keltner extreme fade in low-VR regime,PLANNED,TBD
+S028,mean-reversion,False-break reversal of prior-day extreme,PLANNED,TBD
+S029,mean-reversion,Pin-bar rejection at 20-day extreme,PLANNED,TBD
+S030,mean-reversion,Floor-pivot reversion,PLANNED,TBD
+S031,mean-reversion,Round-number magnet fade,PLANNED,TBD
+S032,mean-reversion,Asian-range fade,PLANNED,TBD
+S033,mean-reversion,3-sigma hourly overshoot fade,PLANNED,TBD
+S034,mean-reversion,Weekly-range extreme reversion into Friday,PLANNED,TBD
+S035,cross-pair,EUR-GBP ratio z-score reversion,PLANNED,TBD
+S036,cross-pair,AUD-NZD ratio reversion,PLANNED,TBD
+S037,seasonality,Friday-afternoon position-squaring reversion,PLANNED,TBD
+S038,mean-reversion,Pullback after 2-day trend in range regime,PLANNED,TBD
+S039,seasonality,Local-hours depreciation (R10),PLANNED,TBD
+S040,session,London-open first-30min continuation,PLANNED,TBD
+S041,session,NY-open first-30min continuation,PLANNED,TBD
+S042,session,NY-open reversal of London morning move,PLANNED,TBD
+S043,session,Late-NY low-liquidity drift,PLANNED,TBD
+S044,session,Asian-session AUD/NZD drift,PLANNED,TBD
+S045,seasonality,Day-of-week bias (trailing 8 weeks),PLANNED,TBD
+S046,seasonality,Turn-of-month USD flow,PLANNED,TBD
+S047,seasonality,Month-end rebalancing window,PLANNED,TBD
+S048,fixing,Pre-fix drift into 16:00 London,PLANNED,TBD
+S049,fixing,Tokyo-fix window (timestamp-uncertain),PLANNED,TBD
+S050,session,NY 10:00 data-hour breakout proxy (no calendar),PLANNED,TBD
+S051,session,Asia-return predicts London direction,PLANNED,TBD
+S052,session,Overlap-hour trade with vol filter,PLANNED,TBD
+S053,vol-compression,NR7 daily narrow-range breakout,PLANNED,TBD
+S054,vol-compression,H1 inside-bar breakout,PLANNED,TBD
+S055,vol-compression,Bollinger-bandwidth squeeze breakout,PLANNED,TBD
+S056,vol-compression,ATR-ratio expansion after contraction,PLANNED,TBD
+S057,vol-regime,GARCH-style vol-forecast-gated trend,PLANNED,TBD
+S058,vol-regime,Low-predicted-vol range fade,PLANNED,TBD
+S059,vol-regime,Vol-of-vol spike fade,PLANNED,TBD
+S060,microstructure,Realised-skew reversal,PLANNED,TBD
+S061,vol-shock,Close-at-extreme wide-bar continuation,PLANNED,TBD
+S062,mean-reversion,Stop-run sweep reversal,PLANNED,TBD
+S063,vol-shock,Post-spike cooling reversion after 30 min,PLANNED,TBD
+S064,cross-pair,Dispersion-across-pairs regime switch,PLANNED,TBD
+S065,cross-pair,Correlation-breakdown reversion,PLANNED,TBD
+S066,volume,Tick-volume surge continuation,PLANNED,TBD
+S067,cross-pair,EUR leads GBP lead-lag,PLANNED,TBD
+S068,cross-pair,GBP leads EUR lead-lag,PLANNED,TBD
+S069,cross-pair,USD-breadth extreme fade,PLANNED,TBD
+S070,cross-pair,USD-breadth continuation,PLANNED,TBD
+S071,cross-pair,Commodity-FX vs EUR/GBP divergence,PLANNED,TBD
+S072,cross-pair,Relative-strength triangle (4 pairs),PLANNED,TBD
+S073,cross-pair,Rolling-beta residual reversion AUD vs NZD,PLANNED,TBD
+S074,cross-pair,PCA first-factor residual reversion,PLANNED,TBD
+S075,cross-sectional,Daily relative-strength rotation,PLANNED,TBD
+S076,cross-pair,Dispersion proxy,PLANNED,TBD
+S077,cross-pair,Cross-pair tick-volume divergence,PLANNED,TBD
+S078,cross-pair,Correlation-regime momentum,PLANNED,TBD
+S079,volume,Tick-volume-confirmed breakout,PLANNED,TBD
+S080,volume,Low-volume drift reversion,PLANNED,TBD
+S081,volume,Volume-spike exhaustion fade,PLANNED,TBD
+S082,microstructure,Amihud-style impact reversion,PLANNED,TBD
+S083,microstructure,Close-location-value persistence,PLANNED,TBD
+S084,microstructure,Wick-asymmetry order-flow proxy,PLANNED,TBD
+S085,microstructure,Up/down tick-volume imbalance proxy,PLANNED,TBD
+S086,microstructure,spread_points regime (untrusted data - likely BLOCKED),PLANNED,TBD
+S087,risk-constrained,Vol-parity multi-day trend with daily loss cap,PLANNED,TBD
+S088,meta-labelling,Triple-barrier meta-labelled momentum,PLANNED,TBD
+S089,seasonality,Day-range-position continuation at NY open,PLANNED,TBD
+S090,macro,Carry (needs historical rates/funding),BLOCKED_DATA,R09 (announcements)
+S091,macro,NFP release reaction (needs point-in-time calendar),BLOCKED_DATA,R09 (announcements)
+S092,macro,CPI release reaction,BLOCKED_DATA,R09 (announcements)
+S093,macro,Central-bank decision drift,BLOCKED_DATA,R09 (announcements)
+S094,order-flow,Order-flow imbalance (needs flow data),BLOCKED_DATA,n/a
+S095,options,Risk-reversal skew (needs options data),BLOCKED_DATA,n/a
+S096,positioning,CFTC COT positioning,BLOCKED_DATA,n/a
+S097,macro,Real-rate differential,BLOCKED_DATA,R09 (announcements)
+S098,macro,Terms-of-trade / commodity price link,BLOCKED_DATA,R09 (announcements)
+S099,tick,Bid+Ask tick microstructure,BLOCKED_DATA,n/a
+S100,news,News/sentiment NLP,BLOCKED_DATA,n/a

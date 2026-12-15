@@ -1,0 +1,9 @@
+PASS  T1 buy entry uses next-bar open (not signal close) entry=1.1020900000000002
+PASS  T2 stop priority when both hit in one bar stop
+PASS  T3 short stop triggers on ask = bid high + spread stop
+PASS  T4 flat-price buy loses spread+2*slip pips=-1.000
+PASS  T5 flat-price sell loses spread+2*slip pips=-1.000
+PASS  T6 time exit at close of fill bar + hold-1 exit_i=3
+PASS  T7 flat before >1h gap gap_flat
+PASS  T8 no fill when next bar is not the next 15m candle gap_after_signal_bar
+PASS  T9 overlapping signal skipped, later signal taken 2 {'overlap': 1}

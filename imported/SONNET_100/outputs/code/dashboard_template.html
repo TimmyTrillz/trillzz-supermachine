@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power Screen Dashboard</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mut:#5b6675;--line:#d9dee6;--accent:#2457c5;--warn-bg:#fff3cd;--warn-ink:#5c4400;--warn-line:#e6c25c;
+--A:#1e8e4a;--B:#2457c5;--C:#9a6a00;--D:#b3261e;--E:#6b7280;--ok:#1e8e4a;--mid:#c58a00;--bad:#b3261e}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b222b;--ink:#e8ecf2;--mut:#9aa6b6;--line:#2c3643;--accent:#6c9bff;--warn-bg:#3b3112;--warn-ink:#ffe39a;--warn-line:#7a6521;
+--A:#47c778;--B:#6c9bff;--C:#e0a93a;--D:#ff7b72;--E:#9aa6b6;--ok:#47c778;--mid:#e0a93a;--bad:#ff7b72}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,Arial,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+h1{font-size:24px;margin:8px 0}h2{font-size:18px;margin:28px 0 8px}h3{font-size:15px;margin:0 0 6px}
+.warn{background:var(--warn-bg);color:var(--warn-ink);border:2px solid var(--warn-line);border-radius:10px;padding:12px 14px;font-weight:600}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin:14px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.big{font-size:26px;font-weight:700}.mut{color:var(--mut)}.small{font-size:13px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;overflow-x:auto}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer;background:var(--card);color:var(--ink);font-size:13px}
+.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+input[type=text],select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{position:sticky;top:0;background:var(--card);font-weight:600}
+tr.row{cursor:pointer}tr.row:hover{background:rgba(120,140,180,.12)}
+.badge{display:inline-block;min-width:24px;text-align:center;border-radius:6px;color:#fff;font-weight:700;padding:1px 7px}
+.bA{background:var(--A)}.bB{background:var(--B)}.bC{background:var(--C)}.bD{background:var(--D)}.bE{background:var(--E)}
+.bar{background:var(--line);border-radius:4px;height:8px;width:90px;display:inline-block;vertical-align:middle}.bar i{display:block;height:8px;border-radius:4px;background:var(--accent)}
+.tag{display:inline-block;border-radius:6px;padding:1px 7px;font-size:12px;border:1px solid var(--line)}
+.ok{color:var(--ok)}.midc{color:var(--mid)}.badc{color:var(--bad)}
+.detail td{background:rgba(120,140,180,.08)}
+svg text{fill:var(--ink);font-size:12px}svg .mut{fill:var(--mut)}
+.legend span{margin-right:14px;font-size:13px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+@media (max-width:700px){.wrap{padding:10px}table{font-size:12px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>FX Research Power Screen - which ideas deserve further research?</h1>
+<div class="warn" role="alert">WARNING: research feasibility is NOT demonstrated profitability. This page ranks ideas by how credible and how testable they are with the data we have. No idea shown here has been proven to make money after costs, nothing here was traded, and the paper-money results of earlier phases were all negative or inconclusive. Classes A-E are research priorities only.</div>
+<div class="cards" id="cards"></div>
+<div class="panel small"><b>How to read this page.</b> (1) <b>Class</b>: A = plausible, testable and powered; B = plausible but needs more data; C = blocked by missing data; D = effect too small for trading costs; E = unsupported, duplicate or already failed. (2) <b>Cost</b> = what one trade costs in pips (spread + slippage); an idea needs to move price by more than that on average. (3) <b>MDE</b> = minimum detectable effect: the smallest average gain per trade our 2023-2024 data could reliably (80% of the time) tell apart from luck. If the MDE is bigger than the effect a paper reports, our data cannot judge that idea - that is "not detectable", not "failed". (4) Dependence between trades (several pairs moving together) is handled with week-block statistics.</div>
+
+<h2>1. Expected effect versus trading cost</h2>
+<div class="panel"><div class="legend"><span><i class="dot" style="background:var(--A)"></i>published gross effect (pips)</span><span><i class="dot" style="background:var(--B)"></i>cost per trade (base)</span><span><i class="dot" style="background:var(--D)"></i>cost per trade (stressed)</span><span><i class="dot" style="background:var(--C)"></i>our minimum detectable effect (80% power)</span></div><div id="chartA"></div><div class="small mut">Only the fixing studies publish effects convertible to pips. For round numbers the effect size is UNKNOWN (shown with ?). Where the green dot is left of the red dot, the published effect would not survive stressed costs.</div></div>
+
+<h2>2. Can our data tell? Minimum detectable effect versus cost</h2>
+<div class="panel"><div class="legend"><span><i class="dot" style="background:var(--ok)"></i>MDE below cost: cost-sized effects are detectable</span><span><i class="dot" style="background:var(--mid)"></i>MDE up to 2x cost</span><span><i class="dot" style="background:var(--bad)"></i>MDE above 2x cost: sample insufficient</span></div><div id="chartB"></div><div class="small mut">Bars show MDE (80% power, multiple-testing adjusted alpha). Tick = trade cost. Bars are capped at 16 pips; the monthly-horizon idea needs about 111 pips.</div></div>
+
+<h2>3. Power curve: how big must a real effect be before we would see it?</h2>
+<div class="panel"><label>Idea template: <select id="tsel"></select></label> <span class="small mut" id="tinfo"></span><div id="chartC"></div><div class="small mut">Solid = chance of detecting a real GROSS effect; dashed = chance of detecting that it is NET profitable after cost (strict, adjusted alpha). The gap between the lines is the cost trap: an effect can be real and still not worth trading.</div></div>
+
+<h2>4. All distinct mechanisms</h2>
+<div class="panel"><div id="chips"></div><input type="text" id="q" placeholder="search mechanism, source, plain English..." size="40"> <label class="small"><input type="checkbox" id="onlyA"> hide Class E (unsupported / duplicate / failed)</label>
+<table id="mt"><thead><tr><th>Top10</th><th>Class</th><th>Mechanism</th><th>Evidence</th><th>Effect vs cost (pips)</th><th>MDE80</th><th>Events / yr</th><th>Independent N</th><th>Sample</th><th>Score</th></tr></thead><tbody></tbody></table><div class="small mut">Click a row for the plain-English explanation, source, what was read, and data needed.</div></div>
+
+<h2>5. All 80 screened ideas (S021-S100)</h2>
+<div class="panel"><input type="text" id="q2" placeholder="search idea id or text..." size="40"><table id="it"><thead><tr><th>ID</th><th>Idea</th><th>Mechanism</th><th>Class</th><th>Distinctness</th><th>Testable with current data?</th></tr></thead><tbody></tbody></table></div>
+
+<h2>6. Verification checks of the calculations</h2>
+<div class="panel"><div id="checks"></div></div>
+<p class="small mut">Data: 2023-2024 development bars only (4 USD pairs, M15 bid). Costs are modelled assumptions, not broker terms. No live trading, no holdout data used. Generated by code/build_phase4_docs.py.</p>
+</div>
+<script>
+const D=/*__DATA__*/null;
+const $=s=>document.querySelector(s);
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function f(x,d){const v=parseFloat(x);return isNaN(v)?String(x==null?'-':x):v.toFixed(d==null?2:d)}
+const clsName={A:'powered',B:'needs data',C:'blocked',D:'too small vs cost',E:'unsupported/dup/failed'};
+// cards
+(function(){const m=D.counts.mech,i=D.counts.ideas;const items=[['Ideas screened',D.ideas.length],['Distinct mechanisms',D.mech.length],['Class A (powered)',m.A||0],['Class B',m.B||0],['Class C (blocked)',m.C||0],['Class D',m.D||0],['Class E',m.E||0],['Checks passed',D.checks.filter(c=>c.ok).length+'/'+D.checks.length]];
+$('#cards').innerHTML=items.map(a=>`<div class="card"><div class="mut small">${a[0]}</div><div class="big">${a[1]}</div></div>`).join('')})();
+function svgEl(w,h,inner){return `<svg viewBox="0 0 ${w} ${h}" width="100%" role="img" style="max-width:${w}px">${inner}</svg>`}
+// chart A dumbbell
+(function(){const T=D.templates,E=D.effects;const rows=[
+['Fix: EUR after London fix (long, 18:00-24:00)',E.EUR_L,T.M01L],['Fix: EUR before ECB fix (short, 09:00-15:15)',E.EUR_E,T.M01E],['Tokyo fix: AUD/NZD before fix (short)',(E.AUD_PRE+E.NZD_PRE)/2,T.M02],['Round numbers (effect unknown)',null,T.M03]];
+const W=900,H=60+rows.length*54,x0=290,x1=860,max=6;const X=v=>x0+(x1-x0)*Math.min(v,max)/max;let s='';
+for(let t=0;t<=max;t++){s+=`<line x1="${X(t)}" x2="${X(t)}" y1="30" y2="${H-20}" stroke="var(--line)"/><text x="${X(t)}" y="${H-5}" text-anchor="middle" class="mut">${t}</text>`}
+s+=`<text x="${x1}" y="18" text-anchor="end" class="mut">pips per trade</text>`;
+rows.forEach((r,i)=>{const y=60+i*54;s+=`<text x="8" y="${y+4}">${esc(r[0])}</text>`;const t=r[2];
+s+=`<line x1="${X(parseFloat(t.mean_cost_base))}" x2="${X(parseFloat(t.mean_cost_stress))}" y1="${y}" y2="${y}" stroke="var(--D)" stroke-width="3" opacity=".5"/>`;
+s+=`<circle cx="${X(parseFloat(t.mean_cost_base))}" cy="${y}" r="6" fill="var(--B)"/><circle cx="${X(parseFloat(t.mean_cost_stress))}" cy="${y}" r="6" fill="var(--D)"/>`;
+s+=`<rect x="${X(parseFloat(t.mde80_adj))-5}" y="${y-5}" width="10" height="10" fill="var(--C)" transform="rotate(45 ${X(parseFloat(t.mde80_adj))} ${y})"/>`;
+if(r[1]!=null){s+=`<circle cx="${X(r[1])}" cy="${y}" r="8" fill="var(--A)"/><text x="${X(r[1])}" y="${y-14}" text-anchor="middle">${f(r[1],2)}</text>`}else{s+=`<text x="${X(0.1)}" y="${y-14}" class="mut">effect size UNKNOWN (?)</text>`}});
+$('#chartA').innerHTML=svgEl(W,H,s)})();
+// chart B MDE bars
+(function(){const rows=D.mech.filter(m=>m.N_usable!==undefined&&m.N_usable!==''&&m.template&&m.indep>0).sort((a,b)=>parseFloat(a.MDE80_alpha_adj)-parseFloat(b.MDE80_alpha_adj));
+const W=900,rh=26,H=30+rows.length*rh,x0=330,x1=860,max=16;const X=v=>x0+(x1-x0)*Math.min(v,max)/max;let s='';
+for(let t=0;t<=max;t+=2)s+=`<line x1="${X(t)}" x2="${X(t)}" y1="18" y2="${H-8}" stroke="var(--line)"/><text x="${X(t)}" y="12" text-anchor="middle" class="mut">${t}</text>`;
+rows.forEach((m,i)=>{const y=26+i*rh,mde=parseFloat(m.MDE80_alpha_adj),c=parseFloat(m.cost_base_pips);const col=mde<=c?'var(--ok)':mde<=2*c?'var(--mid)':'var(--bad)';
+s+=`<text x="8" y="${y+13}">${esc(m.id+' '+m.name.slice(0,44))}${m.name.length>44?'...':''}</text><rect x="${x0}" y="${y+2}" width="${Math.max(2,X(mde)-x0)}" height="16" fill="${col}" rx="3"/>`;
+s+=`<line x1="${X(c)}" x2="${X(c)}" y1="${y}" y2="${y+20}" stroke="var(--ink)" stroke-width="2"/><text x="${Math.min(X(mde)+6,x1-40)}" y="${y+14}" class="mut">${f(mde,2)}${mde>max?' (capped)':''}</text>`});
+$('#chartB').innerHTML=svgEl(W,H,s)})();
+// chart C power curves
+(function(){const names={M01L:'Fix long 18:00-24:00, 4 pairs',M01E:'Fix short 09:00-15:15, EUR+GBP',M02:'Tokyo pre-fix, AUD+NZD',M03:'Round-number touches (high N)',M06:'Month-end (22 months)',G100x8:'Generic 100 events/yr/pair, 8 bars'};
+const sel=$('#tsel');Object.keys(names).forEach(k=>{const o=document.createElement('option');o.value=k;o.textContent=names[k];sel.appendChild(o)});
+function draw(){const k=sel.value,rs=D.planted.filter(r=>r.template===k);const W=900,H=330,x0=60,x1=860,y0=20,y1=280;const xs=rs.map(r=>parseFloat(r.planted_gross_effect_pips));
+const X=i=>x0+(x1-x0)*i/(xs.length-1),Y=p=>y1-(y1-y0)*p;let s='';for(let p=0;p<=1;p+=.2)s+=`<line x1="${x0}" x2="${x1}" y1="${Y(p)}" y2="${Y(p)}" stroke="var(--line)"/><text x="${x0-8}" y="${Y(p)+4}" text-anchor="end" class="mut">${Math.round(p*100)}%</text>`;
+xs.forEach((v,i)=>{s+=`<text x="${X(i)}" y="${y1+18}" text-anchor="middle" class="mut">${v}</text>`});s+=`<text x="${x1}" y="${y1+36}" text-anchor="end" class="mut">planted real gross effect, pips per trade (equally spaced)</text>`;
+const line=(key,col,dash)=>{let d='';rs.forEach((r,i)=>{d+=(i?'L':'M')+X(i)+' '+Y(parseFloat(r[key]))});return `<path d="${d}" fill="none" stroke="${col}" stroke-width="3" ${dash?'stroke-dasharray="7 5"':''}/>`};
+s+=line('p_detect_gross_alpha_adj','var(--B)',false)+line('p_detect_NET_profit_alpha_adj','var(--D)',true)+line('p_detect_gross_alpha0.05','var(--B)',false).replace('stroke-width="3"','stroke-width="1.5" opacity=".6"');
+const cost=parseFloat(rs[0].cost_base_pips);let ci=0;for(let i=0;i<xs.length-1;i++)if(cost>=xs[i]&&cost<=xs[i+1]){ci=i+(cost-xs[i])/(xs[i+1]-xs[i])}
+s+=`<line x1="${X(ci)}" x2="${X(ci)}" y1="${y0}" y2="${y1}" stroke="var(--ink)" stroke-dasharray="3 3"/><text x="${X(ci)+4}" y="${y0+12}">cost ${f(cost,2)}</text>`;
+s+=`<text x="${x0+8}" y="${y0+14}" fill="var(--B)" style="fill:var(--B)">blue: detect real gross effect (thin: unadjusted 5%)</text><text x="${x0+8}" y="${y0+30}" style="fill:var(--D)">red dashed: detect NET profitability (adjusted alpha)</text>`;
+$('#chartC').innerHTML=svgEl(W,H,s);$('#tinfo').textContent=`N=${rs[0].N}, week clusters=${rs[0].clusters}, MDE80=${rs[0].MDE80_alpha_adj} pips`}
+sel.onchange=draw;draw()})();
+// mechanism table
+let cf='ALL';
+function suffCls(s){return s.startsWith('SUFF')?'ok':s==='MARGINAL'?'midc':s==='n/a'?'mut':'badc'}
+function renderM(){const q=$('#q').value.toLowerCase(),hideE=$('#onlyA').checked;const tb=$('#mt tbody');tb.innerHTML='';
+const list=D.mech.slice().sort((a,b)=>(a.top10_rank||99)-(b.top10_rank||99)||b.priority_score-a.priority_score);
+list.forEach(m=>{if(cf!=='ALL'&&m.class!==cf)return;if(hideE&&m.class==='E')return;const hay=(m.name+m.src+m.plain+m.status).toLowerCase();if(q&&!hay.includes(q))return;
+const g=m.expected_gross_pips,c=m.cost_base_pips,cs=m.cost_stress_pips;const eff=(g==='UNKNOWN'||g===undefined)?'<span class="mut">effect UNKNOWN</span>':`<b>${f(g)}</b> vs cost ${f(c)} / stressed ${f(cs)}`;
+const tr=document.createElement('tr');tr.className='row';tr.innerHTML=`<td>${m.top10_rank||''}</td><td><span class="badge b${m.class}">${m.class}</span></td><td><b>${esc(m.id)}</b> ${esc(m.name)}</td><td><span class="bar"><i style="width:${m.evid/5*100}%"></i></span> ${m.evid}/5</td><td>${eff}</td><td>${m.MDE80_alpha_adj!==undefined?f(m.MDE80_alpha_adj):'-'}</td><td>${m.events_per_year!==undefined&&m.events_per_year!==''?f(m.events_per_year,0):'-'}</td><td>${m.N_independent_effective!==undefined&&m.N_independent_effective!==''?f(m.N_independent_effective,0):'-'}</td><td class="${suffCls(m.sufficiency)}">${esc(m.sufficiency)}</td><td>${f(m.priority_score)}</td>`;
+const dt=document.createElement('tr');dt.className='detail';dt.style.display='none';dt.innerHTML=`<td colspan="10"><b>In plain English:</b> ${esc(m.plain)}<br><b>Class ${m.class} (${clsName[m.class]}):</b> ${esc(m.class_reason)}<br><b>Status:</b> ${esc(m.status)}<br><b>Source:</b> ${esc(m.src)}<br><b>Methods read:</b> ${esc(m.methods)}<br><b>Reported effect:</b> ${esc(m.effect)}<br><b>Power:</b> ${esc(m.power_status)}${m.expected_net_pips_base!==undefined&&m.expected_net_pips_base!=='UNKNOWN'?`<br><b>Net at published size:</b> ${f(m.expected_net_pips_base)} pips (base), ${f(m.expected_net_pips_stress)} pips (stressed); about $${f(m['annual_net_usd_at_published_effect_0.01lot'],0)}/yr at 0.01 lot (${f(m['annual_net_pct_of_5000'])}% of $5,000; optimistic upper bound)`:''}<br><b>Holding / financing:</b> ${esc(m.exec)} <br><b>Data needed:</b> ${esc(m.data)}</td>`;
+tr.onclick=()=>{dt.style.display=dt.style.display==='none'?'table-row':'none'};tb.appendChild(tr);tb.appendChild(dt)})}
+(function(){const cl=['ALL','A','B','C','D','E'];$('#chips').innerHTML=cl.map(c=>`<span class="chip ${c==='ALL'?'on':''}" data-c="${c}">${c==='ALL'?'All classes':'Class '+c+' ('+clsName[c]+')'}</span>`).join('');
+document.querySelectorAll('.chip').forEach(e=>e.onclick=()=>{cf=e.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===e));renderM()});$('#q').oninput=renderM;$('#onlyA').onchange=renderM;renderM()})();
+// ideas table
+function renderI(){const q=$('#q2').value.toLowerCase();const tb=$('#it tbody');tb.innerHTML='';D.ideas.forEach(r=>{const h=(r.idea_id+r.idea+r.mechanism_id+r.distinctness).toLowerCase();if(q&&!h.includes(q))return;const tr=document.createElement('tr');
+tr.innerHTML=`<td>${esc(r.idea_id)}</td><td>${esc(r.idea)}</td><td>${esc(r.mechanism_id)}</td><td><span class="badge b${r.class}">${r.class}</span></td><td class="small">${esc(r.distinctness)}</td><td class="small">${esc(r.testable_with_authorised_development_data)}</td>`;tb.appendChild(tr)})}
+$('#q2').oninput=renderI;renderI();
+$('#checks').innerHTML='<table><tbody>'+D.checks.map(c=>`<tr><td class="${c.ok?'ok':'badc'}"><b>${c.ok?'PASS':'FAIL'}</b></td><td>${esc(c.name)}</td><td class="small mut">${esc(c.detail)}</td></tr>`).join('')+'</tbody></table>';
+</script>
+</body>
+</html>

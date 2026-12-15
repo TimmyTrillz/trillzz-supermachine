@@ -1,0 +1,6 @@
+PASS planted +2.0 post-cost edge detected (CI99 low 1.389)
+PASS null not flagged (post mean -1.223, CI99 [-2.002,-0.413])
+PASS negative edge not flagged
+PASS gross edge below cost not flagged (post mean 0.398)
+PASS too few trades/yr blocks implementation
+INFO null-after-cost (gross 1.0 = cost 1.0) false-positive rate over 40 seeds: 0/40 (target <= 1)

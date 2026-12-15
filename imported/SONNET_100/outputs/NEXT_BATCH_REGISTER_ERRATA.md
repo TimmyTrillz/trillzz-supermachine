@@ -1,0 +1,6 @@
+# NEXT_BATCH_REGISTER errata / clarifications (written BEFORE any diagnostic was run; register file and its SHA-256 are unchanged)
+
+1. **Cost mechanics.** The register says "entry spread + exit spread". The engine (v1 and v2) charges ONE spread per round trip, paid on the ask side: a BUY pays the spread at the entry bar's time-of-day (ask entry, bid exit); a SELL pays the spread at the exit bar's time-of-day (bid entry, ask exit). Plus 0.2 pip slippage round trip (base) or spread x1.5, 0.6 pip slippage and 0.7 pip commission (stress). The register's remark that the Leg L exit at 23:45 "doubles the exit spread" is therefore wrong for long trades: Leg L (BUY at 18:00) pays the 18:00 spread. Diagnostics use the engine mechanics.
+2. **Overlapping events (H4, H5).** Primary diagnostic = non-overlapping events per pair (after an event, the next 4 bars for H4 and 8 bars for H5 cannot start a new event), because that is the tradable subset under the one-position-per-symbol rule. Overlapping events are reported as a robustness row.
+3. **Block bootstrap.** Blocks = calendar weeks (resampled with replacement, events inside a week stay together), 2,000 resamples, seed 20261119.
+4. **H3 hourly return** r_h = hourly close-to-close price change (pips) as registered; trade cost applied to each hourly trade with the BUY-entry/SELL-exit rule above.

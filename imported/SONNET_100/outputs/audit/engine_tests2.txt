@@ -1,0 +1,16 @@
+PASS  A1 long stop gapped through fills at the worse open (-0.1p slip) exit=1.09499
+PASS  A2 short stop gapped through fills at ask open + slip exit=1.1050900000000001
+PASS  A3 long target fills at limit level, net = +10p pips=9.999999999998899
+PASS  A4 short target via ask low, net = +10p pips=9.999999999998899
+PASS  A5 short target requires ask (bid+spread) to reach level time
+PASS  A6 spread x2 in hours 23 and 0, x1 otherwise 
+PASS  A7 1.5x scenario flat-price cost = 2.5 pips pips=-2.4999999999984697
+PASS  A8 2x scenario flat-price cost = 4.0 pips pips=-4.00000000000149
+PASS  A9 pair-specific spread (NZD 1.6p) pips=-1.80000000000069
+PASS  A10 hold=1 exits at fill-bar close (ask+slip for short) exit=1.1004900000000002 exit_i=1
+PASS  A11 overlap boundary (fill == exit+1 allowed, earlier skipped) 2 {'overlap': 1}
+PASS  A12 independent per-symbol position limit 
+PASS  A13 stats net/PF/win {'usd': 0.6000000000000001, 'pf': 2.5, 'win': 0.5}
+PASS  A14 daily floating equity drawdown = 3.00 USD dd=3.0
+PASS  A15 deterministic 
+PASS  A16 position flattened before gap (gap move not inherited) -- NOTE optimistic for stops (see audit) pips=9.00

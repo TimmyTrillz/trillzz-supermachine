@@ -1,0 +1,57 @@
+[
+ {
+  "name": "T1 iid: cluster-robust SE equals sd/sqrt(n) when every event is its own cluster",
+  "ok": true,
+  "detail": "se_cr=0.0997 se_iid=0.0997"
+ },
+ {
+  "name": "T2 iid: MDE80 at alpha=0.05 equals 2.8*SD/sqrt(N)",
+  "ok": true,
+  "detail": "code=0.2792 theory=0.2802 (z-sum 2.8016)"
+ },
+ {
+  "name": "T3 null size at alpha=0.05: cluster-robust test rejects about 5%",
+  "ok": true,
+  "detail": "cluster-robust 0.047; naive iid test 0.417 (over-rejects: why dependence-aware SEs are required)"
+ },
+ {
+  "name": "T4 power: planting the computed MDE80 gives about 80% detection",
+  "ok": true,
+  "detail": "MDE80=1.781; detection 0.775 (R=600; binomial SE 0.016)"
+ },
+ {
+  "name": "T5 template reproducibility: re-built SE/N equal the screen outputs",
+  "ok": true,
+  "detail": "N and se_cr identical for 6 templates"
+ },
+ {
+  "name": "T6 event count cross-check vs phase-3 diagnostics (1,928 leg-L events after excluding DST-mismatch weeks)",
+  "ok": true,
+  "detail": "template N=2036 (all days) minus 1,928 = 108 = 27 excluded days x 4 pairs; diagnostic CI99 half-width 2.07 vs 2.576*SE=1.96"
+ },
+ {
+  "name": "T7 analytic cluster-robust SE agrees with week-block bootstrap SE (leg L)",
+  "ok": true,
+  "detail": "bootstrap 0.761 vs analytic 0.760"
+ },
+ {
+  "name": "T8 null false-positive rate for a ONE-SIDED positive detection at two-sided alpha=0.05 is near 2.5% (accept 1%-4%; first run used a wrongly centred 2%-12% band and flagged FAIL for M03/M06 at 1.5-1.6%; band corrected, simulation unchanged)",
+  "ok": true,
+  "detail": "{'M01L': 0.028, 'M01E': 0.029, 'M02': 0.023, 'M03': 0.016, 'M06': 0.015, 'G100x8': 0.02} (one-sided detection of positive mean, expected about 2.5%)"
+ },
+ {
+  "name": "T9 null false-positive rate at the adjusted alpha is far below 5%",
+  "ok": true,
+  "detail": "{'M01L': 0.005, 'M01E': 0.006, 'M02': 0.002, 'M03': 0.001, 'M06': 0.002, 'G100x8': 0.001}"
+ },
+ {
+  "name": "T10 planting MDE80 on the REAL leg-L cluster structure gives about 80% (two-sided adjusted alpha)",
+  "ok": true,
+  "detail": "MDE80=2.773; detection 0.773"
+ },
+ {
+  "name": "T11 effects below cost are detectable as GROSS effects when MDE allows but are NOT detected as net-profitable",
+  "ok": true,
+  "detail": "M03 (high N): [(0.5, 0.18, 0.0), (1.0, 0.88, 0.0)]"
+ }
+]

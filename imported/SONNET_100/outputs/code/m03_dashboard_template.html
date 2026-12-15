@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>M03 Round-Number Diagnostic</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--ink:#1c2430;--mut:#5b6675;--line:#d9dee6;--accent:#2457c5;--warn-bg:#fff3cd;--warn-ink:#5c4400;--warn-line:#e6c25c;--good:#1e8e4a;--bad:#b3261e;--mid:#c58a00;--r:#2457c5;--c:#9a6a00}
+@media (prefers-color-scheme:dark){:root{--bg:#12161c;--card:#1b222b;--ink:#e8ecf2;--mut:#9aa6b6;--line:#2c3643;--accent:#6c9bff;--warn-bg:#3b3112;--warn-ink:#ffe39a;--warn-line:#7a6521;--good:#47c778;--bad:#ff7b72;--mid:#e0a93a;--r:#6c9bff;--c:#e0a93a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",system-ui,Arial,sans-serif}
+.wrap{max-width:1150px;margin:0 auto;padding:16px}h1{font-size:24px;margin:8px 0}h2{font-size:18px;margin:26px 0 8px}
+.warn{background:var(--warn-bg);color:var(--warn-ink);border:2px solid var(--warn-line);border-radius:10px;padding:12px 14px;font-weight:600}
+.verdict{border:3px solid var(--bad);border-radius:12px;padding:12px 16px;margin:14px 0;background:var(--card)}.verdict b{font-size:22px;color:var(--bad)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:12px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.big{font-size:24px;font-weight:700}.mut{color:var(--mut)}.small{font-size:13px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13px}th,td{border-bottom:1px solid var(--line);padding:5px 7px;text-align:left}th{background:var(--card);position:sticky;top:0}
+.chip{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;margin:2px;cursor:pointer;background:var(--card);color:var(--ink);font-size:13px}.chip.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+svg text{fill:var(--ink);font-size:12px}svg .mut{fill:var(--mut)}.pos{color:var(--good)}.neg{color:var(--bad)}
+.legend span{margin-right:14px;font-size:13px}.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:4px}
+@media (max-width:700px){.wrap{padding:10px}table{font-size:12px}}
+</style></head>
+<body><div class="wrap">
+<h1>M03 - Do round prices (like 1.0800) behave differently? A diagnostic</h1>
+<div class="warn" role="alert">WARNING: this is a research DIAGNOSTIC on past data (2023-2024) with modelled costs. It is not a strategy, not a profit claim, and not a trading signal. Nothing was traded. Research feasibility does not mean demonstrated profitability.</div>
+<div class="verdict" id="verdict"></div>
+<div class="cards" id="cards"></div>
+
+<h2>1. What was tested, in plain English</h2>
+<div class="panel"><p>Research by Carol Osler found that traders place profit-taking orders right AT round prices (so price may bounce) and stop-loss orders just BEYOND them (so price may rush through). We asked: when price first touches a round price during New York hours, does fading it (selling at resistance, buying at support) beat doing the same thing at ordinary, non-round prices - and does it beat the trading cost?</p>
+<svg viewBox="0 0 900 210" width="100%" role="img" aria-label="three event types"><line x1="20" x2="880" y1="70" y2="70" stroke="var(--c)" stroke-width="2" stroke-dasharray="6 4"/><text x="24" y="62" class="mut">round price (e.g. 1.0800) - resistance, price arrives from below</text>
+<g transform="translate(70,0)"><rect x="50" y="95" width="30" height="55" fill="var(--r)"/><line x1="65" x2="65" y1="76" y2="95" stroke="var(--r)" stroke-width="2"/><text x="10" y="175">TOUCH: reaches the level</text><text x="10" y="192" class="mut">and stays below. Primary test: SELL</text></g>
+<g transform="translate(360,0)"><rect x="50" y="40" width="30" height="95" fill="var(--good)"/><line x1="65" x2="65" y1="25" y2="40" stroke="var(--good)" stroke-width="2"/><text x="10" y="175">BREAK: closes above</text><text x="10" y="192" class="mut">Descriptive only: BUY (continue)</text></g>
+<g transform="translate(650,0)"><rect x="50" y="105" width="30" height="40" fill="var(--bad)"/><line x1="65" x2="65" y1="30" y2="105" stroke="var(--bad)" stroke-width="2"/><text x="10" y="175">FAILED BREAK: pokes above,</text><text x="10" y="192" class="mut">closes back below. Descriptive: SELL</text></g></svg></div>
+
+<h2>2. Primary result: gross movement, cost and net</h2>
+<div class="panel"><div class="legend"><span><i class="dot" style="background:var(--r)"></i>round prices</span><span><i class="dot" style="background:var(--c)"></i>control (non-round) prices</span></div><div id="chartW"></div><div class="small mut">Average pips per event over 2 hours. Gross = price movement in the fade direction; net = gross minus modelled cost (spread + slippage).</div></div>
+
+<h2>3. Round versus ordinary prices (excess), with every analysis shown</h2>
+<div class="panel"><div class="legend"><span><i class="dot" style="background:var(--accent)"></i>primary</span><span><i class="dot" style="background:var(--mid)"></i>secondary (descriptive)</span><span><i class="dot" style="background:var(--mut)"></i>exploratory</span></div><div id="chartF"></div>
+<div class="small mut">Each row: round-minus-control average gross pips (positive = round prices behave more like the hypothesis). Thick bar = 95% interval, thin bar = 99.5% interval (week-block bootstrap). Only the primary row decides the verdict; no exploratory row may be picked as a winner.</div></div>
+
+<h2>4. How individual trades were distributed</h2>
+<div class="panel"><div class="legend"><span><i class="dot" style="background:var(--r)"></i>round</span><span><i class="dot" style="background:var(--c)"></i>control (scaled to the same total)</span></div><div id="chartH"></div><div class="small mut">Net pips per event (after base cost). Both distributions are centred below zero: costs exceed any movement.</div></div>
+
+<h2>5. Could the sample have seen an effect? (corrected power)</h2>
+<div class="panel"><div id="chartP"></div><div class="small mut" id="ptxt"></div></div>
+
+<h2>6. Quality checks</h2>
+<div class="panel" id="qc"></div>
+
+<h2>7. All results (28 rows)</h2>
+<div class="panel"><div id="chips"></div><table id="rt"><thead><tr><th>ID</th><th>Tier</th><th>Event class</th><th>Subset</th><th>Events</th><th>Gross</th><th>Cost</th><th>Net</th><th>Net 2023 / 2024</th><th>Excess vs control (95% CI)</th></tr></thead><tbody></tbody></table></div>
+<p class="small mut">Data: AUDUSD, NZDUSD, EURUSD, GBPUSD M15 bid, 2023-2024 only; costs modelled (EUR 0.8, GBP 1.1, AUD 1.1, NZD 1.6 pips spread, 0.1 pip slippage per side); broker clock inferred. No holdout data used; no live trading.</p>
+</div>
+<script>
+const D=/*__DATA__*/null;
+const $=s=>document.querySelector(s);function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+function f(x,d){const v=parseFloat(x);return isNaN(v)?'-':v.toFixed(d==null?2:d)}
+const P=D.rows.find(r=>r.analysis_id==='P0');
+$('#verdict').innerHTML=`<b>Verdict: ${esc(D.verdict)}</b><div>${esc(D.verdict_text)}</div>`;
+$('#cards').innerHTML=[['Primary events',P.n_round+' ('+P.n_round_2023+' / '+P.n_round_2024+')'],['Gross (pips)',f(P.gross_mean)],['Cost (pips)',f(P.cost_base_mean)],['Net (pips)',f(P.net_mean)],['Net 2023 / 2024',f(P.net_2023)+' / '+f(P.net_2024)],['Excess vs control',f(P.excess_gross)],['Corrected MDE80 (pips)',f(D.power.primary_mean_test.calibrated_MDE80_adj)],['Independent re-run',D.verify.all_match?'identical':'MISMATCH']].map(a=>`<div class="card"><div class="mut small">${a[0]}</div><div class="big">${a[1]}</div></div>`).join('');
+function svg(w,h,inner){return `<svg viewBox="0 0 ${w} ${h}" width="100%" style="max-width:${w}px" role="img">${inner}</svg>`}
+// waterfall
+(function(){const rows=[['Round prices',P.gross_mean,P.cost_base_mean,P.net_mean,'var(--r)'],['Control prices',P.control_gross_mean,P.cost_base_mean,P.control_net_mean,'var(--c)']];const W=900,H=230,x0=190,x1=860,mn=-3,mx=1;const X=v=>x0+(x1-x0)*(v-mn)/(mx-mn);let s='';
+for(let t=-3;t<=1;t++)s+=`<line x1="${X(t)}" x2="${X(t)}" y1="20" y2="200" stroke="var(--line)"/><text x="${X(t)}" y="216" text-anchor="middle" class="mut">${t}</text>`;s+=`<line x1="${X(0)}" x2="${X(0)}" y1="20" y2="200" stroke="var(--ink)"/>`;
+rows.forEach((r,i)=>{const y=40+i*80;s+=`<text x="8" y="${y+22}">${r[0]}</text>`;const g=parseFloat(r[1]),c=parseFloat(r[2]),n=parseFloat(r[3]);
+s+=`<rect x="${Math.min(X(0),X(g))}" y="${y}" width="${Math.abs(X(g)-X(0))}" height="18" fill="${r[4]}" opacity=".85"/><text x="${X(g)+(g>=0?6:-6)}" y="${y+13}" text-anchor="${g>=0?'start':'end'}">gross ${f(g)}</text>`;
+s+=`<rect x="${Math.min(X(g),X(g-c))}" y="${y+22}" width="${Math.abs(X(g-c)-X(g))}" height="18" fill="var(--bad)" opacity=".55"/><text x="${X(g-c)-6}" y="${y+35}" text-anchor="end">minus cost ${f(c)} = net ${f(n)}</text>`});
+$('#chartW').innerHTML=svg(W,H,s)})();
+// forest
+(function(){const rows=D.rows.filter(r=>r.excess_ci95_lo!==undefined&&r.excess_ci95_lo!=='');const W=900,rh=22,H=40+rows.length*rh,x0=330,x1=870,mn=-4.5,mx=3;const X=v=>x0+(x1-x0)*(Math.max(mn,Math.min(mx,v))-mn)/(mx-mn);let s='';
+for(let t=-4;t<=3;t++)s+=`<line x1="${X(t)}" x2="${X(t)}" y1="22" y2="${H-8}" stroke="var(--line)"/><text x="${X(t)}" y="14" text-anchor="middle" class="mut">${t}</text>`;s+=`<line x1="${X(0)}" x2="${X(0)}" y1="22" y2="${H-8}" stroke="var(--ink)" stroke-width="1.5"/>`;
+rows.forEach((r,i)=>{const y=34+i*rh,col=r.tier==='PRIMARY'?'var(--accent)':r.tier.startsWith('SECOND')?'var(--mid)':'var(--mut)';
+s+=`<text x="6" y="${y+4}" ${r.tier==='PRIMARY'?'style="font-weight:700"':''}>${esc((r.analysis_id+' '+r.subset).slice(0,50))}</text>`;
+s+=`<line x1="${X(parseFloat(r.excess_ci995_lo))}" x2="${X(parseFloat(r.excess_ci995_hi))}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="1.5" opacity=".55"/><line x1="${X(parseFloat(r.excess_ci95_lo))}" x2="${X(parseFloat(r.excess_ci95_hi))}" y1="${y}" y2="${y}" stroke="${col}" stroke-width="5"/><circle cx="${X(parseFloat(r.excess_gross))}" cy="${y}" r="4.5" fill="var(--card)" stroke="${col}" stroke-width="2"/>`});
+$('#chartF').innerHTML=svg(W,H,s)})();
+// histogram
+(function(){const a=D.hist_round,b=D.hist_control,sa=a.reduce((x,y)=>x+y,0),sb=b.reduce((x,y)=>x+y,0),W=900,H=250,x0=50,x1=870,y0=20,y1=210,mx=Math.max(...a,...b.map(v=>v*sa/sb));const bw=(x1-x0)/a.length;let s='';
+a.forEach((v,i)=>{const h=(y1-y0)*v/mx;s+=`<rect x="${x0+i*bw}" y="${y1-h}" width="${bw-1}" height="${h}" fill="var(--r)" opacity=".7"/>`});b.forEach((v,i)=>{const h=(y1-y0)*(v*sa/sb)/mx;s+=`<rect x="${x0+i*bw+bw*0.25}" y="${y1-h}" width="${bw*0.5}" height="${h}" fill="var(--c)" opacity=".8"/>`});
+for(let t=-40;t<=40;t+=10){const x=x0+(x1-x0)*(t+40)/80;s+=`<text x="${x}" y="${y1+16}" text-anchor="middle" class="mut">${t}</text>`}s+=`<line x1="${x0+(x1-x0)/2}" x2="${x0+(x1-x0)/2}" y1="${y0}" y2="${y1}" stroke="var(--ink)" stroke-dasharray="4 3"/><text x="${x1}" y="${y1+32}" text-anchor="end" class="mut">net pips per event (bins of 2; clipped at +-40)</text>`;$('#chartH').innerHTML=svg(W,H,s)})();
+// power
+(function(){const pm=D.power.primary_mean_test,items=[['Formula MDE80 (phase 4 method)',pm.formula_MDE80_adj,'var(--mut)'],['Corrected MDE80 - primary mean test',pm.calibrated_MDE80_adj,'var(--accent)'],['Corrected MDE90 - primary mean test',pm.calibrated_MDE90_adj,'var(--accent)'],['Corrected MDE80 - round-vs-control excess',D.power.excess_MDE80_adj,'var(--mid)'],['Base cost per trade (reference effect)',pm.mean_cost_base,'var(--bad)']];
+const W=900,H=60+items.length*38,x0=340,x1=860,mx=2;const X=v=>x0+(x1-x0)*parseFloat(v)/mx;let s='';for(let t=0;t<=2;t+=.5)s+=`<line x1="${X(t)}" x2="${X(t)}" y1="20" y2="${H-20}" stroke="var(--line)"/><text x="${X(t)}" y="${H-5}" text-anchor="middle" class="mut">${t}</text>`;
+items.forEach((it,i)=>{const y=34+i*38;s+=`<text x="6" y="${y+14}">${esc(it[0])}</text><rect x="${x0}" y="${y}" width="${X(it[1])-x0}" height="22" fill="${it[2]}" opacity=".8"/><text x="${X(it[1])+6}" y="${y+16}">${f(it[1])} pips</text>`});$('#chartP').innerHTML=svg(W,H,s);
+$('#ptxt').innerHTML=`The expected effect from the paper is UNKNOWN in pips, so the reference is trading cost. The corrected 80%-power minimum detectable effect (${f(pm.calibrated_MDE80_adj)} pips) is below cost (${f(pm.mean_cost_base)}), so a cost-sized effect would have been seen: the sample is adequate for this test. The phase-4 formula gave about 77-80% detection when planted; the corrected value is found by simulation with t critical values and estimated standard errors (checks: ${f(pm.power_at_calibrated_MDE80_fresh_resamples,3)} detection on fresh resamples).`})();
+$('#qc').innerHTML='<table><tbody>'+D.qc.map(c=>`<tr><td class="${c.ok?'pos':'neg'}"><b>${c.ok?'PASS':'FLAGGED'}</b></td><td>${esc(c.name)}</td><td class="small mut">${esc(c.detail)}</td></tr>`).join('')+'</tbody></table>';
+// table
+let tf='ALL';function render(){const tb=$('#rt tbody');tb.innerHTML='';D.rows.forEach(r=>{if(tf!=='ALL'&&!r.tier.startsWith(tf))return;const tr=document.createElement('tr');
+const ex=r.excess_gross!==undefined&&r.excess_gross!==''?`${f(r.excess_gross)} (${f(r.excess_ci95_lo)} to ${f(r.excess_ci95_hi)})`:'-';
+tr.innerHTML=`<td>${esc(r.analysis_id)}</td><td>${esc(r.tier)}</td><td>${esc(r.event_class)}</td><td>${esc(r.subset)}</td><td>${r.n_round}</td><td>${f(r.gross_mean)}</td><td>${f(r.cost_base_mean)}</td><td class="${parseFloat(r.net_mean)>0?'pos':'neg'}">${f(r.net_mean)}</td><td>${f(r.net_2023)} / ${f(r.net_2024)}</td><td>${ex}</td>`;tb.appendChild(tr)})}
+$('#chips').innerHTML=['ALL','PRIMARY','SECONDARY','EXPLORATORY'].map(c=>`<span class="chip ${c==='ALL'?'on':''}" data-c="${c}">${c}</span>`).join('');document.querySelectorAll('.chip').forEach(e=>e.onclick=()=>{tf=e.dataset.c;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('on',x===e));render()});render();
+</script></body></html>

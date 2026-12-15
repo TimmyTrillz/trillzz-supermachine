@@ -1,0 +1,34 @@
+PASS 18:00 server is 16:00 London on 2016-01-13 2016-01-13 16:00:00
+PASS 15:15 server is 14:15 Frankfurt (ECB fix) on 2016-01-13 2016-01-13 14:15:00
+PASS 18:00 server is 16:00 London on 2016-07-13 2016-07-13 16:00:00
+PASS 15:15 server is 14:15 Frankfurt (ECB fix) on 2016-07-13 2016-07-13 14:15:00
+PASS 18:00 server is 16:00 London on 2016-03-16 2016-03-16 16:00:00
+PASS 15:15 server is 14:15 Frankfurt (ECB fix) on 2016-03-16 2016-03-16 14:15:00
+PASS 18:00 server is 16:00 London on 2016-11-02 2016-11-02 16:00:00
+PASS 15:15 server is 14:15 Frankfurt (ECB fix) on 2016-11-02 2016-11-02 14:15:00
+PASS leg L exit bar on 2015-03-10 is 22:45 2015-03-10 22:45:00
+PASS leg L exit bar on 2015-03-27 is 22:45 2015-03-27 22:45:00
+PASS leg L exit bar on 2015-03-30 is 23:45 2015-03-30 23:45:00
+PASS leg L exit bar on 2015-10-27 is 22:45 2015-10-27 22:45:00
+PASS leg L exit bar on 2015-11-02 is 23:45 2015-11-02 23:45:00
+PASS leg L exit bar on 2016-03-14 is 22:45 2016-03-14 22:45:00
+PASS leg L exit bar on 2016-03-25 is 22:45 2016-03-25 22:45:00
+PASS leg L exit bar on 2016-03-28 is 23:45 2016-03-28 23:45:00
+PASS leg L exit bar on 2016-10-31 is 22:45 2016-10-31 22:45:00
+PASS leg L exit bar on 2016-11-04 is 22:45 2016-11-04 22:45:00
+PASS leg L exit bar on 2016-11-07 is 23:45 2016-11-07 23:45:00
+PASS leg L exit bar on 2017-03-13 is 22:45 2017-03-13 22:45:00
+PASS leg L exit bar on 2017-03-24 is 22:45 2017-03-24 22:45:00
+PASS leg L exit bar on 2017-03-27 is 23:45 2017-03-27 23:45:00
+PASS leg L exit bar on 2017-10-30 is 22:45 2017-10-30 22:45:00
+PASS leg L exit bar on 2017-11-03 is 22:45 2017-11-03 22:45:00
+PASS leg L exit bar on 2017-11-06 is 23:45 2017-11-06 23:45:00
+PASS leg L exit bar on 2017-01-10 is 23:45 2017-01-10 23:45:00
+PASS leg L exit bar on 2017-07-10 is 23:45 2017-07-10 23:45:00
+PASS NY time of 23:45-bar close in January is 17:00 
+PASS complete window gives a leg 
+PASS missing entry bar -> no leg (fail closed) 
+PASS missing exit bar -> first later bar open, flagged late 
+PASS gap > 1h inside window -> dropped 
+PASS BUY gross +10.0 pips; C14 cost = 0.8 + 0.2 + 1.4 = 2.4 (9.999999999998899, 2.4)
+PASS stress cost = 1.2 + 0.6 + 1.4 = 3.2 

@@ -1,0 +1,21 @@
+strategy_id,"min_lot_ok(0.01 used, not increased)",median_stop_pips,max_stop_pips,max_single_trade_loss_usd_incl_cost,max_single_trade_loss_pct_of_5000,median_target_pips,avg_roundtrip_cost_pips_base,cost_as_pct_of_median_target,trades_2yr,net_usd_2yr_base,worst_day_equity_change_usd,worst_day_pct,maxdd_usd_2yr,maxdd_pct_of_5000,verdict
+S001,YES,67.7,145.1,14.88,0.298,101.5,1.55,1.5,2076,-402.28,-42.53,-0.85,555.29,11.11,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target) | would breach 8% max-loss limit standalone
+S002,YES,16.8,42.7,4.64,0.093,11.2,1.58,14.1,478,-23.41,-8.56,-0.17,57.06,1.14,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S003,YES,17.7,51.2,5.49,0.11,11.8,1.55,13.2,1136,-243.35,-13.34,-0.27,262.08,5.24,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S004,YES,10.0,24.6,2.83,0.057,15.0,1.57,10.5,3185,-793.64,-10.86,-0.22,793.64,15.87,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target) | would breach 8% max-loss limit standalone
+S005,YES,17.4,75.4,7.91,0.158,34.8,1.47,4.2,1024,-189.23,-10.34,-0.21,214.17,4.28,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S006,YES,12.9,31.7,3.54,0.071,10.3,1.75,16.9,874,-95.89,-4.62,-0.09,102.54,2.05,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S007,YES,31.6,91.6,9.53,0.191,31.6,1.53,4.8,396,3.54,-17.95,-0.36,48.91,0.98,net 2yr below 8% phase-1 target
+S008,YES,17.4,45.6,4.93,0.099,17.4,1.57,9.0,2723,-232.37,-5.33,-0.11,233.32,4.67,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S009,YES,33.3,66.6,7.03,0.141,26.6,1.54,5.8,601,-29.21,-22.17,-0.44,68.35,1.37,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S010,YES,13.2,90.0,9.37,0.187,4.4,1.59,36.1,176,31.16,-6.81,-0.14,9.73,0.19,net 2yr below 8% phase-1 target
+S011,YES,66.8,145.1,14.88,0.298,100.2,1.55,1.5,960,-305.03,-39.93,-0.8,326.31,6.53,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S012,YES,18.1,45.3,4.9,0.098,18.1,1.55,8.5,677,-137.04,-12.49,-0.25,147.32,2.95,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S013,YES,67.8,144.9,14.86,0.297,101.8,1.55,1.5,834,-158.46,-42.53,-0.85,286.18,5.72,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S014,YES,67.2,139.7,14.34,0.287,100.8,1.57,1.6,1038,-316.42,-18.83,-0.38,323.5,6.47,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S015,YES,39.0,97.2,10.09,0.202,52.0,1.53,2.9,1170,-219.14,-17.68,-0.35,229.85,4.6,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S016,YES,50.5,103.3,10.7,0.214,67.4,1.6,2.4,169,-63.3,-23.94,-0.48,84.62,1.69,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S017,YES,17.8,51.1,5.48,0.11,11.9,1.56,13.1,3229,-502.63,-10.22,-0.2,504.97,10.1,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target) | would breach 8% max-loss limit standalone
+S018,YES,50.9,131.8,13.55,0.271,38.2,1.56,4.1,2290,2.42,-58.93,-1.18,120.96,2.42,net 2yr below 8% phase-1 target
+S019,YES,28.8,128.9,13.26,0.265,43.3,1.55,3.6,1368,-225.82,-31.1,-0.62,240.08,4.8,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)
+S020,YES,40.3,111.1,11.48,0.23,100.7,1.55,1.5,413,-142.94,-21.02,-0.42,180.25,3.61,INFEASIBLE: negative net expectancy at base cost (cannot reach profit target)

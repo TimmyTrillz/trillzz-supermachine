@@ -1,0 +1,21 @@
+PASS  A-T1 next-bar open fill 
+PASS  A-T2 stop first 
+PASS  A-T3 short stop on ask 
+PASS  A-T4 flat buy cost 1.0p 
+PASS  A-T5 flat sell cost 1.0p 
+PASS  A-A7 1.5x cost 2.5p 
+PASS  A-A8 2x cost 4.0p 
+PASS  A-A1 long stop gap fills at open-slip 
+PASS  A-A2 short stop gap fills at ask open+slip 
+PASS  A-A3 long target fills at level, +10p 
+PASS  A-A4 short target via ask low 
+PASS  A-A5 short target needs ask 
+PASS  A-A10 hold=1 exit at fill-bar close 
+PASS  A-A11 overlap boundary 
+PASS  A-A15 deterministic 
+PASS  B1 v1 flattened before unforeseen gap (look-ahead), v2 takes the gap loss at the reopen open v1=gap_flat v2=stop -101.0p
+PASS  B2 Friday 23:45 weekend flat at that bar close weekend_flat 5
+PASS  B3 target gap: v2 fills at open (better), v1 at level v1=1.10209 v2=1.11000
+PASS  B3b short target gap fills at ask open 1.09008
+PASS  B4 SELL MTM at 23:45 day end marked with 0.8p spread, not 1.6p [(datetime.date(2023, 3, 6), -0.9000000000014552)]
+PASS  B5 account: net -2.0, maxDD 3.0, worst day -3.0, 1 daily breach, maxDD breach, concurrent=1 (A exits as B enters) {'net_usd': -2.0, 'maxdd_usd': 3.0, 'worst_day_usd': -3.0, 'daily_limit_breaches': 1, 'max_concurrent_positions': 1, 'maxdd_breach': True}

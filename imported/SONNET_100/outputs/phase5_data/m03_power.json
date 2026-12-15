@@ -1,0 +1,26 @@
+{
+ "primary_mean_test": {
+  "template": "M03_PRIMARY",
+  "N": 1811,
+  "clusters": 105,
+  "se_cluster": 0.3314,
+  "mean_cost_base": 1.453,
+  "formula_MDE80_adj": 1.209,
+  "calibrated_MDE80_adj": 1.233,
+  "ratio_cal_over_formula_80": 1.019,
+  "formula_MDE90_adj": 1.355,
+  "calibrated_MDE90_adj": 1.388,
+  "calibrated_MDE80_alpha0.05": 0.933,
+  "power_at_formula_MDE80_zcrit": 0.79,
+  "power_at_formula_MDE80_tcrit": 0.773,
+  "power_at_calibrated_MDE80_fresh_resamples": 0.791,
+  "power_at_calibrated_MDE90_fresh_resamples": 0.891,
+  "cost_sized_effect_detectable_80": "YES"
+ },
+ "excess_MDE80_adj": 1.377910315990448,
+ "excess_MDE90_adj": 1.540044754743576,
+ "n_round": 1811,
+ "n_control": 5789,
+ "weeks": 105,
+ "excess_power_at_cal80_check": 0.8
+}
