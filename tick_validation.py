@@ -19,7 +19,7 @@ def utc_timestamp(value, zone):
     return utc
 
 
-def audit_ticks(path, *, source, zone_name, extreme_spread, gap_seconds):
+def audit_ticks(path, *, source, zone_name, extreme_spread, gap_seconds, on_quote=None):
     if not source.strip() or not extreme_spread.is_finite() or extreme_spread <= 0 or gap_seconds <= 0:
         raise ValueError("source and positive audit thresholds required")
     zone = ZoneInfo(zone_name)
@@ -65,6 +65,10 @@ def audit_ticks(path, *, source, zone_name, extreme_spread, gap_seconds):
                         report['crossed'] += spread < 0
                         report['zero_spread'] += spread == 0
                         report['extreme_spread'] += spread >= extreme_spread
+                        if on_quote is not None and not any(
+                            report[key] for key in ('missing', 'invalid', 'crossed', 'out_of_order')
+                        ):
+                            on_quote(timestamp, bid, ask)
             finally:
                 stream.detach()
         except (csv.Error, UnicodeError):

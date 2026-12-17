@@ -103,12 +103,17 @@ def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs):
     return None
 
 
+def validate_lots(lots, contract):
+    require_numbers(lots, positive=True)
+    if not contract.min_lot <= lots <= contract.max_lot or (lots - contract.min_lot) % contract.lot_step:
+        raise ValueError("off-grid volume")
+
+
 def trade_pnl(side, entry, exit_price, lots, contract, costs):
     if side not in ('buy', 'sell'):
         raise ValueError("unknown order side")
-    require_numbers(entry, exit_price, lots, positive=True)
-    if not contract.min_lot <= lots <= contract.max_lot or (lots - contract.min_lot) % contract.lot_step:
-        raise ValueError("off-grid volume")
+    require_numbers(entry, exit_price, positive=True)
+    validate_lots(lots, contract)
     delta = exit_price - entry if side == 'buy' else entry - exit_price
     conversion = contract.quote_gain_to_account if delta >= 0 else contract.quote_loss_to_account
     fees = 2 * costs.commission_per_side_per_lot + costs.financing_per_lot

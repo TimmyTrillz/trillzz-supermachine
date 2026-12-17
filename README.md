@@ -14,7 +14,11 @@ This is an **engineering handoff scaffold**, **not** a copy of the historical ra
 Claude and Codex are **development agents**, not the runtime for an MT4/MT5 EA. Real MT4/MT5 execution requires an appropriate installed MetaTrader terminal on a continuously running supported desktop/VPS, the compiled native EA and broker/firm approvals; the iPhone is a monitoring device, not an EA host.
 
 ## Local proof of scaffold tests
-Run `python -m unittest discover -s tests -v` from this folder. Only the offline demo policy checks are tested. This does **not** compile MQL, backtest a price series, verify a broker contract or establish profitability.
+Run `python -m unittest discover -s tests -v` from this folder. The tests use synthetic fixtures for quote validation, execution, risk checks and replay.
+
+## Run an offline backtest
+
+Replay a strategy's timestamped signals against your historical bid/ask export with `backtest_offline.py`. See the [input formats and example command](docs/BACKTEST.md).
 
 ## File guide
 - `PROJECT_STATE.md`: recoverable known history, unresolved conflicts and next research priorities
