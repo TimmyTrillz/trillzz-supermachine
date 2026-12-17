@@ -1,4 +1,4 @@
-"""Generate offline EURUSD London opening-range reversal signals."""
+"""Generate offline EURUSD or AUDUSD London opening-range reversal signals."""
 import argparse
 import csv
 from datetime import UTC, datetime, time, timedelta
@@ -88,8 +88,8 @@ class LondonReversal:
 
 def generate(quote_path, settings_path):
     settings = json.loads(Path(settings_path).read_bytes(), parse_float=D)
-    if settings['symbol'] != 'EURUSD' or settings['signal_zone'] != 'UTC':
-        raise ValueError("this strategy requires symbol EURUSD and signal_zone UTC")
+    if settings['symbol'] not in ('EURUSD', 'AUDUSD') or settings['signal_zone'] != 'UTC':
+        raise ValueError("this strategy requires EURUSD or AUDUSD and signal_zone UTC")
     candidate = LondonReversal(D(settings['contract']['tick_size']))
     audit = audit_ticks(quote_path, source=settings['source'], zone_name=settings['quote_zone'],
                         extreme_spread=D(settings['extreme_spread']),
@@ -103,7 +103,7 @@ def generate(quote_path, settings_path):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--quotes', required=True, help='historical EURUSD bid/ask CSV')
+    parser.add_argument('--quotes', required=True, help='historical EURUSD or AUDUSD bid/ask CSV')
     parser.add_argument('--settings', required=True, help='backtester settings JSON')
     parser.add_argument('--output', required=True, help='path for a new signals CSV')
     args = parser.parse_args()

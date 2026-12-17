@@ -1,4 +1,4 @@
-# EURUSD London opening-range reversal
+# London opening-range reversal
 
 The hypothesis is that a failed break of the first half-hour range can reverse far enough to cover spread, commission and slippage before 09:30 London time. These are fixed research rules for the first evaluation.
 
@@ -10,7 +10,7 @@ The signal time is the observed quote time. The replay engine fills on subsequen
 
 ## Run the candidate
 
-Use the same authentic EURUSD quote export and [broker settings](BACKTEST.md) in both commands. Set `symbol` to `EURUSD` and `signal_zone` to `UTC`. Set `quote_zone` to match the export. The signal generator creates a new file at the supplied output path.
+Use the same authentic quote export and [broker settings](BACKTEST.md) in both commands. Set `symbol` to `EURUSD` or `AUDUSD` and `signal_zone` to `UTC`. Set `quote_zone` to match the export. The signal generator creates a new file at the supplied output path.
 
 ```text
 python strategy_london_reversal.py --quotes eurusd.csv --settings settings.json --output signals.csv
@@ -18,3 +18,5 @@ python backtest_offline.py --quotes eurusd.csv --settings settings.json --signal
 ```
 
 For a performance evaluation, record the data hashes, broker assumptions and chronological development and out-of-sample periods before reading results. Keep the strategy rules fixed for the out-of-sample run. Examine after-cost P&L, sample size, drawdown, concentration across dates, and sensitivity to higher costs, per the [validation gates](VALIDATION_GATES.md). A short historical run can verify quote handling and signal generation. Evidence of a durable edge requires a separate evaluation.
+
+The fixed candidate failed its later EURUSD test and AUDUSD transfer test. See the [results and input fingerprints](LONDON_REVERSAL_RESULTS.md).
