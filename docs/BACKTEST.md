@@ -1,5 +1,7 @@
 # Backtest strategy signals with historical bid and ask quotes
 
+To generate signals for the included EURUSD candidate, see the [London opening-range reversal](LONDON_REVERSAL.md).
+
 Use a development-period quote export for one FX symbol. Keep the original quote file, settings, signals and generated results in private storage outside Git. The runner opens the input files read-only and includes their SHA-256 hashes in the result. Use Python 3.11 or later with IANA time zone data. If your system lacks the IANA database, as is common on Windows, install it with `python -m pip install tzdata`.
 
 ## Inputs
