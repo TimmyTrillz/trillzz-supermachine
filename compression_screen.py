@@ -98,15 +98,72 @@ def screen(directory):
     if result != choose_orders(dates, truncated):
         raise ValueError("truncation changed coverage or selected orders")
     orders, coverage = result
-    return dict(development_start=START, development_end_exclusive=END, dates_checked=len(dates),
+    return dict(development_start=START.isoformat(), development_end_exclusive=END.isoformat(),
+                dates_checked=len(dates),
                 market_eligible_dates=coverage, market_prefix_sha256=source_prefixes,
                 asof_prefix_sha256=asof_prefixes, orders=orders, order_count=len(orders),
                 order_floor=MIN_ORDERS, frequency_gate_passed=len(orders) >= MIN_ORDERS,
                 broker_fill_replay=False)
 
 
+def quote_capacity(directory, result):
+    """Measure the frozen best-case movement bound without manufacturing trades."""
+    windows = {(order['symbol'], order['date']): [] for order in result['orders']}
+    end = END.isoformat().encode()
+    for symbol in sorted({symbol for symbol, _ in windows}):
+        with (directory / f'{symbol}.csv').open('rb') as raw:
+            digest = sha256(raw.readline())
+            for line in raw:
+                raw_date = line[:10]
+                if raw_date >= end:
+                    break
+                digest.update(line)
+                clock = line[11:23]
+                if not b'10:15:00.100' <= clock <= b'10:35:00.000':
+                    continue
+                key = symbol, raw_date.decode()
+                if key in windows:
+                    _, raw_bid, raw_ask = line.strip().split(b',')
+                    bid, ask = D(raw_bid.decode()), D(raw_ask.decode())
+                    if D(0) < bid < ask:
+                        windows[key].append((clock, bid, ask))
+            if digest.hexdigest() != result['market_prefix_sha256'][symbol]:
+                raise ValueError(f"{symbol} development quotes changed after selection")
+    outcomes = []
+    for order in result['orders']:
+        symbol, day, buy = order['symbol'], order['date'], order['side'] == 'buy'
+        hold = windows[symbol, day]
+        entry = [quote for quote in hold if quote[0] <= b'10:15:30.000']
+        optimistic = None
+        if entry and any(quote[0] >= b'10:30:00.100' for quote in hold):
+            min_bid = min(quote[1] for quote in hold)
+            if buy:
+                entry_price = min(quote[2] for quote in entry)
+                movement = max(quote[1] for quote in hold) - entry_price
+            else:
+                entry_price = max(quote[1] for quote in entry)
+                movement = entry_price - min(quote[2] for quote in hold)
+            valuation = min_bid if symbol.startswith('USD') else entry_price
+            optimistic = max(D(0), D(1000) * movement / valuation)
+        outcomes.append(dict(date=day, symbol=symbol, side=order['side'], optimistic_usd=optimistic))
+    observed = [row['optimistic_usd'] for row in outcomes if row['optimistic_usd'] is not None]
+    complete = len(observed) == len(outcomes) and bool(outcomes)
+    if not complete:
+        return dict(complete=False, sessions=outcomes, broker_fill_replay=False)
+    projected_orders = D(252) * len(observed) / result['dates_checked']
+    required_per_order = D(400) / projected_orders
+    mean_bound = sum(observed, D(0)) / len(observed)
+    return dict(complete=True, sessions=outcomes, broker_fill_replay=False, projected_orders=projected_orders,
+                required_per_order_usd=required_per_order, mean_optimistic_usd=mean_bound,
+                projected_optimistic_usd=mean_bound * projected_orders,
+                meets_movement_budget=mean_bound >= required_per_order)
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('data', type=Path)
+    parser.add_argument('--capacity-from', type=Path)
     args = parser.parse_args()
-    print(json.dumps(screen(args.data), default=json_value, indent=2))
+    result = (quote_capacity(args.data, json.loads(args.capacity_from.read_bytes()))
+              if args.capacity_from else screen(args.data))
+    print(json.dumps(result, default=json_value, indent=2))
