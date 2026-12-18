@@ -315,7 +315,8 @@ def run_study(quote_paths, settings_path, vix_path, scratch):
     results = {}
     for (name, profile), replay in replays.items():
         status = replay.result()
-        results.setdefault(name, {})[profile] = {**status, **phase_screen(status['trades'])}
+        results.setdefault(name, {})[profile] = {
+            **status, **phase_screen(status['trades'], server_zone=replay.server_zone)}
     return {'feature_quote_audit': reports, 'execution_quote_audit': execution_reports,
             'normalized_source_sha256': fingerprints, 'fitted_coefficients': models, 'runs': results}
 

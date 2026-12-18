@@ -120,6 +120,7 @@ def generate_signals(observed, oil):
     days = sorted({day for quotes in observed.values() for day, _ in quotes})
     oil_days = [day for day, _ in oil]
     oil_prices = [price for _, price in oil]
+    prior_month_end = None
     prior_month = {}
     for day in days:
         if day.weekday() == 4:
@@ -128,9 +129,11 @@ def generate_signals(observed, oil):
                 append('fix-reversal', day, decision, FIX_AFTER, time(16, 50), 28)
         if day == month_end(day):
             current = at(day, SEASON_MARK)
-            decision = fade(prior_month, current, D('.0080'))
-            if decision is not None:
-                append('month-end', day, decision, SEASON_MARK, time(16, 40), 45)
+            if prior_month_end == month_end(day.replace(day=1) - timedelta(days=1)):
+                decision = fade(prior_month, current, D('.0080'))
+                if decision is not None:
+                    append('month-end', day, decision, SEASON_MARK, time(16, 40), 45)
+            prior_month_end = day
             prior_month = current
         if day.weekday() == 2 and (day, OIL_MARK) in observed['USDCAD']:
             action = oil_signal(day, oil_days, oil_prices)
@@ -139,7 +142,7 @@ def generate_signals(observed, oil):
     return signals
 
 
-def phase_screen(trades):
+def phase_screen(trades, *, server_zone=UTC):
     """Screen sequential realized targets with separate phase balances."""
     phase = 1
     value = peak = D(0)
@@ -147,12 +150,13 @@ def phase_screen(trades):
     phase_one_date = None
     phase_two_date = None
     for trade in trades:
-        day = trade['exit_quote']['time'].date()
-        if phase_one_date is not None and day <= phase_one_date:
+        entry_day = trade['entry_quote']['time'].astimezone(server_zone).date()
+        day = trade['exit_quote']['time'].astimezone(server_zone).date()
+        if phase_one_date is not None and entry_day <= phase_one_date:
             continue
         value += trade['net_pnl']
         peak = max(peak, value)
-        trading_days.add(day)
+        trading_days.add(entry_day)
         if len(trading_days) >= 2 and value >= (D(400) if phase == 1 else D(200)):
             if phase == 1:
                 phase_one_date = day
@@ -211,8 +215,10 @@ def study(quote_paths, settings_path, oil_path):
     for name in (*STRATEGIES, 'combined'):
         result[name] = {}
         for profile in ('baseline', 'stress'):
-            report = replays[name, profile].result()
-            result[name][profile] = {**report, **phase_screen(report['trades'])}
+            replay = replays[name, profile]
+            report = replay.result()
+            result[name][profile] = {**report, **phase_screen(report['trades'],
+                                                            server_zone=replay.server_zone)}
     return {'quote_audit': reports, 'runs': result}
 
 

@@ -14,9 +14,12 @@ class AuditedReplay(PortfolioReplay):
 
     The schedule receives (symbol, entry side, entry time, mark time) and
     returns the cumulative signed debit per lot. Credits are negative.
+    The separate planned schedule receives (symbol, entry side, entry time)
+    and returns a conservative nonnegative USD debit per lot for sizing.
     """
 
-    def __init__(self, signals, markets, *, names, account, financing_per_lot, max_quote_age):
+    def __init__(self, signals, markets, *, names, account, financing_per_lot,
+                 planned_financing_per_lot, max_quote_age):
         super().__init__(signals, markets, names=names, account=account)
         if self.starting_equity != D(5000) or self.notional_limit > D(1000) or self.size_to_risk:
             raise ValueError("audit requires the approved $5,000 account and fixed sizing")
@@ -25,6 +28,7 @@ class AuditedReplay(PortfolioReplay):
         if any(settings[2].financing_per_lot != 0 for settings in markets.values()):
             raise ValueError("configure financing only through the financing schedule")
         self.financing_per_lot = financing_per_lot
+        self.planned_financing_per_lot = planned_financing_per_lot
         self.max_quote_age = max_quote_age
         self.received_at = None
         self.entry_source_time = None
@@ -120,7 +124,10 @@ class AuditedReplay(PortfolioReplay):
         if self.daily_paused or self.shutdown:
             self.signal_counts['account_rejections'] += 1
             return
-        super().open_position(signal, quote, price)
+        planned_debit = self.planned_financing_per_lot(signal.symbol, signal.action, quote.time)
+        if not isinstance(planned_debit, D) or not planned_debit.is_finite() or planned_debit < 0:
+            raise ValueError("planned financing must be a finite nonnegative Decimal")
+        super().open_position(signal, quote, price, planned_financing_per_lot=planned_debit)
 
     def financing(self, at):
         position = self.position

@@ -245,7 +245,7 @@ def run(paths, config, rates_path, credit_path, scratch):
     results = {}
     for (name, account_name, profile), replay in replays.items():
         record = replay.result()
-        phase = phase_screen(record['trades'])
+        phase = phase_screen(record['trades'], server_zone=replay.server_zone)
         if phase['phase_one_hit']:
             phase['phase_two_hit'] = second_phase(
                 execution_paths, groups[name], profiles[profile],

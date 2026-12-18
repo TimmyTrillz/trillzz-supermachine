@@ -87,7 +87,7 @@ class PortfolioReplay(Replay):
             return
         if signal.action == 'close':
             owner = self.position.signal if self.position is not None else self.pending
-            if owner is not None and owner.strategy != signal.strategy:
+            if owner is not None and (owner.strategy, owner.symbol) != (signal.strategy, signal.symbol):
                 self.signal_counts['strategy_conflicts'] += 1
                 return
         elif self.position is not None:
@@ -100,7 +100,7 @@ class PortfolioReplay(Replay):
             return
         super().receive(signal)
 
-    def open_position(self, signal, quote, price):
+    def open_position(self, signal, quote, price, *, planned_financing_per_lot=D(0)):
         if self.balance <= 0 or not self.rollover_confirmed:
             self.signal_counts['account_rejections'] += 1
             return
@@ -123,8 +123,10 @@ class PortfolioReplay(Replay):
                               remaining, D('50') - day_loss)
             if risk_budget <= 0:
                 raise ValueError("account risk budget exhausted")
+            reservation_costs = replace(
+                self.costs, financing_per_lot=self.costs.financing_per_lot + planned_financing_per_lot)
             size = size_for_stop(signal.action, price, signal.stop, self.gap_ticks, contract,
-                                 self.costs, risk_budget=risk_budget,
+                                 reservation_costs, risk_budget=risk_budget,
                                  notional_budget=self.notional_limit,
                                  free_margin=margin)
             if size is None or (not self.size_to_risk and size.lots != self.lots):

@@ -40,6 +40,13 @@ class PersistentExitReplay(PortfolioReplay):
             return
         super().expire(timestamp)
 
+    def receive(self, signal):
+        if (self.position is not None and self.pending is not None
+            and self.pending.action == signal.action == 'close'
+            and (self.pending.strategy, self.pending.symbol) == (signal.strategy, signal.symbol)):
+            return
+        super().receive(signal)
+
     def close(self, quote, price, reason, signal_time=None):
         super().close(quote, price, reason, signal_time)
         trade = self.trades[-1]
@@ -187,11 +194,11 @@ def generate(calendar, observed):
     return signals
 
 
-def fill_quotes(quote_paths, market_settings, replays, after=None):
+def fill_quotes(quote_paths, market_settings, replays, after=None, *, server_zone=UTC):
     streams = [quote_events(path, symbol, ZoneInfo(market_settings[symbol][0]['quote_zone']))
                for symbol, path in quote_paths]
     for timestamp, symbol, bid, ask in heapq.merge(*streams, key=lambda tick: (tick[0], tick[1])):
-        if after is not None and timestamp.date() <= after:
+        if after is not None and timestamp.astimezone(server_zone).date() <= after:
             continue
         for replay in replays:
             owner = replay.position.signal if replay.position is not None else replay.pending
@@ -203,14 +210,15 @@ def fill_quotes(quote_paths, market_settings, replays, after=None):
 def second_phase(quote_paths, group, markets, names, account, first_phase_date,
                  replay_type=None):
     reset_day = date.fromisoformat(first_phase_date)
-    remaining = [signal for signal in group if signal.time.date() > reset_day]
+    server_zone = ZoneInfo(account['server_zone'])
+    remaining = [signal for signal in group if signal.time.astimezone(server_zone).date() > reset_day]
     replay = (replay_type or PortfolioReplay)(remaining, markets, names=names, account=account)
-    fill_quotes(quote_paths, markets, (replay,), after=reset_day)
+    fill_quotes(quote_paths, markets, (replay,), after=reset_day, server_zone=server_zone)
     balance = D(0)
     dates = set()
     for trade in replay.trades:
-        day = trade['exit_quote']['time'].date()
-        dates.add(day)
+        day = trade['exit_quote']['time'].astimezone(server_zone).date()
+        dates.add(trade['entry_quote']['time'].astimezone(server_zone).date())
         balance += trade['net_pnl']
         if len(dates) >= 2 and balance >= D(200):
             return day.isoformat()
@@ -285,7 +293,7 @@ def study(quote_paths, settings_path, rates_path, equity_path, cot_path, *,
     runs = {}
     for (name, size, cost), replay in replays.items():
         status = replay.result()
-        phases = phase_screen(status['trades'])
+        phases = phase_screen(status['trades'], server_zone=replay.server_zone)
         if phases['phase_one_hit'] is not None:
             phases['phase_two_hit'] = second_phase(
                 real_execution, groups[name], base if cost == 'baseline' else stressed,

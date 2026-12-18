@@ -3,6 +3,7 @@ from datetime import UTC, date, datetime, timedelta
 import json
 import unittest
 from unittest.mock import patch
+from zoneinfo import ZoneInfo
 
 from execution_offline import D
 from backtest_offline import replay_settings
@@ -34,16 +35,25 @@ class FourYearTests(unittest.TestCase):
     def test_second_phase_replays_a_fresh_account_after_target_day(self):
         with (patch('four_year_study.PortfolioReplay') as create,
               patch('four_year_study.fill_quotes') as fill):
-            account = {'starting_equity': '5000'}
+            account = {'starting_equity': '5000', 'server_zone': 'Etc/GMT-2'}
             fresh = create.return_value
             fresh.trades = [
-                {'exit_quote': {'time': datetime(2026, 3, day, 16, tzinfo=UTC)}, 'net_pnl': D(net)}
-                for day, net in ((3, 140), (3, 70), (4, 1))
+                {'entry_quote': {'time': datetime(2026, 3, entry, 14, tzinfo=UTC)},
+                 'exit_quote': {'time': datetime(2026, 3, exit_day, 13 + hours, tzinfo=UTC)},
+                 'net_pnl': D(net)}
+                for entry, exit_day, hours, net in ((3, 3, 2, 140), (3, 4, 0, 70), (4, 4, 3, 1))
             ]
+            standalone = fresh.trades
+            fresh.trades = standalone[:2]
+            self.assertIsNone(second_phase([], [], {}, ('crowding',), account, '2026-03-02'))
+            fresh.trades = standalone
+            create.reset_mock()
+            fill.reset_mock()
             self.assertEqual(second_phase([], [], {}, ('crowding',), account, '2026-03-02'),
                              '2026-03-04')
             create.assert_called_once_with([], {}, names=('crowding',), account=account)
-            fill.assert_called_once_with([], {}, (fresh,), after=date(2026, 3, 2))
+            fill.assert_called_once_with([], {}, (fresh,), after=date(2026, 3, 2),
+                                         server_zone=ZoneInfo('Etc/GMT-2'))
 
     def test_persistent_close_uses_the_next_real_quote_and_charges_rollover(self):
         settings = SETTINGS | {'symbol': 'AUDUSD', 'latency_ms': 0, 'max_wait_ms': 1500}
