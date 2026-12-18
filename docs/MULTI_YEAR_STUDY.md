@@ -23,3 +23,35 @@ The runner fingerprints the normalized quote windows before extracting two audit
 ```text
 python multi_year_study.py --settings portfolio.json --vix vix.csv --quotes AUDUSD=audusd.csv --quotes NZDUSD=nzdusd.csv --quotes USDJPY=usdjpy.csv --quotes USDCHF=usdchf.csv --quotes USDCAD=usdcad.csv --quotes USDSGD=usdsgd.csv --quotes USDNOK=usdnok.csv > multi-year.json
 ```
+
+## Out-of-sample results
+
+| Rule | Trades | First year baseline | Second year baseline | Two-year baseline | Two-year stress |
+|---|---:|---:|---:|---:|---:|
+| Volatility regime | 93 | +$23.12 | −$6.47 | +$16.65 | +$7.88 |
+| Liquidity rebound | 57 | −$13.16 | −$2.11 | −$15.27 | −$20.45 |
+| Ridge forecast | 213 | −$10.72 | −$43.41 | −$54.12 | −$73.54 |
+| Combined account | 280 | −$1.87 | −$42.43 | −$44.30 | −$70.00 |
+
+First year is October 2024–September 2025. Second year is October 2025–September 2026. Both cost profiles closed the same number of trades. The combined account traded all seven pairs. Every individual and combined run failed the $400 Phase 1 screen. The highest realized peak was +$26.23 in the combined baseline, and all positions were closed at the end. Phase 2 was never reached.
+
+### The carried trade
+
+A 15 November 2024 USD/CAD short contributed $10.20 of baseline profit and $10.11 under stress to both the volatility rule and the combined account. Its 16:00 UTC close order expired during a source gap. In a separate 429,827-quote audit of the complete source window, the first available quote after the intended exit was 20:00:00.069 UTC, and the source had no triggering stop quote before the 21 November exit. The extended holding period and financing were outside the intended intraday setup.
+
+Excluding this trade from the recorded ledger as a sensitivity check leaves the volatility rule at +$6.45 baseline and −$2.23 stressed. Alternatively, charging six modeled rollover units at $0.08 baseline or $0.16 stressed per 0.01-lot unit leaves it at +$16.17 and +$6.92. These simple sensitivities preserve the other recorded trades and do not rerun excluded signals. Actual broker swap, stop behavior during the gap and floating equity remain unverified. Continuous-input SHA-256 `cc1e1ce2e62f390e84dc8a6bda3b44e47ea56b49c252a290a5246e0880503c57`.
+
+### Data fingerprints
+
+All extracted decision and execution files passed the structural audit. The audit covered 11,598,180 feature records and 2,678,404 execution records, with some overlap across the subsets. There were 1,570 backward steps of one second in the normalized source windows. Stable sorting retained source order on ties. No windows were discarded for backward steps over one second. The statistical model fitted all seven pairs using only dates before October 2024.
+
+| Pair | Normalized source SHA-256 |
+|---|---|
+| AUD/USD | `51be6042e8f10dc8362a4488ac1643e5bc71dcbc6b1adc83f564c283f3ded50d` |
+| NZD/USD | `e598bf816335ed28e64d6ac9d42daa3a5e256604f316683984a344b6c66b0c2c` |
+| USD/JPY | `3e7cc7fb69e8593edadeb9842b31cd938fa35950893014e2a69b1b842a8bce32` |
+| USD/CHF | `cb0176a489cf9880f8b3e5f60b8f5a278876a6376757d95d51e80679cdd4dd0b` |
+| USD/CAD | `807ddf47b5cd2222211f2255c05a31d08bf138d4cea3913116c815037e7c5083` |
+| USD/SGD | `e1ad4235b1615f58ebf4ef4c3f53688fc88313b9ca767a04de197deee80b3826` |
+| USD/NOK | `7aca05cfe0f67fbe962bd3992964aaa5b8b8110a83d22c767008bd44141f56be` |
+| VIX CSV | `a883823efb68e1d71458df26efb54614baa7e65c0fa9a33c9f7d43bff19cfa1b` |
