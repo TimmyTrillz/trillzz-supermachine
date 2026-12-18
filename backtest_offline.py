@@ -90,6 +90,10 @@ class Replay:
             self.pending = signal
 
     def on_quote(self, time, bid, ask):
+        self.advance_signals(time)
+        self.execute_quote(time, bid, ask)
+
+    def advance_signals(self, time):
         while self.signals and self.signals[0].time < time:
             signal = self.signals.popleft()
             if self.started:
@@ -98,6 +102,8 @@ class Replay:
                 self.signal_counts['before_first_quote'] += 1
         self.started = True
         self.expire(time)
+
+    def execute_quote(self, time, bid, ask):
         if bid == ask or (self.position is None and self.pending is None):
             return
 
@@ -125,8 +131,11 @@ class Replay:
             self.signal_counts['stop_already_hit'] += 1
         else:
             price = market_price(quote, pending.action, self.contract, self.costs)
-            self.position = Position(pending, quote, price)
-            self.signal_counts['entry_filled'] += 1
+            self.open_position(pending, quote, price)
+
+    def open_position(self, signal, quote, price):
+        self.position = Position(signal, quote, price)
+        self.signal_counts['entry_filled'] += 1
 
     def close(self, quote, price, reason, signal_time=None):
         entry = self.position
@@ -159,9 +168,7 @@ def milliseconds(value):
     return timedelta(milliseconds=value)
 
 
-def backtest(quote_path, signal_path, settings_path):
-    settings_bytes = Path(settings_path).read_bytes()
-    signal_bytes = Path(signal_path).read_bytes()
+def replay_settings(settings_bytes):
     settings = json.loads(settings_bytes, parse_float=D)
     if any(not isinstance(settings[field], str) or not settings[field].strip()
            for field in ('symbol', 'account_currency', 'source')):
@@ -183,8 +190,10 @@ def backtest(quote_path, signal_path, settings_path):
         raise ValueError("max_wait_ms must be positive and at least latency_ms")
     if type(settings['gap_seconds']) is not int or settings['gap_seconds'] <= 0:
         raise ValueError("gap_seconds must be a positive whole number")
-    signals = read_signals(signal_bytes, ZoneInfo(settings['signal_zone']), contract)
-    replay = Replay(signals, contract, costs, lots, latency, max_wait)
+    return settings, contract, costs, lots, latency, max_wait
+
+
+def audit_replay(quote_path, settings, replay):
     audit = audit_ticks(quote_path, source=settings['source'], zone_name=settings['quote_zone'],
                         extreme_spread=D(settings['extreme_spread']),
                         gap_seconds=settings['gap_seconds'], on_quote=replay.on_quote)
@@ -192,6 +201,16 @@ def backtest(quote_path, signal_path, settings_path):
         counters = ', '.join(f"{key}={audit[key]}" for key in
                              ('schema_ok', 'rows', 'missing', 'invalid', 'crossed', 'out_of_order'))
         raise ValueError(f"quote CSV failed structural audit ({counters})")
+    return audit
+
+
+def backtest(quote_path, signal_path, settings_path):
+    settings_bytes = Path(settings_path).read_bytes()
+    signal_bytes = Path(signal_path).read_bytes()
+    settings, contract, costs, lots, latency, max_wait = replay_settings(settings_bytes)
+    signals = read_signals(signal_bytes, ZoneInfo(settings['signal_zone']), contract)
+    replay = Replay(signals, contract, costs, lots, latency, max_wait)
+    audit = audit_replay(quote_path, settings, replay)
     return {
         'symbol': settings['symbol'],
         'account_currency': settings['account_currency'],

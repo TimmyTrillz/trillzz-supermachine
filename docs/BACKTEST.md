@@ -2,6 +2,8 @@
 
 To reproduce the included EURUSD and AUDUSD experiment, see the [London opening-range reversal](LONDON_REVERSAL.md).
 
+For other research paths, see the [NZD/USD weekly trend study](NZD_WEEKLY_TREND.md) and the [multi-strategy, multi-pair replay](PORTFOLIO_REPLAY.md).
+
 Use a development-period quote export for one FX symbol. Keep the original quote file, settings, signals and generated results in private storage outside Git. The runner opens the input files read-only and includes their SHA-256 hashes in the result. Use Python 3.11 or later with IANA time zone data. If your system lacks the IANA database, as is common on Windows, install it with `python -m pip install tzdata`.
 
 ## Inputs
