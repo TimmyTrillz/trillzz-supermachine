@@ -24,9 +24,11 @@ class Reservation:
     size: Size
 
 
-def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirmed):
+def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirmed,
+            notional_limit=D('1000')):
     """Return a new ledger or raise. Caller owns atomic persistence and reconciliation."""
     require_numbers(snapshot.day_open_equity, snapshot.equity, positive=True)
+    require_numbers(notional_limit, positive=True)
     require_numbers(snapshot.realized_losses, snapshot.provider_remaining, snapshot.free_margin)
     zone = ZoneInfo(server_zone)
     if any(mark.utcoffset() is None for mark in
@@ -53,7 +55,7 @@ def reserve(snapshot, ledger, proposal, *, now, server_zone, permissions_confirm
     total_margin = sum(item.size.margin for item in (*ledger, proposal))
     day_loss = max(snapshot.realized_losses, snapshot.day_open_equity - snapshot.equity)
     if (proposal.size.stop_risk > min(D('12.50'), snapshot.equity * D('0.0025'))
-            or total_notional > D('1000') or day_loss + total_risk > D('50')
+            or total_notional > notional_limit or day_loss + total_risk > D('50')
             or total_risk > snapshot.provider_remaining
             or snapshot.equity - total_risk < D('4850')
             or total_risk > snapshot.equity * D('0.03')

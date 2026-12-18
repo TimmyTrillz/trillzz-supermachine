@@ -10,7 +10,7 @@ from test_backtest import SETTINGS
 
 
 class PortfolioTests(unittest.TestCase):
-    def simulate(self, budget='200', extra_strategies=0):
+    def simulate(self, budget='200', extra_strategies=0, account_overrides=None):
         with TemporaryDirectory() as directory:
             root = Path(directory)
 
@@ -28,6 +28,8 @@ class PortfolioTests(unittest.TestCase):
                                   'provider_daily_budget': budget, 'stop_gap_ticks': 2,
                                   'server_zone': 'UTC'},
             }
+            if account_overrides is not None:
+                config['account_model'].update(account_overrides)
             settings_file = root / 'settings.json'
             settings_file.write_text(json.dumps(config), encoding='utf-8')
             aud = write_csv('aud.csv', 'timestamp,bid,ask', [
@@ -72,6 +74,11 @@ class PortfolioTests(unittest.TestCase):
         self.assertEqual(result['closed_trades'], 0)
         self.assertEqual(result['signal_counts']['account_rejections'], 2)
         self.assertEqual(result['ending_realized_equity'], D('5000'))
+
+    def test_risk_sized_account_keeps_the_accepted_volume_through_exit(self):
+        result = self.simulate(account_overrides={'size_to_risk': True, 'notional_limit': '4000'})
+        self.assertEqual([trade['lots'] for trade in result['trades']], [D('.02'), D('.02')])
+        self.assertEqual(result['ending_realized_equity'], D('5002.20'))
 
     def test_usd_base_pair_uses_exit_quote_for_currency_conversion(self):
         with TemporaryDirectory() as directory:

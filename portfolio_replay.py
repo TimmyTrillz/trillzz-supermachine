@@ -38,9 +38,15 @@ class PortfolioReplay(Replay):
         self.starting_equity = self.balance
         self.margin_limit = D(account['free_margin'])
         self.daily_budget = D(account['provider_daily_budget'])
+        self.notional_limit = D(account.get('notional_limit', '1000'))
+        self.size_to_risk = account.get('size_to_risk', False)
+        self.active_lots = None
         self.gap_ticks = account['stop_gap_ticks']
         self.server_zone = ZoneInfo(account['server_zone'])
-        require_numbers(self.balance, self.margin_limit, self.daily_budget, positive=True)
+        require_numbers(self.balance, self.margin_limit, self.daily_budget,
+                        self.notional_limit, positive=True)
+        if type(self.size_to_risk) is not bool:
+            raise ValueError("size_to_risk must be a Boolean")
         if type(self.gap_ticks) is not int or self.gap_ticks < 0:
             raise ValueError("stop_gap_ticks must be a nonnegative whole number")
         self.day = None
@@ -65,6 +71,8 @@ class PortfolioReplay(Replay):
 
     def configure(self, symbol):
         _, self.contract, self.costs, self.lots, self.latency, self.max_wait = self.markets[symbol]
+        if self.position is not None and self.position.signal.symbol == symbol:
+            self.lots = self.active_lots
 
     def expire(self, timestamp):
         if self.pending is not None:
@@ -100,7 +108,8 @@ class PortfolioReplay(Replay):
         day_loss = max(self.realized_losses, self.day_open_balance - self.balance)
         remaining = max(D(0), self.daily_budget - day_loss)
         contract = contract_at_quote(signal.symbol, self.contract, quote)
-        contract = replace(contract, max_lot=self.lots)
+        if not self.size_to_risk:
+            contract = replace(contract, max_lot=self.lots)
         if signal.symbol.startswith('USD') and signal.action == 'buy':
             stopped_bid = signal.stop - (self.gap_ticks + self.costs.slip_ticks) * contract.tick_size
             if stopped_bid <= 0:
@@ -110,22 +119,30 @@ class PortfolioReplay(Replay):
         snapshot = Snapshot(quote.time, self.day_open_balance, self.balance, self.realized_losses,
                             remaining, margin, self.rollover_confirmed, self.day_open)
         try:
+            risk_budget = min(D('12.50'), self.balance * D('.0025'), self.balance - D('4850'),
+                              remaining, D('50') - day_loss)
+            if risk_budget <= 0:
+                raise ValueError("account risk budget exhausted")
             size = size_for_stop(signal.action, price, signal.stop, self.gap_ticks, contract,
-                                 self.costs, risk_budget=D('12.50'), notional_budget=D('1000'),
+                                 self.costs, risk_budget=risk_budget,
+                                 notional_budget=self.notional_limit,
                                  free_margin=margin)
-            if size is None or size.lots != self.lots:
+            if size is None or (not self.size_to_risk and size.lots != self.lots):
                 raise ValueError("requested size is outside the account limits")
             reserve(snapshot, (), Reservation(signal.strategy, size), now=quote.time,
-                    server_zone=self.server_zone.key, permissions_confirmed=True)
+                    server_zone=self.server_zone.key, permissions_confirmed=True,
+                    notional_limit=self.notional_limit)
         except ValueError:
             self.signal_counts['account_rejections'] += 1
             return
+        self.lots = self.active_lots = size.lots
         super().open_position(signal, quote, price)
 
     def close(self, quote, price, reason, signal_time=None):
         self.configure(self.position.signal.symbol)
         self.contract = contract_at_quote(self.position.signal.symbol, self.contract, quote)
         super().close(quote, price, reason, signal_time)
+        self.active_lots = None
         pnl = self.trades[-1]['net_pnl']
         self.balance += pnl
         self.realized_losses += max(D(0), -pnl)

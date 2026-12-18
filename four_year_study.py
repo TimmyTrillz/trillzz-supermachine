@@ -1,0 +1,250 @@
+"""Test three macro-informed FX strategies with two position-sizing policies."""
+import argparse
+from bisect import bisect_right
+import csv
+from datetime import UTC, date, datetime, time, timedelta
+from decimal import ROUND_CEILING, ROUND_FLOOR
+import hashlib
+import heapq
+import json
+from pathlib import Path
+from statistics import mean, stdev
+from zoneinfo import ZoneInfo
+
+from backtest_offline import json_value, replay_settings
+from execution_offline import D
+from long_horizon_study import phase_screen
+from multi_year_study import PIPS as CORE_PIPS, spread_bps
+from portfolio_replay import NamedSignal, PortfolioReplay, input_spec, quote_events
+from tick_validation import audit_ticks
+
+
+PIPS = {**CORE_PIPS, 'USDMXN': D('.0001'), 'USDZAR': D('.0001')}
+COT_CODES = {'232741': 'AUDUSD', '112741': 'NZDUSD', '097741': 'USDJPY',
+             '092741': 'USDCHF', '090741': 'USDCAD', '095741': 'USDMXN',
+             '122741': 'USDZAR'}
+CYCLICAL = ('AUDUSD', 'NZDUSD', 'USDMXN', 'USDZAR')
+START = date(2022, 10, 1)
+END = date(2026, 10, 1)
+ENTRY = time(15, 30)
+EXIT = time(16)
+STRATEGIES = ('crowding', 'treasury-curve', 'equity-reversal')
+STOP_BPS = {'crowding': D('.0025'), 'treasury-curve': D('.0020'), 'equity-reversal': D('.0025')}
+
+
+def read_series(path, columns):
+    rows = {}
+    with Path(path).open(encoding='utf-8-sig', newline='') as source:
+        for row in csv.DictReader(source):
+            values = [row[column].strip() for column in columns]
+            if all(raw and raw != '.' for raw in values):
+                numbers = tuple(map(D, values))
+                if all(value.is_finite() and value > 0 for value in numbers):
+                    rows[date.fromisoformat(row['observation_date'])] = numbers
+    return sorted(rows.items())
+
+
+def read_cot(path):
+    data = {symbol: {} for symbol in COT_CODES.values()}
+    with Path(path).open(encoding='utf-8-sig', newline='') as source:
+        for row in csv.DictReader(source):
+            symbol = COT_CODES.get(row['cftc_contract_market_code'])
+            if symbol is None:
+                continue
+            interest = D(row['open_interest_all'])
+            if interest <= 0:
+                continue
+            net = D(row['noncomm_positions_long_all']) - D(row['noncomm_positions_short_all'])
+            data[symbol][date.fromisoformat(row['report_date_as_yyyy_mm_dd'][:10])] = net / interest
+    if any(len(rows) < 27 for rows in data.values()):
+        raise ValueError("futures-positioning history is incomplete")
+    return {symbol: sorted(values.items()) for symbol, values in data.items()}
+
+
+def eligible_tail(day, dates, values, length, *, lag=3, max_age=8):
+    end = bisect_right(dates, day - timedelta(days=lag))
+    if end < length or dates[end - 1] < day - timedelta(days=max_age):
+        return ()
+    return values[end - length:end]
+
+
+def crowding_directions(day, histories):
+    ranked = []
+    for symbol, (dates, values) in histories.items():
+        sample = eligible_tail(day, dates, values, 27, lag=60, max_age=70)
+        if not sample:
+            continue
+        reference = sample[:-1]
+        deviation = stdev(reference)
+        if deviation > 0:
+            zscore = (sample[-1] - mean(reference)) / deviation
+            if abs(zscore) >= D('1.75'):
+                ranked.append((symbol, zscore))
+    return [(symbol, zscore > 0) for symbol, zscore in
+            sorted(ranked, key=lambda item: (-abs(item[1]), item[0]))]
+
+
+def treasury_direction(sample):
+    if len(sample) < 6:
+        return None
+    short_change = sample[-1][0] - sample[0][0]
+    long_change = sample[-1][1] - sample[0][1]
+    curve_change = short_change - long_change
+    if short_change >= D('.12') and curve_change >= D('.06'):
+        return True
+    if short_change <= D('-.12') and curve_change <= D('-.06'):
+        return False
+    return None
+
+
+def equity_direction(sample):
+    if len(sample) < 7:
+        return None
+    previous = sample[-2][0] / sample[0][0] - 1
+    latest = sample[-1][0] / sample[-2][0] - 1
+    if previous <= D('-.03') and latest >= D('.005'):
+        return False
+    if previous >= D('.03') and latest <= D('-.005'):
+        return True
+    return None
+
+
+def schedule(rates_path, equity_path, cot_path):
+    rates_days, rates = zip(*read_series(rates_path, ('DGS2', 'DGS10')))
+    equity_days, equity = zip(*read_series(equity_path, ('SP500',)))
+    histories = {symbol: tuple(zip(*values)) for symbol, values in read_cot(cot_path).items()}
+    calendar = {}
+    day = START
+    while day < END:
+        rules = {}
+        if day.weekday() < 5:
+            if day.weekday() == 0:
+                crowding = crowding_directions(day, histories)
+                if crowding:
+                    rules['crowding'] = crowding
+            treasury = treasury_direction(eligible_tail(day, rates_days, rates, 6))
+            if treasury is not None:
+                rules['treasury-curve'] = [(symbol, treasury) for symbol in PIPS]
+            reversal = equity_direction(eligible_tail(day, equity_days, equity, 7))
+            if reversal is not None:
+                rules['equity-reversal'] = [(symbol, reversal) for symbol in CYCLICAL]
+        if rules:
+            calendar[day] = rules
+        day += timedelta(days=1)
+    return calendar
+
+
+def choose(name, candidates, quotes):
+    usable = [(symbol, long_usd) for symbol, long_usd in candidates if symbol in quotes]
+    if not usable:
+        return None
+    if name == 'crowding':
+        symbol, long_usd = usable[0]
+    else:
+        symbol, long_usd = min(usable, key=lambda item: (spread_bps(quotes[item[0]]), item[0]))
+    return symbol, 'buy' if long_usd == symbol.startswith('USD') else 'sell'
+
+
+def generate(calendar, observed):
+    signals = {name: [] for name in STRATEGIES}
+    for day, scheduled in calendar.items():
+        quotes = {symbol: marks[day] for symbol, marks in observed.items() if day in marks}
+        for name, candidates in scheduled.items():
+            decision = choose(name, candidates, quotes)
+            if decision is None:
+                continue
+            symbol, side = decision
+            bid, ask = quotes[symbol]
+            distance = max(15 * PIPS[symbol], STOP_BPS[name] * (bid + ask) / 2)
+            raw = ask - distance if side == 'buy' else bid + distance
+            tick = PIPS[symbol] / 10
+            rounding = ROUND_FLOOR if side == 'buy' else ROUND_CEILING
+            stop = (raw / tick).to_integral_value(rounding=rounding) * tick
+            signals[name].extend((NamedSignal(datetime.combine(day, ENTRY, UTC),
+                                             side, stop, name, symbol),
+                                  NamedSignal(datetime.combine(day, EXIT, UTC),
+                                             'close', None, name, symbol)))
+    return signals
+
+
+def study(quote_paths, settings_path, rates_path, equity_path, cot_path):
+    calendar = schedule(rates_path, equity_path, cot_path)
+    settings = json.loads(Path(settings_path).read_bytes())
+    paths = dict(quote_paths)
+    if paths.keys() != PIPS.keys() or len(quote_paths) != len(PIPS):
+        raise ValueError("supply exactly the nine quote feeds")
+    base = {}
+    stressed = {}
+    reports = {}
+    observed = {}
+    for symbol, path in quote_paths:
+        config = dict(settings['markets'][symbol], symbol=symbol, account_currency='USD')
+        base[symbol] = replay_settings(json.dumps(config).encode())
+        costs = config['costs']
+        doubled = dict(costs, slip_ticks=2 * costs['slip_ticks'],
+                       commission_per_side_per_lot=str(2 * D(costs['commission_per_side_per_lot'])))
+        stressed[symbol] = replay_settings(json.dumps(dict(config, costs=doubled)).encode())
+        observed[symbol] = {}
+
+        def observe(timestamp, bid, ask):
+            if (timestamp.date() in calendar and time(15, 29) <= timestamp.time() < ENTRY
+                and bid < ask and spread_bps((bid, ask)) <= 4):
+                observed[symbol][timestamp.date()] = bid, ask
+
+        report = audit_ticks(path, source=config['source'], zone_name=config['quote_zone'],
+                             extreme_spread=D(config['extreme_spread']),
+                             gap_seconds=config['gap_seconds'], on_quote=observe)
+        if not report['structurally_valid']:
+            raise ValueError(f"{symbol} quote audit failed: {report}")
+        reports[symbol] = report
+    signals = generate(calendar, observed)
+    combined = sorted((signal for group in signals.values() for signal in group),
+                      key=lambda signal: signal.time)
+    groups = {**signals, 'combined': combined}
+    accounts = {
+        'fixed': settings['account_model'],
+        'risk-sized': dict(settings['account_model'], notional_limit='4000', size_to_risk=True,
+                           free_margin='300'),
+    }
+    replays = {
+        (name, size, cost): PortfolioReplay(
+            group, markets, names=STRATEGIES if name == 'combined' else [name], account=account)
+        for name, group in groups.items() for size, account in accounts.items()
+        for cost, markets in (('baseline', base), ('stress', stressed))
+    }
+    streams = [quote_events(path, symbol, ZoneInfo(base[symbol][0]['quote_zone']))
+               for symbol, path in quote_paths]
+    for timestamp, symbol, bid, ask in heapq.merge(*streams, key=lambda tick: (tick[0], tick[1])):
+        for replay in replays.values():
+            owner = replay.position.signal if replay.position is not None else replay.pending
+            if (symbol not in replay.coverage or (owner is not None and owner.symbol == symbol)
+                or (replay.signals and replay.signals[0].time < timestamp)):
+                replay.on_market_quote(timestamp, symbol, bid, ask)
+    for symbol, path in quote_paths:
+        with Path(path).open('rb') as raw:
+            if hashlib.file_digest(raw, 'sha256').hexdigest() != reports[symbol]['sha256']:
+                raise ValueError(f"{symbol} quotes changed during replay")
+    runs = {}
+    for (name, size, cost), replay in replays.items():
+        status = replay.result()
+        runs.setdefault(name, {}).setdefault(size, {})[cost] = {
+            **status, **phase_screen(status['trades']),
+        }
+    return {'quote_audit': reports, 'scheduled_days': len(calendar), 'runs': runs}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--quotes', action='append', type=input_spec, required=True)
+    for field in ('settings', 'rates', 'equity', 'cot'):
+        parser.add_argument(f'--{field}', required=True)
+    args = parser.parse_args()
+    try:
+        result = study(args.quotes, args.settings, args.rates, args.equity, args.cot)
+    except (OSError, ValueError, KeyError, TypeError, ArithmeticError, csv.Error) as exc:
+        parser.error(str(exc))
+    print(json.dumps(result, default=json_value, indent=2))
+
+
+if __name__ == '__main__':
+    main()
