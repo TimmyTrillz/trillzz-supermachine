@@ -19,3 +19,20 @@ Normalize [HistData AUDUSD Generic ASCII ticks](https://www.histdata.com/f-a-q/d
 python session_study.py --quotes development.csv > development.json
 python session_study.py --quotes validation.csv --rule SELECTED_RULE > validation.json
 ```
+
+## Development results
+
+The April–June 2026 replay audited 1,812,024 bid/ask records. All six rules lost money in both cost profiles. The best net result was the New York 6-pip breakout at −$5.49 baseline and −$9.99 under stress. No rule qualified for selection, so the July–September validation archive remained unused for strategy evaluation.
+
+| Rule | Closed trades | Baseline P&L | Stress P&L | Overnight trades |
+|---|---:|---:|---:|---:|
+| London breakout, 6 pips | 50 | −$16.40 | −$21.40 | 2 |
+| London breakout, 10 pips | 50 | −$17.07 | −$22.07 | 2 |
+| London fade, 8 pips | 38 | −$6.75 | −$10.55 | 0 |
+| New York breakout, 6 pips | 45 | −$5.49 | −$9.99 | 0 |
+| New York breakout, 10 pips | 45 | −$5.76 | −$10.26 | 0 |
+| New York fade, 8 pips | 26 | −$7.01 | −$9.61 | 0 |
+
+The highest cumulative closed-trade profit among the six development rules was $2.12 under baseline costs. The two London breakout variants also failed the no-overnight criterion. Their P&L uses only the observed session windows, which cannot reconstruct overnight stops or financing. The study remains **NO-GO** for MT5 promotion.
+
+Normalized development CSV SHA-256 `7a5826928ebedd06381ff5c0e66af23eab49fa420a8b7d3a453cbb8fa978203a`.

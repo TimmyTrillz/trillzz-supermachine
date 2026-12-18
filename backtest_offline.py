@@ -98,7 +98,7 @@ class Replay:
                 self.signal_counts['before_first_quote'] += 1
         self.started = True
         self.expire(time)
-        if bid == ask:
+        if bid == ask or (self.position is None and self.pending is None):
             return
 
         quote = Quote(time, bid, ask)
