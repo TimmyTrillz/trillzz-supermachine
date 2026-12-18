@@ -9,3 +9,13 @@ Before estimating the returns of any trading rule, run one diagnostic on the 11 
 At the observed opportunity rate, 252 scheduled sessions extrapolate to 69.3 orders. The $400 Phase 1 target would require about $5.77 net per order. Compare the quarter's optimistic mean with that budget. If the diagnostic is complete and still falls short, close this candidate for the registered 252-session study. This extrapolation describes the observed quarter, with no claim about future range or eligibility. A favorable diagnostic would still require a verified broker grid, fee and swap schedule, full quote coverage and timing before any scored replay.
 
 Read-only access to a FundedNext free-trial quote feed may support data inspection where available. The provider prohibits EA use on the free trial and publishes trading terms different from Stellar Lite. The open local terminal was MetaQuotes-Demo. [Free Trial rules](https://help.fundednext.com/en/articles/8902893-fundednext-free-trial-rules) · [FundedNext commissions](https://help.fundednext.com/en/articles/10701368-what-are-the-commission-charges-for-stellar-challenges-and-fundednext-accounts)
+
+## Decision
+
+The 11 selected sessions all had entry and timed-close quote coverage. The favorable movement bound averaged $0.48 per order. At the observed frequency this projects to $33.27 on 252 scheduled sessions, compared with the $400 budget. The candidate fails this development screen and is closed. No trades, Phase 1 ledger, or Phase 2 replay were created.
+
+```powershell
+python compression_screen.py "$data" | Set-Content -Encoding utf8NoBOM compression-development-screen.json
+python compression_screen.py "$data" --capacity-from compression-development-screen.json |
+    Set-Content -Encoding utf8NoBOM compression-movement-capacity.json
+```
