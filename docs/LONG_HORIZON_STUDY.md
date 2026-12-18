@@ -19,3 +19,25 @@ Use [HistData bid/ask ticks](https://www.histdata.com/f-a-q/data-files-detailed-
 ```text
 python long_horizon_study.py --settings portfolio.json --oil wti.csv --quotes AUDUSD=audusd.csv --quotes NZDUSD=nzdusd.csv --quotes USDJPY=usdjpy.csv --quotes USDCHF=usdchf.csv --quotes USDCAD=usdcad.csv > long-horizon.json
 ```
+
+## Results
+
+| Strategy | Trades | Oct–Mar baseline | Apr–Sep baseline | 12-month baseline | 12-month stress |
+|---|---:|---:|---:|---:|---:|
+| London fix reversal | 33 | −$4.49 | −$2.88 | −$7.37 | −$10.69 |
+| Month-end calendar reversion | 11 | +$1.18 | −$3.16 | −$1.98 | −$3.07 |
+| Oil/CAD | 25 | −$3.48 | −$4.46 | −$7.95 | −$10.30 |
+| Combined account | 64 | −$6.28 | −$13.00 | −$19.29 | −$25.54 |
+
+None reached the $400 first-phase target, so none reached phase two. The highest cumulative closed-trade P&L in any run was $2.23, for the baseline month-end strategy. The combined account never rose above its initial realized balance. Both cost profiles had the same closed-trade counts. There were no expired orders, account rejections, overnight positions or positions still open at the end.
+
+The 6,047,068 normalized quotes passed the structural audit. There were 379 one-second backward jumps in the source windows, and none exceeded one second. Sorting retained the existing order among equal timestamps. Actual sub-second event order is unknown.
+
+| Normalized input | Quotes | SHA-256 |
+|---|---:|---|
+| AUD/USD | 1,263,574 | `0b58de478d6473ddeea57eb61b09247f68bee0ed198e5f4a902a5cb1855d8ef1` |
+| NZD/USD | 964,742 | `b6b710591e37c4022f51867a71e85e9d6a827382a23bd651e96a304184b9bebf` |
+| USD/JPY | 1,533,388 | `a1605a1330bbb0eb6f451a5b7dd9826e0077bc926dde71814ab482d79c1341fd` |
+| USD/CHF | 1,047,752 | `cf79316f4965888284f1fb92df0e452a1776b3b615f88ab8b3a7cfa36ed33e23` |
+| USD/CAD | 1,237,612 | `ae7ff909b8856378b121d9deb385b8197badf98c2e05bea546c4de5e2fb2211d` |
+| WTI CSV | — | `6868e287abf18dbb66e53b0f4d78f1b519b9d44401fd2ed547f1667c5d134ec6` |
