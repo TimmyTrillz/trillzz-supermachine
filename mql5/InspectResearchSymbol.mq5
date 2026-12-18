@@ -1,5 +1,5 @@
 #property strict
-#property description "Report the chart symbol's current contract and minimum-lot calculations."
+#property description "Report the chart symbol's contract, minimum lot, sessions, and rollover settings."
 
 bool PositiveNumber(const double value)
 {
@@ -58,4 +58,35 @@ void OnStart()
                SymbolInfoDouble(_Symbol, SYMBOL_TRADE_TICK_VALUE_LOSS));
    PrintFormat("Minimum lot in %s buy_tick_gain=%.10f buy_tick_loss=%.10f sell_tick_gain=%.10f sell_tick_loss=%.10f buy_margin=%.10f sell_margin=%.10f",
                account_currency, buy_gain, buy_loss, sell_gain, sell_loss, buy_margin, sell_margin);
+
+   const ENUM_ACCOUNT_TRADE_MODE account_mode = (ENUM_ACCOUNT_TRADE_MODE)AccountInfoInteger(ACCOUNT_TRADE_MODE);
+   const ENUM_SYMBOL_SWAP_MODE swap_mode = (ENUM_SYMBOL_SWAP_MODE)SymbolInfoInteger(_Symbol, SYMBOL_SWAP_MODE);
+   const ENUM_DAY_OF_WEEK triple_day = (ENUM_DAY_OF_WEEK)SymbolInfoInteger(_Symbol, SYMBOL_SWAP_ROLLOVER3DAYS);
+   PrintFormat("Server name=%s account_mode=%s server_estimate=%s last_quote_clock=%s utc=%s",
+               AccountInfoString(ACCOUNT_SERVER), EnumToString(account_mode),
+               TimeToString(TimeTradeServer(), TIME_DATE|TIME_SECONDS),
+               TimeToString(TimeCurrent(), TIME_DATE|TIME_SECONDS),
+               TimeToString(TimeGMT(), TIME_DATE|TIME_SECONDS));
+   PrintFormat("Swap mode=%s long=%.10f short=%.10f triple_day=%s",
+               EnumToString(swap_mode), SymbolInfoDouble(_Symbol, SYMBOL_SWAP_LONG),
+               SymbolInfoDouble(_Symbol, SYMBOL_SWAP_SHORT), EnumToString(triple_day));
+
+   const ENUM_SYMBOL_INFO_DOUBLE swap_multipliers[] = {
+      SYMBOL_SWAP_SUNDAY, SYMBOL_SWAP_MONDAY, SYMBOL_SWAP_TUESDAY,
+      SYMBOL_SWAP_WEDNESDAY, SYMBOL_SWAP_THURSDAY, SYMBOL_SWAP_FRIDAY, SYMBOL_SWAP_SATURDAY
+   };
+   for(int day = SUNDAY; day <= SATURDAY; day++)
+   {
+      const ENUM_DAY_OF_WEEK weekday = (ENUM_DAY_OF_WEEK)day;
+      const string day_name = EnumToString(weekday);
+      PrintFormat("Swap multiplier from %s: %.2f", day_name,
+                  SymbolInfoDouble(_Symbol, swap_multipliers[day]));
+      datetime from, to;
+      for(uint session = 0; SymbolInfoSessionTrade(_Symbol, weekday, session, from, to); session++)
+         PrintFormat("Trade session %s %u start_seconds=%I64d end_seconds=%I64d",
+                     day_name, session, (long)from, (long)to);
+      for(uint session = 0; SymbolInfoSessionQuote(_Symbol, weekday, session, from, to); session++)
+         PrintFormat("Quote session %s %u start_seconds=%I64d end_seconds=%I64d",
+                     day_name, session, (long)from, (long)to);
+   }
 }

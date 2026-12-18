@@ -104,12 +104,12 @@ class AuditedReplayTests(unittest.TestCase):
         self.assertEqual(trade['financing_debit'], D('.24'))
         self.assertEqual(result['equity_low'], result['ending_realized_equity'])
 
-    def test_floor_liquidates_even_without_stop_or_timed_close(self):
+    def test_floor_stays_active_while_the_timed_close_is_pending(self):
         replay = self.treasury()
         replay.balance = D('4853')
         self.enter(replay)
         replay.financing_per_lot = lambda *args: D(300)
-        self.quote(replay, '15:31:00', '.93450', '.93460')
+        self.quote(replay, '16:31:00', '.93450', '.93460')
         trade, = replay.result()['trades']
         self.assertEqual(trade['exit_reason'], 'equity_floor')
 
