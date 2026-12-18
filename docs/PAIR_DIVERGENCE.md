@@ -6,8 +6,24 @@ The portfolio uses 0.01 lots per pair, a single $5,000 USD account and a 2-pip g
 
 Use [HistData Generic ASCII](https://www.histdata.com/f-a-q/data-files-detailed-specification/) bid/ask archives for April–September 2026 on both pairs. Retain the weekday 00:00–08:15 UTC market windows. Source timestamps use fixed UTC−05:00. Preserve the price text and quote order in each file. Run the fixed rules unchanged in both April–June and July–September and report the net result and the highest cumulative closed P&L in each. The two MT5 evaluation targets remain $400 and $200.
 
+Before replaying, exclude complete UTC sessions from both feeds if either feed has decreasing timestamps in that session. The unscreened AUD/USD file had 13 decreases and the NZD/USD file had eight. The common exclusion list is 2026-06-29, 2026-06-30, 2026-07-08, 2026-07-29, 2026-08-11, 2026-08-20, 2026-08-26, 2026-09-02, 2026-09-04, 2026-09-08, 2026-09-09, 2026-09-24, 2026-09-25 and 2026-09-29. Original archives are kept separately.
+
 ```text
 python pair_divergence.py --settings portfolio.json --quotes AUDUSD=audusd.csv --quotes NZDUSD=nzdusd.csv > divergence.json
 ```
 
 Use the [portfolio settings format](PORTFOLIO_REPLAY.md), with UTC signals and a 0.00001 price tick on both markets.
+
+## Historical results
+
+| Period | Closed trades | Baseline net | Stress net |
+|---|---:|---:|---:|
+| April–June 2026 | 14 | −$3.14 | −$4.54 |
+| July–September 2026 | 17 | −$1.80 | −$3.50 |
+
+The portfolio completed 31 trades across the two pairs with no account rejections or overnight positions. The AUD/USD leg made $1.25 at baseline costs and lost $0.85 under stress. The NZD/USD leg lost $6.19 and $7.19 respectively. The combined realized P&L never rose above the starting balance in either period. The candidate failed the target screen.
+
+| Screened input | Quotes | SHA-256 |
+|---|---:|---|
+| AUD/USD | 2,175,121 | `36ba9ef9bea1a95c89ff0094dbef4d7e5c309746cab9d04d0bdf4607ee5cdcd9` |
+| NZD/USD | 1,988,621 | `d6f0b2e98e93e52e1ec05b376909e6f61e3981d2e93723fdea07c3a3d1b21c72` |
