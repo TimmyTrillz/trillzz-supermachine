@@ -15,6 +15,7 @@ from backtest_offline import json_value, replay_settings
 from execution_offline import D
 from long_horizon_study import phase_screen
 from multi_year_study import PIPS as CORE_PIPS, spread_bps
+from nzd_weekly_trend import rollovers
 from portfolio_replay import NamedSignal, PortfolioReplay, input_spec, quote_events
 from tick_validation import audit_ticks
 
@@ -29,7 +30,26 @@ END = date(2026, 10, 1)
 ENTRY = time(15, 30)
 EXIT = time(16)
 STRATEGIES = ('crowding', 'treasury-curve', 'equity-reversal')
-STOP_BPS = {'crowding': D('.0025'), 'treasury-curve': D('.0020'), 'equity-reversal': D('.0025')}
+STOP_FRACTIONS = {'crowding': D('.0025'), 'treasury-curve': D('.0020'),
+                  'equity-reversal': D('.0025')}
+
+
+class PersistentExitReplay(PortfolioReplay):
+    def expire(self, timestamp):
+        if self.pending is not None and self.pending.action == 'close' and self.position is not None:
+            return
+        super().expire(timestamp)
+
+    def close(self, quote, price, reason, signal_time=None):
+        super().close(quote, price, reason, signal_time)
+        trade = self.trades[-1]
+        units = rollovers(trade['entry_quote']['time'], quote.time)
+        debit = units * 2 * self.costs.commission_per_side_per_lot * trade['lots']
+        previous = trade['net_pnl']
+        trade['modeled_financing'] = debit
+        trade['net_pnl'] -= debit
+        self.balance -= debit
+        self.realized_losses += max(D(0), -trade['net_pnl']) - max(D(0), -previous)
 
 
 def read_series(path, columns):
@@ -155,7 +175,7 @@ def generate(calendar, observed):
                 continue
             symbol, side = decision
             bid, ask = quotes[symbol]
-            distance = max(15 * PIPS[symbol], STOP_BPS[name] * (bid + ask) / 2)
+            distance = max(15 * PIPS[symbol], STOP_FRACTIONS[name] * (bid + ask) / 2)
             raw = ask - distance if side == 'buy' else bid + distance
             tick = PIPS[symbol] / 10
             rounding = ROUND_FLOOR if side == 'buy' else ROUND_CEILING
@@ -167,7 +187,38 @@ def generate(calendar, observed):
     return signals
 
 
-def study(quote_paths, settings_path, rates_path, equity_path, cot_path):
+def fill_quotes(quote_paths, market_settings, replays, after=None):
+    streams = [quote_events(path, symbol, ZoneInfo(market_settings[symbol][0]['quote_zone']))
+               for symbol, path in quote_paths]
+    for timestamp, symbol, bid, ask in heapq.merge(*streams, key=lambda tick: (tick[0], tick[1])):
+        if after is not None and timestamp.date() <= after:
+            continue
+        for replay in replays:
+            owner = replay.position.signal if replay.position is not None else replay.pending
+            if (symbol not in replay.coverage or (owner is not None and owner.symbol == symbol)
+                or (replay.signals and replay.signals[0].time < timestamp)):
+                replay.on_market_quote(timestamp, symbol, bid, ask)
+
+
+def second_phase(quote_paths, group, markets, names, account, first_phase_date,
+                 replay_type=None):
+    reset_day = date.fromisoformat(first_phase_date)
+    remaining = [signal for signal in group if signal.time.date() > reset_day]
+    replay = (replay_type or PortfolioReplay)(remaining, markets, names=names, account=account)
+    fill_quotes(quote_paths, markets, (replay,), after=reset_day)
+    balance = D(0)
+    dates = set()
+    for trade in replay.trades:
+        day = trade['exit_quote']['time'].date()
+        dates.add(day)
+        balance += trade['net_pnl']
+        if len(dates) >= 2 and balance >= D(200):
+            return day.isoformat()
+    return None
+
+
+def study(quote_paths, settings_path, rates_path, equity_path, cot_path, *,
+          execution_paths=(), persistent_exit=False, only=None):
     calendar = schedule(rates_path, equity_path, cot_path)
     settings = json.loads(Path(settings_path).read_bytes())
     paths = dict(quote_paths)
@@ -176,6 +227,7 @@ def study(quote_paths, settings_path, rates_path, equity_path, cot_path):
     base = {}
     stressed = {}
     reports = {}
+    execution_reports = {}
     observed = {}
     for symbol, path in quote_paths:
         config = dict(settings['markets'][symbol], symbol=symbol, account_currency='USD')
@@ -197,50 +249,76 @@ def study(quote_paths, settings_path, rates_path, equity_path, cot_path):
         if not report['structurally_valid']:
             raise ValueError(f"{symbol} quote audit failed: {report}")
         reports[symbol] = report
+    supplements = dict(execution_paths)
+    if len(supplements) != len(execution_paths) or not supplements.keys() <= paths.keys():
+        raise ValueError("execution quote overrides must be unique configured markets")
     signals = generate(calendar, observed)
     combined = sorted((signal for group in signals.values() for signal in group),
                       key=lambda signal: signal.time)
-    groups = {**signals, 'combined': combined}
+    groups = {only: signals[only]} if only else {**signals, 'combined': combined}
+    traded_symbols = {signal.symbol for group in groups.values() for signal in group}
+    for symbol, path in execution_paths:
+        if symbol not in traded_symbols:
+            continue
+        config = base[symbol][0]
+        report = audit_ticks(path, source=config['source'], zone_name=config['quote_zone'],
+                             extreme_spread=D(config['extreme_spread']),
+                             gap_seconds=config['gap_seconds'])
+        if not report['structurally_valid']:
+            raise ValueError(f"{symbol} execution quote audit failed: {report}")
+        execution_reports[symbol] = report
+    real_execution = [(symbol, supplements.get(symbol, path)) for symbol, path in quote_paths
+                      if symbol in traded_symbols]
     accounts = {
         'fixed': settings['account_model'],
         'risk-sized': dict(settings['account_model'], notional_limit='4000', size_to_risk=True,
                            free_margin='300'),
     }
+    replay_type = PersistentExitReplay if persistent_exit else PortfolioReplay
     replays = {
-        (name, size, cost): PortfolioReplay(
+        (name, size, cost): replay_type(
             group, markets, names=STRATEGIES if name == 'combined' else [name], account=account)
         for name, group in groups.items() for size, account in accounts.items()
         for cost, markets in (('baseline', base), ('stress', stressed))
     }
-    streams = [quote_events(path, symbol, ZoneInfo(base[symbol][0]['quote_zone']))
-               for symbol, path in quote_paths]
-    for timestamp, symbol, bid, ask in heapq.merge(*streams, key=lambda tick: (tick[0], tick[1])):
-        for replay in replays.values():
-            owner = replay.position.signal if replay.position is not None else replay.pending
-            if (symbol not in replay.coverage or (owner is not None and owner.symbol == symbol)
-                or (replay.signals and replay.signals[0].time < timestamp)):
-                replay.on_market_quote(timestamp, symbol, bid, ask)
+    fill_quotes(real_execution, base, replays.values())
+    runs = {}
+    for (name, size, cost), replay in replays.items():
+        status = replay.result()
+        phases = phase_screen(status['trades'])
+        if phases['phase_one_hit'] is not None:
+            phases['phase_two_hit'] = second_phase(
+                real_execution, groups[name], base if cost == 'baseline' else stressed,
+                STRATEGIES if name == 'combined' else [name], accounts[size],
+                phases['phase_one_hit'], replay_type)
+        runs.setdefault(name, {}).setdefault(size, {})[cost] = {**status, **phases}
     for symbol, path in quote_paths:
         with Path(path).open('rb') as raw:
             if hashlib.file_digest(raw, 'sha256').hexdigest() != reports[symbol]['sha256']:
                 raise ValueError(f"{symbol} quotes changed during replay")
-    runs = {}
-    for (name, size, cost), replay in replays.items():
-        status = replay.result()
-        runs.setdefault(name, {}).setdefault(size, {})[cost] = {
-            **status, **phase_screen(status['trades']),
-        }
-    return {'quote_audit': reports, 'scheduled_days': len(calendar), 'runs': runs}
+    for symbol, path in execution_paths:
+        if symbol not in execution_reports:
+            continue
+        with Path(path).open('rb') as raw:
+            if hashlib.file_digest(raw, 'sha256').hexdigest() != execution_reports[symbol]['sha256']:
+                raise ValueError(f"{symbol} supplemental execution quotes changed during replay")
+    return {'quote_audit': reports, 'execution_quote_audit': execution_reports,
+            'persistent_exit': persistent_exit, 'scheduled_days': len(calendar), 'runs': runs}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--quotes', action='append', type=input_spec, required=True)
+    parser.add_argument('--execution-quotes', action='append', type=input_spec, default=[])
+    parser.add_argument('--persistent-exit', action='store_true')
+    parser.add_argument('--only', choices=STRATEGIES)
     for field in ('settings', 'rates', 'equity', 'cot'):
         parser.add_argument(f'--{field}', required=True)
     args = parser.parse_args()
     try:
-        result = study(args.quotes, args.settings, args.rates, args.equity, args.cot)
+        result = study(args.quotes, args.settings, args.rates, args.equity, args.cot,
+                       execution_paths=args.execution_quotes, persistent_exit=args.persistent_exit,
+                       only=args.only)
     except (OSError, ValueError, KeyError, TypeError, ArithmeticError, csv.Error) as exc:
         parser.error(str(exc))
     print(json.dumps(result, default=json_value, indent=2))
