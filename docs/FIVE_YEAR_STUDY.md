@@ -23,3 +23,19 @@ The runner audits the feature windows and separate execution windows for schedul
 ```text
 python five_year_study.py --settings portfolio.json --rates rates.csv --credit credit.csv --quotes AUDUSD=audusd.csv --quotes NZDUSD=nzdusd.csv --quotes USDJPY=usdjpy.csv --quotes USDCHF=usdchf.csv --quotes USDCAD=usdcad.csv --quotes USDSGD=usdsgd.csv --quotes USDNOK=usdnok.csv --quotes USDMXN=usdmxn.csv --quotes USDZAR=usdzar.csv --quotes EURUSD=eurusd.csv > five-year.json
 ```
+
+## Audit and evidence commands
+
+The five-year run uses the frozen study commit `c58275829ceb3016e2bbf8de2d3af47cfaba4197`. In PowerShell with Python 3.10 or later and IANA time-zone data, use the following from the repository root. Point `$data` to the normalized pair CSVs and the exact `base.json`, `rates.csv` and `credit.csv` supplied by the data manifest. Preserve source order on timestamp ties.
+
+```powershell
+$pairs = 'AUDUSD','NZDUSD','USDJPY','USDCHF','USDCAD','USDSGD','USDNOK','USDMXN','USDZAR','EURUSD'
+$priceArgs = foreach ($pair in $pairs) { '--quotes'; "$pair=$data/$pair.csv" }
+python five_year_study.py --settings "$data/base.json" --rates "$data/rates.csv" --credit "$data/credit.csv" @priceArgs |
+    Set-Content -Encoding utf8NoBOM "$data/results.json"
+python five_year_causality.py "$data" | Set-Content -Encoding utf8NoBOM "$data/causality.json"
+python five_year_evidence.py "$data" five-year-evidence.zip
+python -m unittest discover -s tests
+```
+
+The evidence script checks that all ledger entries belong to the reproduced decision schedule and independently recalculates quote-side prices, modeled financing, USD P&L and closed-trade equity. It also measures sensitivity to removal of the three best UTC exit sessions. The archive includes the full ledgers, decision schedule, frozen settings, macro snapshots, preparation helpers and hashes for the normalized inputs. See the [MT5 validation gate](MT5_VALIDATION_GATE.md) for the remaining account and execution checks.
