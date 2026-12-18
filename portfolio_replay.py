@@ -22,6 +22,13 @@ class NamedSignal(Signal):
     symbol: str
 
 
+def contract_at_quote(symbol, contract, quote):
+    if symbol.startswith('USD'):
+        return replace(contract, base_to_account=D(1), quote_gain_to_account=D(1) / quote.ask,
+                       quote_loss_to_account=D(1) / quote.bid)
+    return replace(contract, base_to_account=quote.ask)
+
+
 class PortfolioReplay(Replay):
     def __init__(self, signals, markets, *, names, account):
         super().__init__(signals, *next(iter(markets.values()))[1:])
@@ -92,7 +99,14 @@ class PortfolioReplay(Replay):
         margin = min(self.margin_limit, self.balance)
         day_loss = max(self.realized_losses, self.day_open_balance - self.balance)
         remaining = max(D(0), self.daily_budget - day_loss)
-        contract = replace(self.contract, max_lot=self.lots, base_to_account=quote.ask)
+        contract = contract_at_quote(signal.symbol, self.contract, quote)
+        contract = replace(contract, max_lot=self.lots)
+        if signal.symbol.startswith('USD') and signal.action == 'buy':
+            stopped_bid = signal.stop - (self.gap_ticks + self.costs.slip_ticks) * contract.tick_size
+            if stopped_bid <= 0:
+                self.signal_counts['account_rejections'] += 1
+                return
+            contract = replace(contract, quote_loss_to_account=D(1) / min(stopped_bid, quote.bid))
         snapshot = Snapshot(quote.time, self.day_open_balance, self.balance, self.realized_losses,
                             remaining, margin, self.rollover_confirmed, self.day_open)
         try:
@@ -110,6 +124,7 @@ class PortfolioReplay(Replay):
 
     def close(self, quote, price, reason, signal_time=None):
         self.configure(self.position.signal.symbol)
+        self.contract = contract_at_quote(self.position.signal.symbol, self.contract, quote)
         super().close(quote, price, reason, signal_time)
         pnl = self.trades[-1]['net_pnl']
         self.balance += pnl
@@ -146,8 +161,10 @@ def portfolio_backtest(quote_paths, strategy_paths, settings_path):
     audits = {}
     events = []
     for symbol, path in quotes.items():
-        if len(symbol) != 6 or not symbol.endswith('USD') or not symbol.isascii() or not symbol.isalpha():
-            raise ValueError("markets must be six-letter USD-quoted FX symbols")
+        if (len(symbol) != 6 or symbol == 'USDUSD' or not symbol.isascii()
+            or not symbol.isalpha() or not symbol.isupper()
+            or not (symbol.startswith('USD') or symbol.endswith('USD'))):
+            raise ValueError("markets must be six-letter FX symbols with USD as base or quote")
         config = {**settings['markets'][symbol], 'symbol': symbol, 'account_currency': 'USD'}
         encoded = json.dumps(config, default=json_value).encode()
         markets[symbol] = replay_settings(encoded)

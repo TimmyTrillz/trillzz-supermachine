@@ -73,6 +73,36 @@ class PortfolioTests(unittest.TestCase):
         self.assertEqual(result['signal_counts']['account_rejections'], 2)
         self.assertEqual(result['ending_realized_equity'], D('5000'))
 
+    def test_usd_base_pair_uses_exit_quote_for_currency_conversion(self):
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            market = SETTINGS | {'latency_ms': 0, 'max_wait_ms': 1500,
+                                 'contract': SETTINGS['contract'] | {'tick_size': '.001'}}
+            account = {'starting_equity': '5000', 'free_margin': '100',
+                       'provider_daily_budget': '200', 'stop_gap_ticks': 2,
+                       'server_zone': 'UTC'}
+            config = root / 'settings.json'
+            config.write_text(json.dumps({'markets': {'USDJPY': market}, 'account_model': account}),
+                              encoding='utf-8')
+            quote_path = root / 'jpy.csv'
+            quote_path.write_text(
+                'timestamp,bid,ask\n'
+                '2026-11-19T12:00:00.000+00:00,150.000,150.002\n'
+                '2026-11-19T12:00:00.100+00:00,150.000,150.002\n'
+                '2026-11-19T12:00:00.300+00:00,150.300,150.302\n', encoding='utf-8')
+            signals_file = root / 'signals.csv'
+            signals_file.write_text('timestamp,action,stop\n'
+                                    '2026-11-19T12:00:00.000+00:00,buy,149.800\n'
+                                    '2026-11-19T12:00:00.200+00:00,close,\n',
+                                    encoding='utf-8')
+            result = portfolio_backtest([('USDJPY', quote_path)],
+                                        [('gap', 'USDJPY', signals_file)], config)
+            trade, = result['trades']
+            self.assertEqual(trade['entry_price'], D('150.003'))
+            self.assertEqual(trade['exit_price'], D('150.299'))
+            self.assertEqual(trade['net_pnl'].quantize(D('.000001')),
+                             (D('296') / D('150.302') - D('.05')).quantize(D('.000001')))
+
 
 if __name__ == '__main__':
     unittest.main()
