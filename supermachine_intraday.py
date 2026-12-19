@@ -199,13 +199,15 @@ class IntervalReplay(ResearchReplay):
         super().close(quote, price, reason, signal_time)
 
 
-def group_signals(plans, names, markets):
+DEFAULT_STOPS = {'anchor': D('.003'), 'cash-open': D('.0045'), 'pressure': D('.0025'), 'weekend': D('.006')}
+
+
+def group_signals(plans, names, markets, *, stop_fractions=DEFAULT_STOPS, priority=PRIORITY):
     signals, closes, relevant = [], {}, defaultdict(set)
     for name, cut, end, symbol, side, bid, ask in plans:
         if name not in names:
             continue
-        fraction = {'anchor': D('.003'), 'cash-open': D('.0045'), 'pressure': D('.0025'),
-                    'weekend': D('.006')}[name]
+        fraction = stop_fractions[name]
         move = (bid + ask) / 2 * fraction
         raw = ask - move if side == 'buy' else bid + move
         tick = markets[symbol][1].tick_size
@@ -216,7 +218,7 @@ def group_signals(plans, names, markets):
         closes[name, cut] = end
         for offset in range((end.date() - cut.date()).days + 1):
             relevant[symbol].add(cut.date() + offset * DAY)
-    signals.sort(key=lambda signal: (signal.time, PRIORITY.index(signal.strategy)))
+    signals.sort(key=lambda signal: (signal.time, priority.index(signal.strategy)))
     return signals, closes, relevant
 
 
@@ -263,14 +265,20 @@ def replay_data(archives, config, months, groups, *, screen):
     days = calendar(months)
     names = set(name for group in groups.values() for name in group)
     plans = orders(archives, months, days, names)
+    return replay_plans(archives, config, months, groups, days, plans, screen=screen)
+
+
+def replay_plans(archives, config, months, groups, days, plans, *, screen,
+                 stop_fractions=DEFAULT_STOPS, priority=PRIORITY, pairs=PAIRS):
     requested = defaultdict(set)
     replays = {}
     for profile in (('stress',) if screen else ('baseline', 'stress')):
         stress = profile == 'stress'
-        markets = settings(config, stress, PAIRS)
+        markets = settings(config, stress, pairs)
         fees = D(16 if stress else 8)
         for label, group in groups.items():
-            signals, closes, relevant = group_signals(plans, group, markets)
+            signals, closes, relevant = group_signals(
+                plans, group, markets, stop_fractions=stop_fractions, priority=priority)
             for symbol, relevant_days in relevant.items():
                 requested[symbol].update(relevant_days)
             def planned_financing(symbol, side, opened, *, signals=signals, closes=closes, fees=fees):
