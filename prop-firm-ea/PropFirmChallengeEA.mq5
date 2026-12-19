@@ -6,7 +6,7 @@
 //|   - Hard daily-loss and max-loss guards (stops BEFORE the firm's |
 //|     limits, closes everything and locks itself)                  |
 //|   - Stops trading when the phase profit target is reached, then  |
-//|     places tiny "ping" trades until minimum trading days are met |
+//|     optionally pings tiny trades until min days met (default off)|
 //|   - Risk-per-trade sizing from the stop distance, shrinks risk   |
 //|     when in drawdown and as the target gets close                |
 //|   - High-impact news filter (live only), spread, session and     |
@@ -15,7 +15,7 @@
 //|   No EA can guarantee a pass. Backtest and demo it first.        |
 //+------------------------------------------------------------------+
 #property copyright "trillz"
-#property version   "1.00"
+#property version   "1.10"
 #property description "Prop-firm challenge EA with built-in rule guards"
 
 #include <Trade/Trade.mqh>
@@ -33,15 +33,15 @@ input ENUM_PFC_PHASE InpPhase          = PFC_PHASE_1; // Account phase
 input double InpInitialBalance         = 10000.0;     // Initial account balance (0 = current balance)
 input double InpTargetP1               = 8.0;         // Phase 1 profit target %
 input double InpTargetP2               = 5.0;         // Phase 2 profit target %
-input double InpDailyStopPct           = 3.5;         // EA daily stop, % of initial (firm limit 5%)
-input double InpMaxStopPct             = 8.0;         // EA overall stop, % of initial (firm limit 10%)
+input double InpDailyStopPct           = 2.0;         // EA daily stop, % of initial (firm limit 5%; owner policy 2%)
+input double InpMaxStopPct             = 6.0;         // EA overall stop, % of initial (firm limit 10%; owner policy 6%)
 input int    InpResetHourServer        = 0;           // Hour (server time) when the trading day resets
 input int    InpMinTradingDays         = 5;           // Minimum trading days per phase
-input bool   InpAutoMinDays            = true;        // After target: ping trades until min days met
+input bool   InpAutoMinDays            = false;       // After target: ping trades until min days met (confirm with FundedNext first)
 
 //--- Risk
 input group "=== Risk ==="
-input double InpRiskPct                = 0.75;        // Risk per trade, % of balance
+input double InpRiskPct                = 0.5;         // Risk per trade, % of balance (owner policy 0.5%)
 input double InpDrawdownRiskMult       = 0.5;         // Risk multiplier while below initial balance
 input int    InpMaxTradesPerDay        = 3;           // Max new trades per day
 input int    InpMaxLossesPerDay        = 2;           // Stop for the day after this many losses
@@ -152,6 +152,7 @@ void SaveState()
    GlobalVariableSet(g_gvPrefix + "dayref", g_dayStartRef);
    GlobalVariableSet(g_gvPrefix + "daylock", g_dayLocked ? 1.0 : 0.0);
    GlobalVariableSet(g_gvPrefix + "acclock", g_accLocked ? 1.0 : 0.0);
+   GlobalVariableSet(g_gvPrefix + "tgthit", g_targetHit ? 1.0 : 0.0);
   }
 
 //+------------------------------------------------------------------+
@@ -611,7 +612,7 @@ int OnInit()
    trade.SetDeviationInPoints(InpSlippagePoints);
    trade.SetTypeFillingBySymbol(_Symbol);
 
-   g_gvPrefix = StringFormat("PFC_%I64d_%I64d_", AccountInfoInteger(ACCOUNT_LOGIN), InpMagic);
+   g_gvPrefix = StringFormat("PFC_%I64d_%I64d_P%d_", AccountInfoInteger(ACCOUNT_LOGIN), InpMagic, (int)InpPhase);
 
    // Restore today's state after a restart so the daily guard can't be reset by reloading the EA
    g_dayKey = DayKey(TimeCurrent());
@@ -627,6 +628,8 @@ int OnInit()
       g_dayLocked   = false;
      }
    g_accLocked = GlobalVariableCheck(g_gvPrefix + "acclock") && GlobalVariableGet(g_gvPrefix + "acclock") > 0.5;
+   // Target reached earlier on this account/phase: stay stopped after a restart
+   g_targetHit = GlobalVariableCheck(g_gvPrefix + "tgthit") && GlobalVariableGet(g_gvPrefix + "tgthit") > 0.5;
    SaveState();
 
    g_status = "Ready";
@@ -673,6 +676,7 @@ void OnTick()
      {
       CloseAll("profit target reached");
       g_targetHit = true;
+      SaveState();
      }
 
    ManagePositions();
