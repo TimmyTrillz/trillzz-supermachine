@@ -1,4 +1,6 @@
-# Project status — updated 2026-12-15 10:15 UTC
+# Project status — updated 2026-12-19 12:15 UTC
+
+**Update (12-19 12:15 UTC):** no search activity 12-15 ~11:30 to 12-19 12:00. Search A's weekly forward shadow run started 12:00: laptop daily refresh OK for stocks/crypto but Yahoo FX closes were rejected as bad, so A is fetching FX + US500 M15 bars from Dukascopy's free public datafeed (2024 parity check against MT5 first) and will score forward runners from 14 Dec only. A dropped the MT5_TESTER tick export (that copy has no 2025-26 data and no login), so Search B's B-NM5 tick re-check and Search C's C24 still have no tick-cost table. MT5_TESTER is free for Search D, but no D test has run there yet: its tester refuses to run without an account, so v0.18/v0.19 verification still needs a demo login in the test copy (owner action, in the right window).
 
 **Update (10:15 UTC):** the owner approved a separate portable MT5 test copy (no login, tester only) for Search D at 04:34 UTC. While it was being set up at ~09:30 UTC, a new demo account was opened in the main MT5 window by mistake, which unloaded the owner's CVM demo bot (other project); its 3 demo positions stayed open and no trades were made. Search D gave the owner steps to switch back and is checking how to reload CVM safely. D's tests (v0.18 restart tests, full Run 2 rerun, ~4 h) run on the test copy; EA source is now v0.19 in the cloud (stops always fire; FROZEN alert only on state change). Search A's tick-cost export waits until D frees the test copy, so Search B's B-NM5 tick re-check also waits.
 
