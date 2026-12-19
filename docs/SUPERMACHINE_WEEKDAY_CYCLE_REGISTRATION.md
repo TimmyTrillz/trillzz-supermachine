@@ -1,0 +1,7 @@
+# Weekday inventory cycle fallback
+
+Test a clock-based USD overnight premium in the liquid USD/JPY, USD/CHF and USD/CAD cohort. Use no trend, preceding-return, spread-change, or reversal signal. The cost map showed lower overnight costs in these pairs. This position begins late in the weekday, crosses one scheduled rollover, and exits before the European daytime session. It never crosses a weekend by design.
+
+On Tuesdays, Wednesdays, and Thursdays, at 19:10 UTC choose the lowest proportional spread among the three pairs in the last positive-spread quote within the prior minute. Reject feature spreads over four basis points. Break ties alphabetically. Buy USD in the chosen pair. Stop 35 basis points from the decision ask, rounded away from the market. Time the exit at 07:10 UTC the next weekday. Keep the existing 100 ms latency, 30-second entry lifetime, one-position router, exposure and risk envelope, and the [cost-window cost assumptions](SUPERMACHINE_COST_WINDOW_REGISTRATION.md). No branch of this rule uses the rejected candidates' signals or tunes their times.
+
+Run one stressed standalone screen in October–December 2021 if neither cost-window candidate qualifies. Require at least 12 closed positions, positive stressed net, and at least $400 over 252 weekdays using actual fills and median favorable after-cost liquidation marks. Advance to January–February 2022 only through that gate, with cash and the unchanged weekend rule as comparators. No blend with a rejected strategy and no Phase 2 without a valid FundedNext Phase 1 pass.
