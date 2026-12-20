@@ -71,20 +71,20 @@ def opportunities(archives, months):
                                 oil_signals=oil_signals, paired_entry_marks=len(used), opportunity_dates=used)
 
 
-def matched_summary(report):
+def matched_summary(report, names=NAMES):
     trades = {name: {trade['signal']['time'].date(): trade for trade in profiles['stress']['trades']}
               for name, profiles in report['runs'].items()}
     common = set.intersection(*(set(rows) for rows in trades.values()))
-    names = ('gross_movement', 'spread', 'slippage', 'commission', 'financing', 'net')
+    fields = ('gross_movement', 'spread', 'slippage', 'commission', 'financing', 'net')
     matched = {}
     for name, rows in trades.items():
         fills = len(common)
         totals = {field: sum((rows[day]['attribution'][field] for day in sorted(common)), D(0))
-                  for field in names}
-        matched[name] = dict(fills=fills, **totals, total_friction=sum(totals[f] for f in names[1:-1]),
+                  for field in fields}
+        matched[name] = dict(fills=fills, **totals, total_friction=sum(totals[f] for f in fields[1:-1]),
                              net_per_fill=totals['net'] / fills if fills else None)
-    candidate = report['runs'][NAMES[0]]['stress']
-    beats_both = bool(common) and all(matched[NAMES[0]]['net'] > matched[name]['net'] for name in NAMES[1:])
+    candidate = report['runs'][names[0]]['stress']
+    beats_both = bool(common) and all(matched[names[0]]['net'] > matched[name]['net'] for name in names[1:])
     return dict(matched_dates=[d.isoformat() for d in sorted(common)], variants=matched,
                 beats_both=beats_both, pass_screen=(len(common) >= 12 and beats_both
                                                    and candidate['measured_net_per_week'] >= D('7.94')))
