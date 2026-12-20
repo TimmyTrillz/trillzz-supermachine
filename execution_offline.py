@@ -1,0 +1,156 @@
+"""Deterministic FX quote-side simulation. All prices and money use Decimal."""
+from dataclasses import dataclass
+from datetime import UTC, datetime, timedelta
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
+
+D = Decimal
+
+
+def require_numbers(*values, positive=False):
+    if any(not isinstance(value, D) or not value.is_finite()
+           or value < 0 or (positive and value == 0) for value in values):
+        raise ValueError("missing or invalid decimal input")
+
+
+@dataclass(frozen=True)
+class Quote:
+    time: datetime
+    bid: D
+    ask: D
+
+    def __post_init__(self):
+        require_numbers(self.bid, self.ask, positive=True)
+        if self.time.utcoffset() is None or self.bid > self.ask:
+            raise ValueError("explicit time offset and noncrossed quote required")
+
+
+@dataclass(frozen=True)
+class Contract:
+    # FX contract inputs, explicitly sourced for the relevant symbol and time.
+    units_per_lot: D
+    tick_size: D
+    min_lot: D
+    lot_step: D
+    max_lot: D
+    quote_loss_to_account: D
+    quote_gain_to_account: D
+    base_to_account: D
+    margin_per_lot_account: D
+    evidence_id: str
+
+    def __post_init__(self):
+        require_numbers(self.units_per_lot, self.tick_size, self.min_lot,
+                        self.lot_step, self.max_lot, self.quote_loss_to_account,
+                        self.quote_gain_to_account, self.base_to_account,
+                        self.margin_per_lot_account, positive=True)
+        if (self.min_lot > self.max_lot or
+                self.quote_gain_to_account > self.quote_loss_to_account or
+                not self.evidence_id.strip()):
+            raise ValueError("invalid broker specification")
+
+
+@dataclass(frozen=True)
+class Costs:
+    slip_ticks: int
+    commission_per_side_per_lot: D
+    financing_per_lot: D
+
+    def __post_init__(self):
+        require_numbers(self.commission_per_side_per_lot, self.financing_per_lot)
+        if type(self.slip_ticks) is not int or self.slip_ticks < 0:
+            raise ValueError("slippage requires nonnegative whole ticks")
+
+
+def market_price(quote, action, contract, costs):
+    if action not in ('buy', 'sell'):
+        raise ValueError("unknown order side")
+    if action == 'buy':
+        ticks = (quote.ask / contract.tick_size).to_integral_value(rounding=ROUND_CEILING)
+        return (ticks + costs.slip_ticks) * contract.tick_size
+    ticks = (quote.bid / contract.tick_size).to_integral_value(rounding=ROUND_FLOOR)
+    fill = (ticks - costs.slip_ticks) * contract.tick_size
+    require_numbers(fill, positive=True)
+    return fill
+
+
+def stop_price(quote, entry_side, stop, contract, costs):
+    require_numbers(stop, positive=True)
+    if stop % contract.tick_size:
+        raise ValueError("off-grid stop")
+    if entry_side == 'buy':
+        return market_price(quote, 'sell', contract, costs) if quote.bid <= stop else None
+    if entry_side == 'sell':
+        return market_price(quote, 'buy', contract, costs) if quote.ask >= stop else None
+    raise ValueError("unknown order side")
+
+
+def entry_fill(quotes, side, signal_time, latency, max_wait, contract, costs):
+    """First executable event strictly after signal, within the configured window."""
+    if (signal_time.utcoffset() is None or latency < timedelta(0)
+            or max_wait < latency):
+        raise ValueError("invalid execution window")
+    previous = None
+    for quote in quotes:
+        event_time = quote.time.astimezone(UTC)
+        if previous is not None and event_time < previous:
+            raise ValueError("out-of-order quote")
+        previous = event_time
+        delay = event_time - signal_time.astimezone(UTC)
+        if delay > max_wait:
+            break
+        if delay > timedelta(0) and delay >= latency:
+            return quote, market_price(quote, side, contract, costs)
+    return None
+
+
+def validate_lots(lots, contract):
+    require_numbers(lots, positive=True)
+    if not contract.min_lot <= lots <= contract.max_lot or (lots - contract.min_lot) % contract.lot_step:
+        raise ValueError("off-grid volume")
+
+
+def trade_pnl(side, entry, exit_price, lots, contract, costs):
+    if side not in ('buy', 'sell'):
+        raise ValueError("unknown order side")
+    require_numbers(entry, exit_price, positive=True)
+    validate_lots(lots, contract)
+    delta = exit_price - entry if side == 'buy' else entry - exit_price
+    conversion = contract.quote_gain_to_account if delta >= 0 else contract.quote_loss_to_account
+    fees = 2 * costs.commission_per_side_per_lot + costs.financing_per_lot
+    return lots * (delta * contract.units_per_lot * conversion - fees)
+
+
+@dataclass(frozen=True)
+class Size:
+    lots: D
+    stop_risk: D
+    notional: D
+    margin: D
+
+
+def size_for_stop(side, entry, stop, gap_ticks, contract, costs, *,
+                  risk_budget, notional_budget, free_margin):
+    require_numbers(entry, stop, positive=True)
+    require_numbers(risk_budget, notional_budget, free_margin)
+    if (side not in ('buy', 'sell') or type(gap_ticks) is not int or gap_ticks < 0
+            or entry % contract.tick_size or stop % contract.tick_size
+            or (entry <= stop if side == 'buy' else entry >= stop)):
+        raise ValueError("invalid protective stop")
+    move = abs(entry - stop) + (gap_ticks + costs.slip_ticks) * contract.tick_size
+    if side == 'buy' and entry <= move:
+        raise ValueError("invalid stressed exit price")
+    risk_per_lot = (move * contract.units_per_lot * contract.quote_loss_to_account
+                    + 2 * costs.commission_per_side_per_lot + costs.financing_per_lot)
+    notional_per_lot = contract.units_per_lot * contract.base_to_account
+    cap = min(risk_budget / risk_per_lot, notional_budget / notional_per_lot,
+              free_margin / contract.margin_per_lot_account, contract.max_lot)
+    if cap < contract.min_lot:
+        return None
+    steps = (cap - contract.min_lot) // contract.lot_step
+    lots = contract.min_lot + steps * contract.lot_step
+    size = Size(lots, lots * risk_per_lot, lots * notional_per_lot,
+                lots * contract.margin_per_lot_account)
+    if (size.stop_risk > risk_budget or size.notional > notional_budget
+            or size.margin > free_margin):
+        return None
+    return size
