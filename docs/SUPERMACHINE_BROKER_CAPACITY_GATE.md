@@ -1,5 +1,7 @@
 # FundedNext capacity gate and conditional sign-transition test
 
+Use the [five-pair pilot checklist](SUPERMACHINE_FIVE_PAIR_PILOT.md) for broker intake. The USD/MXN diagnostic is optional and independent of the strategy gate. The conditional sign-transition registration below is frozen.
+
 **Broker validation blocked.** The open MT5 session was MetaQuotes-Demo. The FundedNext intake supplied no account exports. No session was switched and no substitute prices were collected. Recorded commissions, financing, exact lot grid, server clock, and broker quote coverage are outstanding for all six pairs.
 
 **Closed.** The [price-tail reversal](SUPERMACHINE_TIMELY_CAPACITY_RESULTS.md) lost $15.27 on 22 matched fills. Its opposite control made $1.84 and fell to −$13.92 without its three best sessions. Neither direction will be reused.
