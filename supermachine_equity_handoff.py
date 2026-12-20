@@ -88,21 +88,33 @@ def allowed(side, entry, signal, market, account):
 
 def inventory(archives, config, months=DEV):
     weekdays, paired, selected = completed_signals(archives, months)
+    return dict(**inventory_from_marks(archives, config, months, weekdays, selected),
+                paired_completed_sessions=paired)
+
+
+def inventory_from_marks(archives, config, months, weekdays, selected, *, persistent_exit=False):
     market = settings(config, stress=True, symbols=(FX,))[FX]
     _, contract, costs, lots, *_ = market
     units = lots * contract.units_per_lot
     fee = 2 * costs.commission_per_side_per_lot * lots
     rows = {}
     for month in months:
-        eligible = {day: mark for day, mark in selected.items() if day.strftime('%Y%m') == month}
+        eligible = {day: mark for day, mark in selected.items()
+                    if stamp_at(mark['cut'])[:6].decode() == month}
         boundaries = {}
         states = {}
         for day, mark in eligible.items():
-            key = day.strftime('%Y%m%d').encode()
-            boundaries[key] = (day, key + b' 052000100', key + b' 052030000',
-                               key + b' 100000100', key + b' 100500000')
+            start = stamp_at(mark['cut'])[:-3] + b'100'
+            deadline = stamp_at(mark['cut'] + timedelta(seconds=30))
+            end = stamp_at(mark['end'])[:-3] + b'100'
+            key = start[:8]
+            if end[:8] != key or key in boundaries:
+                raise ValueError("inventory requires one intended round trip per source date")
+            latest = key + b' 235959999' if persistent_exit else stamp_at(mark['end'] + timedelta(minutes=5))
+            boundaries[key] = day, start, deadline, end, latest
             states[key] = {'entry': None, 'exit': None, 'max_bid': None, 'min_ask': None, 'min_bid': None}
-        for row in raw_session_rows(archives.read(FX, month), eligible):
+        source_days = [date.fromisoformat(key.decode()) for key in boundaries]
+        for row in raw_session_rows(archives.read(FX, month), source_days):
             stamp = row[:18]
             key = stamp[:8]
             _, start, deadline, end, latest = boundaries[key]
@@ -126,7 +138,8 @@ def inventory(archives, config, months=DEV):
             day = boundaries[key][0]
             entry = state['entry']
             if entry is None or state['exit'] is None:
-                rows[day.isoformat()] = dict(**selected[day], quote_covered=False)
+                rows[day.isoformat()] = dict(**selected[day], quote_covered=False,
+                                             missing_entry=entry is None, missing_exit=state['exit'] is None)
                 continue
             bounds = []
             for side in ('buy', 'sell'):
@@ -141,7 +154,7 @@ def inventory(archives, config, months=DEV):
     usable = [item for item in rows.values() if item.get('risk_admitted')]
     rate = D(5) * len(usable) / len(weekdays)
     ceiling = sum((item['ceiling'] for item in usable), D(0)) * 252 / len(weekdays)
-    return dict(weekdays=len(weekdays), paired_completed_sessions=paired, selected_dates=len(selected),
+    return dict(weekdays=len(weekdays), selected_dates=len(selected),
                 covered_windows=sum(item['quote_covered'] for item in rows.values()), eligible_windows=len(usable),
                 feasible_fills_per_week=rate, required_net_per_fill=D(400) * len(weekdays) / 252 / len(usable)
                 if usable else None, optimistic_capacity_252=ceiling,
